@@ -197,3 +197,17 @@ O TS Brain/LangGraph lê até duas Skills locais relevantes por briefing a parti
 Para inventário e teste local: `ts-brain skills --sources`, `ts-brain skills --all` e `ts-brain skills --name <id>`. O conteúdo das Skills não é enviado ao provider NVIDIA atual.
 
 **Recuperação seletiva:** não inicialize todos os submodules novos com `--recursive`. OpenDesign, AiToEarn e 350 Layout Compositions contêm arquivos muito grandes. Use `git submodule update --init <path>` somente para o projeto necessário. Yingzao está documentado apenas como link até que a licença seja esclarecida.
+
+## Componentes reutilizáveis de interface
+
+| Skill | Uso |
+|---|---|
+| [Floating Profile Dock](./floating-profile-dock/SKILL.md) | Barra fixa inferior com painel expansível, abas contextuais, perfil, links rápidos e conteúdo configurável; referência original no redesign Social CEO |
+
+Instalação por projeto:
+
+```bash
+npx skills add https://github.com/Tiagocxs1/tsagents-skills --skill floating-profile-dock
+```
+
+A skill descreve o padrão e aponta para a implementação canônica em `Tiagocxs1/socialceo`. Cada projeto deve adaptar identidade, conteúdo, links, tokens visuais e comportamento ao próprio contexto.
