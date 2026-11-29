@@ -34,8 +34,7 @@ Google Trends fornece índice relativo 0–100, não volume absoluto, CPC ou con
 
 Para instalar no Codex de um projeto, use `npx skills add google/skills/skills/analytics --agent=codex` e `npx skills add coreyhaines31/marketingskills --skill analytics --agent=codex`. O roteador local está disponível por `npx skills add https://github.com/Tiagocxs1/tsagents-skills --skill google-analytics-implementation --agent=codex`. Troque o agente pelo runtime suportado e confirme o destino de instalação. A instalação de skills não conecta contas nem configura credenciais.
 
-##
-UI, UX e qualidade de produto
+## UI, UX e qualidade de produto
 
 | Skill | Uso |
 |---|---|
