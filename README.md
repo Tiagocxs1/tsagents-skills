@@ -32,7 +32,7 @@ Google Trends fornece índice relativo 0–100, não volume absoluto, CPC ou con
 | [Corey Haines — Analytics](./upstream/marketing-skills-corey/skills/analytics/SKILL.md) | Planejamento e auditoria de tracking, GA4/GTM, UTMs, qualidade de métricas e eventos |
 | [Google Analytics Agent Skills](https://github.com/google/skills/tree/main/skills/analytics) | Skills oficiais `google-analytics-data-api-basics` e `google-analytics-admin-api-basics` para desenvolvimento com as APIs Google |
 
-Para instalar no Codex de um projeto, use `npx skills add google/skills/skills/analytics --agent=codex` e `npx skills add coreyhaines31/marketingskills --skill analytics --agent=codex`. O roteador local está disponível por `npx skills add https://github.com/Tiagocxs1/tsagents-skills --skill google-analytics-implementation --agent=codex`. Troque o agente pelo runtime suportado e confirme o destino de instalação. A instalação de skills não conecta contas nem configura credenciais.
+Para instalar no Codex de um projeto, use `npx skills add google/skills/skills/analytics --agent=codex` e `npx skills add coreyhaines31/marketingskills --skill analytics --agent=codex`. O roteador local está disponível por `npx skills add https://github.com/Tiagocxs1/tsagents-skills --skill google-analytics-implementation --agent=codex`. Troque o agente pelo runtime suportado e confirme o destino de instalação. A instalação de skills não conecta contas nem configura credenciais. O inventário das coleções Marketingskills/Makerskills e dos demais repositórios públicos do mantenedor está em [Corey Haines — catálogo de repositórios e Agent Skills](./docs/COREY-HAINES-REPOSITORY-CATALOG.md).
 
 ## UI, UX e qualidade de produto
 
