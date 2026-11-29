@@ -23,7 +23,19 @@ A **Estrutura de Artigo** é a referência transversal para todos os artigos e t
 
 Google Trends fornece índice relativo 0–100, não volume absoluto, CPC ou concorrência de anúncios. Lighthouse fornece medições de laboratório, não dados de campo nem garantia de ranking. SiteOne usa uma escala própria de qualidade de 0–10; não comparar diretamente com Lighthouse. Os workflows dos repositórios privados consomem minutos da cota incluída do GitHub Actions; não são execução ilimitada. O Pytrends original está arquivado; projetos novos devem usar Trendspyg e a camada de compatibilidade quando aplicável.
 
-## UI, UX e qualidade de produto
+## Analytics, GA4 e mensuração
+
+| Skill / fonte | Uso |
+|---|---|
+| [Google Analytics Implementation](./google-analytics-implementation/SKILL.md) | Roteador transversal para tracking, gtag.js/GTM, eventos, consentimento, Data API, Admin API, MCP e validação em produção |
+| [Google Analytics MCP](./google-analytics-mcp/SKILL.md) | Referência do servidor MCP do Google Analytics; requer Python, ADC, APIs ativadas e acesso à propriedade; leitura somente |
+| [Corey Haines — Analytics](./upstream/marketing-skills-corey/skills/analytics/SKILL.md) | Planejamento e auditoria de tracking, GA4/GTM, UTMs, qualidade de métricas e eventos |
+| [Google Analytics Agent Skills](https://github.com/google/skills/tree/main/skills/analytics) | Skills oficiais `google-analytics-data-api-basics` e `google-analytics-admin-api-basics` para desenvolvimento com as APIs Google |
+
+Para instalar no Codex de um projeto, use `npx skills add google/skills/skills/analytics --agent=codex` e `npx skills add coreyhaines31/marketingskills --skill analytics --agent=codex`. O roteador local está disponível por `npx skills add https://github.com/Tiagocxs1/tsagents-skills --skill google-analytics-implementation --agent=codex`. Troque o agente pelo runtime suportado e confirme o destino de instalação. A instalação de skills não conecta contas nem configura credenciais.
+
+##
+UI, UX e qualidade de produto
 
 | Skill | Uso |
 |---|---|
