@@ -42,17 +42,17 @@
       "repo": "tabler/tabler-icons",
       "branch": "main",
       "release": {
-        "tag": "v3.53.0",
-        "published_at": "2026-11-24T19:27:17Z",
-        "html_url": "https://github.com/tabler/tabler-icons/releases/tag/v3.53.0",
-        "name": "Release 3.53.0"
+        "tag": "v3.54.0",
+        "published_at": "2026-11-29T19:49:45Z",
+        "html_url": "https://github.com/tabler/tabler-icons/releases/tag/v3.54.0",
+        "name": "Release 3.54.0"
       },
       "commit": {
-        "sha": "a1422751964ae9c7d9acb5c8d9a7a9c1ff0f8192",
-        "short_sha": "a1422751964a",
-        "date": "2026-11-25T11:30:40Z",
-        "message": "Skip Vercel deployments for the icons CDN branch (#1767)",
-        "html_url": "https://github.com/tabler/tabler-icons/commit/a1422751964ae9c7d9acb5c8d9a7a9c1ff0f8192"
+        "sha": "219e486d52361e449e4c975256e16bb767e332a8",
+        "short_sha": "219e486d5236",
+        "date": "2026-11-29T19:43:01Z",
+        "message": "Add `off` variant addon to add-variants (#1791)",
+        "html_url": "https://github.com/tabler/tabler-icons/commit/219e486d52361e449e4c975256e16bb767e332a8"
       }
     },
     "iconoir-icons/iconoir": {
