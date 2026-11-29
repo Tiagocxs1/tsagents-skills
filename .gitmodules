@@ -118,3 +118,8 @@
 [submodule "upstream/anatomy"]
 	path = upstream/anatomy
 	url = https://github.com/wheresryan22/anatomy.git
+
+[submodule "upstream/makerskills"]
+	path = upstream/makerskills
+	url = https://github.com/coreyhaines31/makerskills.git
+	shallow = true
