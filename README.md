@@ -108,6 +108,7 @@ O workflow OTTO é opcional e está em [templates/github-actions/otto-privacy-re
 | [motion-design](./motion-design/SKILL.md) | Vídeos, animações e motion graphics |
 | [visual-quality-review](./visual-quality-review/SKILL.md) | Revisão de qualidade antes da entrega |
 | [layered-image-prompting](./layered-image-prompting/SKILL.md) | Prompts com copy literal, foreground/midground/background, direção tipográfica e camadas gráficas |
+| [art-direction-atlas](./art-direction-atlas/SKILL.md) | Taxonomia e pesquisa de movimentos, subestilos, escolas regionais, fotografia, tipografia e técnicas visuais |
 
 ## Sistema de conteúdo social multi-marca
 
@@ -127,6 +128,7 @@ Agentes reutilizáveis: [Social Intelligence Researcher](./agents/social-intelli
 - [Ad Creative Strategist](./agents/ad-creative-strategist.md)
 - [Visual Critic](./agents/visual-critic.md)
 - [Image Prompt Art Director](./agents/image-prompt-art-director.md)
+- [Art Direction Atlas Researcher](./agents/art-direction-atlas-researcher.md)
 
 Esses arquivos são perfis reutilizáveis para subagentes ou etapas sequenciais; não representam agentes autônomos implantados.
 
