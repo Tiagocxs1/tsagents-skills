@@ -116,3 +116,23 @@ Se qualquer bloqueador ocorrer, refazer o bloco tipográfico e recompor a peça 
 
 ## Gate obrigatório — contexto do cliente, território e protagonista em primeiro plano
 Antes de selecionar imagens, consultar `client-contextual-visual-assets/SKILL.md`: estudar nicho, público, produtos/serviços, catálogo oficial e regiões atendidas; construir mapa de contexto visual; pesquisar assets locais com licença adequada; não usar fotografia estrangeira/genérica para representar campanha regional. Planejar protagonista real em foreground (produto autêntico, pessoa, objeto ou cena isolada em PNG/foto/3D) quando o conceito comportar. Definir background/midground/foreground e integrar perspectiva, escala, luz, foco, oclusão e sombras. Registrar proveniência e direitos. Reprovar wallpaper fotográfico + texto quando a narrativa exigir presença visual, produto falso, localidade errada ou asset sem permissão.
+
+
+## 11. Gate de identidade territorial, lugares e vida local
+
+Quando o território for parte do briefing, revisar a arte junto ao protocolo art-direction-atlas/protocols/territorial-context-and-local-identity.md e à skill client-contextual-visual-assets/SKILL.md.
+
+Avaliar:
+- A localidade corresponde à área de atuação e ao público, na escala correta?
+- Existe uma âncora local real e relevante — landmark, edifício, parque, praça, paisagem, comércio, evento, arquitetura residencial ou detalhe da vida cotidiana?
+- O cenário tem relação com o território ou é apenas uma parede, skyline ou textura genérica escolhida por causa do estilo?
+- O landmark, prédio, evento, vegetação, clima, transporte, sinalização e arquitetura foram conferidos e pertencem ao mesmo lugar?
+- O estilo foi traduzido para aquele território ou apagou o contexto local?
+- As pessoas parecem plausíveis naquela situação social e geográfica, com ações, roupas e comportamentos coerentes, sem casting genérico nem um “rosto nacional” estereotipado?
+- Se há comunidade, tradição ou evento específico, a nomenclatura, autoria, contexto e sensibilidade cultural foram pesquisados?
+- O uso de fotos e assets tem licença comercial ou autorização documentada?
+- Se o gerador alterou a arquitetura ou inventou detalhes, o resultado foi corrigido com referência/asset real ou apresentado como cenário não específico?
+
+**Bloqueadores:** cidade, monumento ou evento incorreto; mistura acidental de lugares; paisagem/arquitetura incompatível; cenário genérico quando a localidade é parte da mensagem; caracterização humana estereotipada; símbolo comunitário usado fora de contexto; ou asset sem permissão de publicação.
+
+A pergunta final é: **uma pessoa que vive naquela região reconheceria a relação da arte com seu cotidiano, sem precisar ler a legenda?**
