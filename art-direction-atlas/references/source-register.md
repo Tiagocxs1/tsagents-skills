@@ -46,3 +46,27 @@ Status possíveis: `verified`, `pending_confirmation`, `unknown`, `not_allowed`.
 ## Política de atualização
 
 Rever os termos antes de cada rotina de ingestão e, no mínimo, a cada 6 meses. Não executar scraping ou automação em uma fonte cujos termos o proíbam. Qualquer novo dado importado deve conservar `source_id`, `source_url`, `retrieved_at`, `license_id`, `attribution` e `transformation_notes`.
+
+
+## Fontes adicionais — memória gráfica, lettering e arquivos regionais
+
+| Fonte | Escopo confirmado | Uso no Atlas | Direitos / limite |
+|---|---|---|---|
+| TipoMap Latam | Produção tipográfica latino-americana; nós por país; registros de tipos, designers, foundries e contexto | Descoberta de famílias e autores, reconciliação de metadados e pesquisa de cobertura | Não importar famílias/arquivos de fonte sem licença específica. Verificar termos de uso e direitos de cada registro. |
+| Gráfica Latina | Cartazes de mais de 13 países, técnicas de impressão, idiomas vernaculares, tipografia, lettering e contexto | Curadoria e descoberta de cartazes por país/região | Ponteiro para obra e autor. Não espelhar imagens nem assumir que a coleção autoriza uso comercial. |
+| People’s Graphic Design Archive | Arquivo colaborativo de design gráfico, murais, cartazes e letterings | Descoberta de peças e coleções subdocumentadas | Confirmar a página original, autoria, fonte e direitos de cada item; conteúdo enviado por comunidade não equivale a licença uniforme. |
+| Modern Graphic Design Archive | História do design com proveniência, reconciliação e gates de publicação | Descoberta de registros e contexto histórico | Usar registros públicos de acordo com as condições individuais; não extrair registros retidos nem inferir licença de imagens. |
+| Central Lettering Record / UAL | Fotografias e slides de lettering vernacular, incluindo Reino Unido e partes da Europa | Pesquisa de lettering cotidiano, fachadas, pubs e sinalização | Acervo institucional; imagens e digitalizações requerem licença/condições próprias. |
+| Jamrock Museum | Imagens, flyers, poster ephemera, moda e música jamaicana | Pesquisar visualidade de sound systems, dancehall e cultura impressa | Verificar estado de cada coleção e direitos do titular da peça. |
+| Dancehall Museum Journal | Pesquisa curatorial de flyers e cultura impressa de dancehall | Fonte secundária para contexto e características de flyers | Citar artigo; não copiar fotografias/arte final sem autorização. |
+| Museu Fowler / UCLA | Arte Maroon, incluindo tembe do Suriname | Contextualização cultural e material de tradições Maroon | Direitos de objetos, fotos e comunidade devem ser verificados separadamente. |
+| Metropolitan Museum / Smithsonian / Cleveland Museum / UConn | Objetos e estudos de Aymara awayu, molas Guna, TGP e outros materiais | Registro de proveniência, técnica e contexto de objetos | Direitos de metadados e direitos de imagem são distintos; cada obra precisa de checagem própria. |
+| UNESCO | Patrimônio cultural imaterial e documentação de tradições como carretas da Costa Rica | Verificar status e contexto histórico de práticas culturais | Citar a ficha; não presumir que fotos ou expressões culturais estejam liberadas para reprodução comercial. |
+| Biblioteca Nacional de España / Library of Congress / V&A | Cartazes e história visual da Espanha, Rússia, Cuba e outros países | Fonte institucional para história do cartaz e circulação de influências | Verificar o rights statement de cada objeto antes de baixar ou reutilizar imagem. |
+
+### Regra de dados e imagens por fonte
+
+- Metadados factuais e síntese histórica são itens distintos de imagens digitalizadas, scans de revistas, pôsteres, espécimes tipográficos e fotografias.
+- A ficha pode armazenar título, instituição, autor, ano, número de inventário, contexto e URL, quando permitido; não incorporar o bitmap do objeto sem licença.
+- O status `publicly_viewable` nunca deve ser convertido em `commercially_reusable`.
+- Para comunidades vivas, a licença legal não elimina a necessidade de contextualização, atribuição e respeito ao patrimônio cultural.
