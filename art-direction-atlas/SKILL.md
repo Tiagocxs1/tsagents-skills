@@ -1,0 +1,209 @@
+---
+name: art-direction-atlas
+description: Catálogo e método para pesquisar, classificar, combinar e aplicar movimentos, estilos, subestilos, escolas regionais, linguagens fotográficas, tipografia, ilustração e técnicas em direção de arte.
+---
+
+# Art Direction Atlas — TS Digitais
+
+## Missão
+
+Ajudar os agents a descobrir e aplicar linguagens visuais originais, culturalmente informadas e adequadas ao objetivo, à marca e ao público. O atlas deve ampliar o repertório, evitar repetição de templates e orientar decisões de direção de arte com referências verificáveis.
+
+**O atlas não é uma lista de filtros.** É um sistema de conhecimento que diferencia movimentos históricos, escolas, tradições regionais, práticas vernaculares, linguagens fotográficas, técnicas de reprodução e descritores contemporâneos.
+
+## Quando consultar
+
+Consultar esta skill antes de:
+- criar campanhas, posts, pôsteres, anúncios, capas, identidades, ilustrações e moodboards;
+- produzir prompts de imagem para fotografia, arte editorial, arquitetura, pessoas, produtos ou cenas;
+- explorar estilos pouco usuais, subestilos ou referências de uma região/cultura;
+- combinar mais de uma linguagem visual;
+- ampliar ou revisar a taxonomia de estilos.
+
+Ela complementa — não substitui — `visual-design/SKILL.md`, `social-first-art-direction/SKILL.md`, `layered-image-prompting/SKILL.md`, `image-brief-and-routing/SKILL.md`, `typography-master/SKILL.md`, `client-contextual-visual-assets/SKILL.md` e `visual-quality-review/SKILL.md`.
+
+Se pessoas forem representadas, consultar também `human-forge/SKILL.md`. Para trabalhos sociais, seguir `social-media-creative/SKILL.md` e `social-content-system/SKILL.md`.
+
+## Princípios de classificação
+
+### Não misturar categorias
+
+Todo registro deve ter um tipo principal:
+
+- `art_movement`: movimento artístico historicamente reconhecido.
+- `design_movement`: movimento de design/gráfico.
+- `school_or_group`: escola, coletivo, ateliê ou grupo organizado.
+- `regional_tradition`: tradição visual ligada a território, comunidade ou prática cultural.
+- `vernacular_practice`: prática popular ou cotidiana, sem presumir manifesto ou movimento formal.
+- `style_descriptor`: descritor de direção de arte contemporânea, não necessariamente movimento histórico.
+- `photographic_language`: linguagem ou gênero fotográfico.
+- `illustration_language`: linguagem de ilustração.
+- `typographic_language`: sistema de lettering, tipografia ou composição tipográfica.
+- `production_technique`: técnica material ou digital de reprodução/produção.
+- `architectural_language`: linguagem arquitetônica usada como referência visual.
+- `digital_aesthetic`: estética de mídia digital, interface, computação ou cultura online.
+
+Não promover uma técnica (risografia, xilogravura), um gênero (fotojornalismo) ou um descritor recente (neo-brutalismo editorial) ao mesmo status histórico de um movimento sem evidência.
+
+### Separar os tipos de relação
+
+Use relações explícitas:
+- `influenced_by`: influência histórica documentada.
+- `reaction_to`: reação ou oposição documentada.
+- `developed_from`: derivação histórica reconhecida.
+- `shares_technique_with`: técnica compartilhada.
+- `formal_affinity_with`: afinidade formal, sem alegar filiação histórica.
+- `regional_variant_of`: variação regional documentada.
+- `contemporary_reinterpretation_of`: releitura contemporânea.
+- `often_combined_with`: combinação frequente na prática de direção de arte.
+
+Nunca inferir relação histórica somente porque duas estéticas “se parecem”.
+
+### Temporalidade e território
+
+Sempre que possível, registrar:
+- período histórico aproximado e grau de precisão;
+- país, região, cidade ou comunidade de origem;
+- idioma/nome original e variantes de tradução;
+- contexto social, político, tecnológico ou material;
+- distinção entre local de origem, local de desenvolvimento e área de circulação.
+
+Evite atribuir uma tradição a um país inteiro quando ela pertence a uma cidade, comunidade ou grupo específico.
+
+## Fluxo de trabalho do agent
+
+### 1. Interpretar o briefing
+
+Identificar marca, público, canal, intenção, emoção, texto, imagem principal, contexto geográfico, restrições e referências existentes. Consultar primeiro o Brand Profile e o histórico de aprovações/rejeições. A identidade do cliente prevalece sobre qualquer estilo selecionado.
+
+### 2. Gerar opções de estilo
+
+Pesquisar no mínimo:
+- uma linguagem coerente com a mensagem e a marca;
+- uma alternativa visualmente contrastante;
+- quando fizer sentido, uma escola/tradição regional relevante.
+
+Para uma série de muitas peças, criar uma matriz de variação com composição, protagonista, enquadramento, escala, ritmo, fotografia, tipografia, material e cor. Não repetir a mesma estrutura trocando apenas o rótulo do estilo.
+
+### 3. Conferir a classificação e a evidência
+
+Antes de recomendar um estilo:
+- confirmar que o termo existe e que sua natureza foi classificada corretamente;
+- distinguir nome histórico, subestilo, técnica, escola e descritor contemporâneo;
+- consultar fontes independentes ou primárias;
+- verificar país, período, artistas, obras e contexto;
+- apontar controvérsias, lacunas ou nomenclaturas alternativas;
+- verificar licença de imagens de referência antes de incorporá-las.
+
+Não inventar subestilos para preencher uma árvore. Se a relação for uma interpretação criativa atual, marcar como tal.
+
+### 4. Selecionar e combinar
+
+Escolher:
+- **estilo líder**: define a linguagem dominante;
+- **subestilo/variante**: refina uma característica;
+- **linguagem de imagem**: documental, editorial, Fine Art, retrato ambiental etc.;
+- **técnica/material**: serigrafia, colagem, gravura, 3D, textura etc.;
+- **referência regional**: somente quando relevante e fundamentada.
+
+Limitar a mistura a 2–3 influências dominantes, salvo quando o conceito exigir hibridismo mais complexo. Dizer o que cada referência controla (composição, tipografia, paleta, material, luz, ritmo) para evitar uma mistura caótica.
+
+### 5. Traduzir estilo em decisões observáveis
+
+Nunca escrever apenas “inspired by Bauhaus”, “premium”, “cinematic” ou “Brazilian style”. Traduzir em:
+- formas, geometria e estrutura;
+- layout, alinhamento e hierarquia;
+- desenho tipográfico e quebras;
+- paleta e relações tonais;
+- materiais, texturas e processo;
+- ponto de vista, enquadramento, lente e profundidade quando úteis;
+- fonte, direção e qualidade da luz;
+- plano de fundo, plano médio e primeiro plano;
+- gesto, expressão e comportamento humano, quando aplicável.
+
+### 6. Aplicar Human Forge quando houver pessoas
+
+Não usar retrato genérico de banco de imagens como substituto para direção de personagem. Definir:
+- identidade funcional e contexto brasileiro/regional, se o briefing pedir;
+- idade, postura, ação e relação com outras pessoas;
+- anatomia facial plausível e assimetria natural;
+- pele com poros, linhas, pigmentação e microtextura coerentes com idade;
+- olhos vivos com reflexos, umidade e foco;
+- cabelo com fios irregulares e textura natural;
+- mãos e gestos fisicamente plausíveis;
+- emoção visível, latente e reprimida coerente com a cena.
+
+Para campanhas brasileiras, representar pessoas brasileiras de forma diversa e plausível, sem estereótipos regionais, caricaturas, exotização ou homogeneização fenotípica. Se o objetivo pede comunidade, mostrar interação verdadeira entre as pessoas, com olhares, gestos e posições diferentes. Não converter Human Forge em lista mecânica de defeitos ou hiper-retouch.
+
+### 7. Preservar identidade e direitos
+
+- Não reconstruir logotipo, marca, obra protegida, poster histórico ou personagem de terceiro.
+- Não usar imagens históricas como referência anexada em ferramentas comerciais sem licença confirmada.
+- Preferir imagens em domínio público, CC0 ou licenças comerciais verificadas.
+- Uma imagem estar acessível em um museu, arquivo ou site não significa que possa ser reutilizada em anúncio.
+- Não usar texto, imagem ou conjunto de dados de fonte com restrição comercial dentro do catálogo local sem autorização.
+- Guardar fonte, URL, data de consulta, licença, atribuição e limitações de cada dado importado.
+
+### 8. Montar o prompt para o destino exato
+
+Identificar plataforma/interface + modelo/versão + modo de uso. Não confundir Google Flow com o modelo de imagem selecionado dentro dele. Criar um adapter por destino quando houver mais de um.
+
+O prompt deve definir conceito, protagonista, composição, plano de câmera, luz, materialidade, cor, tipografia, copy aprovada, área do logo e restrições. Se a reprodução exata de texto não for confiável, usar estratégia híbrida/editável e reservar área limpa para composição posterior.
+
+### 9. QA
+
+Revisar se:
+- o estilo está corretamente nomeado e não mistura categorias;
+- o resultado tem características visuais reais do estilo;
+- a combinação não está incoerente ou superficial;
+- o cliente continua reconhecível;
+- a referência cultural foi contextualizada;
+- pessoas parecem humanas e estão corretamente representadas;
+- texto, logo, contraste, margens e formato estão corretos;
+- cada asset tem licença/proveniência válida;
+- a peça não parece um template genérico.
+
+Não afirmar que a imagem foi aprovada sem inspecionar a geração real.
+
+## Taxonomia do catálogo
+
+O esquema canônico está em `templates/style-record.yaml`. Cada ficha precisa de:
+- identificador estável;
+- nome preferencial, alias e idioma;
+- tipo principal;
+- origem, período e contexto;
+- hierarquia e relações qualificadas;
+- assinatura visual;
+- aplicações e contraindicações;
+- referências, fontes e direitos;
+- confiança, revisão e status.
+
+Use status:
+- `verified`: fatos-chave corroborados por fontes confiáveis;
+- `provisional`: termo ou relação promissora, ainda sem evidência suficiente;
+- `disputed`: nomenclatura, origem ou classificação contestada;
+- `deprecated`: mantido apenas por compatibilidade, não recomendado;
+- `blocked_rights`: informação útil como ponteiro, mas conteúdo não pode ser importado/reproduzido.
+
+## Fontes e regras de uso
+
+Consultar sempre `references/source-register.md` e `catalogs/source-catalogs.md`.
+
+Resumo operacional:
+- Getty AAT: dados de vocabulário abertos sob ODC-By 1.0; registrar atribuição do Getty e dos contribuidores pertinentes.
+- When Design: usar como mapa de descoberta; não copiar seus painéis ou imagens. Consultar os créditos das fontes originais (Wikipedia/Wikidata CC BY-SA) antes de reutilizar dados derivados.
+- The Art Story: índice de consulta externo; não copiar descrições, textos, imagens ou estrutura de artigos para o catálogo comercial.
+- The Graphic Design School: índice externo; conteúdo, imagem e descrição protegidos. Não raspar ou reproduzir.
+- ICAA: pesquisa humana e referência bibliográfica; termos proíbem uso comercial do conteúdo sem autorização, cópia/redistribuição e mineração automatizada. Não baixar, raspar ou armazenar seus documentos.
+
+## Entrega mínima do agent
+
+Para cada recomendação:
+1. Nome do estilo e classificação correta.
+2. Origem/período/contexto, se confirmados.
+3. Por que se encaixa no briefing e marca.
+4. Quais atributos visuais serão aplicados.
+5. Quais atributos serão evitados.
+6. Referências e direitos.
+7. Prompt ou plano visual adaptado ao destino.
+8. Nível de confiança e lacunas.
