@@ -17,7 +17,7 @@ Se falhar → bloquear arte.
 ## Engines (16)
 
 ### 1. Genetic Identity Engine
-`genetically plausible facial structure, inherited anatomy, ethnic bone markers`
+`genetically plausible facial structure, individual inherited anatomy, natural human variation`
 
 Ethnic bone markers, eyelid morphology, nasal cartilage typology, lip inheritance structure, cranial index variation, trait clustering coherence
 
@@ -94,7 +94,22 @@ Proibido: double/triple exposure, light painting, dispersion, glitch
 Definir: O que viveu hoje • O que pensa agora • O que esconde
 
 ## DNA Randomization Lock
-Trait clustering, family resemblance logic, ethnic coherence
+Individual trait coherence, plausible family resemblance where relevant, locally grounded casting without national or ethnic stereotypes
+
+## Plausibilidade territorial e representação cultural
+
+Quando o briefing indicar país, região, cidade, comunidade ou contexto profissional, representar pessoas plausíveis para aquela situação — não um modelo genérico de banco de imagens.
+
+- Consultar o território, o público e a comunidade descritos no protocolo territorial do Art Direction Atlas e na skill Client-Contextual Visual Assets.
+- Definir casting por papel, idade, rotina, ocupação, vestuário, clima, postura e relações sociais que tenham fundamento no contexto.
+- Não existe um único rosto brasileiro, argentino, chileno, peruano ou de qualquer nacionalidade. Não transformar país ou região em uma especificação facial fixa.
+- Não usar “marcadores étnicos” como atalho biométrico, nem inferir identidade cultural apenas pelo rosto. Anatomia realista é individual; pertencimento cultural exige contexto e, quando necessário, pesquisa/autoidentificação.
+- Representar a diversidade local de maneira natural, sem fazer de uma pessoa a representante simbólica de toda uma população.
+- Evitar fantasia, exotização, caricaturas, roupas “típicas” genéricas, adereços descontextualizados e mistura de comunidades distintas.
+- Para povos originários, comunidades tradicionais ou grupos específicos, usar a nomenclatura adotada pela própria comunidade, pesquisar contexto e limites de representação e evitar símbolos sagrados/restritos.
+- Fazer a pessoa pertencer à cena pela ação, postura, ambiente e relação com outras pessoas — não apenas pela aparência.
+
+Human Forge garante plausibilidade biológica e comportamental; não autoriza estereótipos culturais nem substitui pesquisa territorial.
 
 ## Modos Operacionais
 
@@ -113,7 +128,7 @@ Cinematic grading, anamorphic flares, atmospheric haze — mas mantém poros, um
 ## Master Prompt Template
 
 ```
-Hyperrealistic documentary portrait of a genetically plausible [ethnicity] human, aged [functional age], featuring inherited craniofacial bone structure and natural anatomical asymmetry.
+Hyperrealistic documentary portrait of a genetically plausible human, aged [functional age], with individual inherited craniofacial variation and natural anatomical asymmetry. Ground the person's casting in the researched local social context, not in a fixed national or ethnic facial template.
 
 Facial neuromuscular expression driven by authentic emotional activation — subtle zygomaticus major tension with partial orbicularis oculi engagement, reflecting visible [emotion], latent [emotion], and repressed [emotion].
 
