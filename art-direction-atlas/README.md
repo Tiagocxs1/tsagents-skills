@@ -30,3 +30,11 @@ A quantidade é uma fotografia da consulta realizada em 30/11/2026 e deve ser at
 ## Pesquisa regional de tipografia e lettering
 
 - [Tipografia vernacular e lettering brasileiro/regional](./catalogs/brazilian-vernacular-type-and-lettering.md) — Tupigrafia, Porto Alegre/RS, Pernambuco, letras amazônicas, Armorial, cordel, Fileteado Porteño e mapa de pesquisas regionais.
+
+
+## Novas expansões regionais
+
+- [Arquivos e diretórios de referência](./catalogs/global-regional-archives.md) — TipoMap Latam, Gráfica Latina, People’s Graphic Design Archive, Modern Graphic Design Archive, Central Lettering Record, Jamrock Museum e coleções institucionais.
+- [América do Sul](./taxonomy/south-america-visual-traditions.md) — Brasil, Argentina, Chile, Peru, Paraguai, Bolívia, Equador, Colômbia, Venezuela e as três Guianas.
+- [América Central e Caribe](./taxonomy/central-america-caribbean-visual-traditions.md) — México, Costa Rica, Panamá, Jamaica e Cuba.
+- [Europa](./taxonomy/european-visual-traditions.md) — Rússia, Espanha e Inglaterra/Reino Unido.
