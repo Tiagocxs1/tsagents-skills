@@ -217,3 +217,6 @@ Quando a direção de arte envolver letras com identidade cultural ou geográfic
 ## Cobertura regional e pesquisa de memória gráfica
 
 Para pesquisa de tradições culturais e lettering, consultar os catálogos regionais antes de propor uma linguagem: `taxonomy/south-america-visual-traditions.md`, `taxonomy/central-america-caribbean-visual-traditions.md` e `taxonomy/european-visual-traditions.md`. Para localizar autores, peças e coleções, usar `catalogs/global-regional-archives.md`. Os registros têm diferentes níveis de evidência: tradição documentada não equivale a estilo tipográfico digital; um arquivo não é uma licença; e uma lacuna de fontes deve permanecer marcada como lacuna. Expandir pesquisas por cidade/comunidade, língua, técnica, autor e período antes de atribuir um rótulo nacional.
+
+
+Para distinguir cobertura real de lacuna, consultar também `taxonomy/coverage-and-research-backlog.md`; não preencher país com pouca documentação por meio de estereótipos ou nomes de estilos não confirmados.
