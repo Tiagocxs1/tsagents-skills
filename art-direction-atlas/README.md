@@ -25,3 +25,8 @@ O atlas separa fatos históricos, classificações acadêmicas, tradições cult
 - ICAA: arquivo de mais de 10 mil documentos; referência de pesquisa regional, não banco para scraping, cópia ou redistribuição.
 
 A quantidade é uma fotografia da consulta realizada em 30/11/2026 e deve ser atualizada periodicamente.
+
+
+## Pesquisa regional de tipografia e lettering
+
+- [Tipografia vernacular e lettering brasileiro/regional](./catalogs/brazilian-vernacular-type-and-lettering.md) — Tupigrafia, Porto Alegre/RS, Pernambuco, letras amazônicas, Armorial, cordel, Fileteado Porteño e mapa de pesquisas regionais.
