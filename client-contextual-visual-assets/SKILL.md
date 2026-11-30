@@ -125,3 +125,34 @@ Inspecionar em thumbnail, tamanho final e 100%. Asset presente no HTML não sign
 
 ## Definition of done
 Estudo de contexto precede a seleção dos assets; direção de arte cita marca/público/produto/localidade; mapa de camadas indica protagonista foreground; cada asset possui proveniência/licença; export real mostra contexto local e foreground integrado quando apropriado; Brand Guardian e QA aprovam com evidência.
+
+## 10. Protocolo de identidade local: o território não é wallpaper
+
+Quando a localidade importa para a campanha, não encerrar a pesquisa em “cidade + prédio” ou “país + pessoa”. Criar um mapa local que conecte lugar, vida cotidiana e ação humana.
+
+### Pesquisa local ampliada
+Investigar, conforme a pauta:
+- Monumentos, estátuas, memoriais, edifícios históricos e contemporâneos.
+- Praças, parques, praias, orlas, mercados, centros culturais, estações, pontes, ruas e bairros.
+- Arquitetura residencial e comercial realmente encontrada na região.
+- Topografia, vegetação, clima, luz, água, relevo e sazonalidade.
+- Eventos, festas, festivais, feiras, esportes, calendário cultural e práticas comunitárias.
+- Letreiros, placas, mercados, comércio, transportes, mobiliário urbano e objetos do dia a dia.
+- Pessoas que usam esses espaços, suas rotinas e relações sociais.
+
+### Seleção e composição
+- Escolher uma âncora local principal e, se necessário, até duas secundárias. Cada uma precisa ter papel narrativo.
+- Um marco turístico não é obrigatório. Um espaço usado pelos moradores pode ser mais autêntico e mais pertinente.
+- Não acumular cartões-postais nem juntar lugares de cidades diferentes como se estivessem na mesma cena.
+- Não escolher uma parede de concreto, skyline ou arquitetura estrangeira genérica apenas para combinar com um estilo.
+- Se o briefing for local, traduzir o estilo escolhido para um lugar real da região. A linguagem brutalista, por exemplo, pode orientar escala, massa, geometria e materialidade sem trocar a cidade por um fundo anônimo.
+- Se a localidade exata não puder ser comprovada, usar um ambiente regional não específico e não nomeá-lo como landmark real.
+
+### Precisão dos assets e geradores
+Para monumentos, prédios ou eventos reconhecíveis, validar nome, endereço/localização, aparência e data em fontes institucionais e independentes. Geradores podem deformar landmarks, inserir sinalização falsa ou misturar cidades. Usar fotografia real licenciada como referência/asset quando a fidelidade for essencial; caso contrário, assumir explicitamente um cenário inspirado e não documental.
+
+### Pessoas e pertencimento
+Cruzar a pesquisa do lugar com Human Forge. A escolha de pessoas deve considerar papel social, idade, atividade, rotina, vestuário, clima, postura e relações plausíveis naquele espaço. Representar diversidade local de forma natural; não presumir uma aparência única para brasileiros, argentinos, chilenos ou qualquer população. Não usar traços faciais, adereços ou roupas como atalhos de nacionalidade. Para comunidades específicas, pesquisar sua própria identificação, contexto e orientações culturais.
+
+### Registro e gate
+Documentar local, cidade/bairro, âncora, função narrativa, fontes, data de consulta, grau de confiança e direitos. Reprovar a direção quando a cidade ou evento estiver errado, quando o ambiente não corresponder à região, quando a pessoa for representada por estereótipo ou quando uma imagem protegida não tiver permissão comercial.
