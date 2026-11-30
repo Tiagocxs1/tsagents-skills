@@ -216,3 +216,8 @@ Em mídia impressa, separar proporção, área segura, sangria, resolução rast
 Antes de selecionar fotografias, imagens ou produtos para qualquer cliente, consultar obrigatoriamente `client-contextual-visual-assets/SKILL.md`. Estudar Brand Profile, nicho, público, site, catálogo de produtos/serviços e território atendido; construir mapa de contexto visual e pesquisar assets locais/licenciados. Não usar foto estrangeira genérica para representar operação regional brasileira.
 
 Em peças sociais/campanhas, planejar protagonista real em primeiro plano (produto, pessoa, objeto ou elemento contextual em PNG/recorte/foto isolada/3D verdadeiro) quando o conceito comportar. Background não pode ser automaticamente a única imagem. Definir background/midground/foreground e integrar perspectiva, escala, luz, foco, oclusão e sombras. Reprovar composições apenas wallpaper fotográfico + texto quando a narrativa exigir presença de produto/pessoa.
+
+
+## Atlas de Direção de Arte — consulta obrigatória
+
+Antes de criar ou revisar uma peça cuja direção de arte dependa de movimentos, subestilos, escolas, tradições regionais, linguagens fotográficas, tipografia ou técnicas, consultar `art-direction-atlas/SKILL.md`. Usar `art-direction-atlas/taxonomy/` para explorar repertório, `art-direction-atlas/references/source-register.md` para verificar direitos e `art-direction-atlas/templates/style-record.yaml` para novos registros. Não tratar referências culturais como filtros, não inventar filiações históricas e não copiar conteúdo protegido das fontes catalogadas. Quando houver pessoas, aplicar também `human-forge/SKILL.md`.
