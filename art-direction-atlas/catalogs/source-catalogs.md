@@ -98,3 +98,31 @@ O arquivo informa mais de 10 mil documentos sobre arte dos séculos XX e XXI na 
 - Não presumir que as cinco fontes usem a mesma definição de “movimento” ou “estilo”.
 - Registrar cada consulta com data, URL e escopo.
 - Se uma fonte externa mudar de termos, suspender ingestão até revisão.
+
+
+## 6. Tupigrafia — revista brasileira de tipografia
+
+Site: https://www.tupigrafia.com.br/  
+História: https://www.tupigrafia.com.br/historia
+
+Publicação editada desde 2000 por Claudio Rocha e Tony de Marco. A apresentação editorial descreve foco em tipografia e caligrafia brasileiras, manifestações da cultura visual no design gráfico e diálogo internacional. O portal lista edições 1 a 13, cartazes e história editorial; informa que cada matéria recebe soluções tipográficas e de layout relacionadas ao assunto e que a revista não mantém um projeto gráfico fixo.
+
+**Uso no atlas:** fonte curatorial e bibliográfica para descobrir autores, projetos e manifestações tipográficas. Não copiar artigos, capas, scans, cartazes, imagens, fontes ou estrutura editorial. A página histórica consultada não oferece licença geral para reprodução; tratar conteúdo e imagens como protegidos até confirmação específica.
+
+## 7. Arquivo CASCA — design e cultura visual do Nordeste
+
+Site: https://casca-archive.org/pt-br  
+Termos: https://casca-archive.org/pt-br/terms-of-use
+
+O acervo informa mais de 8 mil itens de design gráfico e cultura visual nordestina, com foco de 1950 até hoje: cordel, xilogravura, cartaz, capas de discos/livros, embalagens e arte. As fichas podem indicar autoria e procedência, mas algumas são incompletas. Os termos deixam os direitos das obras com os titulares originais e descrevem o acervo como educacional, cultural e de pesquisa, sem objetivo comercial.
+
+**Uso no atlas:** pesquisa, descoberta e referência bibliográfica. Não tratar imagem do CASCA como livre para publicidade. Para qualquer uso comercial, localizar o titular, consultar origem e obter permissão/licença específica. Não espelhar o arquivo.
+
+## 8. Pesquisa acadêmica de lettering vernacular brasileiro
+
+- Vera Lúcia Dones, “Tipografía vernacular: La revolución silenciosa de las letras del cotidiano”, Actas de Diseño / Universidad de Palermo, 2020. O estudo registra letristas anônimos da região metropolitana de Porto Alegre. DOI: https://doi.org/10.18682/add.vi1.3506
+- Bento, Ardisson; Silva, Sérgio Antônio; Fonseca, Letícia Pedruzzi, “Proposta metodológica para análise tipográfica de letreiramentos populares”, Blucher Design Proceedings, 2022. DOI: https://doi.org/10.5151/ped2022-2949679
+- Revista Pesquisa FAPESP, “Abridores de letras inserem sotaque próprio no espaço público”, edição 360, fevereiro de 2026. Pesquisa sobre filete portenho, abridores de letras de Pernambuco, lettering amazônico e outros repertórios latino-americanos: https://revistapesquisa.fapesp.br/abridores-de-letras-inserem-sotaque-proprio-no-espaco-publico/
+- DAT Journal, Luciano Cardinali, “The Armorial Typography: Designing a sertanejo visual identity”, 2016. DOI: https://doi.org/10.29147/2526-1789.DAT.2016v1i1p160-180
+
+Essas publicações são fontes de pesquisa, não permissões automáticas para reproduzir as imagens, tipos ou materiais analisados.
