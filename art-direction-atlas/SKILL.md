@@ -221,6 +221,7 @@ Para cada recomendação:
 6. Referências e direitos.
 7. Prompt ou plano visual adaptado ao destino.
 8. Nível de confiança e lacunas.
+9. Âncora territorial local usada, sua função narrativa, fontes, confiança e direitos, quando o lugar for relevante para a peça.
 
 
 ## Tipografia vernacular, lettering e memória gráfica regional
