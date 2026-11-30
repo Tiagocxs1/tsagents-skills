@@ -70,11 +70,25 @@ Sempre que possível, registrar:
 
 Evite atribuir uma tradição a um país inteiro quando ela pertence a uma cidade, comunidade ou grupo específico.
 
+## Protocolo territorial obrigatório
+
+Sempre que a marca, o público, a pauta ou o cenário tiverem uma localidade identificável, consultar protocols/territorial-context-and-local-identity.md e usar templates/location-context-record.yaml para referências reutilizáveis.
+
+O agent deve pesquisar o lugar real antes de fechar a composição: landmarks, monumentos, estátuas, edifícios, parques, praças, paisagens, centros culturais, espaços cotidianos, arquitetura residencial, comércio, sinalização, lettering, eventos, clima e hábitos locais. A pesquisa deve corresponder à escala certa (país, região, cidade, bairro ou comunidade).
+
+**A direção de arte não pode ser apenas um estilo transplantado para um fundo genérico.** O estilo controla composição, forma, tipografia, materialidade e tratamento; o território controla a coerência geográfica, arquitetônica, cultural e humana da cena. Um briefing de Florianópolis não deve receber um muro abstrato de concreto só porque a opção selecionada é brutalista, nem pode usar um landmark de outra cidade como atalho de identidade.
+
+Escolher uma âncora local principal e, quando necessário, até duas secundárias. Registrar por que pertencem à história, fontes, grau de confiança e direitos. Um ponto turístico não é obrigatório: comércio, praça, fachada, edifício residencial, vegetação, transporte ou rotina cotidiana podem ser mais autênticos.
+
+Quando houver pessoas, cruzar o mapa territorial com human-forge/SKILL.md: representar papéis, idades, comportamentos, roupas e diversidade plausíveis para a situação, sem inventar um fenótipo único para país/região e sem transformar culturas locais em fantasia ou caricatura. Consultar a identidade que a comunidade usa para si mesma quando a representação for de um grupo específico.
+
+Para landmarks reconhecíveis ou eventos atuais, verificar a aparência, localização e data em fontes confiáveis. Se o modelo de imagem não conseguir reproduzir o local com fidelidade, usar asset real licenciado ou deixar o cenário como referência local não específica; nunca apresentar arquitetura inventada como patrimônio real.
+
 ## Fluxo de trabalho do agent
 
 ### 1. Interpretar o briefing
 
-Identificar marca, público, canal, intenção, emoção, texto, imagem principal, contexto geográfico, restrições e referências existentes. Consultar primeiro o Brand Profile e o histórico de aprovações/rejeições. A identidade do cliente prevalece sobre qualquer estilo selecionado.
+Identificar marca, público, canal, intenção, emoção, texto, imagem principal, território exato (país/região/cidade/bairro, conforme o briefing), restrições e referências existentes. Consultar primeiro o Brand Profile, o histórico de aprovações/rejeições e o mapa territorial do protocolo local. Pesquisar o lugar e as pessoas antes de fechar o cenário. A identidade do cliente e a coerência do território prevalecem sobre qualquer estilo selecionado.
 
 ### 2. Gerar opções de estilo
 
@@ -133,7 +147,7 @@ Não usar retrato genérico de banco de imagens como substituto para direção d
 - mãos e gestos fisicamente plausíveis;
 - emoção visível, latente e reprimida coerente com a cena.
 
-Para campanhas brasileiras, representar pessoas brasileiras de forma diversa e plausível, sem estereótipos regionais, caricaturas, exotização ou homogeneização fenotípica. Se o objetivo pede comunidade, mostrar interação verdadeira entre as pessoas, com olhares, gestos e posições diferentes. Não converter Human Forge em lista mecânica de defeitos ou hiper-retouch.
+Para campanhas regionais, representar pessoas coerentes com o público e a situação local, sem estereótipos, caricaturas, exotização ou homogeneização fenotípica. Não existe um único rosto nacional. Definir casting, rotina, roupa, postura e interação a partir do contexto pesquisado; cruzar com o lugar real da cena. Se o objetivo pede comunidade, mostrar interação verdadeira entre as pessoas, com olhares, gestos e posições diferentes. Não converter Human Forge em lista mecânica de defeitos ou hiper-retouch.
 
 ### 7. Preservar identidade e direitos
 
@@ -220,3 +234,9 @@ Para pesquisa de tradições culturais e lettering, consultar os catálogos regi
 
 
 Para distinguir cobertura real de lacuna, consultar também `taxonomy/coverage-and-research-backlog.md`; não preencher país com pouca documentação por meio de estereótipos ou nomes de estilos não confirmados.
+
+
+## Referências territoriais
+
+- Protocolo operacional: [Contexto Territorial e Identidade Local](./protocols/territorial-context-and-local-identity.md).
+- Esquema de dados: [Registro de Contexto Territorial](./templates/location-context-record.yaml).
