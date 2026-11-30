@@ -1,0 +1,73 @@
+# Template — Registro de Contexto Territorial
+
+id: ""
+preferred_name: ""
+aliases: []
+record_type: "" # landmark | monument | statue | building | public_space | park | natural_feature | neighborhood | everyday_scene | event | vernacular_practice | cultural_reference
+status: "provisional" # verified | provisional | disputed | deprecated | blocked_rights
+
+territory:
+  country: ""
+  state_or_province: ""
+  region: ""
+  city: ""
+  neighborhood_or_community: ""
+  coordinates:
+    latitude: null
+    longitude: null
+
+time:
+  period_or_date: ""
+  seasonal_context: ""
+  event_edition: ""
+  last_verified: ""
+
+description:
+  factual_summary: ""
+  local_significance: ""
+  everyday_use: ""
+  architectural_or_visual_features: []
+  materials_and_environment: []
+  languages_or_local_spelling: []
+
+art_direction:
+  narrative_role: ""
+  primary_visual_anchor: false
+  usable_visual_details: []
+  composition_notes: ""
+  human_context: ""
+  related_styles: []
+  must_not_invent_or_mix: []
+  exact_representation_required: false
+
+people_and_community:
+  communities_involved: []
+  self_identification_or_preferred_terms: []
+  representation_guidance: []
+  cultural_sensitivity_notes: []
+
+sources:
+  - title: ""
+    url: ""
+    source_type: "" # official | institutional | academic | local_media | community_archive | map | photographer
+    accessed_at: ""
+    facts_supported: []
+    license_or_terms: ""
+    attribution: ""
+    confidence: "medium"
+
+assets:
+  - asset_id: ""
+    url: ""
+    author_or_owner: ""
+    license: "unknown" # public_domain | CC0 | CC-BY | CC-BY-SA | commercial_license | permission_required | unknown | not_allowed
+    commercial_use: "pending_confirmation" # verified | pending_confirmation | not_allowed
+    permitted_use: "" # research | model_reference | reproduction | commercial_publication
+    restrictions: ""
+
+quality:
+  location_accuracy: "unverified" # verified | partial | unverified
+  cultural_accuracy: "unverified"
+  rights_status: "unknown"
+  reviewer_notes: ""
+  next_research_actions: []
