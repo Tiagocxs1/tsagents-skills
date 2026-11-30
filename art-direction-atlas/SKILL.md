@@ -212,3 +212,8 @@ Para cada recomendação:
 ## Tipografia vernacular, lettering e memória gráfica regional
 
 Quando a direção de arte envolver letras com identidade cultural ou geográfica, consultar `catalogs/brazilian-vernacular-type-and-lettering.md` e tratar a letra como artefato situado: cidade/comunidade, período, suporte, técnica, autoria, circulação e função. Consultar Tupigrafia como referência editorial de tipografia brasileira, mas não confundir a revista com um movimento ou estilo. Não assumir que exista um estilo único “gaúcho”, “nordestino” ou “latino”; procurar manifestações e letristas específicos. Distinguir desenho de tipo digital, lettering pintado, caligrafia, gravura, impressão e sinalização popular. Não copiar obra ou traço de artistas identificáveis sem licença/consentimento, nem usar acervos online como autorização automática para publicidade. Aplicar a ficha metodológica de análise tipográfica de letreiramentos populares e registrar fontes, autoria e direitos.
+
+
+## Cobertura regional e pesquisa de memória gráfica
+
+Para pesquisa de tradições culturais e lettering, consultar os catálogos regionais antes de propor uma linguagem: `taxonomy/south-america-visual-traditions.md`, `taxonomy/central-america-caribbean-visual-traditions.md` e `taxonomy/european-visual-traditions.md`. Para localizar autores, peças e coleções, usar `catalogs/global-regional-archives.md`. Os registros têm diferentes níveis de evidência: tradição documentada não equivale a estilo tipográfico digital; um arquivo não é uma licença; e uma lacuna de fontes deve permanecer marcada como lacuna. Expandir pesquisas por cidade/comunidade, língua, técnica, autor e período antes de atribuir um rótulo nacional.
