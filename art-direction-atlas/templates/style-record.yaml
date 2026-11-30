@@ -1,0 +1,77 @@
+# Modelo de dados do Art Direction Atlas.
+# Cada registro deve ser uma ficha separada e manter proveniência e licença.
+id: "stable-kebab-case-id"
+preferred_label: "Nome preferencial"
+original_label: "Nome na língua de origem, se aplicável"
+aliases: []
+languages: ["pt-BR", "en"]
+record_type: "art_movement"
+  # art_movement | design_movement | school_or_group | regional_tradition
+  # vernacular_practice | style_descriptor | photographic_language
+  # illustration_language | typographic_language | production_technique
+  # architectural_language | digital_aesthetic
+classification_status: "verified"
+  # verified | provisional | disputed | deprecated | blocked_rights
+summary_original: "Resumo curto escrito pela TS Digitais, nunca copiado da fonte."
+origin:
+  country: []
+  region: []
+  city: []
+  communities: []
+period:
+  start: null
+  end: null
+  precision: "approximate"
+  # exact | approximate | disputed | contemporary
+discipline: []
+  # graphic_design, fine_art, architecture, photography, typography, illustration, print...
+parent_ids: []
+relationships:
+  influenced_by: []
+  reaction_to: []
+  developed_from: []
+  shares_technique_with: []
+  formal_affinity_with: []
+  regional_variant_of: []
+  contemporary_reinterpretation_of: []
+  often_combined_with: []
+visual_signature:
+  composition: []
+  geometry: []
+  typography: []
+  color_logic: []
+  materials: []
+  texture: []
+  image_language: []
+  lighting: []
+  scale_and_rhythm: []
+cultural_context:
+  context_notes: []
+  sensitive_symbols: []
+  appropriation_risks: []
+  regional_specificity: "high"
+applications:
+  suitable_for: []
+  avoid_when: []
+  brand_adaptation_notes: []
+prompt_translation:
+  lead_attributes: []
+  optional_attributes: []
+  avoid_attributes: []
+  example_prompt_fragment: ""
+references:
+  primary_sources: []
+  institutional_sources: []
+  secondary_sources: []
+  source_ids: []
+rights:
+  data_license: "not_assessed"
+  image_rights: "separate_asset_review_required"
+  attribution: []
+  commercial_use: "check_per_asset"
+provenance:
+  researched_at: "YYYY-MM-DD"
+  researched_by: ""
+  transformation_notes: ""
+  confidence: 0.0
+  review_status: "needs_review"
