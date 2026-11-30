@@ -126,3 +126,19 @@ O acervo informa mais de 8 mil itens de design gráfico e cultura visual nordest
 - DAT Journal, Luciano Cardinali, “The Armorial Typography: Designing a sertanejo visual identity”, 2016. DOI: https://doi.org/10.29147/2526-1789.DAT.2016v1i1p160-180
 
 Essas publicações são fontes de pesquisa, não permissões automáticas para reproduzir as imagens, tipos ou materiais analisados.
+
+
+## 9. Diretórios regionais e memória gráfica — expansão 30/11/2026
+
+Fontes adicionadas para ampliar o repertório mundial:
+
+- TipoMap Latam: https://www.tipomap.lat/lat/proyecto?lang=pt — projeto acadêmico em andamento sobre produção tipográfica latino-americana, com nós nacionais para países da região.
+- Gráfica Latina: https://graficalatina.com/ — arquivo curatorial de cartazes e design gráfico latino-americano/Latinx, atento a técnicas, idiomas vernaculares, lettering e contexto social.
+- People’s Graphic Design Archive: https://peoplesgdarchive.org/ — arquivo colaborativo de cartazes, murais, letterings e cultura gráfica; confirmar cada registro.
+- Modern Graphic Design Archive: https://www.mgdarchive.com/ — arquivo de história do design com proveniência explícita e controles de publicação.
+- Central Lettering Record / UAL: https://digitalcollections.arts.ac.uk/collection/?code=CLR — cerca de 10 mil fotografias e 3 mil slides de lettering.
+- Jamrock Museum: https://www.jamrockmuseum.com/archive/ — material de cultura impressa, música, flyers, moda e memória jamaicana.
+- Dancehall Museum Journal: https://dancehallmuseum.org/journal/from-the-archive-the-visual-language-of-dancehall-flyers/ — pesquisa de flyers e impressos de dancehall.
+- Arquivo CASCA: https://casca-archive.org/pt-br — cultura visual nordestina, gravura, cordel, cartaz e embalagens.
+
+A cobertura e os limites de uso estão descritos em `catalogs/global-regional-archives.md` e `references/source-register.md`. Essas fontes são diretórios de pesquisa; não foram espelhados nem importados em lote.
