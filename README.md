@@ -109,6 +109,7 @@ O workflow OTTO é opcional e está em [templates/github-actions/otto-privacy-re
 | [visual-quality-review](./visual-quality-review/SKILL.md) | Revisão de qualidade antes da entrega |
 | [layered-image-prompting](./layered-image-prompting/SKILL.md) | Prompts com copy literal, foreground/midground/background, direção tipográfica e camadas gráficas |
 | [art-direction-atlas](./art-direction-atlas/SKILL.md) | Taxonomia e pesquisa de movimentos, subestilos, escolas regionais, fotografia, tipografia e técnicas visuais |
+| [Contexto Territorial e Identidade Local](./art-direction-atlas/protocols/territorial-context-and-local-identity.md) | Pesquisa obrigatória de landmarks, arquitetura, paisagem, eventos, vida cotidiana e representação humana regional |
 
 ## Sistema de conteúdo social multi-marca
 
