@@ -91,3 +91,19 @@ Catálogo autoral inicial para orientar pesquisa e direção de arte. Os registr
 5. Evitar rótulos como “estilo latino”, “visual indígena” ou “tropical brasileiro” sem recorte concreto.
 6. Quando a peça for uma releitura, escrever no brief o que foi preservado, o que foi transformado e por quê.
 7. Se não houver contexto suficiente, escolher outra referência ou manter o conceito apenas como afinidade formal contemporânea.
+
+
+## Ampliação — tradições tipográficas e lettering vernacular
+
+| Território | Referência / prática | Classificação e cautela |
+|---|---|---|
+| Porto Alegre e região metropolitana (RS) | Letreiramento vernacular de letristas anônimos, estudado por Vera Lúcia Dones | Prática vernacular urbana documentada; não equivale a uma fonte oficial ou estilo único “gaúcho”. |
+| Interior do Rio Grande do Sul | Cartazes de rodeio, CTGs, bailes, fachadas rurais, placas, rótulos e impressos locais | Pistas de levantamento regional; investigar cidade, período, artistas, oficinas e comunidades antes de agrupar. |
+| Pernambuco | Abridores de letras, pintura manual em placas e fachadas | Prática profissional vernacular com pesquisa de Fátima Finizola e colaboradores; respeitar autoria. |
+| Pará e comunidades ribeirinhas | Letras decorativas de barcos, murais e fachadas; matizado e caqueado | Tradição regional documentada; não generalizar para toda a Amazônia e não reproduzir obra sem autorização. |
+| Nordeste / Paraíba | Alfabeto Sertanejo e tipografia Armorial | Linguagem tipográfica relacionada ao Movimento Armorial, a iluminogravuras e ferros de marcar; não confundir com estética cowboy. |
+| Nordeste | Cordel e xilogravura | Tradição literária e de impressão; distinguir técnica, gráfica popular, autores e períodos. |
+| Buenos Aires (Argentina) | Fileteado Porteño | Tradição local ornamental de lettering; não é sinônimo de tipografia gaúcha nem de lettering latino em geral. |
+| Grande Vitória (ES) | Letreiramento vernacular do litoral | Pesquisa acadêmica específica, útil para estudo por cidade e contexto. |
+
+Referências e bibliografia atualizadas em [Tipografia vernacular e lettering regional](../catalogs/brazilian-vernacular-type-and-lettering.md). A revista Tupigrafia é fonte editorial sobre a história e prática da tipografia brasileira, não um estilo em si.
