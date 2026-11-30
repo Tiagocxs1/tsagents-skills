@@ -38,3 +38,6 @@ A quantidade é uma fotografia da consulta realizada em 30/11/2026 e deve ser at
 - [América do Sul](./taxonomy/south-america-visual-traditions.md) — Brasil, Argentina, Chile, Peru, Paraguai, Bolívia, Equador, Colômbia, Venezuela e as três Guianas.
 - [América Central e Caribe](./taxonomy/central-america-caribbean-visual-traditions.md) — México, Costa Rica, Panamá, Jamaica e Cuba.
 - [Europa](./taxonomy/european-visual-traditions.md) — Rússia, Espanha e Inglaterra/Reino Unido.
+
+
+- [Cobertura e fila de pesquisa por país](./taxonomy/coverage-and-research-backlog.md) — status de evidência, lacunas e próximos territórios a mapear.
