@@ -16,6 +16,22 @@ Estas regras são obrigatórias para qualquer tarefa que produza, edite, convert
 10. Para qualquer prompt de imagem — com ou sem copy, incluindo fotografia, produto, retrato, lifestyle, arquitetura, ilustração, publicidade e peças sociais — consultar `layered-image-prompting/SKILL.md`, `image-brief-and-routing/SKILL.md` e o perfil `agents/image-prompt-art-director.md`. O prompt deve definir conceito, protagonista, composição/enquadramento, câmera/óptica e luz quando relevantes, materialidade, cor/acabamento e planos espaciais. Se houver texto, incluir a copy aprovada e a hierarquia tipográfica; especificar grafismos somente quando servirem ao conceito. Adaptar cada prompt à plataforma/modelo de destino. Para conteúdo social, abrir também `upstream/social-media-skills/skills/image-prompt/SKILL.md`. Em carrosséis multi-modelo, um bloco copiável por destino, com prompts independentes para cada slide.
 11. Para trabalhos visuais executados em nuvem ou sem acesso ao desktop, consultar `vector-studio/asset-library/README.md` e usar o MCP remoto da biblioteca visual (`https://ts-visual-library.tiagocxs-tdb.workers.dev/mcp`). Buscar primeiro com `search_visual_assets`, obter detalhes com `get_visual_asset` e listar coleções com `list_asset_collections`. O acervo online contém apenas CC0/MIT; não presumir que ilustrações genéricas representem produtos, instalações ou pessoas reais da marca. O MCP é somente leitura. Para renderização remota SVG/PNG, usar o pipeline Vector Studio e nunca prometer permanência de entregáveis que ainda usem storage temporário.
 
+## Estados acionáveis, recuperação e autoatendimento
+
+Toda interface de produto, painel ou módulo deve tratar estados vazios, erros, integrações ausentes, configuração pendente, permissões insuficientes, recursos indisponíveis e módulos em migração como estados de fluxo — nunca como avisos isolados.
+
+- Cada estado deve explicar **o que aconteceu**, **o que está bloqueado** e **qual é a próxima ação possível**.
+- Exibir uma ação primária junto ao estado, levando diretamente ao formulário, seção, etapa, documentação ou console correto. Evitar links genéricos para o início do painel ou instruções que obriguem o usuário a descobrir onde continuar.
+- A ação deve ser real, acessível e coerente com o resultado anunciado. Quando a solução depende de um serviço externo, abrir a configuração exata e descrever o que ainda precisa ser feito; não simular conexão, validação ou sucesso.
+- Diferenciar explicitamente: credenciais ausentes, credenciais salvas, conexão testada, autorização concedida, integração ativa e dados efetivamente sincronizados. Um estágio não comprova o seguinte.
+- Quando não houver correção automática implementada, oferecer a próxima etapa segura disponível — por exemplo, abrir o provedor, consultar um guia ou pedir orientação — e informar com clareza o limite atual. Não usar “Configurar”, “Conectar”, “Corrigir” ou “Ativar” para um botão que apenas abre uma tela sem completar ou encaminhar essa etapa.
+- Erros recuperáveis devem oferecer tentar novamente, atualizar, voltar a autenticar ou outra recuperação pertinente. Não oferecer retry para erros permanentes de permissão/validação sem explicar como corrigir.
+- Estados vazios causados por filtros devem oferecer limpar/ajustar filtros; estados sem dados de origem devem oferecer configurar ou importar dados. Não confundir “zero registros” com “integração desconectada”.
+- Módulos em migração não podem parecer habilitados nem terminar numa área morta. Oferecer documentação, status/plano de disponibilidade ou canal de orientação, sem prometer ativação imediata.
+- Deep links devem abrir a seção exata, preservar o contexto do projeto e funcionar após o carregamento dos dados.
+- Restringir ações por função e autorização do servidor. Uma interface escondida ou desabilitada não substitui validação de acesso no backend.
+- Validar o fluxo completo: clicar no CTA, chegar ao destino correto, concluir ou entender a etapa pendente, observar feedback e conseguir retornar ao módulo de origem. Não considerar “há um botão” como prova de que a jornada funciona.
+
 ## Regras inegociáveis
 
 - Não começar diretamente pelo código ou pelo gerador de imagens. Definir primeiro objetivo, público, mensagem, formato, hierarquia e direção de arte.
