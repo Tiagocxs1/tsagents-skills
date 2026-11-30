@@ -80,6 +80,7 @@ Se não houver como renderizar ou testar, declarar a limitação e não afirmar 
 - Para UX/UI, partir de Jobs-to-be-Done, contexto real, fluxos, acessibilidade e design system; não confundir uma skill de pesquisa de jornada com um gerador automático de telas.
 - Para pesquisa brasileira, usar fontes primárias e respeitar licença de cada fonte, LGPD e as políticas de uso. Dados do MCP Brasil não autorizam identificação, reidentificação ou perfilamento sensível.
 - Para pesquisa de tendências e comparação de palavras-chave, consultar `google-trends-research/SKILL.md`. Usar Trendspyg fixado na versão do workflow, interpretar os valores como índice relativo 0–100 e nunca inferir volume absoluto, CPC ou competição Ads. Respeitar uma chamada por coleta e parar em 403/429.
+- Para auditorias GEO, AI Search e Agent Readiness, consultar obrigatoriamente `ai-readiness-master/SKILL.md` e sua matriz `ai-readiness-master/references/audit-crosswalk.md`. Executar as quatro fontes e preservar seus estados/escopos; não combinar escalas, não tratar check não executado como aprovado e não adicionar protocolos inexistentes.
 - Para auditorias técnicas de sites, consultar `technical-seo-audit/SKILL.md`. Usar Lighthouse no workflow compartilhado, limitar a cinco URLs públicas HTTPS por execução, guardar relatórios na branch separada `seo-reports` e distinguir dados de laboratório de dados de campo. Nunca gravar relatórios na branch que aciona deploy de produção.
 - Para crawls técnicos de site, consultar também `technical-seo-audit/siteone-crawler/SKILL.md`. Usar o SiteOne v2.5.1 pinado e checksum SHA-256 verificado; respeitar robots.txt, limitar o máximo a 500 URLs visitadas, profundidade a 6, concorrência a 3 workers e 2 requisições/segundo. Nunca ativar stress/load test, nunca gravar relatórios no ramo de produção e interromper a coleta em 403/429.
 - Para GA4 e APIs comerciais, começar por consulta/leitura. Operações de escrita, cobranças, estornos, cancelamentos, publicação e mudança de conta exigem autorização explícita e confirmação contextual. Preferir sandbox.
@@ -137,6 +138,7 @@ Se não houver delegação real, executar esses papéis como etapas sequenciais.
 ## MCPs e runtimes
 
 - Antes de instalar ou publicar um MCP, consultar docs/MCP-RUNTIME-ARCHITECTURE.md e a documentação do upstream.
+- Para auditorias GEO, o `opencode.json` de projeto registra `https://isitagentready.com/mcp` e `https://mcp.convertlyft.com/mcp?read_only=true`. Essa configuração é apenas registro: validar `opencode mcp list`, handshake e ferramentas expostas antes de afirmar conexão. Website AI Score é executado pela UI pública; Geeks Accelerator é CLI read-only.
 - Distinguir skills (arquivos de instruções), MCPs locais por stdio, MCPs remotos por Streamable HTTP e runtimes temporários de CI.
 - Nunca declarar um serviço implantado/conectado sem verificar a URL, autenticação, handshake MCP e ferramentas expostas.
 - Preferir free tier, mas respeitar cotas de CPU, requests, storage e subrequests; não presumir execução gratuita ilimitada.
