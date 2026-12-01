@@ -49,14 +49,14 @@ For every two-slide pair:
 - The zones are invisible crop regions, not framed posters. Do not draw panel borders, gutters, dividers, crop marks or slide numbers.
 - The image will be center-cropped after generation to ratio 8:5, then split exactly in half. Keep critical content away from the outer crop edges and from the central seam.
 - Reserve a deliberate negative-space area for the copy on each half. Do not draw text or placeholder panels; insert the approved copy later using the campaign-wide typography lock.
-- State the individual style for the left and right half when eight distinct styles are requested. Explain how the connecting motif carries through the style transition.
+- The left and right halves must belong to the same visual language and continuous environment. Vary narrative and framing, never the artistic style between halves.
 - Specify the shared brand palette, contrast, photographic treatment and a clean copy-safe area. Do not render typography, labels, logos, interfaces or signs; copy and the official logo will be added after cropping in one consistent editable layout.
 - Never invent or approximate the brand logo. Leave space for the official asset to be inserted later.
 - Avoid fictional product interfaces, unsupported feature claims and imaginary model names.
 
 ## Limits and QA
 
-The raster crop is deterministic; the image model's visual continuity is not. A mathematically exact cut can still reveal a broken line, mismatched perspective, duplicated object or incoherent style transition.
+The raster crop is deterministic; the image model's visual continuity is not. A mathematically exact cut can still reveal a broken line, mismatched perspective, duplicated object or incoherent scene.
 
 After generation:
 1. Inspect the original 16:9 image and verify that it contains one composition, not a collage or two framed posters.
