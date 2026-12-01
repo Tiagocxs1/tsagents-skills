@@ -97,10 +97,11 @@ O script calcula o corte central com base nas dimensões reais, normaliza a imag
 
 ### Processar os quatro pares numa execução
 
-1. Coloque os quatro PNGs originais num repositório privado (ou num ambiente de trabalho privado autorizado), sem enviar arte confidencial ao repositório público.
-2. Abra Actions → **Google Flow — Four Pair / Eight Slide Carousel** → Run workflow.
-3. Informe os quatro caminhos de origem correspondentes aos pares 1–2, 3–4, 5–6 e 7–8.
-4. Baixe o artefato com oito PNGs numerados, quatro masters normalizados, manifests individuais e manifesto geral.
+1. Coloque os quatro PNGs originais num repositório privado, sem enviar arte confidencial ao repositório público.
+2. Copie para esse repositório privado o workflow `.github/workflows/google-flow-eight-slide-pairs.yml` e o script `vector-studio/slice_panorama.py`.
+3. Abra Actions → **Google Flow — Four Pair / Eight Slide Carousel** → Run workflow.
+4. Informe os quatro caminhos de origem correspondentes aos pares 1–2, 3–4, 5–6 e 7–8.
+5. Baixe o artefato com oito PNGs numerados, quatro masters normalizados, manifests individuais e manifesto geral.
 
 O workflow `.github/workflows/google-flow-eight-slide-pairs.yml` usa apenas GitHub Actions e Pillow; não chama APIs pagas de geração de imagem. A reconstrução pixel-perfect comprova os cortes, não a continuidade semântica produzida pelo modelo. Revise visualmente as quatro emendas e todos os slides antes da publicação.
 
