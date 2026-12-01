@@ -79,14 +79,14 @@ A proporção final de cada par é 8:5 (2160 × 1350 px), que não aparece na li
 
 Para a campanha Guardian, os oito slides devem seguir **uma única direção fotográfica** com variação de cenas, pessoas, ações e enquadramentos. Na campanha Guardian Condomínio na Mão v3, o Flow/Nano Banana 2.1 gera cada par já como anúncio completo em modo native-ad: fotografia + copy literal + display typography + Red Slabs + Navy Cutouts + máscaras/recortes fotográficos + hierarquia comercial. O SVG editável é usado apenas para reparar caracteres, acentos ou inserir o logo original, sem retirar ou reconstruir a direção gráfica nativa. Nenhuma imagem sem copy e grafismos pode ser aprovada. Não usar o protótipo geométrico de cinco slides como referência de estilo.
 
-- Nova direção aprovada para a reconstrução: [Guardian — Condomínio na Mão: fotografia protagonista + composição tipográfica editável](../seamless-carousel-engine/examples/guardian-condominio-na-mao-advertising-rebuild.md).
-- Aplicar a referência MASTER do Pedro somente nos pares em que ele aparece; manter um Campaign Photo Master fixo após aprovar o primeiro par.
-- A camada publicitária deve usar branco sobre navy ou branco sobre bloco vermelho; nunca vermelho sobre navy para texto essencial. Evitar waves, target rings, grids, contadores, linhas técnicas, excesso de ciano e fundos chapados.
+- Nova direção aprovada para a reconstrução: [Guardian — Condomínio na Mão · campanha publicitária v3](../seamless-carousel-engine/examples/guardian-condominio-na-mao-ad-campaign-v3.md).
+- Aplicar a referência MASTER do Pedro somente nos pares em que ele aparece; manter um Campaign Visual Master fixo após aprovar o primeiro par completo.
+- A peça final precisa nascer no Flow como native-ad: headline literal, display typography, Red Slabs, Navy Cutouts, recortes fotográficos e logo oficial aplicado depois. Usar branco sobre navy ou branco sobre bloco vermelho; nunca vermelho sobre navy para texto essencial. Evitar waves, target rings, grids, contadores, linhas técnicas, excesso de ciano e fundos chapados.
 - O logo oficial é inserido depois a partir do arquivo original.
 
 - Skill: `seamless-carousel-engine/SKILL.md`
 - Adapter: `seamless-carousel-engine/adapters/google-flow-nano-banana-2.1.md`
-- [Direção publicitária v2 — Condomínio na Mão](../seamless-carousel-engine/examples/guardian-condominio-na-mao-advertising-rebuild.md)
+- [Direção publicitária v3 — Condomínio na Mão](../seamless-carousel-engine/examples/guardian-condominio-na-mao-ad-campaign-v3.md)
 - [Human Forge](../human-forge/SKILL.md) e [ficha do personagem Pedro COM-09](../brands/guardianseg/characters/05-prompts-google-flow/humanos/COM-09-pedro-sindico-profissional.md)
 - Exemplo de panorama longo com cinco slides: `seamless-carousel-engine/examples/guardian-five-slide-flow-prompt.md`
 
