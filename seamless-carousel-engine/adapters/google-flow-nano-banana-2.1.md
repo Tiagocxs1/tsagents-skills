@@ -75,7 +75,7 @@ When the requested output is a finished social ad:
 - Define display typography as a deliberate advertising composition: family, weight, scale, manual line breaks, optical balance, colour roles and safe zones. Avoid small interface labels, document-like headings and auto-fit.
 - Set contrast by actual foreground/background pair. Prefer white on navy or white on Guardian-red solid blocks; do not use Guardian red on navy for essential text.
 - Use colour treatments with photographic purpose, not a mandatory stack of decorative effects. Navy can shape a local readability gradient; slate can grade shadows; red can appear as a controlled reflected accent or solid text block; cyan is rare. Never add arbitrary waves, circles, target rings, grids or floating lines.
-- Save the first pair as a **Campaign Photo Master**, then use it as a visual reference for the remaining pairs. If people recur, attach their approved character MASTER separately.
+- Save the first approved complete ad pair as the **Campaign Visual Master**, then use it as a visual reference for the remaining pairs. It controls both the photo treatment and the graphic design language. If people recur, attach their approved character MASTER separately.
 - Place the official logo later from the original asset, preserving its proportions and clear space.
 - If text rendering inside Flow fails, do not regenerate the entire scene; compose or repair only the editable typography layer.
 
