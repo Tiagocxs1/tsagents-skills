@@ -209,3 +209,19 @@ A camada copy-transcreation-br foi criada como orquestradora regional, não como
 4. Hooks: hook-writer existente ou biblioteca consolidada; não ativar dois motores de hook.
 5. Humanização: PT-BR para português; humanizer genérico em inglês.
 6. Oferta/perpétuo: Hormozi Squad. VTSD apenas consulta opcional.
+
+
+## Catálogos de referência e materiais não incorporados — auditoria (01/12/2026)
+
+| Recurso | Tipo | Decisão |
+|---|---|---|
+| [Claude Melhores Skills (PT-BR)](https://github.com/aliborhothamud/claude-melhores-skills) | Catálogo curado com links para projetos e autores originais; não é uma skill única | Consultar para descoberta pontual. Não copiar/reempacotar o catálogo. |
+| [Kursku Skills](https://github.com/kursku/skills) | Catálogo com milhares de skills e múltiplas áreas, incluindo marketing/copy | Não adicionar inteiro como submódulo: sobrepõe o inventário atual e aumenta custo de contexto. Buscar apenas uma skill específica se faltar capacidade. |
+| [Awesome Anti-Slop](https://github.com/s04/awesome-anti-slop) | Lista curada de referências, ferramentas, pesquisas e práticas de anti-slop | Não é skill executável. Usar como diretório de descoberta; a revisão PT-BR fica no Humanizer PT-BR já pinado e nas regras de copy atuais. |
+| [Leandro Ladeira / VTSD](https://github.com/ReadyToGo-Education/fluxo_criativo/tree/main/.agents/skills/vtsd-completo) | Skill de oferta/perpétuo encontrada no repositório; não foi localizada licença raiz ou licença específica para redistribuição | Não copiar nem instalar conteúdo. Para o fluxo atual, Hormozi Squad já cobre oferta, funil, preço e lançamento; consultar o original somente se houver permissão e uma necessidade específica de infoproduto/perpétuo. |
+
+Catálogos não são sinônimo de skills instaláveis. A regra é adicionar ao ecossistema apenas um módulo concreto, com licença identificada, escopo complementar e utilidade distinta. Não duplicar um catálogo porque ele lista a mesma skill que já está no arsenal.
+
+## Atribuições e licença dos padrões de hook
+
+A adaptação resumida de nove padrões em `copy-transcreation-br/references/hook-patterns.md` foi feita com base em [Copy Hooks, PWDev Soluções](https://github.com/pwdev-solucoes/pwdev-claude-marketplace/tree/main/plugins/pwdev-copy/skills/copy-hooks), distribuída sob Apache-2.0. O projeto PWDev atribui `hook-writer-sms` ao [Social Media Skills](https://github.com/blacktwist/social-media-skills), MIT. A nossa referência foi reescrita e contextualizada para a camada PT-BR, e não substitui a skill original. Os arquivos de atribuição e licença acompanham a referência em `copy-transcreation-br/references/`.
