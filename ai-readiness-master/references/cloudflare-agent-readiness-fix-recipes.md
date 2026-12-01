@@ -81,7 +81,7 @@ Conectar ao endpoint MCP, listar as ferramentas disponíveis e chamar a ferramen
 | 2 | Bot-Aware | Nível 1 + regras específicas para bots de IA + Content Signals |
 | 3 | Agent-Readable | Nível 2 + negociação Markdown |
 | 4 | Agent-Integrated | Nível 3 + ao menos um entre MCP Server Card, A2A Agent Card, Agent Skills e API Catalog |
-| 5 | Agent-Native | Nível 4 + requisitos avançados de integração, autenticação e Web Bot Auth |
+| 5 | Agent-Native | Nível 4 + ao menos dois de três critérios: Web Bot Auth, todas as integrações da camada anterior e metadados de autenticação (OAuth ou Auth.md) |
 
 Não converter o nível 0–5 em percentual. Os checks informativos, o protocolo Poppy e a categoria de comércio são avaliados separadamente e não devem ser somados artificialmente ao nível principal. O Search for Agents é explicitamente informativo e não altera o nível/score principal.
 
@@ -399,7 +399,7 @@ Não altere a zona sem autorização explícita do proprietário.
 
 ### 4.12 Web Bot Auth — assinatura das requisições que o site envia
 
-**Quando aplicar:** quando a organização opera bots/agentes próprios que enviam requisições HTTP a outros sites e precisa provar criptograficamente sua identidade. Não é requisito para simplesmente receber visitas de crawlers.
+**Quando aplicar:** quando a organização opera bots/agentes próprios que enviam requisições HTTP a outros sites e precisa provar criptograficamente sua identidade. Não é requisito para simplesmente receber visitas de crawlers. A skill scan-site atual inclui Web Bot Auth entre os três critérios avançados considerados no nível 5; em um scan específico, preserve o status/evidência retornado (inclusive neutral ou não verificado) em vez de presumir pontuação.
 
 **Implementação:** publicar JWKS em /.well-known/http-message-signatures-directory com chave pública verificável e assinar as requisições do bot/agent, incluindo Signature-Agent e Signature-Input conforme a especificação vigente.
 
