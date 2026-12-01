@@ -70,9 +70,9 @@ Para campanhas nacionais, consultar references/voice-levels.md e references/rese
 
 | Nível | Aplicação | Regra linguística | Limite |
 |---|---|---|---|
-| 1 — Neutro/Nacional | Audiência de vários estados ou praça não confirmada | Português brasileiro corrente; você ou sujeito omitido; sem gíria local | Não transformar neutralidade em burocratês |
-| 2 — Sotaque leve/identificação sutil | Público estadual/cidade com referência confirmada | Cadência, conectivos, pronomes e até 1–2 marcas lexicais discretamente ajustados | Legível nacionalmente; sem grafia fonética |
-| 3 — Hiperlocal/imersivo | Bairro, cidade ou comunidade bem delimitada | Vocabulário, cenas, topônimos e construções comprovados naquela comunidade | Exige VOC recente ou fonte robusta e validação de falante da comunidade |
+| **Nível 1 — Neutro/Nacional** | Audiência de vários estados ou praça não confirmada | Português brasileiro corrente; você ou sujeito omitido; sem gíria local | Não transformar neutralidade em burocratês |
+| **Nível 2 — Sotaque leve/identificação sutil** | Público estadual/cidade com referência confirmada | Cadência, conectivos, pronomes e até 1–2 marcas lexicais discretamente ajustados | Legível nacionalmente; sem grafia fonética |
+| **Nível 3 — Hiperlocal/imersivo** | Bairro, cidade ou comunidade bem delimitada | Vocabulário, cenas, topônimos e construções comprovados naquela comunidade | Exige VOC recente ou fonte robusta e validação de falante da comunidade |
 
 Se o usuário não indicar nível, usar 1 para campanha nacional e 2 para audiência estadual/cidade identificada. Nível 3 nunca é deduzido apenas pelo nome do estado.
 
