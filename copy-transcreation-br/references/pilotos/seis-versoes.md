@@ -17,49 +17,49 @@ Quer organizar a presença online da sua empresa? **Peça um orçamento.**”
 
 Escolha: português brasileiro neutro; você mantém leitura clara nacional. O hook começa pela tarefa do cliente, não pela autopromoção.
 
-## 2. Santa Catarina — Nível 2
+## 2. Santa Catarina — Nível 2 (recorte litorâneo/Grande Florianópolis)
 **Hook: Abertura narrativa**
 
-“Alguém encontra sua empresa, abre o site pelo celular e quer saber como falar com você.”
+“Alguém chega no teu site pelo celular e quer entender logo o que tua empresa faz.”
 
-“Deixe seus serviços e informações organizados em um site que funciona bem no celular e tem o contato pelo WhatsApp à mão. Assim, quem chega até sua empresa consegue entender o que você oferece e dar o próximo passo.
+“Deixa os serviços e as informações organizados, com o WhatsApp fácil de encontrar. Assim, quem chega até tua empresa entende o que tu oferece e sabe por onde começar a conversa.
 
-Quer conversar sobre o site da sua empresa? **Chama a gente para pedir um orçamento.**”
+Quer conversar sobre o projeto? **Chama a gente e pede um orçamento.**”
 
-Escolha: cadência coloquial e CTA conversacional, sem usar manezinho como rótulo estadual. Mantive você para não impor o padrão da Grande Florianópolis a todo o estado.
+Escolha: usei “teu/tua” e “tu” com concordância coloquial de terceira pessoa, como marca leve compatível com a amostra de fala de Florianópolis. Este exemplo representa o recorte litorâneo/Grande Florianópolis; não deve ser aplicado automaticamente a Lages, Serra ou Oeste, onde a referência indica mais variação.
 
 ## 3. Rio Grande do Sul — Nível 2
 **Hook: Afirmação forte**
 
-“Quem procura um serviço não deveria precisar procurar informação em vários lugares.”
+“Teu cliente não deveria precisar procurar em vários lugares para entender o que tu oferece.”
 
-“Reúna seus serviços, informações e contato em um site profissional, adaptado para celular e com acesso direto ao WhatsApp. A pessoa entende o que sua empresa faz e sabe por onde começar a conversa.
+“Organiza teus serviços e teu contato em um site profissional, adaptado para celular e com acesso direto ao WhatsApp. Se tu procura um jeito mais claro de apresentar teu trabalho, começa por aí.
 
-Quer deixar isso organizado? **Peça uma proposta para o seu site.**”
+**Pede uma proposta para o teu site.**”
 
-Escolha: texto direto, sem bah/tchê/tri artificial. Não usei tu porque o alcance estadual não está delimitado a Porto Alegre ou a uma comunidade tuísta específica.
+Escolha: usei “teu” e a construção coloquial “tu procura”, comum em amostras gaúchas com concordância verbal de terceira pessoa. Não inseri “bah”, “tchê” ou “tri”, que funcionariam como carimbo estereotipado e exigiriam VOC local.
 
 ## 4. Rio de Janeiro — Nível 2
 **Hook: Pergunta**
 
-“Quando alguém chega pelo celular, encontra rápido o que sua empresa faz e como falar com você?”
+“Quando alguém chega pelo celular, encontra rapidinho o que sua empresa faz e como falar com você?”
 
-“Um site profissional deixa seus serviços e informações organizados, com layout adaptado para celular e botão de WhatsApp para facilitar o contato. É um jeito claro de apresentar sua empresa para quem está conhecendo o seu trabalho.
+“Deixa seus serviços organizados em um site profissional, com visual adaptado para celular e WhatsApp fácil de achar. Quem chega ali entende o que você oferece e já sabe por onde começar — sem ficar caçando informação.
 
-Quer tirar o projeto do papel? **Converse com a nossa equipe.**”
+Quer tirar o projeto do papel? **Fala com a nossa equipe.**”
 
-Escolha: você como forma escrita de menor risco para capital/região metropolitana. Evitei gírias de bairro sem segmentação.
+Escolha: mantive “você”, que aparece como forma não marcada nas amostras cariocas consultadas, e usei ritmo mais conversado. Não forcei “mermão”, “cria” ou gíria de bairro sem recorte de público.
 
-## 5. São Paulo — Nível 2
+## 5. São Paulo — Nível 2 (tom falado/UGC)
 **Hook: Prévia de lista**
 
-“Seu site precisa deixar três coisas fáceis de encontrar: o que você faz, como funciona e como falar com a empresa.”
+“Cê abre o site pelo celular e precisa encontrar três coisas sem esforço: o que a empresa faz, como funciona e como chamar.”
 
-“Apresente seus serviços, organize as informações e deixe o WhatsApp acessível em um site adaptado para celular. Assim, quem pesquisa pelo seu trabalho encontra o caminho para conhecer a empresa e entrar em contato.
+“Mostra os serviços, organiza as informações e deixa o WhatsApp fácil de achar. Assim, quem chega pelo celular entende o que você oferece e sabe como entrar em contato.
 
-Quer organizar sua presença digital? **Peça um orçamento.**”
+**Pede um orçamento e organiza a presença digital da sua empresa.**”
 
-Escolha: concisão sem estereotipar a correria paulistana. Mantive você na escrita; cê está documentado na fala, mas não é necessário numa página comercial.
+Escolha: usei “cê” apenas num registro falado/UGC, porque a forma reduzida aparece em amostras da cidade de São Paulo, sobretudo em contextos familiares e informais. Para landing page formal ou público estadual misto, trocar por “você”.
 
 ## 6. Bahia — Nível 2
 **Hook: Empatia**
@@ -76,10 +76,10 @@ Escolha: calor humano e fluidez, sem oxente/mainha/arretado/meu rei decorativos.
 | Versão | Hook | Decisão linguística | Evitado |
 |---|---|---|---|
 | Nacional | Empatia | você/sujeito claro | Gírias estaduais |
-| SC | Abertura narrativa | você por alcance estadual; cadência coloquial | Manezinho generalizado |
-| RS | Afirmação forte | sujeito omitido; sem impor tu | Bah/tchê/tri automático |
-| RJ | Pergunta | você como base | Gíria de bairro sem VOC |
-| SP | Prévia de lista | você; concisão | Correria estereotipada |
+| SC | Abertura narrativa | teu/tua + tu de forma coloquial; recorte Grande Florianópolis | Manezinho generalizado; aplicação ao interior sem validação |
+| RS | Afirmação forte | teu + tu com 3ª pessoa | Bah/tchê/tri automático |
+| RJ | Pergunta | você + cadência conversada | Gíria de bairro sem VOC |
+| SP | Prévia de lista | cê apenas em tom falado/UGC | Correria estereotipada; uso em página formal |
 | BA | Empatia | você para alcance estadual | Oxente e vocativos decorativos |
 
-Resultado: diferenças do Nível 2 são intencionais e discretas. São primeiras versões para validar com VOC e falantes da praça, não afirmações sobre todos os moradores. Para Nível 3, pedir cidade/bairro e evidência local antes de aprofundar.
+Resultado: as marcas linguísticas do Nível 2 foram aplicadas onde há suporte de pesquisa e registro compatível. A versão de SC está explicitamente delimitada à Grande Florianópolis; a de SP está em tom falado/UGC. São rascunhos para validar com VOC e falantes da praça, não afirmações sobre todos os moradores. Para Nível 3, pedir cidade/bairro e evidência local antes de aprofundar.
