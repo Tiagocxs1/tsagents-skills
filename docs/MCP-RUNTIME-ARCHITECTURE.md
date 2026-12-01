@@ -104,3 +104,21 @@ O runtime `runtimes/cloudflare-image-library/` disponibiliza ingestão de imagen
 - Segurança: Bearer token armazenado como secret do Worker, R2 privado, UUID imprevisível, URLs de origem validadas, redirecionamentos revalidados, tamanho/tipo verificados e formatos raster permitidos. O link de arquivo é público temporário enquanto ativo, pois foi concebido para inserir imagens em artes que serão públicas.
 - Limitação de clientes: endpoint MCP pode ser usado por clientes que suportam Streamable HTTP com Bearer; ChatGPT Free não oferece conexão de MCP personalizado na configuração atual. Consulte `README.md` do runtime antes de configurar um cliente.
 
+
+## MCPs de publicação social — conectores opcionais (01/12/2026)
+
+Estes provedores foram pesquisados e documentados; **não estão autenticados nem ativos**. A conexão requer conta, escolha dos perfis, OAuth/API key, permissões e conferência de custos. Não armazenar tokens no GitHub.
+
+| Provedor | Endpoint / docs | Uso | Condição |
+|---|---|---|---|
+| mLabs | https://mcp.mlabs.io/mcp — https://mcp.mlabs.io/ | Perfis, conteúdo, rascunhos/agendamento e dados, conforme permissões | MCP remoto Streamable HTTP; OAuth ou Bearer conforme cliente; depende de conta/permissões/plano. |
+| Youze | https://youze.com.br/ | Integração de dados e ações sociais conforme produto/perfil | Endpoint MCP público estável não foi confirmado. Não inventar URL; pedir documentação oficial antes da configuração. |
+| Upload-Post | https://mcp.upload-post.com/mcp — https://docs.upload-post.com/guides/mcp-server-integration/ | Publicar, programar, analisar e gerir conteúdo | HTTP; API key ou OAuth conforme cliente; conferir plano e limites. Chave apenas no Secret Store. |
+
+### Política
+- Preparar copy não é publicar. Publicação/agendamento exige autorização explícita e confirmação de perfil, texto, mídia, destino e horário.
+- Preferir leitura e rascunho antes de escrita pública.
+- Youze permanece not-configured até haver endpoint técnico oficial validado.
+- Sem credenciais, pesquisa, copy, transcriação, QA e exportação manual continuam funcionando.
+- Estados possíveis: documented, credentials-missing, authorized, read-tested, write-tested, active.
+- Não guardar token, cookie, OAuth secret ou API key em código, .env versionado, workflow ou log.

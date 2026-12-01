@@ -123,3 +123,10 @@
 	path = upstream/makerskills
 	url = https://github.com/coreyhaines31/makerskills.git
 	shallow = true
+
+[submodule "upstream/copymaster"]
+	path = upstream/copymaster
+	url = https://github.com/RafaelFariaFerreira/copymaster.git
+[submodule "upstream/humanizer-pt-br"]
+	path = upstream/humanizer-pt-br
+	url = https://github.com/mackswendhell/humanizer-pt-br.git

@@ -128,3 +128,7 @@ Nunca adicionar informação da Guardian ou de outro cliente aos agentes genéri
 ## 8. Aprovação e publicação
 
 Planejar, redigir e preparar arquivos não concede autorização para publicar/agendar. Solicitar aprovação expressa antes de qualquer publicação, agendamento, impulsionamento ou gasto.
+
+## Transcriação regional PT-BR
+
+Quando o briefing pedir sotaque escrito, regionalismo, adaptação estadual ou versões por praça, consultar copy-transcreation-br/SKILL.md no repositório Tiagocxs1/tsagents-skills e carregar apenas a referência estadual necessária. Esta skill social continua responsável por estratégia, pauta, canal e formato; a camada regional só ajusta linguagem, cadência e referências culturais justificadas por evidência. Não reproduzir sotaque foneticamente nem duplicar o processo de hooks.

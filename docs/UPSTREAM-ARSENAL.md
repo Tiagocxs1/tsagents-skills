@@ -185,3 +185,27 @@ O experimento Cloudflare Python Worker permanece em `runtimes/cloudflare-mcp-bra
 
 - [Corey Haines — inventário completo de repositórios e skills](./COREY-HAINES-REPOSITORY-CATALOG.md): 38 repositórios visíveis no perfil em 29/11/2026, distinção entre as duas coleções mantidas, catálogos de terceiros, fork e projetos independentes.
 - [Google Analytics Implementation](../google-analytics-implementation/SKILL.md): roteador transversal para uso das skills oficiais do Google e da coleção Marketingskills em todos os projetos.
+## Copywriting e transcriação cultural PT-BR — auditoria complementar (01/12/2026)
+
+A camada copy-transcreation-br foi criada como orquestradora regional, não como substituta das skills existentes.
+
+| Fonte | Situação | Decisão |
+|---|---|---|
+| CopyMaster (MIT) | Adicionado como submódulo upstream/copymaster | Base padrão de diagnóstico, consciência, desejo, oferta, voz e copy por formato. |
+| Copy Thief | Já existe em copy-thief/ | Mantido para tráfego frio, advertorial, presell e VSL. |
+| Copy Hooks / PWDev (Apache-2.0) | Nove padrões incorporados em copy-transcreation-br/references/hook-patterns.md, com atribuição | Não criar outra skill autônoma de hooks; a biblioteca hook-writer já existe no Social Media Skills. |
+| Copy Logic Peer Review | Auditado; licença não identificada | Não copiar. Revisão original por lentes distintas do Copy Squad existente. |
+| VVerner Copywriting (página declara MIT, v1.1.0, 23/11/2026) | Referência consultada | Extrair checklist de claims, CDC, CONAR, preço e urgência; não duplicar CopyMaster/Corey. https://vverner.com/skills/copywriting/ |
+| Humanizer PT-BR (MIT) | Adicionado como submódulo upstream/humanizer-pt-br | Revisor padrão para textos em português; humanizer original permanece para inglês. |
+| Humanizer genérico | Mantido | Não executar dois humanizers completos sobre os mesmos vícios. |
+| Leandro Ladeira / VTSD | Referência opcional, sem licença do material específico confirmada | Não incorporar conteúdo; Hormozi Squad já cobre ofertas, precificação, funis e lançamentos. |
+| PM Claude Transcreation / Localization Brief (MIT) | Referência metodológica, sem importar catálogo inteiro | Intenção antes da literalidade, opções, back-translation e matriz traduzir/adaptar/reconstruir. |
+| Kostja94 Translation / Localization Strategy | Já existe em upstream/marketing-skills-kostja | Translation cuida do ciclo linguístico; Localization Strategy, do escopo e rollout. Não duplicar. |
+
+### Roteamento
+1. Copy geral: upstream/copymaster → copy-transcreation-br → skill de formato.
+2. Tráfego frio/advertorial/VSL: copy-thief; chamar CopyMaster apenas se o formato estiver fora do escopo de Copy Thief.
+3. Social orgânico: social-content-system + módulos de formato; camada regional apenas para linguagem/cultura.
+4. Hooks: hook-writer existente ou biblioteca consolidada; não ativar dois motores de hook.
+5. Humanização: PT-BR para português; humanizer genérico em inglês.
+6. Oferta/perpétuo: Hormozi Squad. VTSD apenas consulta opcional.
