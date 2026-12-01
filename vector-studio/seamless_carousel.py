@@ -26,7 +26,7 @@ def parse_viewbox(root: ET.Element) -> tuple[float, float, float, float]:
     if not value:
         raise ValueError("The master SVG must declare an explicit viewBox.")
     try:
-        parts = [float(v) for v in re.split(r"[\\s,]+", value.strip()) if v]
+        parts = [float(v) for v in re.split(r"[\s,]+", value.strip()) if v]
     except ValueError as exc:
         raise ValueError(f"Invalid SVG viewBox: {value}") from exc
     if len(parts) != 4 or not all(math.isfinite(v) for v in parts):
@@ -49,7 +49,7 @@ def validate_svg(root: ET.Element) -> None:
                 ref = value.strip()
                 if ref and not ref.startswith("#") and not ref.lower().startswith("data:"):
                     raise ValueError("External SVG references are blocked; use data URIs or internal references.")
-            if key == "style" and re.search(r"url\\(\\s*(?!['\\\"]?(?:#|data:))", value, re.I):
+            if key == "style" and re.search(r"url\(\s*(?!['\"]?(?:#|data:))", value, re.I):
                 raise ValueError("External CSS url() references are blocked.")
 
 
@@ -134,7 +134,7 @@ def split_master_svg(input_svg: Path, out_dir: Path, *, slides: int, slide_width
         "reconstruction": reconstruction,
         "slides": records,
     }
-    (out_dir / f"{safe_prefix}-manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    (out_dir / f"{safe_prefix}-manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return manifest
 
 
