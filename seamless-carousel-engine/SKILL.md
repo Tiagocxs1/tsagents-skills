@@ -17,7 +17,53 @@ Ativar quando um elemento visual — linha, arquitetura, ilustração, fotografi
 
 Uma borda contínua é uma escolha narrativa, não uma obrigação de todo carrossel. Não usar panorama se a solicitação pede apenas consistência de estilo.
 
-## 2. Decisão de método
+## 1.1 Rota preferencial — Google Flow + Nano Banana 2.1
+
+Quando o usuário indicar Google Flow/Nano Banana 2.1, o padrão é gerar **uma única imagem panorâmica diretamente no Flow** e depois fatiá-la. Não entregar cinco prompts independentes para uma composição que precisa continuar entre slides.
+
+### Configuração da interface
+
+- Usar a caixa de comando padrão do Flow, não o Agente, quando for necessário fixar o modelo: o Agente pode encaminhar a solicitação ao modelo que considerar melhor.
+- Selecionar manualmente Nano Banana 2.1, modo Imagem, proporção calculada, uma saída e resolução adequada.
+- Conferir o modelo e os controles disponíveis na interface antes de gerar.
+- Documentação consultada em 01/12/2026: https://support.google.com/flow/answer/16729550 ; https://support.google.com/flow/answer/16352836 ; https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/nano-banana-2-1
+
+Nano Banana 2.1 documenta as proporções `1:1`, `3:2`, `2:3`, `3:4`, `1:4`, `4:1`, `4:3`, `4:5`, `5:4`, `1:8`, `8:1`, `9:16`, `16:9` e `21:9`, além de resoluções 1K, 2K e 4K. A lista visível no Flow prevalece; não presumir que aceita proporções arbitrárias.
+
+### Cálculo e seleção de proporção
+
+Defina `N` = número de slides, `W` = largura de cada slide e `H` = altura de cada slide. O panorama alvo é `W_total = N × W`, `H_total = H`, `R_alvo = N × W / H`. Para slides 4:5, `R_alvo = 0,8 × N`.
+
+| Slides 4:5 | Panorama alvo | Opção Flow indicada | Faixas de cada slide |
+|---:|---:|---:|---:|
+| 2 | 1,6:1 | 16:9, corte central mínimo | 0–50%, 50–100% |
+| 3 | 2,4:1 | 21:9, corte vertical mínimo | três faixas de 33,333% |
+| 4 | 3,2:1 | 4:1, corte lateral central | quatro faixas de 25% |
+| 5 | 4:1 | **4:1 exato** | **cinco faixas de 20%** |
+| 6 | 4,8:1 | 4:1, corte vertical central | seis faixas de 16,667% |
+| 7 | 5,6:1 | comparar 4:1 e 8:1 pela área retida | sete faixas de 14,286% |
+| 8 | 6,4:1 | 8:1, corte lateral central | oito faixas de 12,5% |
+
+Escolha a proporção suportada que maximize a área retida sem deformar. Se a proporção da fonte for maior que a desejada, cortar as laterais; se for menor, cortar topo/rodapé. Calcular e documentar a faixa central segura antes do prompt. Não deixar copy, rostos, produto ou logo na área descartável.
+
+### Estrutura do prompt panorama
+
+- Pedir uma única imagem na proporção selecionada; nunca solicitar uma imagem por slide.
+- Declarar N segmentos verticais iguais, sem molduras, gutters, bordas ou divisórias visíveis.
+- Definir limites percentuais de cada região (`0–20%`, `20–40%` etc.).
+- Colocar a copy completa de cada slide dentro de sua própria região, literal e em português brasileiro.
+- Especificar pelo menos um elemento gráfico/cênico que atravessa as bordas e descrever a continuidade exata de forma, escala, cor e direção.
+- Cada segmento precisa ser completo isoladamente, mas o panorama inteiro deve formar uma cena única.
+- Emendas são coordenadas invisíveis de corte, não separadores desenhados.
+- Proibir numeração, marcas de corte, pseudo-texto, colagens, storyboards, duplicação de objetos e copy cruzando emendas.
+
+Depois da geração, baixar a imagem original e executar `vector-studio/slice_panorama.py`. O script ajusta o panorama sem esticá-lo, redimensiona a fonte inteira uma única vez, corta cada segmento e comprova a reconstrução pixel a pixel.
+
+**Privacidade:** não commitar imagem ou arte privada de cliente no repositório público `tsagents-skills`. Manter no GitHub apenas motor, skills, testes e prompts não confidenciais. Usar anexo de trabalho ou repositório privado para a imagem gerada.
+
+Se o usuário escolheu explicitamente Google Flow, não substituir essa rota por SVG como solução principal. SVG permanece fallback quando a proporção necessária não for viável ou quando o conteúdo exigir coordenadas/vetores precisos.
+
+## 3. Decisão de método
 
 1. Use panorama gerado por IA quando a cena for pictórica, a interface/documentação aceitar a proporção calculada e a coerência nas emendas puder ser revisada.
 2. Use master SVG/HTML quando posição, corte, texto ou geometria exigirem precisão determinística.
