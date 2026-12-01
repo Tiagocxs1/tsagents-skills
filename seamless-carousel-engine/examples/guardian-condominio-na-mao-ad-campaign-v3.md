@@ -132,44 +132,147 @@ As orientações abaixo descrevem a peça final, não apenas a fotografia de fun
 
 **Composição:** um grande bloco vermelho de corte diagonal atravessa a parte inferior/lateral. A headline “CONHEÇA O / CONDOMÍNIO NA MÃO” em branco domina o bloco navy/vermelho; “COM A GUARDIAN.” fecha em uma assinatura de alta legibilidade. Inserir o logo Guardian original separado, sem redesenho. O CTA deve ser impossível de confundir com texto de legenda.
 
-## 6. Como produzir sem entregar apenas fotografias
+## 6. Prompts executáveis — anúncio completo no Google Flow
 
-### Etapa A — gerar as cenas
+**Modo obrigatório desta campanha: native-ad.** O Flow deve compor fotografia, headline e grafismos na própria imagem. Não gerar apenas fotografia e não deixar espaço vazio para um designer preencher depois. A composição deve sair como peça publicitária final, com copy presente e elementos gráficos visíveis.
 
-Google Flow / Nano Banana 2.1:
-- Uma origem 16:9 para cada par de slides, quatro origens no total.
-- A imagem gerada fornece as cenas e os recortes fotográficos descritos por slide.
-- Não pedir ao Flow para inventar a identidade gráfica, fontes ou logo. O modelo deve concentrar-se na fotografia e nos elementos reais da cena.
-- Anexar o MASTER do Pedro nos pares 1, 5, 7 e 8 (quando ele aparece). Não usar pessoa parecida como substituta.
-- Gerar o par 3–4 com três referências fotográficas/visuais próprias se os três ambientes não couberem naturalmente na mesma cena.
-- Depois de cortar cada par em duas imagens 1080 × 1350, as oito imagens tornam-se camadas de fotografia da peça final, não arquivos de entrega.
+Executar um prompt por par:
+- Par 1 gera slides 1 e 2.
+- Par 2 gera slides 3 e 4.
+- Par 3 gera slides 5 e 6.
+- Par 4 gera slides 7 e 8.
 
-### Etapa B — montar a peça publicitária
+### Bloco único para Google Flow / Nano Banana 2.1
 
-Para cada foto, criar uma composição de 1080 × 1350 em SVG editável:
-1. Importar a fotografia em full bleed e acertar o crop.
-2. Aplicar as máscaras geométricas navy e red próprias daquele slide.
-3. Construir os recortes fotográficos em camadas quando houver montagem.
-4. Inserir a copy literal em Archivo Black/DM Sans com quebras manuais.
-5. Ajustar alinhamento, escala, ritmo, margens e sobreposição entre texto e imagem.
-6. Inserir o logo oficial original.
-7. Exportar PNG 1080 × 1350 e manter o SVG master editável.
+Copiar o bloco completo e executar um par por vez. As referências anexadas devem ser a referência MASTER de Pedro (quando ele aparecer) e, após aprovação do par 1, o Campaign Visual Master.
 
-**Não é permitido encerrar a etapa A e chamar o resultado de post.** A etapa B é parte obrigatória da produção.
+\`\`\`text
+GUARDIAN — CONDOMÍNIO NA MÃO
+FINISHED AD CAMPAIGN / NANO BANANA 2.1
+FOUR HORIZONTAL 16:9 PAIRS → EIGHT PORTRAIT 4:5 ADVERTISEMENTS
 
-### Etapa C — revisão
+IMPORTANT OUTPUT RULE:
+Generate FINISHED GRAPHIC ADVERTISEMENTS, not source photography, not blank photos, not mockup previews. The final image must visibly contain the exact Portuguese headline, bold advertising typography, designed graphic shapes, photo cutouts/masks, brand colour planes and a deliberate composition. Every crop zone is a complete standalone ad. Do not omit the copy. Do not return a photo-only result.
 
-Abrir os oito PNGs reais lado a lado e avaliar:
-- Se cada slide parece publicidade de uma marca real, e não uma fotografia com texto genérico.
-- Se os elementos gráficos têm função compositiva e variedade de ritmo.
-- Se a copy está integral, exata e legível.
-- Se o contraste de todos os blocos essenciais passa 4.5:1.
-- Se a fotografia ainda tem presença e não foi sufocada por formas.
-- Se as oito artes compartilham identidade, mas não repetem a mesma estrutura.
-- Se o logo é original e não deformado.
-- Se cada slide funciona isoladamente em thumbnail e em tamanho de feed.
+GLOBAL ART DIRECTION:
+Create a premium contemporary advertising campaign for Guardian's Condomínio na Mão. Visual language: high-end photographic advertising fused with expressive graphic design. It should look art-directed by a professional advertising design studio: strong focal image, oversized display type, dramatic but disciplined asymmetry, large geometric colour planes, angled architectural crops, layered depth and unmistakable brand composition.
+The photography must be rich, clear and contextual, but it is only one layer of the ad. Typography and graphic structures must occupy meaningful visual space and have equal compositional importance.
+Use a plausible Brazilian residential condominium in Greater Florianópolis. Do not claim a real client, installation or identifiable address. Show a lived-in residential environment, not a generic foreign luxury tower.
 
-Reprovar qualquer saída sem copy, sem elementos gráficos, sem foto contextual, com baixo contraste, com texto pequeno ou com aparência de template de apresentação.
+GUARDIAN COLOUR SYSTEM:
+Navy #04344C as a strong architectural backdrop and angled typographic field.
+Guardian red #CB3033 as a large diagonal slab, cropped block, typographic banner or prominent visual anchor.
+White #FFFFFF as the main headline colour.
+Slate #506A76 only for shadow/midtone transitions and material treatment, never as small text on navy.
+Cyan #00FFFF only as a tiny precision accent, never as a glow effect.
+No green branding.
+Text contrast: white on navy, white on red, or navy on white. Never use red text on navy for essential copy.
+
+CAMPAIGN GRAPHIC LANGUAGE:
+Use bold, intentional, visible graphic elements:
+- Large asymmetrical navy planes that cut into the photograph and create a strong text field.
+- Guardian-red angular slabs with one clipped/diagonal edge. Use these to carry important headline words in white.
+- Architectural photo masks inspired by door frames, glazing and building planes.
+- Layered photographic cutouts that overlap the navy/red shapes with believable depth and shadows.
+- Large typographic words that behave as graphic shapes, sometimes partially interacting with the frame while remaining fully readable.
+- A very restrained cyan corner marker or short edge only when it helps point to a real object.
+These elements must be large enough to be noticed immediately on a phone screen. This is an advertising poster composition, not a user interface.
+Do not use generic rectangles behind every line of text. Vary how the type and photo overlap in each slide. Use different layout rhythm from slide to slide while preserving the same graphic language.
+
+TYPOGRAPHY:
+Use Archivo Black / Archivo 900 for the display headlines and DM Sans 700 for supporting text. This is a provisional campaign direction, not an official Guardian typeface.
+Create a powerful typographic silhouette with deliberate line breaks, optical balance and consistent scale logic. Keep all required words large and readable. Use white lettering. When a word is placed on a Guardian-red slab, the word must remain white.
+No thin font, no small document title, no UI typography, no metallic letters, no outline, no bevel, no 3D extrusion, no stretched or compressed characters.
+Portuguese must be exact, including accents, punctuation and capitalization exactly as written in the slide copy. Do not paraphrase, duplicate, omit or add any text. No extra labels, slide numbers, fake UI, invented claims or small print.
+
+LOGO:
+Do not generate or approximate the Guardian logo. Keep a clean logo-safe area at the lower edge of each ad for the official original logo to be applied afterward. Do not put a fake wordmark in the artwork.
+
+IMAGE GEOMETRY:
+Generate one continuous 16:9 horizontal panorama per pair. The final panorama is centre-cropped to 8:5, then split at exactly 50% into two 1080×1350 portrait crops.
+The left crop is the first complete ad; the right crop is the second complete ad. Each crop must have its own complete headline and graphic composition. Do not draw a dividing line, frame, gutter or panel border. The two ads may share a subtle architectural background continuity, but each must work completely on its own.
+Keep all headlines, faces, hands, phones and key objects safely inside their own retained crop. Never place text near the central seam or outer crop edges.
+
+NEGATIVE DIRECTION:
+No photo-only output. No blank background. No minimal photo with a small caption. No dashboard, app UI, infographic, technical blueprint, industrial metal poster, factory, gears, welding, glowing circuits, HUD, waves, circles, target rings, wireframes, grid, thin horizontal lines, repeated card template, number labels, page footers, generic icons, fake Guardian logo, fake Intelbras logo, fake app interface, fear imagery or staged stock-photo handshake.
+
+PAIR 1 — SLIDE 1 + SLIDE 2
+LEFT CROP — SLIDE 1:
+Show Pedro, using the attached approved COM-09 MASTER as the exact identity reference. He stands prominently in the foreground at the entrance of a contemporary condominium, framed waist-up in a confident three-quarter angle. His face and torso occupy the right side of this crop. Behind him, show real architectural depth: glass entrance, reception/hall circulation and residential context.
+Design the left side as an oversized typographic field: a large angled navy plane cuts in from the left and bottom. Headline in four powerful lines:
+"O SÍNDICO
+NÃO FOI ELEITO
+PARA SER O
+PLANTÃO DO CONDOMÍNIO."
+Set "PLANTÃO" on a wide Guardian-red diagonal slab with white Archivo Black lettering. Keep "O SÍNDICO" and "NÃO FOI ELEITO" very large, with "CONDOMÍNIO." as a strong final base line. The headline is the first focal point; Pedro is the second. This must look like a finished commercial campaign cover, not a portrait with text placed above it.
+
+RIGHT CROP — SLIDE 2:
+Show the same condominium's management support area: a strong close environmental view of a counter, phone, keys, folder and a few blank documents. The image must communicate responsibility and a busy routine without mess or panic.
+Create an energetic asymmetric composition: the photograph occupies the upper/right area; a large navy cutout enters from lower-left. Use the headline exactly:
+"QUANDO TUDO
+DEPENDE DE VOCÊ,
+A GESTÃO
+VIRA URGÊNCIA."
+Make "URGÊNCIA." the dominant phrase, in large white letters inside a broad Guardian-red angular slab. Give "VOCÊ" a strong typographic scale. Let one photographic object overlap the edge of the navy slab to create depth. The final result must visibly combine photo, large copy and graphic planes.
+
+PAIR 2 — SLIDE 3 + SLIDE 4
+LEFT CROP — SLIDE 3:
+Build a designed photographic montage of three real condominium contexts, not three small equal cards: a residential vehicle gate in use; its automatic gate mechanism integrated into the architecture; and a water reservoir/common infrastructure area. Use three large diagonal or stepped photo crops with overlapping edges, varied scale and shared light/color treatment. Keep the montage believable and clearly residential.
+Integrate the exact words as the headline:
+"PORTÕES.
+MOTORES.
+RESERVATÓRIOS."
+Each word must be large. Place one word over a navy area in white, one on a red slab in white, and the third in white against a darker photographic region with a navy mask behind it. The words should become a strong three-step typographic rhythm. Do not show an isolated motor like an industrial product catalogue.
+
+RIGHT CROP — SLIDE 4:
+Show an environmental close-up of a real shared condominium infrastructure detail with a maintenance professional observing the area from a safe distance. Keep the architecture visible and avoid invented equipment or fake alerts.
+Create a large angular Guardian-red frame around the key visual detail, with a second enlarged photographic crop overlapping the main image. A navy diagonal shape supports the headline:
+"A OPERAÇÃO
+DÁ SINAIS."
+Set "DÁ SINAIS." in very large white lettering on a strong red slab. Add one tiny cyan corner marker pointing toward a real detail only if it helps. The graphic frame and typography must be obvious, confident and clean.
+
+PAIR 3 — SLIDE 5 + SLIDE 6
+LEFT CROP — SLIDE 5:
+Show a realistic human hand holding a smartphone prominently in the foreground of a contemporary condominium common area. Include enough human and architectural context to make the use case clear. The screen must be turned slightly away, softly out of focus or neutral; do not invent app UI.
+Make the phone a large visual hero, overlapping the graphic planes. Put a broad navy angled field behind the headline and a Guardian-red slab across the lower-left. Exact headline:
+"CONDOMÍNIO
+NA MÃO"
+Set "CONDOMÍNIO" in oversized white type, then "NA MÃO" in equally assertive white letters on the red slab. Integrate the typography with the phone silhouette; do not place it as a generic top caption.
+
+RIGHT CROP — SLIDE 6:
+Show a real person using a phone in a residential shared area. The device and human gesture are recognizable; no readable invented UI or false notification.
+This is a benefit/explanation ad, not a tiny-caption slide. Use an asymmetrical composition: large photographic crop on the right, navy angular type field on the left, and one solid red horizontal/diagonal emphasis block. Exact copy:
+"Monitoramento de
+dispositivos e avisos
+sobre eventos
+importantes."
+Set the full sentence in readable, bold DM Sans, white. Emphasize "avisos" with a Guardian-red bar or red block behind the white word. Keep all four lines large and comfortably spaced. The message must remain the main focal point.
+
+PAIR 4 — SLIDE 7 + SLIDE 8
+LEFT CROP — SLIDE 7:
+Show Pedro from the approved COM-09 MASTER having a natural, confident conversation with another adult in a condominium common area. Medium-wide framing, real body language, natural expressions, no staged handshake.
+Create a strong editorial diagonal: Pedro and the other person occupy the right half and overlap a navy architectural cutout. Headline:
+"MAIS VISIBILIDADE
+PARA A OPERAÇÃO.
+MAIS FOCO
+NA GESTÃO."
+Use two visual levels. The first two lines large and white over navy. The final two lines larger still, white lettering on one bold Guardian-red slab. Make the difference in scale obvious. It must feel like a commercial payoff, not a quote card.
+
+RIGHT CROP — SLIDE 8:
+Show Pedro and the other adult in a composed, natural interaction in an inviting condominium common area. Keep the people on the right side, leaving a designed left/bottom typography zone.
+Create a strong campaign closing composition: an angled navy field and a large Guardian-red diagonal block anchor the headline. Exact copy:
+"CONHEÇA O
+CONDOMÍNIO NA MÃO
+COM A GUARDIAN."
+The CTA must be dominant, in large white display type. Put "COM A GUARDIAN." in a distinct closing bar or strong white-on-navy signature area. Leave a clean area for the official original Guardian logo. This must look like a final advertising CTA, not a quiet portrait.
+
+FINAL QUALITY GATE:
+Reject any output where the exact copy is missing, too small, misspelled, low-contrast or treated as a tiny caption. Reject any output that is only a photograph, a generic title overlay, an empty photo collage or a repeated card template. Reject low-contrast red-on-navy text. Each crop must look like a complete designed advertising artwork with a focal photograph, designed headline, deliberate geometric brand elements and a clear composition.
+\`\`\`
+
+### Pós-produção permitida
+
+A composição nativa do Flow é a primeira tentativa. Se algum acento, caractere, quebra ou logo ficar incorreto, não regenerar a cena inteira. Corrigir somente o bloco tipográfico ou o logo em SVG editável, preservando enquadramento, fotografia, formas, cores, escala e posição. Esse é um reparo técnico da arte já composta, não uma autorização para voltar a entregar fotografia isolada.
 
 ## 7. Aprovação do piloto
 
