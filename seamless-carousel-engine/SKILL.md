@@ -68,11 +68,11 @@ Quando forem necessárias quatro gerações independentes, não confiar apenas n
 
 #### Tipografia e copy publicitária — escolher o modo pelo resultado solicitado
 
-Não transformar automaticamente toda geração em fotografia sem texto. Quando o usuário pedir um post/anúncio final com copy, a arte deve nascer com headline e tratamento gráfico integrados.
+Não entregar uma fotografia vazia quando o usuário pede um anúncio final. Distinguir a etapa de geração da imagem do arquivo publicitário concluído.
 
-- **Modo native-ad (preferido quando a peça deve sair pronta do Flow):** incluir a copy aprovada literalmente no prompt; especificar família, peso, hierarquia, cor, quebras, tamanho relativo e posição. A headline é parte da composição, não uma camada esquecida para depois.
-- **Modo hybrid/editable:** usar apenas quando o modelo falhar no texto, quando for necessária precisão tipográfica absoluta ou quando o usuário pedir edição vetorial. Corrigir somente o bloco tipográfico em SVG/Figma/Canva, mantendo a mesma posição, escala, cor e composição da imagem.
-- **Modo image-only:** somente quando o usuário pedir fotografia-base, asset visual ou fundo sem texto. Não usar esse modo silenciosamente em uma solicitação de anúncio completo.
+- **Modo hybrid/editable (padrão para anúncios e posts com exigência de marca/legibilidade):** gerar uma fotografia com composição publicitária no modelo de imagem; depois integrar copy, display typography, máscaras de contraste, grafismos e logo original em SVG/Figma/Canva. A entrega final é a peça completa, nunca apenas a foto.
+- **Modo native-ad:** usar quando o usuário pedir explicitamente lettering dentro do gerador ou quando um piloto provar qualidade tipográfica confiável para aquela campanha. Incluir a copy literal, hierarquia e safe zones. Não assumir que repetir a fonte no prompt garante consistência.
+- **Modo image-only:** somente quando o usuário pedir fotografia-base, asset visual ou fundo sem texto. Não usar esse modo como entrega final quando o briefing pede anúncio completo.
 - Em todas as modalidades, usar a mesma família, papéis, escala relativa, tracking, leading, margem, cores e tratamento em todos os slides. Não permitir que cada geração invente uma fonte.
 - Respeitar a fonte oficial quando houver. Se o Brand Profile não declarar fonte, escolher uma direção provisória, documentar que não é oficial e manter a escolha em todos os slides.
 - Para a Guardian, o Brand Profile consultado não identifica uma fonte oficial. A direção provisória desta campanha usa **uma única família Manrope**, com pesos 400/500/700/800 e papéis constantes. Não declarar Manrope como fonte oficial.
