@@ -212,7 +212,7 @@ Quando um elemento visual precisar atravessar a emenda entre páginas, consultar
 - Diferenciar continuidade de sistema de continuidade de borda.
 - Calcular a proporção total do master a partir da quantidade e dimensões das páginas; não presumir que 16:9 ou 21:9 atende a qualquer número de slides.
 - Se o modelo suportar a proporção total, gerar uma única imagem panorâmica e fatiá-la. A geração ainda pode quebrar a coerência da cena nas emendas; conferir cada junção visualmente.
-- Para posicionamento determinístico, texto preciso e elementos que cruzam bordas, preferir um único master SVG/HTML com coordenadas globais e cortes por viewBox/viewport. Usar vector-studio/seamless_carousel.py para gerar SVG/PNG e comparar a reconstrução com o master.
+- Quando o destino for Google Flow/Nano Banana 2.1, preferir um único prompt panorama e uma única imagem fonte, com proporção calculada e regiões percentuais por slide; usar vector-studio/slice_panorama.py depois da exportação. Para texto vetorial, posicionamento rígido ou proporção não suportada, usar master SVG/HTML e vector-studio/seamless_carousel.py como fallback.
 - Não gerar slides individuais e estimar offsets negativos em cada arquivo. Se HTML exigir deslocamento, calcular cada viewport a partir da mesma origem global.
 - Em masters híbridos, incorporar a fotografia uma única vez e compor vetores/tipografia sobre o mesmo sistema de coordenadas.
 
