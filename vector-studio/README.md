@@ -71,13 +71,40 @@ Exemplo com o master de demonstração versionado:
 
 O resultado contém o master PNG, cinco SVGs/PNGs, a imagem reconstruída e um manifesto. O master é rasterizado uma única vez; cada PNG de slide é um recorte inteiro desse mesmo raster. O comando falha se a reconstrução horizontal não for pixel a pixel idêntica ao master. Isso comprova o corte, não substitui a revisão visual das emendas e de cada slide. O workflow GitHub Actions Seamless Carousel — math and render validation executa os testes e publica um artefato sem consumir APIs de geração de imagem ou credenciais pagas.
 
-## Google Flow — panorama único para carrossel
+## Google Flow — panorama único e pares 4:5 para carrossel
 
-Quando a direção de arte pedir continuidade entre slides e o destino for Google Flow/Nano Banana 2.1, gere uma única imagem panorâmica com a proporção calculada. O adapter está em `seamless-carousel-engine/adapters/google-flow-nano-banana-2.1.md`; o teste de prompt Guardian (cinco slides 4:5 em 4:1) está em `seamless-carousel-engine/examples/guardian-five-slide-flow-prompt.md`.
+Quando o objetivo for oito slides com variedade visual, use quatro prompts independentes no Google Flow. Cada prompt gera um panorama horizontal 16:9 que será convertido em dois slides consecutivos 4:5. Não use 9:16 para esse par: 9:16 é vertical e não comporta dois slides 4:5 lado a lado.
 
-Depois de exportar a imagem no Flow, use `vector-studio/slice_panorama.py` para cortar a fonte em slides com dimensões iguais. O comando renderiza/normaliza o panorama uma vez, fatia em limites inteiros e valida a reconstrução pixel a pixel:
+A proporção final de cada par é 8:5 (2160 × 1350 px), que não aparece na lista documentada de proporções nativas do Nano Banana 2.1. Por isso, gere em 16:9 e use o corte central `cover` para ajustar o arquivo real a 8:5 sem deformação. O master normalizado é dividido exatamente ao meio; cada saída tem 1080 × 1350 px.
 
-    python -m pip install "Pillow>=11,<13"
-    python vector-studio/slice_panorama.py --input PANORAMA_DO_FLOW.png --slides 5 --slide-width 1080 --slide-height 1350 --prefix campanha --fit cover --out-dir output/carousel
+Para oito estilos distintos, defina uma linguagem visual independente para a metade esquerda e outra para a metade direita em cada prompt. Quatro prompts geram quatro imagens-mestre e oito slides; a existência de oito estilos depende dessas oito instruções de arte separadas. Preserve um sistema de marca comum e um elemento visual contínuo em cada emenda. A aprovação visual da emenda continua obrigatória.
 
-O workflow manual `Google Flow Panorama — Carousel Slicer` aceita uma imagem de origem já presente no repositório e publica um artefato com as cinco imagens e o manifesto. Não commitar arte privada de clientes no repositório público; usar anexo de trabalho ou repositório privado. Para arte vetorial programática, o fluxo SVG existente continua disponível.
+- Skill: `seamless-carousel-engine/SKILL.md`
+- Adapter: `seamless-carousel-engine/adapters/google-flow-nano-banana-2.1.md`
+- Quatro prompts Guardian com oito direções: `seamless-carousel-engine/examples/guardian-eight-slide-four-pair-eight-style-prompts.md`
+- Exemplo de panorama longo com cinco slides: `seamless-carousel-engine/examples/guardian-five-slide-flow-prompt.md`
+
+### Fatiar um único par manualmente
+
+Depois de baixar o panorama 16:9 do Flow:
+
+```bash
+python -m pip install "Pillow>=11,<13"
+python vector-studio/slice_panorama.py --input PAR_DO_FLOW.png --slides 2 --slide-width 1080 --slide-height 1350 --prefix par-01 --fit cover --out-dir output/par-01
+```
+
+O script calcula o corte central com base nas dimensões reais, normaliza a imagem inteira uma única vez, produz dois PNGs e comprova a reconstrução pixel a pixel.
+
+### Processar os quatro pares numa execução
+
+1. Coloque os quatro PNGs originais num repositório privado (ou num ambiente de trabalho privado autorizado), sem enviar arte confidencial ao repositório público.
+2. Abra Actions → **Google Flow — Four Pair / Eight Slide Carousel** → Run workflow.
+3. Informe os quatro caminhos de origem correspondentes aos pares 1–2, 3–4, 5–6 e 7–8.
+4. Baixe o artefato com oito PNGs numerados, quatro masters normalizados, manifests individuais e manifesto geral.
+
+O workflow `.github/workflows/google-flow-eight-slide-pairs.yml` usa apenas GitHub Actions e Pillow; não chama APIs pagas de geração de imagem. A reconstrução pixel-perfect comprova os cortes, não a continuidade semântica produzida pelo modelo. Revise visualmente as quatro emendas e todos os slides antes da publicação.
+
+### Panorama longo
+
+Para uma cena contínua com três ou mais slides, use a proporção panorâmica suportada mais próxima e calcule o corte com base nas dimensões reais. Um carrossel de cinco slides 4:5 pode usar 4:1, com cinco recortes de 20%.
+
