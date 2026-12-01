@@ -76,6 +76,10 @@ https://github.com/geeks-accelerator/agent-and-search-readiness
 
 Opções documentadas incluem `--base <url>` para preview/local e `--compare <arquivo>` para comparar relatórios. Preferir pin de major para receber correções sem adotar falhas novas de uma major futura.
 
+## Biblioteca padrão de correções Cloudflare
+
+Os prompts completos em PT-BR, com requisitos, aplicabilidade, pré-condições e validação de cada recipe do índice oficial, estão em [`cloudflare-agent-readiness-fix-recipes.md`](cloudflare-agent-readiness-fix-recipes.md). Consultar essa biblioteca sempre que uma correção partir de finding do Cloudflare Is It Agent Ready. O índice oficial e as SKILL.md individuais continuam sendo a fonte mais atual e prevalecem sobre este snapshot.
+
 ## Crosswalk por tema
 
 | Tema normalizado | Cloudflare | Website AI Score | Convertlyft | Geeks Accelerator |
