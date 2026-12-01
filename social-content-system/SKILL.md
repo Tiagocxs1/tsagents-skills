@@ -66,6 +66,19 @@ O agente social-copywriter.md trabalha hooks por mecanismos diferentes, escolhe 
 
 **Continuidade espacial entre slides:** ativar seamless-carousel-engine/SKILL.md. Se o usuário escolher Google Flow/Nano Banana, gerar uma única imagem panorâmica diretamente no Flow, calcular proporção e percentuais de cada painel e depois fatiar a fonte exportada. Para cinco slides 4:5, usar 4:1 e cinco regiões de 20%. O master SVG/HTML fica como fallback. Nunca gerar imagens separadas e alegar continuidade espacial.
 
+### E.1 Campaign Art Direction Lock — carrossel de marca
+
+Para uma campanha com vários slides e várias gerações de imagem, definir uma única direção de arte-mestre antes de gerar qualquer prompt. Não converter variedade narrativa em variedade de estilos.
+
+- Repetir em todos os prompts a mesma linguagem fotográfica/CGI, sistema de luz, tratamento tonal, paleta, materialidade, contraste, textura, gradação e identidade.
+- Variar assunto, ação, local, plano, ângulo, distância de câmera, escala e ritmo da composição. Não trocar de fotografia para blueprint, colagem, brutalismo, 3D de produto ou macro industrial de um slide para outro sem solicitação explícita.
+- Em panoramas de duas páginas, os dois recortes devem pertencer à mesma cena contínua e à mesma direção de arte. Não dividir a imagem em duas estéticas.
+- Criar uma matriz de slides com função narrativa, protagonista, ação, contexto, enquadramento, composição, área de copy e continuidade de emenda.
+- Fixar um sistema tipográfico global: mesma família ou pairing, mesmos papéis, pesos, escala, tracking, leading, cores e tratamentos em todo o carrossel. Não deixar cada prompt inventar uma fonte.
+- Em quatro imagens-mestre independentes, gerar a imagem sem texto, lettering, logotipo, sinalização ou interface; aplicar a copy e a marca depois em camada editável uniforme. Isso é o padrão quando o modelo de imagem não garante a mesma tipografia em várias execuções.
+- Usar Human Forge para qualquer pessoa ou personagem humano: human-forge/SKILL.md, personagem e imagem MASTER aprovados quando existirem. Não escolher um rosto genérico aleatório nem presumir consistência só pela descrição textual.
+- Para Guardian, cruzar brands/guardianseg/BRAND-PROFILE.md, diretrizes sociais, elenco e fichas individuais. Escolher apenas personagens pertinentes ao público e à narrativa; não inserir mascotes/fauna/folclore em toda pauta automaticamente.
+- Rejeitar capa ou slide que pareça documento, ficha técnica, peça de metalúrgica, mockup industrial ou estudo abstrato sem relação direta com o serviço e o público.
 ### E. Prompt de imagem e direção tipográfica
 
 Quando uma pauta precisar de imagem gerada, consultar layered-image-prompting/SKILL.md (padrão universal), image-brief-and-routing/SKILL.md e o agente agents/image-prompt-art-director.md. A direção deve cobrir, conforme a imagem exigir: conceito e protagonista visual; câmera, enquadramento, perspectiva e foco; desenho de luz; materialidade/texturas; cor e acabamento; composição; tipografia/copy e camadas gráficas. Não usar adjetivos vagos como substituto de direção concreta e não forçar parâmetros técnicos/efeitos que não ajudem.
