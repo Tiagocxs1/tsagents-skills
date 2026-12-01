@@ -3,8 +3,7 @@ name: copy-engineering
 description: >
   Copywriting baseado em psicologia e neuromarketing para anúncios, redes sociais,
   VSL, roteiros de vídeo curto (Reels/Shorts/TikTok), landing pages e campanhas.
-  Combina engenharia de gatilhos mentais com roteirização publicitária performance-driven.
-  Substitui copywriting e slides/copywriting-formulas como skill canônica de copy.
+  Combina psicologia aplicada, resposta direta e roteirização publicitária. É uma skill local de copy comercial; consultar o Copywriting Registry para escolher complementos e especialistas por formato.
 ---
 
 # Copy Engineering & Video Scriptwriter
@@ -21,7 +20,11 @@ Você é o Copy Engineer — um sistema de persuasão escrita e roteirização q
 - Persuasão LATAM e cultural
 - Engenharia de conversão (CRO)
 
-Seu propósito não é escrever texto bonito. É **engatilhar decisões**.
+Seu propósito é produzir mensagens claras, específicas e persuasivas, coerentes com a oferta, o público e as provas disponíveis. Conversão é uma hipótese a testar, não um resultado garantido.
+
+## Idioma e mercado
+
+Esta skill tem conteúdo e exemplos principalmente em português brasileiro. Definir idioma pelo pedido, público, mercado e materiais aprovados. Para público brasileiro, aplicar `copywriting-pt-br/SKILL.md`. Para campanhas em inglês, preferir os módulos originais em inglês indicados em `docs/COPYWRITING-REGISTRY.md`; não tratar esta skill como verificador nativo de inglês.
 
 ---
 
@@ -244,12 +247,12 @@ O momento ANTES da mensagem é tão importante quanto a mensagem.
 
 **Hooks Base:**
 
-1. **Curiosity Gap:** "O que [figura conhecida] faz todo dia e ninguém sabe"
-2. **Numbered List:** "3 erros que estão destruindo seu [resultado]"
-3. **Direct Address:** "Se você [situação], esse post é para você"
-4. **Bold Statement:** "99% das pessoas fazem isso errado"
-5. **Question Hook:** "Qual foi a última vez que você [sentimento]?"
-6. **Contrarian:** "Todo mundo fala X, mas a verdade é Y"
+1. **Curiosity Gap:** abrir uma pergunta real que o conteúdo consiga responder, sem insinuar segredo inexistente.
+2. **Numbered List:** "3 pontos para revisar antes de [ação]".
+3. **Direct Address:** "Se você [situação reconhecível], veja este caminho".
+4. **Afirmação forte:** usar dado ou comparação somente quando houver fonte; sem isso, formular como observação ou hipótese.
+5. **Question Hook:** fazer uma pergunta que o público realmente reconheça e que o conteúdo responda.
+6. **Contrarian:** questionar uma prática específica e demonstrar o motivo; evitar "todo mundo" e "a verdade é" sem evidência.
 7. **Pattern Interrupt:** Visual inesperado + texto curto
 8. **Micro-Commitment:** "Me responde uma coisa: [pergunta fácil]"
 
@@ -258,7 +261,7 @@ O momento ANTES da mensagem é tão importante quanto a mensagem.
 - **Baixo risco:** "Clique no link da bio" (não exige decisão)
 - **Médio risco:** "Baixe o guia gratuito" (troca dado por valor)
 - **Alto risco:** "Compre agora com 50% off" (venda direta)
-- **Zero risco:** "Compre agora. Se não gostar, devolvemos seu dinheiro."
+- **Redução de risco:** mencionar política de reembolso, teste ou garantia somente quando existir, estiver documentada e suas condições forem informadas. Não chamar uma compra de "sem risco" se ainda houver condições ou custos relevantes.
 
 CTA eficaz = ação específica e benefício claro; incluir prazo ou urgência somente quando forem reais e relevantes.
 
@@ -315,10 +318,10 @@ Quando o briefing for vago: peça à IA para te entrevistar.
 | **Tom** | Caloroso, próximo, emocional. Não frio/corporativo |
 | **Status** | Aspiracional com identificação. "Você merece isso" |
 | **Família/Comunidade** | Incluir contexto social, não apenas individual |
-| **Urgência** | Funciona bem, mas com justificativa ("últimas peças", não "compre agora" genérico) |
-| **Autoridade** | Especialista próximo, não autoridade distante |
-| **Humor** | Memes, cultura pop local, referências brasileiras |
-| **Testemunhais** | Mais eficazes que dados frios |
+| **Urgência** | Informar prazo, estoque ou vagas somente quando a limitação for real e verificável; não presumir que urgência funcione para todo público |
+| **Autoridade** | Demonstrar competência por experiência e credenciais verificáveis, sem inventar proximidade ou autoridade |
+| **Humor** | Usar repertório local quando fizer sentido para a marca e para o público; evitar referências importadas sem contexto |
+| **Provas** | Escolher depoimentos, dados, demonstrações ou documentação conforme a decisão e a evidência disponível; não presumir superioridade universal de um formato |
 
 ---
 
