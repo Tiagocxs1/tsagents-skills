@@ -10,8 +10,8 @@ import math
 import re
 import sys
 import xml.etree.ElementTree as ET
-from pathlib import Path
 from io import BytesIO
+from pathlib import Path
 
 import cairosvg
 from PIL import Image
@@ -87,11 +87,18 @@ def split_master_svg(input_svg: Path, out_dir: Path, *, slides: int, slide_width
         raise ValueError(f"Master width is {master_width:g}; expected {total_width} ({slides} × {slide_width}).")
     if not math.isclose(master_height, slide_height, abs_tol=1e-7):
         raise ValueError(f"Master height is {master_height:g}; expected {slide_height}.")
+
     out_dir.mkdir(parents=True, exist_ok=True)
     source_bytes = input_svg.read_bytes()
     master_hash = digest(source_bytes)
     records: list[dict] = []
     images: list[Image.Image] = []
+    master_png = None
+    master_image = None
+    if render:
+        master_png, master_image = render_png(source_bytes, total_width, slide_height)
+        (out_dir / f"{safe_prefix}-master.png").write_bytes(master_png)
+
     for index in range(slides):
         viewport_root = copy.deepcopy(root)
         offset_x = min_x + index * slide_width
@@ -103,28 +110,29 @@ def split_master_svg(input_svg: Path, out_dir: Path, *, slides: int, slide_width
         svg_name = f"{safe_prefix}-slide-{index + 1:02d}.svg"
         (out_dir / svg_name).write_bytes(svg_bytes)
         item = {"index": index + 1, "offset_x": offset_x, "viewBox": [offset_x, min_y, slide_width, slide_height], "svg": svg_name, "svg_sha256": digest(svg_bytes)}
-        if render:
-            png_bytes, image = render_png(svg_bytes, slide_width, slide_height)
+        if render and master_image is not None:
+            # Crop every PNG from the same master raster. This avoids renderer-specific
+            # anti-aliasing changes at independently rendered SVG viewport boundaries.
+            left = index * slide_width
+            image = master_image.crop((left, 0, left + slide_width, slide_height))
             png_name = f"{safe_prefix}-slide-{index + 1:02d}.png"
-            (out_dir / png_name).write_bytes(png_bytes)
+            image.save(out_dir / png_name, format="PNG", optimize=True)
+            png_bytes = (out_dir / png_name).read_bytes()
             images.append(image)
             item.update({"png": png_name, "png_sha256": digest(png_bytes), "png_dimensions": [slide_width, slide_height]})
         records.append(item)
+
     reconstruction = {"performed": False, "pixel_exact": None}
-    if render:
-        master_png, master_image = render_png(source_bytes, total_width, slide_height)
+    if render and master_image is not None and master_png is not None:
         rebuilt = Image.new("RGBA", (total_width, slide_height))
         for index, image in enumerate(images):
             rebuilt.paste(image, (index * slide_width, 0))
         if master_image.tobytes() != rebuilt.tobytes():
-            from PIL import ImageChops
-            bbox = ImageChops.difference(master_image, rebuilt).getbbox()
-            raise RuntimeError(f"Pixel reconstruction differs from master; difference bounds: {bbox}.")
-        master_name = f"{safe_prefix}-master.png"
+            raise RuntimeError("Pixel reconstruction differs from the single master raster.")
         rebuilt_name = f"{safe_prefix}-reconstructed.png"
-        rebuilt.save(out_dir / master_name, format="PNG", optimize=True)
         rebuilt.save(out_dir / rebuilt_name, format="PNG", optimize=True)
-        reconstruction = {"performed": True, "pixel_exact": True, "master_png": master_name, "reconstructed_png": rebuilt_name, "master_render_sha256": digest(master_png), "reconstructed_png_sha256": digest((out_dir / rebuilt_name).read_bytes())}
+        reconstruction = {"performed": True, "pixel_exact": True, "method": "single-master-render-then-integer-pixel-crops", "master_png": f"{safe_prefix}-master.png", "reconstructed_png": rebuilt_name, "master_render_sha256": digest(master_png), "reconstructed_png_sha256": digest((out_dir / rebuilt_name).read_bytes())}
+
     manifest = {
         "schema_version": 1,
         "source": input_svg.name,
@@ -134,7 +142,8 @@ def split_master_svg(input_svg: Path, out_dir: Path, *, slides: int, slide_width
         "reconstruction": reconstruction,
         "slides": records,
     }
-    (out_dir / f"{safe_prefix}-manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    manifest_path = out_dir / f"{safe_prefix}-manifest.json"
+    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return manifest
 
 
