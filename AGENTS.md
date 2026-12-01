@@ -99,6 +99,7 @@ Se não houver como renderizar ou testar, declarar a limitação e não afirmar 
 ## Papéis de agentes
 
 Quando a plataforma permitir subagentes, consultar os perfis em agents/:
+- copy-chief.md: roteamento de copy por formato, mercado e idioma; coordenação de revisão factual e editorial.
 - creative-director.md: conceito e direção de arte.
 - brand-guardian.md: identidade visual e ativos oficiais.
 - ad-creative-strategist.md: estratégia criativa e anúncios.
