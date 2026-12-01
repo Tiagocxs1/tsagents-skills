@@ -67,7 +67,7 @@ After generation:
 
 ## Four-pair batch workflow
 
-For an eight-slide campaign, put the four source images in a private repository (or use an approved private working attachment workflow), then run the GitHub Actions workflow `Google Flow — Four Pair / Eight Slide Carousel`. It processes all four sources into eight numbered 1080 × 1350 PNGs and retains the individual pair masters and manifests. Do not commit private client artwork to the public `tsagents-skills` repository.
+For an eight-slide campaign, put the four source images in a private working repository. Copy `.github/workflows/google-flow-eight-slide-pairs.yml` and `vector-studio/slice_panorama.py` into that private repository, then run the workflow there. It processes all four sources into eight numbered 1080 × 1350 PNGs and retains the individual pair masters and manifests. The workflow stored in the public `tsagents-skills` repository deliberately refuses to process client artwork there.
 
 ## Existing long-panorama route
 
