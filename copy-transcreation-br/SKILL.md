@@ -79,7 +79,8 @@ Se o usuário não indicar nível, usar 1 para campanha nacional e 2 para audiê
 **Pronome não é fantasia de sotaque.** Escolher entre você, tu com concordância de 3ª pessoa, tu com concordância canônica, forma reduzida cê (sobretudo em fala/UGC) ou sujeito nulo com base na praça, canal, intimidade e voz da marca. Não impor concordância canônica como selo de correção nem usar concordância popular como piada.
 
 ### 5. Transcriação
-- Escrever para o formato e respeitar limites, leitura móvel, acessibilidade, promessa e CTA.
+- Escrever para o formato e respeitar limites, leitura móvel, acessibilidade, promessa e CTA. Recontar caracteres/palavras após a adaptação e reposicionar o hook para continuar visível no espaço disponível.
+- Adaptar formatos de data, separadores numéricos, unidades e convenções de endereço quando forem relevantes; preço, moeda, desconto e parcelamento só mudam com valor de mercado aprovado — nunca converter por câmbio presumido.
 - Preservar marca, produto, valores, descontos, prazos, URLs, nomes, dados técnicos e condições aprovadas.
 - Adaptar ritmo, exemplos e léxico para a mensagem soar originalmente escrita àquela audiência.
 - Não inserir referência regional só para “provar” conhecimento. Uma marca local verdadeira e bem colocada é melhor que um parágrafo cheio de gírias.

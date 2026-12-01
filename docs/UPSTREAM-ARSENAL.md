@@ -199,7 +199,8 @@ A camada copy-transcreation-br foi criada como orquestradora regional, não como
 | Humanizer PT-BR (MIT) | Adicionado como submódulo upstream/humanizer-pt-br | Revisor padrão para textos em português; humanizer original permanece para inglês. |
 | Humanizer genérico | Mantido | Não executar dois humanizers completos sobre os mesmos vícios. |
 | Leandro Ladeira / VTSD | Referência opcional, sem licença do material específico confirmada | Não incorporar conteúdo; Hormozi Squad já cobre ofertas, precificação, funis e lançamentos. |
-| PM Claude Transcreation / Localization Brief (MIT) | Referência metodológica, sem importar catálogo inteiro | Intenção antes da literalidade, opções, back-translation e matriz traduzir/adaptar/reconstruir. |
+| [Tons of Skills — Transcreation](https://tonsofskills.com/skills/transcreation/) (MIT, v0.2.1) | Mesclado como referência complementar, sem instalar o content-multiplier inteiro | Incorporar profile/locale overrides, glossário do-not-translate, escolha de registro, formatos locais, limite por canal e compliance por praça. O método de opções criativas e back-translation de PM Transcreation permanece complementar; um só fluxo em copy-transcreation-br. |
+| PM Claude Transcreation / Localization Brief (MIT) | Referência metodológica, sem importar catálogo inteiro | Intenção antes da literalidade, 2–3 rotas criativas e back-translation; mesclar com os controles de locale do Tons of Skills, sem duplicar uma segunda skill. |
 | Kostja94 Translation / Localization Strategy | Já existe em upstream/marketing-skills-kostja | Translation cuida do ciclo linguístico; Localization Strategy, do escopo e rollout. Não duplicar. |
 
 ### Roteamento
@@ -225,3 +226,6 @@ Catálogos não são sinônimo de skills instaláveis. A regra é adicionar ao e
 ## Atribuições e licença dos padrões de hook
 
 A adaptação resumida de nove padrões em `copy-transcreation-br/references/hook-patterns.md` foi feita com base em [Copy Hooks, PWDev Soluções](https://github.com/pwdev-solucoes/pwdev-claude-marketplace/tree/main/plugins/pwdev-copy/skills/copy-hooks), distribuída sob Apache-2.0. O projeto PWDev atribui `hook-writer-sms` ao [Social Media Skills](https://github.com/blacktwist/social-media-skills), MIT. A nossa referência foi reescrita e contextualizada para a camada PT-BR, e não substitui a skill original. Os arquivos de atribuição e licença acompanham a referência em `copy-transcreation-br/references/`.
+
+
+A transcreation do Tons of Skills foi examinada em conjunto com a PM Transcreation. A primeira oferece perfil-base/overrides por locale, glossário imutável, conversão de formatos locais, readequação de limite por canal e compliance por praça; a segunda explicita a intenção original, alternativas criativas e retrotradução para aprovação. Esses elementos estão consolidados em uma única skill brasileira, sem instalar duas skills com o mesmo gatilho.

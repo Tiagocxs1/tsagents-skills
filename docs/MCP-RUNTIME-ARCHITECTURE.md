@@ -107,12 +107,12 @@ O runtime `runtimes/cloudflare-image-library/` disponibiliza ingestão de imagen
 
 ## MCPs de publicação social — conectores opcionais (01/12/2026)
 
-Estes provedores foram pesquisados e documentados; **não estão autenticados nem ativos**. A conexão requer conta, escolha dos perfis, OAuth/API key, permissões e conferência de custos. Não armazenar tokens no GitHub.
+Os endpoints oficiais conhecidos de mLabs e Upload-Post foram registrados em `opencode.json` como servidores remotos **desabilitados por padrão**. Isso não significa OAuth concluído, credenciais conectadas ou testes de publicação. A conexão requer conta, escolha dos perfis, consentimento OAuth/API key, permissões e conferência de custos. Não armazenar tokens no GitHub.
 
 | Provedor | Endpoint / docs | Uso | Condição |
 |---|---|---|---|
 | mLabs | https://mcp.mlabs.io/mcp — https://mcp.mlabs.io/ | Perfis, conteúdo, rascunhos/agendamento e dados, conforme permissões | MCP remoto Streamable HTTP; OAuth ou Bearer conforme cliente; depende de conta/permissões/plano. |
-| Youze | https://youze.com.br/ | Integração de dados e ações sociais conforme produto/perfil | Endpoint MCP público estável não foi confirmado. Não inventar URL; pedir documentação oficial antes da configuração. |
+| Youze | https://youze.com.br/ | Integração de dados e ações sociais conforme produto/perfil | Endpoint MCP público estável não foi confirmado. Não registrar URL fictícia; pedir documentação técnica oficial antes de configurar. |
 | Upload-Post | https://mcp.upload-post.com/mcp — https://docs.upload-post.com/guides/mcp-server-integration/ | Publicar, programar, analisar e gerir conteúdo | HTTP; API key ou OAuth conforme cliente; conferir plano e limites. Chave apenas no Secret Store. |
 
 ### Política
@@ -122,3 +122,5 @@ Estes provedores foram pesquisados e documentados; **não estão autenticados ne
 - Sem credenciais, pesquisa, copy, transcriação, QA e exportação manual continuam funcionando.
 - Estados possíveis: documented, credentials-missing, authorized, read-tested, write-tested, active.
 - Não guardar token, cookie, OAuth secret ou API key em código, .env versionado, workflow ou log.
+
+**Registro de cliente:** `opencode.json` contém `mlabs` e `upload-post` como `type: remote` e `disabled: true`. Para mLabs, usar fluxo OAuth oficial; a própria documentação recomenda OAuth quando disponível e restringe o acesso às permissões do login. Para Upload-Post, OAuth 2.1/PKCE é suportado; clientes API-key-only devem enviar o header conforme a documentação do provedor. Abrir a configuração e conectar manualmente depois de conferir plano/escopos. Youze não foi inserido porque não há endpoint público validado.
