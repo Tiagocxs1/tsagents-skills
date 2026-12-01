@@ -216,3 +216,10 @@ Relatar três resultados separados: corte matemático (passou/falhou), continuid
 ## 9. Entrega
 
 Quando o fluxo for executado, entregar master editável, PNGs individuais, preview da faixa completa, manifesto de dimensões/offsets/hashes e parecer separado de QA matemático e visual. Se não houver renderização real, declarar exatamente o que não foi testado.
+
+
+## Brief ativo — campanha Guardian Condomínio na Mão
+
+Para a campanha atual de oito slides da Guardian, usar o briefing específico [Guardian — Condomínio na Mão / campanha publicitária v4](./examples/guardian-condominio-na-mao-ad-campaign-v4.md). Não usar o briefing v3, que foi descontinuado.
+
+A progressão narrativa obrigatória é: slide 1 apresenta a dor do síndico; slide 2 identifica explicitamente o Condomínio na Mão como aplicativo da Guardian; slides 3–4 contextualizam a operação condominial; slides 5–6 explicam monitoramento de dispositivos e avisos sobre eventos importantes; slide 7 apresenta o benefício para a gestão; slide 8 fecha com CTA explícito para falar com a Guardian.
