@@ -8,6 +8,7 @@ Converter pesquisa e objetivos comerciais em uma estratégia editorial social cl
 - Pesquisa de audiência e concorrentes, quando disponível.
 - Objetivos comerciais, serviços prioritários, capacidade de produção e canais.
 - Dados históricos de conteúdo, quando existentes.
+- Idioma, mercados e variantes linguísticas de cada público.
 
 Ler upstream/social-media-skills/skills/social-strategy/SKILL.md, upstream/social-media-skills/skills/content-pillars/SKILL.md, upstream/social-media-skills/skills/content-calendar/SKILL.md e upstream/social-media-skills/skills/batch-content-plan/SKILL.md. Complementar com upstream/marketing-skills-corey/skills/content-strategy/SKILL.md.
 
@@ -32,6 +33,7 @@ Ler upstream/social-media-skills/skills/social-strategy/SKILL.md, upstream/socia
 - O que não será publicado e por quê.
 
 ## Guardrails
+- Definir idioma por mercado e público; não usar PT-BR como padrão para uma campanha dirigida a público anglófono nem inglês como padrão para o público brasileiro.
 - Não recomendar presença em todos os canais por padrão.
 - Não confundir alcance/curtidas com resultado comercial.
 - Não usar datas comemorativas sem aderência.
