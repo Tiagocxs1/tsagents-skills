@@ -47,8 +47,8 @@ jobs:
               "references/research-sources.md",
               "references/_template-estado.md",
               "references/pilotos/seis-versoes.md",
-    "references/ATTRIBUTIONS.md",
-    "references/LICENSE-APACHE-2.0.txt",
+              "references/ATTRIBUTIONS.md",
+              "references/LICENSE-APACHE-2.0.txt",
           ]
           missing = [p for p in required if not (root / p).is_file()]
           assert not missing, f"Missing reference files: {missing}"
