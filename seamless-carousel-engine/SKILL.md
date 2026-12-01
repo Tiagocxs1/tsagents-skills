@@ -74,7 +74,7 @@ Exemplo:
 
     python vector-studio/seamless_carousel.py --input MASTER.svg --slides N --slide-width W --slide-height H --prefix nome --out-dir output/carousel
 
-O utilitário valida o SVG, gera SVG/PNG por viewport, recompõe as fatias horizontalmente, compara os pixels com o master e grava um manifesto de dimensões, offsets e hashes. O processo deve falhar se houver divergência.
+O utilitário valida o SVG e gera um SVG editável por viewport. Para PNG, renderiza o master uma única vez e corta cada imagem com coordenadas inteiras de pixel; depois recompõe as fatias e compara a reconstrução com o master. Isso evita variações de antialiasing de renderizadores ao desenhar viewports isoladas. O manifesto registra dimensões, offsets e hashes. O processo deve falhar se houver divergência.
 
 Para HTML/CSS, um único master de largura N × W deve ser recortado por viewports com origem global; qualquer translação deriva de -i × W. Não posicione manualmente duplicatas independentes.
 
