@@ -48,11 +48,11 @@
         "name": "Release 3.54.0"
       },
       "commit": {
-        "sha": "219e486d52361e449e4c975256e16bb767e332a8",
-        "short_sha": "219e486d5236",
-        "date": "2026-11-29T19:43:01Z",
-        "message": "Add `off` variant addon to add-variants (#1791)",
-        "html_url": "https://github.com/tabler/tabler-icons/commit/219e486d52361e449e4c975256e16bb767e332a8"
+        "sha": "a4b20d8a8238bf9a8695159eae02e1724e1a1f7a",
+        "short_sha": "a4b20d8a8238",
+        "date": "2026-11-30T23:55:16Z",
+        "message": "Draw the head as a ring in 15 figure icons (#1801)",
+        "html_url": "https://github.com/tabler/tabler-icons/commit/a4b20d8a8238bf9a8695159eae02e1724e1a1f7a"
       }
     },
     "iconoir-icons/iconoir": {
