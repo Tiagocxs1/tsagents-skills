@@ -67,6 +67,10 @@ Quando houver publicações recorrentes, desenhar um sistema pequeno de template
 
 A capa precisa combinar gancho e promessa específica. Cada slide leva uma ideia adiante e merece o próximo swipe. Definir a quantidade pelo conteúdo, não por uma meta arbitrária; não preencher slides para chegar a 10. O carrossel deve fechar com payoff e um CTA principal. Planejar direção visual e prompts/asset pack junto com a copy.
 
+## Continuidade espacial entre páginas
+
+Quando uma composição cruzar a emenda entre slides, usar seamless-carousel-engine/SKILL.md para escolher panorama, master híbrido ou SVG/HTML. Projetar o conteúdo como um único espaço global e exportar viewports com medidas idênticas. Os elementos que cruzam a borda devem ser gráficos/cênicos; headline, CTA, logo e informação essencial permanecem legíveis dentro da área segura de cada página. Revisar emenda ampliada e cada slide isolado. A matemática do corte e a coerência visual da cena são critérios separados.
+
 ## Regra de imagem
 
 Antes de gerar, consultar image-brief-and-routing/SKILL.md. Uma foto verdadeira do produto/local/equipe, um screenshot ou um gráfico real pode ser melhor do que uma imagem sintética genérica. Não fabricar o que deveria ser prova documental.
