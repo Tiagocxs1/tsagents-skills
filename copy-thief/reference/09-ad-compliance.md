@@ -1,8 +1,8 @@
 # 09: Compliance de Anúncios (Meta e Google)
 
-Copy que converte mas reprova o anúncio é inútil. Pior: pode banir a conta sem aviso. Este doc
-cobre o que, na **copy da página e do anúncio**, costuma derrubar campanha na Meta e no Google, e
-como reescrever de forma segura. A página de destino também é avaliada, não só o anúncio.
+Uma copy pode ser rejeitada quando viola políticas ou apresenta informações enganosas. Este documento
+resume pontos de atenção na **copy do anúncio e da página de destino**; não substitui a leitura das
+políticas oficiais vigentes nem uma revisão especializada em categorias reguladas. A página de destino também é avaliada, não só o anúncio.
 
 > Não é aconselhamento jurídico. As políticas mudam. Na dúvida em nicho sensível (saúde, dinheiro,
 > relacionamento), seja conservador e sugira validação humana.
@@ -11,7 +11,7 @@ como reescrever de forma segura. A página de destino também é avaliada, não 
 
 ## Meta (Facebook / Instagram): o que mais reprova
 
-**Atributos pessoais (a violação mais comum).** O anúncio não pode **afirmar nem dar a entender**
+**Atributos pessoais.** O anúncio não pode **afirmar nem dar a entender**
 que conhece um atributo pessoal do usuário: raça, etnia, religião, idade, orientação sexual,
 identidade de gênero, condição de saúde, situação financeira, etc. Evite "você" + atributo.
 - ❌ "Está acima do peso e cansado de dietas?" → ✅ "Cansado de dietas que não funcionam?"
@@ -37,10 +37,7 @@ discriminatórias.
 extra, às vezes autorização e age-gate. Finanças e investimento estão entre os nichos de maior taxa
 de bloqueio.
 
-**Enforcement por IA (2026).** A Meta passou a avaliar também comportamento operacional (escala
-agressiva de budget, login de novos dispositivos, associação a contas com histórico de violação,
-padrões de pagamento). Não é só a copy. Vale alertar o usuário a escalar com calma e manter a conta
-limpa, mas isso foge da copy.
+**Sinais internos de conta e fiscalização.** Não afirmar que orçamento, dispositivos, padrões de login ou outros comportamentos específicos acionam uma fiscalização automatizada sem documentação oficial, atual e diretamente aplicável. Os mecanismos internos de revisão não são inferíveis a partir de um anúncio reprovado; manter este guia concentrado na copy, na oferta e na página de destino.
 
 ---
 
@@ -82,5 +79,4 @@ saúde, antes/depois irreal, falsa escassez, sensacionalismo. Para cada achado, 
 ofereça a versão compliant**. Sinalize explicitamente quando algo for arriscado e recomende
 validação humana em nichos sensíveis.
 
-Fontes: Meta Advertising Standards (e mudanças de enforcement 2026); Google Ads, política de
-Misrepresentation (support.google.com/adspolicy).
+Fontes oficiais para conferência antes de cada campanha: [Meta Advertising Standards](https://transparency.meta.com/policies/ad-standards/) e [Google Ads — Misrepresentation](https://support.google.com/adspolicy/answer/6020955). Confirmar a versão, o país, o tipo de anúncio e as categorias especiais/restritas aplicáveis. Consulta de referência atualizada em 01/12/2026.
