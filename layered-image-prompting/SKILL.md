@@ -205,6 +205,17 @@ Usar inglês para descrever a cena se isso ajudar o modelo escolhido, mas preser
 - Variar direção visual de acordo com a mensagem, não usar template automático.
 - Confirmar preço, condições e claims antes de incluí-los.
 
+## 8.1 Continuidade espacial entre slides
+
+Quando um elemento visual precisar atravessar a emenda entre páginas, consultar seamless-carousel-engine/SKILL.md antes de escrever os prompts.
+
+- Diferenciar continuidade de sistema de continuidade de borda.
+- Calcular a proporção total do master a partir da quantidade e dimensões das páginas; não presumir que 16:9 ou 21:9 atende a qualquer número de slides.
+- Se o modelo suportar a proporção total, gerar uma única imagem panorâmica e fatiá-la. A geração ainda pode quebrar a coerência da cena nas emendas; conferir cada junção visualmente.
+- Para posicionamento determinístico, texto preciso e elementos que cruzam bordas, preferir um único master SVG/HTML com coordenadas globais e cortes por viewBox/viewport. Usar vector-studio/seamless_carousel.py para gerar SVG/PNG e comparar a reconstrução com o master.
+- Não gerar slides individuais e estimar offsets negativos em cada arquivo. Se HTML exigir deslocamento, calcular cada viewport a partir da mesma origem global.
+- Em masters híbridos, incorporar a fotografia uma única vez e compor vetores/tipografia sobre o mesmo sistema de coordenadas.
+
 ## 9. Adaptar o prompt a cada modelo e plataforma — obrigatório
 
 **Não existe um prompt universal que deva ser copiado sem alterações para todos os geradores.** O briefing visual master é a fonte comum de verdade, mas cada destino recebe uma versão de prompt própria, otimizada para seu modelo e sua interface/API.
