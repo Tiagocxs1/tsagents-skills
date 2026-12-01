@@ -1,0 +1,55 @@
+name: Seamless Carousel — math and render validation
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/seamless-carousel-ci.yml"
+      - "seamless-carousel-engine/**"
+      - "vector-studio/seamless_carousel.py"
+      - "vector-studio/tests/**"
+      - "vector-studio/examples/**"
+      - "vector-studio/README.md"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: seamless-carousel-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  render-and-verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Install lightweight SVG renderer
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libcairo2 fonts-dejavu-core
+          python -m pip install --upgrade pip
+          python -m pip install "CairoSVG>=2.8,<3" "Pillow>=11,<13"
+      - name: Run unit tests
+        run: python -m unittest discover -s vector-studio/tests -v
+      - name: Render five-slide Guardian demonstration
+        run: |
+          python vector-studio/seamless_carousel.py \
+            --input vector-studio/examples/guardian-seamless-carousel-demo.svg \
+            --slides 5 --slide-width 1080 --slide-height 1350 \
+            --prefix guardian-seamless-demo --out-dir output/seamless-carousel
+      - name: Upload SVG, PNG and manifest
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: seamless-carousel-demo-${{ github.run_number }}
+          path: output/seamless-carousel/
+          if-no-files-found: warn
+          retention-days: 30
