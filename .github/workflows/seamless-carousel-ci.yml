@@ -7,6 +7,7 @@ on:
       - main
     paths:
       - ".github/workflows/seamless-carousel-ci.yml"
+      - ".github/workflows/google-flow-eight-slide-pairs.yml"
       - "seamless-carousel-engine/**"
       - "vector-studio/seamless_carousel.py"
       - "vector-studio/slice_panorama.py"
