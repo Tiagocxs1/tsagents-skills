@@ -69,7 +69,7 @@ A capa precisa combinar gancho e promessa específica. Cada slide leva uma ideia
 
 ## Continuidade espacial entre páginas
 
-Quando uma composição cruzar a emenda entre slides, usar seamless-carousel-engine/SKILL.md para escolher panorama, master híbrido ou SVG/HTML. Projetar o conteúdo como um único espaço global e exportar viewports com medidas idênticas. Os elementos que cruzam a borda devem ser gráficos/cênicos; headline, CTA, logo e informação essencial permanecem legíveis dentro da área segura de cada página. Revisar emenda ampliada e cada slide isolado. A matemática do corte e a coerência visual da cena são critérios separados.
+Quando a composição atravessar emendas e o destino for Google Flow, gerar uma única imagem panorâmica diretamente no Flow, com um único prompt e faixas percentuais calculadas. Depois, fatiar a fonte com vector-studio/slice_panorama.py. Usar master SVG/HTML como fallback. Headline, CTA, logo e informação essencial ficam inteiros dentro de cada faixa; elementos cênicos podem cruzar a borda. Revisar emenda ampliada e cada slide isolado.
 
 ## Regra de imagem
 
