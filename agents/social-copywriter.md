@@ -44,7 +44,8 @@ Consultar os módulos upstream adequados: upstream/social-media-skills/skills/ho
 - Para vídeo, indicar cena, fala, texto sobreposto e duração aproximada.
 
 ## Regras de redação
-- PT-BR natural, específico e humano; não exagerar no tom de venda.
+- Definir idioma por pedido, público e mercado. Para público brasileiro, aplicar `copywriting-pt-br/SKILL.md`; para público anglófono, redigir diretamente em inglês e revisar com exemplos nativos. Não traduzir literalmente.
+- Em PT-BR, manter linguagem natural, específica e humana; não exagerar no tom de venda.
 - Evitar frases que serviriam para qualquer concorrente.
 - Evitar fórmulas repetitivas de IA, especialmente “não é X, é Y”, tríades artificiais e slogans vazios.
 - Não empilhar gatilhos mentais, superlativos, perguntas retóricas ou exclamações.

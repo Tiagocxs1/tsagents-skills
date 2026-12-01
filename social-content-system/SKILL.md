@@ -11,6 +11,10 @@ Sistema reutilizável e independente de marca para transformar contexto de negó
 
 Não começar pelo calendário nem por frases de efeito. Começar pela marca, pelos públicos, pelos problemas reais e pelas provas disponíveis. Skills e agentes especializados devem melhorar decisões editoriais; não produzir volume por volume.
 
+## Idioma e mercado
+
+Definir o idioma pelo pedido, público, mercado e materiais aprovados da marca. Para público brasileiro, usar PT-BR e consultar `copywriting-pt-br/SKILL.md`; para público anglófono, produzir diretamente em inglês e usar os módulos upstream em inglês. Quando a marca atender mais de um mercado, manter versões independentes e revisar cada uma na sua língua. Não traduzir literalmente hooks, humor, expressões idiomáticas ou CTAs.
+
 ## 1. Resolver o contexto da marca
 
 Para uma marca chamada <slug>, consultar nesta ordem:
@@ -46,7 +50,7 @@ Os originais estão preservados no submódulo MIT upstream/social-media-skills/,
 
 Complementos do submódulo upstream/marketing-skills-corey/: skills/content-strategy/SKILL.md, skills/customer-research/SKILL.md, skills/copywriting/SKILL.md e skills/social/SKILL.md. Usar como segunda opinião para estratégia/copy, não como substituto do brief da marca ou das skills específicas de formato.
 
-Não carregar todos os módulos em todas as tarefas. Abrir os arquivos exatos da etapa que está sendo executada. Em clone novo, inicializar com git submodule update --init --recursive.
+Não carregar todos os módulos em todas as tarefas. Abrir os arquivos exatos da etapa que está sendo executada. Inicializar somente o submódulo necessário, sem `--recursive`, para evitar baixar coleções grandes que não serão usadas. Exemplo: `git submodule update --init upstream/social-media-skills`.
 
 ## 3. Ordem de trabalho
 
@@ -71,10 +75,10 @@ Quando uma pauta precisar de imagem gerada, consultar layered-image-prompting/SK
 **Prompts separados por modelo/plataforma — obrigatório:** identificar os destinos solicitados (interface, modelo/versão e modo de geração). Se houver mais de um, criar um adapter independente para cada um, consultando a documentação atual e adaptando estrutura, linguagem, nível de detalhe, referência, texto nativo, parâmetros de imagem e batch. Não reutilizar um prompt universal com apenas o nome trocado. Se o destino não estiver claro no briefing/contexto e isso alterar o resultado, perguntar qual será usado; não gerar versões para ferramentas não solicitadas.
 
 Para séries e carrosséis, planejar antes uma matriz slide a slide com função narrativa, ponto focal, tipo de plano, linguagem visual, composição e variação em relação aos demais. Manter a identidade comum sem repetir mecanicamente o mesmo layout. Incluir a copy aprovada no prompt quando o usuário pedir texto dentro da imagem; escolher native/editable/hybrid com base no modelo. Em carrosséis, criar um bloco copiável separado para cada plataforma/modelo; dentro de cada bloco, um prompt autossuficiente por slide, com arquivos independentes. Informar os controles externos de proporção/resolução/quantidade quando forem campos da interface, não texto do prompt.
-### E. Direção visual
+### F. Direção visual
 Executar visual-design/SKILL.md, social-media-creative/SKILL.md, social-first-art-direction/SKILL.md e typography-master/SKILL.md quando houver texto visual. Para carrosséis, seguir carousel-writer. Para Stories, seguir story-writer. Preservar o Brand Profile da marca. Produzir previews reais e revisar com visual-quality-review/SKILL.md e agents/visual-critic.md.
 
-### F. Mensuração
+### G. Mensuração
 O agente social-performance-analyst.md compara conteúdo com métricas equivalentes, identifica padrões e propõe experimentos. Não atribuir vendas ou leads sem evidência de origem. Métricas ausentes não podem ser inventadas.
 
 ## 4. Definition of Done de cada pauta
@@ -97,7 +101,7 @@ Não entregar apenas títulos de pauta, temas amplos ou frases soltas como se fo
 
 ## 5. Regras de qualidade de copy
 
-- Usar português brasileiro natural e vocabulário do público.
+- Usar o idioma de destino e vocabulário real do público. Para PT-BR, aplicar `copywriting-pt-br/SKILL.md`; para inglês, usar amostras e revisão em inglês. Não presumir uma única variante de português ou inglês.
 - Uma ideia principal por peça; cada slide/frame avança a narrativa.
 - Evitar clichês de IA, slogans vazios, perguntas retóricas em série e fórmulas repetidas.
 - Evitar estruturas artificiais como “não é X, é Y” e listas de negações.

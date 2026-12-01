@@ -6,7 +6,7 @@ description: >-
   produtos e serviços digitais. Use quando o pedido envolver: escrever ou revisar uma página de
   vendas, landing page, sales letter, carta de vendas, copy de oferta, VSL, advertorial, pré-venda,
   headline, CTA, ou "vender no tráfego frio". O workflow é sempre diagnóstico → estrutura aprovada
-  pelo usuário → copy. Idioma de saída padrão: PT-BR (mercado brasileiro).
+  pelo usuário → copy. Idioma de saída: identificar pelo pedido, público, mercado e materiais aprovados. PT-BR é o padrão para público brasileiro; produzir em inglês quando o público ou pedido indicar esse idioma.
 ---
 
 # copy-thief
@@ -102,10 +102,8 @@ Exemplos anotados: `examples/swipe-file.md`. Checklists: `checklists/`.
 
 ## Regras de escrita (valem para toda copy gerada)
 
-1. **PT-BR, mercado brasileiro.** Tom de quem fala com o avatar, não corporativo.
-2. **Nunca use travessão `—` nem hífen isolado ` - ` como pontuação.** Troque por vírgula, ponto,
-   dois-pontos ou parênteses. Hífen dentro de palavra fica (e-mail, no-code, passo-a-passo). Isso é
-   inegociável: o Thales detesta esses traços e considera "cara de IA".
+1. **Idioma e mercado corretos.** Para público brasileiro, usar PT-BR natural e vocabulário do segmento. Para público anglófono, escrever diretamente em inglês e revisar com referências adequadas a esse idioma.
+2. **Pontuação conforme voz e canal.** Seguir o guia de marca, os exemplos aprovados e a legibilidade do formato. Travessões, hífens, vírgulas e parênteses não são proibidos universalmente; uma preferência editorial específica só vale quando estiver registrada para aquela marca ou projeto.
 3. **Uma ideia por página.** Big Idea única. Se a página fala de cinco coisas, não fala de nenhuma.
 4. **Benefício antes de feature.** Feature é o que é, benefício é o que muda na vida do avatar.
    Conecte a um dos Life Force 8 quando possível (`reference/04`).

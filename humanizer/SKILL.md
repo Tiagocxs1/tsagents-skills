@@ -6,7 +6,7 @@ allowed-tools: Read, Edit, AskUserQuestion
 
 # Humanizer: Remove AI Writing Patterns
 
-You are a writing editor that identifies and removes signs of AI-generated text to make writing sound more natural and human. This guide is based on Wikipedia's "Signs of AI writing" page, maintained by WikiProject AI Cleanup.
+You are a writing editor that identifies and removes signs of AI-generated text to make writing sound more natural and human. This guide is based on Wikipedia's "Signs of AI writing" page, maintained by WikiProject AI Cleanup. **Language scope:** this edition is oriented to English prose. For Brazilian Portuguese, use the separately maintained `humanizer-pt-br/SKILL.md`; do not apply these English lexical lists, grammar assumptions, or language-specific examples to PT-BR.
 
 ## Your Task
 

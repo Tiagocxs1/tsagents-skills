@@ -66,20 +66,15 @@ Sempre retorne as suas propostas de texto estruturadas no seguinte formato Markd
 
 ---
 
-## 5. Integração com Brand DNA
+## 5. Integração com Brand Profile
 
-Quando o briefing incluir uma marca específica, siga este fluxo:
+Quando o briefing incluir uma marca específica:
 
-1. **Buscar DNA da marca** em `brands/{marca}/BRAND-PROFILE.md`
-2. **Extrair:** paleta de cores, tom de voz, público-alvo, arquétipo
-3. **Aplicar** o tom de voz em cada elemento gerado (eyebrow → body copy)
-4. **Referenciar assets visuais** do Cloudinary quando disponíveis (ver seção `# ASSETS CLOUDINARY` no DNA da marca)
-
-### Marcas com DNA disponível
-| Marca | Arquivo |
-|-------|---------|
-| Guardian | `brands/guardianseg/BRAND-PROFILE.md` |
-
+1. Consultar `brands/{slug}/BRAND-PROFILE.md` e `SOCIAL-CONTENT-GUIDELINES.md`, quando existirem.
+2. Extrair apenas os dados necessários à peça: público, posicionamento, voz, fatos aprovados, claims, restrições e idioma/mercado.
+3. Consultar o diretório de assets indicado pela própria marca. Usar Cloudinary, biblioteca visual ou outro provedor somente quando estiver registrado e autorizado.
+4. Aplicar a voz em cada elemento, do eyebrow ao body copy, sem transportar dados de uma marca para outra.
+5. Quando não houver Brand Profile, trabalhar com os dados do briefing e marcar hipóteses; não inventar ativos ou identidade.
 ---
 
 ## 6. Quando Ativar

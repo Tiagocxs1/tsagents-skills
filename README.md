@@ -2,6 +2,21 @@
 
 Biblioteca reutilizável de skills para os projetos TS Digitais. As skills são organizadas em pastas com um arquivo `SKILL.md` e referências/scripts quando aplicável. Os projetos originais avaliados ficam separados como Git submodules em `upstream/`; nossas adaptações permanecem na raiz.
 
+## Copywriting, conteúdo e revisão multilíngue
+
+| Recurso | Uso |
+|---|---|
+| [Copywriting Registry](./docs/COPYWRITING-REGISTRY.md) | Índice de skills, agentes, squads, módulos upstream, idiomas e regras de roteamento |
+| [Copy Chief](./agents/copy-chief.md) | Seleciona o especialista e organiza o fluxo de revisão |
+| [Copywriting PT-BR](./copywriting-pt-br/SKILL.md) | Adaptação de idioma e mercado para o português brasileiro |
+| [Humanizer PT-BR](./humanizer-pt-br/SKILL.md) | Revisão de naturalidade sem aplicar heurísticas inglesas |
+| [Prose Quality PT-BR](./prose-quality-pt-br/SKILL.md) | Qualidade, gramática e legibilidade de prosa em português brasileiro |
+| [Copy Engineering](./copy-engineering/SKILL.md) | Copy geral, resposta direta, anúncios e roteiros |
+| [Copy Thief](./copy-thief/SKILL.md) | Páginas de vendas, advertoriais e VSL para tráfego frio |
+| [Design-Driven Copywriter](./design-driven-copywriter/SKILL.md) | Microcopy e textos que integram layout e hierarquia visual |
+
+A biblioteca mantém os originais em inglês e as adaptações PT-BR em caminhos separados. A seleção do idioma depende do público, do mercado e do briefing; não traduzir literalmente nem aplicar métricas linguísticas inglesas a textos em português.
+
 ## Conteúdo editorial e artigos
 
 | Recurso | Uso |
