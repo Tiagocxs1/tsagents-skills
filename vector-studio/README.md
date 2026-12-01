@@ -58,3 +58,15 @@ Também é possível executar manualmente em Actions → workflow → Run workfl
 - VTracer pinado em 1.0.0-alpha.4 (API Python Config atual).
 - Renderização PNG via CairoSVG.
 - O job valida a estrutura XML, a imagem embutida, assinatura JPEG e dimensões finais dos PNGs.
+
+## Carrossel contínuo com cortes matemáticos
+
+O motor seamless-carousel-engine/SKILL.md especifica quando usar panorama de IA e quando construir um master SVG/HTML com coordenadas globais. Para a saída determinística em SVG, use vector-studio/seamless_carousel.py.
+
+Exemplo com o master de demonstração versionado:
+
+    python -m pip install "CairoSVG>=2.8,<3" "Pillow>=11,<13"
+    python vector-studio/seamless_carousel.py --input vector-studio/examples/guardian-seamless-carousel-demo.svg --slides 5 --slide-width 1080 --slide-height 1350 --prefix guardian-seamless-demo --out-dir output/seamless-carousel
+    python -m unittest discover -s vector-studio/tests -v
+
+O resultado contém o master PNG, cinco SVGs/PNGs, a imagem reconstruída e um manifesto. O comando falha se a reconstrução horizontal dos PNGs não for pixel a pixel idêntica ao render do master. Isso comprova o corte, não substitui a revisão visual das emendas e de cada slide. O workflow GitHub Actions Seamless Carousel — math and render validation executa os testes e publica um artefato sem consumir APIs de geração de imagem ou credenciais pagas.
