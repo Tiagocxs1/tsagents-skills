@@ -114,6 +114,18 @@ Para posts, anúncios e pôsteres, a nota de tipografia não pode passar apenas 
 Se qualquer bloqueador ocorrer, refazer o bloco tipográfico e recompor a peça antes da entrega.
 
 
+## Gate de continuidade entre slides
+
+Quando houver composição panorâmica ou elementos atravessando emendas, revisar além dos critérios gerais:
+- conferir que o master tem dimensões N × W por H e cada viewport possui exatamente W × H;
+- conferir offsets 0, W, 2W... e ausência de gaps/sobreposição;
+- reconstruir a faixa com as fatias PNG e comparar pixel a pixel com o master;
+- ampliar cada borda compartilhada e verificar forma, escala, cor, luz, perspectiva e alinhamento;
+- conferir que texto, logo, CTA, rosto e produto não foram cortados;
+- abrir cada slide isoladamente em tamanho de feed e avaliar a faixa completa.
+
+A reconstrução exata comprova apenas o corte/exportação. A continuidade visual e a qualidade de cada slide recebem parecer separado. Se o modelo gerador criou uma quebra, duplicação ou deformação, corrigir a origem visual antes de aprovar.
+
 ## Gate obrigatório — contexto do cliente, território e protagonista em primeiro plano
 Antes de selecionar imagens, consultar `client-contextual-visual-assets/SKILL.md`: estudar nicho, público, produtos/serviços, catálogo oficial e regiões atendidas; construir mapa de contexto visual; pesquisar assets locais com licença adequada; não usar fotografia estrangeira/genérica para representar campanha regional. Planejar protagonista real em foreground (produto autêntico, pessoa, objeto ou cena isolada em PNG/foto/3D) quando o conceito comportar. Definir background/midground/foreground e integrar perspectiva, escala, luz, foco, oclusão e sombras. Registrar proveniência e direitos. Reprovar wallpaper fotográfico + texto quando a narrativa exigir presença visual, produto falso, localidade errada ou asset sem permissão.
 
