@@ -48,6 +48,33 @@ class FlowPanoramaSlicerTests(unittest.TestCase):
             self.assertNotEqual(manifest["crop_box_source_pixels"], [0, 0, 840, 360])
             self.assertTrue(manifest["reconstruction"]["pixel_exact"])
 
+    def test_two_slide_pair_crops_16_to_9_to_exact_8_to_5(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source = root / "flow-16-9-pair.png"
+            self.make_panorama(source, (1600, 900))
+            out = root / "out"
+            manifest = process_panorama(
+                source,
+                out,
+                slides=2,
+                slide_width=160,
+                slide_height=200,
+                prefix="pair-test",
+                fit="cover",
+            )
+            self.assertEqual(manifest["target_aspect_ratio"], 1.6)
+            self.assertEqual(manifest["normalized_master"]["dimensions"], [320, 200])
+            self.assertEqual(manifest["crop_box_source_pixels"], [80, 0, 1520, 900])
+            self.assertTrue(manifest["reconstruction"]["pixel_exact"])
+            self.assertEqual(
+                [slide["source_x_percent"] for slide in manifest["slides"]["files"]],
+                [[0, 50], [50, 100]],
+            )
+            for slide_path in sorted(out.glob("pair-test-slide-*.png")):
+                with Image.open(slide_path) as slide:
+                    self.assertEqual(slide.size, (160, 200))
+
     def test_strict_mode_rejects_wrong_flow_ratio(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
