@@ -64,6 +64,8 @@ O agente social-copywriter.md trabalha hooks por mecanismos diferentes, escolhe 
 
 **Formato obrigatório dos prompts de imagem:** quando a peça for um carrossel, entregar todos os prompts dos slides dentro de um único bloco de texto copiável, com separadores e identificação `SLIDE 01`, `SLIDE 02` etc. Explicitar que devem ser geradas imagens independentes, não uma colagem/prancha única. Em Stories ou posts avulsos, manter um prompt por imagem quando isso facilitar a geração individual.
 
+**Continuidade espacial entre slides:** quando o briefing ou a direção de arte pedir uma linha, objeto, fotografia, arquitetura ou grafismo atravessando a borda, ativar seamless-carousel-engine/SKILL.md. A skill decide entre panorama gerado, master SVG/HTML ou composição híbrida. Calcular W_total = N × W, H_total = H e os offsets i × W; preservar textos e CTAs dentro de cada slide; exportar fatias da mesma origem espacial. Não tratar apenas paleta, tipografia ou repetição de motivo como continuidade panorâmica. Não prometer emendas coerentes apenas porque o corte é matematicamente correto.
+
 ### E. Prompt de imagem e direção tipográfica
 
 Quando uma pauta precisar de imagem gerada, consultar layered-image-prompting/SKILL.md (padrão universal), image-brief-and-routing/SKILL.md e o agente agents/image-prompt-art-director.md. A direção deve cobrir, conforme a imagem exigir: conceito e protagonista visual; câmera, enquadramento, perspectiva e foco; desenho de luz; materialidade/texturas; cor e acabamento; composição; tipografia/copy e camadas gráficas. Não usar adjetivos vagos como substituto de direção concreta e não forçar parâmetros técnicos/efeitos que não ajudem.
