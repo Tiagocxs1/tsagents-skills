@@ -52,8 +52,9 @@ Delete and rewrite any of these:
 
 ## Writing Process
 
-1. Clarify the audience and purpose.
-2. Build a skeletal outline with one purpose per section.
+1. Define the output language from the request, target audience, market and approved brand samples. Write directly in that language; do not translate sentence structures literally.
+2. Clarify the audience and purpose.
+3. Build a skeletal outline with one purpose per section.
 3. Start each section with evidence, example, or scene.
 4. Expand only where the next sentence earns its place.
 5. Remove anything that sounds templated or self-congratulatory.
