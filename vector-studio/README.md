@@ -77,11 +77,16 @@ Quando o objetivo for oito slides com variedade visual, use quatro prompts indep
 
 A proporção final de cada par é 8:5 (2160 × 1350 px), que não aparece na lista documentada de proporções nativas do Nano Banana 2.1. Por isso, gere em 16:9 e use o corte central `cover` para ajustar o arquivo real a 8:5 sem deformação. O master normalizado é dividido exatamente ao meio; cada saída tem 1080 × 1350 px.
 
-Para a campanha Guardian, os oito slides devem seguir **uma única direção de arte e um único sistema tipográfico**. A variação vem de cenas, personagens, ações, enquadramentos e etapas da narrativa — nunca de dois estilos diferentes na mesma imagem nem de uma nova estética por slide. O primeiro par deve ser gerado como piloto; após aprovação, sua imagem servirá como Campaign Visual Master para orientar as outras três gerações no Flow. Use a referência MASTER do personagem Pedro quando ele aparecer. Para esta campanha, gerar as artes em modo `native-ad`: copy aprovada dentro de cada slide, Manrope provisória com pesos constantes e shaders navy, slate, vermelho Guardian e microacento ciano em todos os oito slides. O logo oficial continua sendo aplicado depois a partir do arquivo original. Se o Flow errar algum caractere, corrigir apenas o texto em camada editável mantendo a composição original.
+Para a campanha Guardian, os oito slides devem seguir **uma única direção fotográfica** com variação de cenas, pessoas, ações e enquadramentos. A geração no Flow cria fotografia protagonista, sem textos, logos ou grafismos; a peça publicitária completa é composta depois em SVG editável com display typography, máscaras de contraste e logo oficial. Isso não significa entregar uma foto vazia: nenhuma peça está concluída antes da composição tipográfica e da revisão visual. Não usar o protótipo geométrico de cinco slides como referência de estilo.
+
+- Nova direção aprovada para a reconstrução: [Guardian — Condomínio na Mão: fotografia protagonista + composição tipográfica editável](../seamless-carousel-engine/examples/guardian-condominio-na-mao-advertising-rebuild.md).
+- Aplicar a referência MASTER do Pedro somente nos pares em que ele aparece; manter um Campaign Photo Master fixo após aprovar o primeiro par.
+- A camada publicitária deve usar branco sobre navy ou branco sobre bloco vermelho; nunca vermelho sobre navy para texto essencial. Evitar waves, target rings, grids, contadores, linhas técnicas, excesso de ciano e fundos chapados.
+- O logo oficial é inserido depois a partir do arquivo original.
 
 - Skill: `seamless-carousel-engine/SKILL.md`
 - Adapter: `seamless-carousel-engine/adapters/google-flow-nano-banana-2.1.md`
-- [Nova direção Guardian: oito slides, quatro pares, uma única arte](../seamless-carousel-engine/examples/guardian-eight-slide-single-art-direction.md)
+- [Direção publicitária v2 — Condomínio na Mão](../seamless-carousel-engine/examples/guardian-condominio-na-mao-advertising-rebuild.md)
 - [Human Forge](../human-forge/SKILL.md) e [ficha do personagem Pedro COM-09](../brands/guardianseg/characters/05-prompts-google-flow/humanos/COM-09-pedro-sindico-profissional.md)
 - Exemplo de panorama longo com cinco slides: `seamless-carousel-engine/examples/guardian-five-slide-flow-prompt.md`
 
