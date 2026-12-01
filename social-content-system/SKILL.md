@@ -75,10 +75,10 @@ Quando uma pauta precisar de imagem gerada, consultar layered-image-prompting/SK
 **Prompts separados por modelo/plataforma — obrigatório:** identificar os destinos solicitados (interface, modelo/versão e modo de geração). Se houver mais de um, criar um adapter independente para cada um, consultando a documentação atual e adaptando estrutura, linguagem, nível de detalhe, referência, texto nativo, parâmetros de imagem e batch. Não reutilizar um prompt universal com apenas o nome trocado. Se o destino não estiver claro no briefing/contexto e isso alterar o resultado, perguntar qual será usado; não gerar versões para ferramentas não solicitadas.
 
 Para séries e carrosséis, planejar antes uma matriz slide a slide com função narrativa, ponto focal, tipo de plano, linguagem visual, composição e variação em relação aos demais. Manter a identidade comum sem repetir mecanicamente o mesmo layout. Incluir a copy aprovada no prompt quando o usuário pedir texto dentro da imagem; escolher native/editable/hybrid com base no modelo. Em carrosséis, criar um bloco copiável separado para cada plataforma/modelo; dentro de cada bloco, um prompt autossuficiente por slide, com arquivos independentes. Informar os controles externos de proporção/resolução/quantidade quando forem campos da interface, não texto do prompt.
-### E. Direção visual
+### F. Direção visual
 Executar visual-design/SKILL.md, social-media-creative/SKILL.md, social-first-art-direction/SKILL.md e typography-master/SKILL.md quando houver texto visual. Para carrosséis, seguir carousel-writer. Para Stories, seguir story-writer. Preservar o Brand Profile da marca. Produzir previews reais e revisar com visual-quality-review/SKILL.md e agents/visual-critic.md.
 
-### F. Mensuração
+### G. Mensuração
 O agente social-performance-analyst.md compara conteúdo com métricas equivalentes, identifica padrões e propõe experimentos. Não atribuir vendas ou leads sem evidência de origem. Métricas ausentes não podem ser inventadas.
 
 ## 4. Definition of Done de cada pauta
