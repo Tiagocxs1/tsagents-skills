@@ -26,7 +26,7 @@ Generate four independent 16:9 images, one per prompt. Each image creates two sl
 - Pair 3 → slides 5–6
 - Pair 4 → slides 7–8
 
-Four prompts give four paired art directions by default. To deliver **eight different visual styles**, explicitly assign a distinct left-side style and right-side style in every prompt. Maintain brand constants across all eight designs and connect each pair with one continuous motif. A style change across the seam is allowed; the bridging motif must preserve silhouette, scale, placement and trajectory while its material or rendering language transitions intentionally.
+Four prompts produce four image masters and eight slides, but they all belong to **one single campaign art direction**. Do not assign a different visual style to each half. Maintain the same photographic/CGI language, lighting family, color grade, materials, contrast, visual texture and typography system across all eight slides. Vary only the scene, subject, action, camera distance/angle and narrative focus. Within each panorama, both halves must belong to one continuous environment and one coherent visual treatment.
 
 ## Interface setup
 
@@ -48,9 +48,9 @@ For every two-slide pair:
 - Describe two equal logical crop zones: left half = first slide; right half = second slide.
 - The zones are invisible crop regions, not framed posters. Do not draw panel borders, gutters, dividers, crop marks or slide numbers.
 - The image will be center-cropped after generation to ratio 8:5, then split exactly in half. Keep critical content away from the outer crop edges and from the central seam.
-- Keep each slide's full copy inside its own half. Render all approved Portuguese text literally; do not translate, paraphrase, omit, duplicate or invent text.
+- Reserve a deliberate negative-space area for the copy on each half. Do not draw text or placeholder panels; insert the approved copy later using the campaign-wide typography lock.
 - State the individual style for the left and right half when eight distinct styles are requested. Explain how the connecting motif carries through the style transition.
-- Specify the shared brand palette, contrast, typography principles and logo-safe area.
+- Specify the shared brand palette, contrast, photographic treatment and a clean copy-safe area. Do not render typography, labels, logos, interfaces or signs; copy and the official logo will be added after cropping in one consistent editable layout.
 - Never invent or approximate the brand logo. Leave space for the official asset to be inserted later.
 - Avoid fictional product interfaces, unsupported feature claims and imaginary model names.
 
