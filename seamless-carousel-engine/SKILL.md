@@ -66,17 +66,19 @@ Quando forem necessárias quatro gerações independentes, não confiar apenas n
 7. Se a interface ou o modelo não permitir anexar e reutilizar as referências necessárias, interromper o lote e informar a limitação. Não alegar consistência garantida só por repetir o texto.
 
 
-#### Tipografia de campanha — não delegar consistência ao gerador
+#### Tipografia e copy publicitária — escolher o modo pelo resultado solicitado
 
-Quando o mesmo carrossel vier de quatro gerações independentes, não pedir ao modelo para inventar/desenhar a tipografia em cada imagem.
+Não transformar automaticamente toda geração em fotografia sem texto. Quando o usuário pedir um post/anúncio final com copy, a arte deve nascer com headline e tratamento gráfico integrados.
 
-- Gerar as quatro imagens-mestre como fotografia/CGI sem texto, letras, números, logotipos, selos ou interfaces.
-- Preservar áreas negativas planejadas para os blocos de copy, mas não desenhar caixas ou placeholders.
-- Depois da geração e do crop, aplicar copy, CTA e logo em camada editável única por slide, com os mesmos tokens tipográficos e a mesma família/pairing em todo o carrossel.
-- Respeitar a fonte oficial quando houver. Se o Brand Profile não declarar fonte, escolher uma direção provisória, documentar que não é oficial e manter a mesma escolha em todos os slides.
-- Para a Guardian, o Brand Profile consultado não identifica uma fonte oficial. A ficha de testes de novembro lista Oswald + Manrope como escolha provisória anterior; para evitar a aparência industrial/condensada criticada nesta campanha, a direção provisória desta versão usa **uma única família Manrope**, com pesos 400/500/700/800 e papéis constantes. Não declarar Manrope como fonte oficial da marca.
-- A IA não pode variar fonte, peso, tracking, caixa, estilo de lettering ou tratamento de headline entre prompts. Não usar metal, stencil, serif, display condensada ou fontes decorativas como variações de estilo.
-- Se o destino exigir texto dentro da imagem, testar uma imagem-piloto primeiro. Para campanhas multi-imagem, preferir o modo híbrido/editável para preservar fidelidade da copy e unidade tipográfica.
+- **Modo native-ad (preferido quando a peça deve sair pronta do Flow):** incluir a copy aprovada literalmente no prompt; especificar família, peso, hierarquia, cor, quebras, tamanho relativo e posição. A headline é parte da composição, não uma camada esquecida para depois.
+- **Modo hybrid/editable:** usar apenas quando o modelo falhar no texto, quando for necessária precisão tipográfica absoluta ou quando o usuário pedir edição vetorial. Corrigir somente o bloco tipográfico em SVG/Figma/Canva, mantendo a mesma posição, escala, cor e composição da imagem.
+- **Modo image-only:** somente quando o usuário pedir fotografia-base, asset visual ou fundo sem texto. Não usar esse modo silenciosamente em uma solicitação de anúncio completo.
+- Em todas as modalidades, usar a mesma família, papéis, escala relativa, tracking, leading, margem, cores e tratamento em todos os slides. Não permitir que cada geração invente uma fonte.
+- Respeitar a fonte oficial quando houver. Se o Brand Profile não declarar fonte, escolher uma direção provisória, documentar que não é oficial e manter a escolha em todos os slides.
+- Para a Guardian, o Brand Profile consultado não identifica uma fonte oficial. A direção provisória desta campanha usa **uma única família Manrope**, com pesos 400/500/700/800 e papéis constantes. Não declarar Manrope como fonte oficial.
+- Aplicar junto ao texto o **Brand Shader System** da marca: overlays/degradês translúcidos, gradação tonal, reflexos cromáticos e edge light integrados à fotografia. Cores, posição, intensidade e função precisam ser descritas, não apenas listadas em HEX. Evitar neon, HUD e efeitos industriais sem relação com o conceito.
+- A primeira dupla deve ser um piloto de arte com copy e shaders reais. Aprovar a capa e usar sua imagem como Campaign Visual Master para as gerações seguintes.
+- O logo oficial pode ser inserido depois a partir do arquivo original; nunca pedir ao modelo para redesenhá-lo.
 
 #### Geometria de cada par
 
