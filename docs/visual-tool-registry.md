@@ -281,3 +281,12 @@ Fonte LangSmith: [Remote MCP servers — Static Headers](https://docs.langchain.
 - Execução/QA: GitHub Actions Seamless Carousel — math and render validation; master SVG, fatias SVG/PNG, reconstrução e manifesto saem como artifact.
 - Critério: master único com coordenadas globais e viewports viewBox para cortes determinísticos. Panorama por IA é uma opção de geração de fonte, não uma promessa de emenda visual correta.
 - Não duplicar manualmente o mesmo elemento por slide nem estimar offsets negativos; derivar cada recorte de i × W.
+
+## Google Flow — carrossel panorâmico
+
+- Adapter: `seamless-carousel-engine/adapters/google-flow-nano-banana-2.1.md`.
+- Exemplo testável de prompt: `seamless-carousel-engine/examples/guardian-five-slide-flow-prompt.md`.
+- Fatiador raster: `vector-studio/slice_panorama.py` (Pillow; open source, sem API paga).
+- Workflow: `.github/workflows/google-flow-panorama-slicer.yml` (manual, artefato com slides/manifesto).
+- Para cinco peças 4:5, Nano Banana 2.1 oferece proporção 4:1; cada slide corresponde a 20% da largura panorâmica. Conferir documentação atual e opções visíveis no Flow antes de gerar.
+- Não armazenar artes privadas de clientes no repositório público.
