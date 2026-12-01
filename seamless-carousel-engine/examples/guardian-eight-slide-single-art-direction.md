@@ -42,13 +42,33 @@ A campanha não deve misturar blueprint, colagem, brutalismo, fotografia macro i
 
 **Proibido:** estética de metalúrgica, placas metálicas, peças industriais isoladas, engrenagens gigantes, faíscas, solda, blueprint, desenho técnico, brutalismo como estilo de cartaz, colagem de papel, split-screen, tela de dashboard inventada, UI falsa de aplicativo, equipamentos de outra marca, logos fictícios, texto, letreiros, numeração e slogans gerados.
 
-## Tipografia e marca — fora do gerador de imagem
+## Copy, tipografia, shaders e marca — peça publicitária completa
 
-O Google Flow deve gerar **somente a imagem**. Não pedir para escrever headline, apoio, CTA, logo, etiquetas ou qualquer outro texto.
+O Google Flow deve gerar **uma arte publicitária completa por metade do panorama**, com a copy literal dentro da imagem. Não entregar apenas fotografia com espaço vazio. Cada imagem panorâmica contém duas peças 4:5 consecutivas, cada uma com seu headline, na mesma composição e linguagem.
 
-O Brand Profile da Guardian não confirma uma fonte oficial. A rodada de teste de novembro cita Oswald + Manrope como seleção provisória, não como identidade oficial. Para esta campanha, a direção provisória é **Manrope como única família**, em pesos 400, 500, 700 e 800. Não alternar para Oswald, stencil, serif, display condensada ou fontes decorativas. Não aplicar contorno metálico, bevel, extrusão ou efeitos de lettering.
+**Sistema tipográfico único**
+- Família: Manrope, como direção provisória (não é uma fonte oficial confirmada da Guardian).
+- Headline: Manrope ExtraBold 800, letras brancas, geometria limpa, sem condensar, sem extrusão e sem textura metálica.
+- Palavra/frase-chave: destaque em vermelho Guardian #CB3033, mantendo a mesma família e o mesmo peso.
+- Apoio, quando existir: Manrope Medium 500, branco, menor que a headline. Não acrescentar texto de apoio não aprovado.
+- Mesma família, pesos, escala visual, tracking, entrelinha, alinhamento, margem e comportamento em todos os oito slides. Não usar outra fonte em nenhum prompt.
+- Headline deve ter presença de anúncio: linhas grandes, quebras intencionais, bloco assimétrico equilibrado e leitura instantânea em miniatura. Não usar alinhamento central automático em todos os slides.
+- Não desenhar palavras extras, números, labels, rótulos, texto fictício, UI ou hashtags.
+- Respeitar acentos e pontuação da copy exatamente. Cada copy aparece uma única vez na metade correta. Não cruzar a emenda.
 
-Após o recorte, aplicar a copy aprovada em SVG/Figma/Canva como camada editável. Preservar a mesma família, escala modular, margens, cor, alinhamento, espaçamento, tratamento do CTA e espaço para o logo em todos os oito slides. O logo oficial é inserido depois a partir do arquivo original.
+**Guardian Brand Shader System — obrigatório em todos os slides**
+Tratar as cores como camadas de luz, gradação e shaders publicitários integrados à fotografia — não como peças metálicas ou neon:
+1. **Navy shader #04344C:** camada de profundidade/contraste em degradê, mais densa junto à área da headline e dissolvendo de forma suave na fotografia. Deve preservar textura e detalhes do ambiente; nunca formar um retângulo chapado.
+2. **Slate shader #506A76:** transição de sombras e meios-tons, para dar unidade fria e sofisticada à arquitetura e ao vidro.
+3. **Guardian red shader #CB3033:** luz lateral ou reflexo translúcido localizado, com degradê suave e presença visual clara. Usar como acento em uma borda, superfície de vidro/piso ou faixa atmosférica que acompanha a composição. Não pintar a cena inteira de vermelho.
+4. **Cyan shader #00FFFF:** micro-acento de luz/reflexo em uma borda ou detalhe arquitetônico, fino e contido. Não usar circuito, HUD, neon tubular ou linhas flutuantes.
+5. **White #FFFFFF:** headline, highlights limpos e pontos de leitura.
+
+Os shaders devem ser perceptíveis em todos os slides e manter intensidade semelhante. Misturar o vermelho e o ciano apenas como acentos; o azul-marinho é a base de profundidade. Manter pele, vegetação e materiais com cores naturais. Não usar verde como cor gráfica.
+
+**Logo:** não redesenhar. Manter uma área discreta e consistente para o logo oficial ser aplicado depois a partir do arquivo original. O logo não pode ser inventado pelo gerador.
+
+**Atenção:** a referência Campaign Visual Master da primeira dupla deve controlar não só fotografia, mas também a relação entre headline, destaque vermelho, navy shader, reflexo ciano, contraste e intensidade dos efeitos. Não reutilizar a mesma frase ou o mesmo arranjo literalmente; preservar o sistema gráfico.
 
 ## Fluxo de geração com referências
 
@@ -84,74 +104,122 @@ Para cada dupla:
 
 ## PROMPTS — copiar o bloco inteiro
 
-Os campos de copy não entram nos prompts. Inserir as oito copys aprovadas na camada editável depois da geração.
+O conteúdo abaixo usa a copy aprovada do conceito do Condomínio na Mão, distribuída em oito slides sem criar promessas adicionais. Cada metade do panorama já deve sair do Flow como arte publicitária com headline e shaders Guardian, e não como fotografia vazia.
 
 ```text
 GOOGLE FLOW — NANO BANANA 2.1
-GUARDIAN / CONDOMÍNIO NA MÃO — EIGHT SLIDES / FOUR PAIRS
-CAMPAIGN VISUAL MASTER — SINGLE ART DIRECTION
+GUARDIAN / CONDOMÍNIO NA MÃO — 8 SLIDES / 4 PANORAMAS
+CAMPAIGN ART DIRECTION + AD COPY + GUARDIAN COLOR SHADERS
 
 GLOBAL SETTINGS FOR ALL FOUR PROMPTS:
 Image mode. Nano Banana 2.1. One output per prompt. 16:9 horizontal landscape.
-Every generated panorama will be center-cropped to 8:5 and split exactly into two portrait 4:5 crops, each exported at 1080 × 1350 px.
-Do not select 9:16. Do not generate text, typography, logos or interface elements.
+Each source will be center-cropped to an exact 8:5 master and split into two portrait slides, 1080 × 1350 px each. Do not select 9:16.
+Render the two approved Portuguese headlines directly inside their correct crop zones, exactly as supplied below. This is a finished social-ad composition, not a photo-only background.
+Keep every character of each headline inside its own retained slide area. No word, letter, punctuation or graphic may cross the central cut. The source image is center-cropped before slicing: keep all important content away from the extreme left/right outer edges as well as the exact center seam.
 
-GLOBAL ART DIRECTION LOCK — REPEAT IDENTICALLY ACROSS ALL FOUR GENERATIONS:
-Create premium, human-centered commercial campaign imagery for a Brazilian condominium monitoring and management brand. Use physically grounded, ultra-realistic 3D CGI that reads like a carefully photographed premium advertising campaign: 88% natural realism and only a restrained 12% poetic visual accent.
-The world is a plausible contemporary residential condominium in Greater Florianópolis, Brazil. Show authentic residential architecture, real circulation spaces, an entrance lobby, common areas, a garage or utility access as required by the scene. Do not invent a recognizable landmark, client, address, Guardian installation or real customer.
-Maintain one consistent photographic signature across all images: natural 35–50mm environmental perspective, believable geometry, moderate depth of field, precise but natural focus, soft daylight balanced with restrained architectural practical lighting, realistic shadow falloff, controlled highlights, neutral-to-slightly-warm color temperature and the same refined color grade. Do not switch to macro, blueprint, illustration, paper collage, brutalist poster, industrial product render, vintage film, hard flash or another visual genre.
-Use one restrained brand palette in the environment and wardrobe accents: deep navy #04344C, muted blue-gray #506A76, Guardian red #CB3033, white #FFFFFF, and very limited cyan #00FFFF. Never add green graphic accents. Natural plants and landscape keep their believable natural color.
-All materials must have realistic PBR response: skin, fabric, glass, painted walls, stone, wood, concrete, anodized aluminium and device housings. No plastic-looking skin, wax faces, toy-like proportions or exaggerated 3D effects.
-The primary human character, when shown, is the same fictional condominium manager Pedro from the attached approved COM-09 MASTER reference: Brazilian man, 35–45, medium-brown skin, short black hair, neatly trimmed beard, navy-blue shirt without a tie, grey trousers and a slim folder with blank dividers. Preserve his exact face, age impression, anatomy, skin tone, hair, beard, body proportions, wardrobe and folder. Use the MASTER image as an identity reference, not inspiration. Never create a similar new person. Natural facial asymmetry, visible pores and fine skin texture, subtle eye moisture, natural gaze, authentic micro-expression and anatomically correct hands. Calm, attentive, capable and approachable; never panicked, exhausted, angry or theatrically overwhelmed.
-If Pedro's folder is visible, allow only its established subtle architectural reflection as a natural optical detail. No other surreal effect.
-Use a consistent visual hierarchy in every crop: one clear subject, one clear action, authentic condominium context, strong depth, and naturally composed negative space reserved for editable copy. Negative space must be part of the real environment, not a blank graphic rectangle.
-The panorama is one continuous scene with two invisible equal crop zones. There are no separate framed panels. Keep essential faces, hands, phones, devices and other key objects completely inside one crop. Allow only architectural perspective, floor lines, glazing reflections or other scene details to cross the central seam naturally.
-ABSOLUTE NEGATIVES: no typography, words, letters, numbers, signage, watermarks, logo, fake Guardian branding, fake Intelbras branding, fake app screen, dashboard, hologram, HUD, neon circuit, glowing route line, floating graphic, blueprint, technical drawing, metalworking workshop, steel-sheet abstraction, welding sparks, gears as hero objects, machinery catalogue, sci-fi, cyberpunk, split-screen, collage, frames, borders, gutters, crop marks, storyboards or two different styles in one image.
+GLOBAL CAMPAIGN ART DIRECTION LOCK — IDENTICAL ACROSS ALL FOUR PROMPTS:
+Create one premium human-centred advertising campaign for Guardian's condominium-management solution, Condomínio na Mão. The image language is physically grounded, ultra-realistic cinematic CGI that reads like high-end commercial photography: 88% believable natural realism and only a restrained 12% poetic visual accent.
+The world is a plausible contemporary residential condominium in Greater Florianópolis, Brazil. Show authentic residential architecture, entrance circulation, common spaces, garage or shared infrastructure as appropriate. Never imply a real Guardian installation, real client, identifiable address or customer testimonial.
+Maintain the same photographic signature in all four panoramas: natural architectural perspective, 35–50mm environmental lens character, believable geometry, moderate depth of field, soft daylight balanced with restrained practical architectural lighting, realistic shadow falloff, controlled highlights, a neutral-to-slightly-warm skin tone, cool navy shadows and the same refined contrast curve. No change of visual genre between prompts.
+Same premium 3D CGI realism across the complete set. No blueprint, poster art, technical drawing, metalworking visual, collage, paper cutout, vintage film, industrial product render, macro product shot, hard flash or stylistic experiment.
+Character Pedro, when shown, is the exact same fictional condominium manager from the attached approved COM-09 MASTER: Brazilian man, 35–45, medium-brown skin, short black hair, neatly trimmed beard, navy-blue shirt without tie, grey trousers and slim folder with blank dividers. Preserve exact face, age impression, anatomy, skin, hair, beard, body proportions, wardrobe and folder. Use his MASTER only for identity, never invent a similar person. Human Forge realism: natural asymmetry, visible pores and fine skin texture, subtle eye moisture, real gaze, nuanced neuromuscular expression, correct hands and fingers. Calm, alert, capable and approachable; no panic or staged grin.
+If the folder is visible, its established subtle architectural reflection may appear naturally. Do not add fantasy effects.
+
+GUARDIAN COLOR SHADER SYSTEM — REQUIRED IN EVERY SLIDE:
+Apply a recognizable but elegant brand-colour shader treatment as part of the actual advertising composition. These are translucent chromatic light layers, gradient masks, reflected colour and tonal grading integrated with the scene — not flat boxes and not industrial metal surfaces.
+- NAVY SHADER #04344C: a deep translucent gradient wash to shape contrast behind or beside headline zones. Strongest near the lower third or one side of each crop; fade smoothly into the photograph, preserving architectural detail.
+- SLATE SHADER #506A76: cool midtone/shadow transition across glass, concrete and background; use as a subtle tonal bridge between the navy shadow and natural highlights.
+- GUARDIAN RED SHADER #CB3033: a clearly visible yet controlled soft red gradient/reflected light on one architectural edge, glass surface, floor reflection or atmospheric edge. Keep the red light directional and intentional; do not flood the whole image red.
+- CYAN SHADER #00FFFF: a restrained thin cyan rim reflection or narrow edge highlight, always secondary to red and navy. No neon tubes, cyberpunk circuits, holograms, HUD or floating glowing lines.
+- WHITE #FFFFFF: clean headline lettering and controlled specular highlights.
+The navy shader must protect readability, the red shader must create brand recognition, the slate shader must unify the tonal range, and cyan must remain a small precision accent. All four shaders should be visible in each final slide with similar intensity and colour balance. Natural skin, wood, stone and vegetation must remain believable; no green graphic overlays.
+
+GLOBAL TYPOGRAPHY LOCK — IDENTICAL ACROSS ALL EIGHT SLIDES:
+Use one type family only: Manrope. This is a provisional visual choice, not a confirmed official Guardian typeface.
+- Headlines: Manrope ExtraBold / weight 800, white #FFFFFF, large, confident, crisp sans-serif. Keep the same typographic voice, family, weight, visual scale, line spacing, tracking and letter shape across all eight slides.
+- Highlight one meaningful word or phrase per slide in Guardian red #CB3033, using the same Manrope ExtraBold. This is a colour emphasis only, never a different font.
+- Use a left-aligned editorial composition with deliberate line breaks and optical balance. Give the headline enough size to read immediately on a phone.
+- Headline should generally occupy 2–4 lines within a safe text area. Keep comfortable margins. Do not compress/stretch characters, outline letters, bevel, emboss, extrude or apply metallic texture.
+- Do not invent subheadings, labels, body text, buttons, hashtags, small print, UI labels or extra slogans. Only render the exact supplied copy.
+- Render Portuguese accents and punctuation correctly. Each exact headline must appear once, not paraphrased or duplicated.
+
+LAYOUT AND CROP LOCK:
+Each panorama is one continuous physical scene, with two invisible equal portrait crop zones. There are no frames, gutters, separators, crop marks or two-panel graphic layouts.
+After the final center crop to 8:5, the left half is one 4:5 slide and the right half is the next. Put the LEFT headline fully inside the left retained crop; put the RIGHT headline fully inside the right retained crop. Do not position text in the outer source margins that will be cropped away or in the central seam.
+The headline is part of the composition and must sit over the navy shader / naturally darker negative space. Never cover Pedro's eyes, a person's face, hands, phone or a relevant device.
+Keep a recurring hierarchy across all slides: headline in white, one red keyword, navy tonal bed, slate midtone treatment, subtle cyan edge light, official logo area reserved for later. The photographic scene and composition can change; the graphic language cannot.
+
+ABSOLUTE NEGATIVES:
+No other font, serif, stencil, condensed industrial type, handwritten lettering, random font pairing, rainbow lettering, chrome text, metal bevel, 3D extruded type, glitch, neon text, green branding, false Guardian logo, false Intelbras logo, invented app interface, readable fake signage, fake statistics, dashboard, hologram, HUD, floating circuit, technical blueprint, workshop, welding, gears as hero objects, industrial machinery catalogue, sci-fi, cyberpunk, watermark, collage, split-screen or unrelated visual style.
 
 PROMPT 1 — PAIR 1 / SLIDES 1–2 — COVER PILOT:
-Generate one continuous 16:9 landscape campaign image in the exact Global Art Direction Lock above. Use the approved Pedro MASTER as the character reference. This first pair is the visual pilot; it must establish the final campaign look and pass an independent cover review before the remaining six slides are generated.
-VISUAL HOOK: Create a high-impact human-centred advertising photograph about the hidden pressure of condominium management. The cover must create curiosity immediately, not merely show a pleasant building or a decorative architectural background.
-Scene: an impressive but believable contemporary condominium entrance lobby in Greater Florianópolis at a moment of real activity. Pedro is the dominant human focal point in the LEFT crop, shown in a close environmental medium shot from waist to head, three-quarter angle, camera slightly below eye level but with a natural 50mm perspective. Pedro is caught in a purposeful pause: folder secured in one hand, phone held low and screen turned away in the other, his gaze briefly shifting toward an access event happening deeper in the lobby. His expression is composed, alert and thoughtful, with subtle real facial tension rather than a staged smile or theatrical stress. His face, hands, folder and phone must be biologically and physically convincing.
-Behind Pedro, show one believable secondary activity that suggests the many responsibilities of a condominium manager: a resident or delivery visitor waiting naturally near the access point, slightly out of focus and not competing with Pedro. Keep the access environment authentic, with real doors, glass, stone and lighting; no fictional control panel, no machine hero, no industrial hardware close-up.
-Make Pedro occupy approximately one-third of the LEFT crop's visual area so the character reads immediately in a mobile thumbnail. Use a deliberate foreground/background relationship: Pedro sharply focused in the foreground; the access activity in the midground; the condominium lobby and its glass entrance providing depth in the background. Shape the image with a strong but believable diagonal of architectural perspective, controlled contrast between soft daylight entering the lobby and the deep navy-blue interior, rich but natural material response, and a confident campaign-grade finish. No split-screen, no graphic geometry, no poster-style metal lettering and no decorative abstract shapes.
-The RIGHT crop reveals the natural continuation of that same moment and lobby: access circulation, glazed entrance and the visitor/resident context. It should communicate that several everyday flows coexist in the condominium, while Pedro remains the person whose role is management rather than operating the gate. The left and right halves must be one connected physical place with the same people, light, materials and camera perspective.
-Composition: Pedro must remain entirely inside the left crop and away from the central cut. Leave naturally darker architectural negative space beside/above him for a later headline overlay, without placing a text box or empty graphic panel. In the right crop preserve enough calmer architecture for the next slide's copy.
-Central seam: continue the actual floor perspective, ceiling line, glass reflections and spatial depth seamlessly. Do not place a face, hand, folder, phone or critical access detail on the cut. No separate style or scene on the right.
-Use the Global Art Direction Lock exactly. No typography, logos, labels or interface.
+Generate one continuous 16:9 landscape image using the complete Global Campaign Art Direction, Guardian Color Shader and Typography Locks above. Use the approved Pedro MASTER as the character identity reference. This is the campaign pilot; it must establish the complete look, including the actual headline treatment and Guardian colour shaders.
+LEFT CROP — SLIDE 1. Render this exact Portuguese headline, once:
+“O síndico não foi eleito para ser o plantão do condomínio.”
+Highlight “plantão do condomínio” in Guardian red #CB3033; all other headline words in white. Use Manrope ExtraBold, large and optically balanced in 3–4 lines.
+RIGHT CROP — SLIDE 2. Render this exact Portuguese headline, once:
+“Quando tudo depende de você, a gestão vira urgência.”
+Highlight “vira urgência” in Guardian red #CB3033; all other headline words in white. Use the exact same Manrope size family, weight and treatment as Slide 1.
+Scene: a premium contemporary condominium entrance lobby in Greater Florianópolis at a moment of real activity. Pedro is the dominant human focal point in the LEFT crop, shown in a close environmental medium shot from waist to head, three-quarter angle, with a natural 50mm perspective. He is caught in a purposeful pause: folder secured in one hand, phone held low with its screen turned away in the other, gaze briefly shifting toward a visitor waiting deeper in the lobby. His expression is composed, alert and thoughtful, with subtle real facial tension — not a staged smile and not theatrical stress.
+Behind Pedro, show one believable secondary activity that suggests everyday condominium responsibilities: one adult resident or delivery visitor waiting naturally near the access point, slightly out of focus and not competing with Pedro. Keep the access environment authentic: real doors, glazing, stone and architectural lighting. No control panel hero, no industrial machinery close-up.
+Pedro occupies roughly one-third of the LEFT crop and reads clearly at Instagram thumbnail size. Compose him sharply in the foreground, the access activity in the midground and the lobby in the background. Create rich architectural depth, a strong but believable perspective diagonal and a high-impact advertising silhouette. It must look like a finished premium campaign cover, not a moodboard, draft, industrial poster or empty architectural photo.
+The navy shader forms a natural deep gradient behind the left headline without covering Pedro. A soft red Guardian shader reflects along one glazed edge behind him; a tiny cyan rim reflection traces a separate architectural edge; slate-blue fills the shadows. Repeat the same shader balance in the right crop.
+The RIGHT crop shows the connected continuation of the same lobby and access circulation. It communicates that everyday flows continue while Pedro is responsible for management. Preserve the same people, lighting, materials, perspective and photographic signature.
+Place each headline only in its own crop's natural negative space. Keep Pedro's face, both hands, folder and phone outside the central seam and outside the text block. Continue the floor perspective, ceiling line and glazing reflections across the seam. Do not create two separate scenes.
+Render no text other than the two exact headlines above. No logo; reserve a discreet corner for the official logo to be added afterward.
 
-PROMPT 2 — PAIR 2 / SLIDES 3–4 — BUILDING DEVICES IN CONTEXT:
-Generate one continuous 16:9 landscape image in the exact same Global Art Direction Lock. Attach the approved Pedro MASTER for identity and the approved Campaign Visual Master from Pair 1 as the visual reference. The campaign reference controls only the render realism, color grade, lighting quality, contrast, material response and overall photographic signature; do not copy its framing or repeat the same lobby scene.
-Scene: a realistic condominium garage and adjacent shared infrastructure access, photographed from a natural human viewpoint. The LEFT crop shows a residential automatic gate operating in its real architectural context, including a believable gate mechanism housing in the correct place and scale. Do not isolate the motor as an industrial product shot. The RIGHT crop continues naturally toward the building's shared utility access, with a clean, maintained service corridor and a glimpse of water-system infrastructure only if it can be represented plausibly. Do not invent gauges, sensors, model numbers, readable labels, wiring diagrams or monitoring displays.
-Pedro may appear as a secondary figure in the left or right crop, in the same canonical wardrobe, observing the building environment naturally. Do not introduce a new protagonist.
-Composition: wide environmental photography, architecture and functional device details work together. The gate and service infrastructure are understandable at a glance but do not dominate as abstract metal objects. Preserve realistic scale, installation logic and perspective.
-Central seam: the garage flooring, wall geometry and lighting continue naturally into the shared utility access; no split composition and no change in visual technique.
-Use the Global Art Direction Lock exactly. No typography, logos, labels or interface.
+PROMPT 2 — PAIR 2 / SLIDES 3–4 — PHYSICAL CONDOMINIUM OPERATION:
+Generate one continuous 16:9 landscape advertising panorama in the exact same Campaign Art Direction Lock, Guardian Color Shader System and Typography Lock. Attach the approved Campaign Visual Master from Pair 1 as a reference for photographic treatment, colour shaders, typography and overall advertising finish. Attach Pedro MASTER only if he appears; do not make a new face.
+LEFT CROP — SLIDE 3. Render this exact headline once:
+“Portões. Motores. Reservatórios.”
+Highlight “Motores.” in Guardian red #CB3033; remaining words in white. Same Manrope ExtraBold, same line weight, same scale family and headline treatment.
+RIGHT CROP — SLIDE 4. Render this exact headline once:
+“A operação dá sinais.”
+Highlight “dá sinais” in Guardian red #CB3033; remaining words in white. Same Manrope ExtraBold, same scale family and treatment.
+Scene: a believable residential condominium garage transitioning toward a shared utility/service area. On the LEFT, show a real automatic vehicle gate in its architectural context, with its housing and mechanism at realistic scale and installed in a plausible position. It must be recognisable as part of a condominium entrance, not isolated as a metal product. On the RIGHT, show a maintained shared utility corridor with a believable reservoir/utility access context. No exposed dangerous machinery, no invented gauges, sensors, warning labels or technical readouts.
+The images should make portões and building infrastructure immediately understandable as part of daily condominium operation. If a device appears, keep it secondary to the architectural scene and never claim a particular manufacturer/model. A human figure is optional; if Pedro appears, preserve his MASTER identity, navy shirt and grey trousers.
+Lighting, materials, photographic depth and colour grade match Pair 1. Apply the same navy readability gradient under each headline; slate shadows; soft red reflected shader along one relevant architectural edge; tiny cyan rim light. The shader must be clearly visible but must not turn the scene into a neon industrial render.
+The left and right crops belong to the same condominium and share continuous garage floor perspective, wall geometry and architectural lighting. Keep every word in its own crop and away from the center seam.
+Render no text except the two exact headlines. No logo; reserve a discreet corner for the official logo.
 
-PROMPT 3 — PAIR 3 / SLIDES 5–6 — CONDOMÍNIO NA MÃO IN USE:
-Generate one continuous 16:9 landscape image in the exact same Global Art Direction Lock. Attach the approved Pedro MASTER for identity and the approved Campaign Visual Master from Pair 1 as the visual reference. The campaign reference controls only visual treatment, not composition.
-Scene: a bright, refined condominium common area with real residential context. Pedro is visible in a natural moment using his smartphone to review condominium information. His hand grip and fingers must be anatomically correct. The phone is a generic contemporary device; its screen faces away from camera, is off, or is naturally unreadable. Absolutely no invented app screen, notification, text, fake icon or UI.
-The LEFT crop can show the phone and Pedro's hand in the foreground with his face and lobby softly visible behind. The RIGHT crop reveals Pedro in a relaxed environmental medium shot, the real building context continuing through glass and common-area architecture. It should communicate practical visibility and awareness without depicting an imaginary software interface.
-Mood: controlled, confident, useful and human. The visual should show the service in the context of condominium management, not as a generic technology advertisement.
-Central seam: preserve continuous glass reflection, desk/counter geometry and natural daylight. Both crops must have the same photographic realism and material treatment.
-Use the Global Art Direction Lock exactly. No typography, logos, labels or interface.
+PROMPT 3 — PAIR 3 / SLIDES 5–6 — PRODUCT AND REAL-WORLD USE:
+Generate one continuous 16:9 landscape advertising panorama in the exact same Campaign Art Direction Lock, Guardian Color Shader System and Typography Lock. Attach Campaign Visual Master from Pair 1 to control photographic treatment, shader intensity, typography and advertising finish. Attach Pedro MASTER for identity.
+LEFT CROP — SLIDE 5. Render this exact product title, once:
+“Condomínio na Mão”
+Use Manrope ExtraBold 800 in white, with “Mão” highlighted in Guardian red #CB3033. This is the product-name reveal and must have more visual emphasis than the supporting scene, without turning into a separate logo or invented app mark.
+RIGHT CROP — SLIDE 6. Render this exact headline once:
+“Monitoramento de dispositivos e avisos sobre eventos importantes.”
+Highlight “avisos sobre eventos importantes” in Guardian red #CB3033; the rest in white. Keep the same type family and visual treatment. It may use a slightly smaller point size than Slide 5 only to preserve clear 4:5 fit; do not condense or distort the font.
+Scene: a bright, refined condominium common area with genuine residential context. Pedro is naturally using his smartphone to review condominium information. His grip and fingers must be anatomically correct. The phone is generic and physically realistic; do not invent a readable screen, notifications, app UI, menu, logo or interface. The screen may be angled away from the viewer, while the human action makes the product context clear.
+LEFT crop: balanced close environmental framing of Pedro, phone and common area; maintain a strong copy block on the navy shader in an open area. RIGHT crop: Pedro and phone remain part of the same environment, with the shared space continuing into a calm architectural background. The visual communicates practical visibility and awareness without illustrating a made-up app screen.
+Use the full Guardian shader stack in both crops: navy contrast gradient, slate shadow treatment, visible but controlled red reflected light, and a very subtle cyan architectural edge highlight. Keep skin and building materials natural. The result remains a single photographic language, not a technology concept art poster.
+Continue glass reflections, counter geometry and daylight across the central seam. Do not let copy overlap Pedro, his hands or his phone.
+Render no extra text beyond the two exact headlines. No logo; reserve the official logo area.
 
-PROMPT 4 — PAIR 4 / SLIDES 7–8 — MORE FOCUS ON MANAGEMENT:
-Generate one continuous 16:9 landscape image in the exact same Global Art Direction Lock. Attach the approved Pedro MASTER for identity and the approved Campaign Visual Master from Pair 1 as the visual reference. The campaign reference controls only visual treatment, not composition.
-Scene: a welcoming condominium common-area walkway or landscaped courtyard, plausible for a residential property in Greater Florianópolis. Pedro is in a natural, respectful conversation with one adult resident. Pedro's canonical wardrobe and identity remain unchanged. The resident is a fictional adult Brazilian person in ordinary contemporary everyday clothing, with natural individual facial features, skin texture, realistic hair and physically plausible posture; no regional caricature, costume, exaggerated beauty retouching or stock-photo grin. The resident is a supporting presence, not a second hero or a new recurring campaign character. Their gaze and small hand gesture should communicate a practical conversation about the building, not a posed handshake or staged celebration.
-The LEFT crop captures the two people and the practical relationship between condominium management and residents. The RIGHT crop continues the same walkway and architecture into a calmer closing composition, leaving a naturally clean area for the final CTA and official logo to be added later.
-Mood: reassurance, clarity and professional presence. The ending is confident and commercial, not sentimental, corporate stock photography or a generic "happy people" image.
-Central seam: the same path, railing, glazing, wall lines and landscape continue with matching perspective, lighting and material response. Keep both people and their hands away from the cut.
-Use the Global Art Direction Lock exactly. No typography, logos, labels or interface.
+PROMPT 4 — PAIR 4 / SLIDES 7–8 — BENEFIT AND COMMERCIAL CLOSE:
+Generate one continuous 16:9 landscape advertising panorama in the exact same Campaign Art Direction Lock, Guardian Color Shader System and Typography Lock. Attach Campaign Visual Master from Pair 1; attach Pedro MASTER for identity. The reference controls visual language, not exact pose or composition.
+LEFT CROP — SLIDE 7. Render this exact headline once:
+“Mais visibilidade para a operação. Mais foco na gestão.”
+Highlight “Mais foco na gestão” in Guardian red #CB3033; all remaining words in white. Keep Manrope ExtraBold and the same headline style. A slightly smaller size is acceptable for the longer copy; never squeeze or distort letters.
+RIGHT CROP — SLIDE 8. Render this exact closing headline once:
+“Conheça o Condomínio na Mão com a Guardian.”
+Highlight “Condomínio na Mão” in Guardian red #CB3033; remaining words in white. Same type family, font treatment, line rhythm and visual identity.
+Scene: a welcoming condominium common-area walkway or landscaped courtyard, plausible for a residential property in Greater Florianópolis. Pedro has a natural, respectful conversation with one adult resident. Pedro's canonical wardrobe and identity remain unchanged. The resident is a fictional adult Brazilian person in ordinary contemporary clothing, with individual natural facial features, skin texture, realistic hair and physically plausible posture; no costume, stereotype or stock-photo grin. Their gaze and restrained hand gesture communicate a practical conversation about the building, not a posed handshake.
+LEFT crop shows the relationship between management and resident in an authentic shared space. RIGHT crop continues the same walkway and architecture into a composed closing image, with enough negative space for the headline and official logo area. The image should communicate reassurance, clarity and professional presence — not sentimentality or a generic corporate stock photo.
+Maintain the same navy shader for readability, slate shadow treatment, red Guardian reflected light and tiny cyan architectural rim as all previous pairs. Keep both people's faces and hands away from the central cut and out of the headline block.
+Continue the path, railing, glazing, wall lines and landscape with matching perspective and light. Same photographic world; no style change.
+Render no extra text beyond the two exact headlines. No logo; reserve the official logo area.
 ```
 
 ## Pós-produção obrigatória
 
-1. Gerar a dupla 1 e revisar antes de continuar. Se a capa não tiver presença, curiosidade, protagonista humano coerente, contexto de condomínio e acabamento realista, corrigir a direção da dupla 1. Não avançar por inércia.
-2. Salvar a imagem aprovada como Campaign Visual Master e anexá-la às duplas 2, 3 e 4. Anexar também Pedro MASTER sempre que ele aparecer.
-3. Processar cada panorama com `vector-studio/slice_panorama.py`, usando `--slides 2 --slide-width 1080 --slide-height 1350 --fit cover`.
-4. Inserir as oito copys aprovadas, logo e CTA em camadas editáveis, sempre com Manrope provisória e a mesma regra visual. Não pedir ao gerador para reescrever as frases.
-5. Verificar as quatro emendas ampliadas; verificar os oito slides individualmente; revisar todos juntos numa grade de campanha.
-6. Rejeitar o lote se houver variação de fonte, render, cor, iluminação, protagonista, proporção, qualidade fotográfica ou contexto de serviço.
+1. Gerar somente a dupla 1 como piloto. Avaliar primeiro a capa: impacto, curiosidade, personagem, copy literal, tipografia Manrope, shader navy/vermelho/ciano e ligação com os serviços Guardian.
+2. Se a capa e a segunda metade estiverem aprovadas, salvar a dupla como Campaign Visual Master. Esta referência passa a controlar fotografia, intensidade dos shaders, tratamento tipográfico e hierarquia; anexar também Pedro MASTER sempre que ele aparecer.
+3. Gerar as duplas 2, 3 e 4 com as copys literais já definidas. Não substituir texto por placeholders e não remover a headline para entregar apenas a fotografia.
+4. Processar cada panorama com `vector-studio/slice_panorama.py`, usando `--slides 2 --slide-width 1080 --slide-height 1350 --fit cover`.
+5. Inserir apenas o logo oficial original e pequenos ajustes de copy se o Flow errar algum caractere. Não redesenhar o restante da arte em outro estilo durante a pós-produção.
+6. Verificar as quatro emendas ampliadas; conferir os oito slides individualmente e em grade. Reprovar qualquer desvio de família tipográfica, hierarquia, intensidade do shader, palette, luz, render ou contexto.
+7. Se o Flow não renderizar fielmente algum texto, corrigir apenas o bloco de texto em camada editável mantendo a posição, Manrope, escala e tratamento cromático da arte original.
 
 ## Critérios de aprovação da capa
 
@@ -160,7 +228,8 @@ Use the Global Art Direction Lock exactly. No typography, logos, labels or inter
 - A capa parece uma campanha publicitária final, não um layout de estudo, uma ficha técnica, uma arte de metalúrgica ou um wallpaper com texto.
 - O contexto e o serviço Guardian estão presentes sem depender de ícones, HUD ou máquinas abstratas.
 - Há profundidade, luz, composição e contraste deliberados.
-- A headline será inserida com Manrope na pós-produção, sem conflito com o protagonista.
+- A headline aparece dentro da imagem, com Manrope ExtraBold e destaque vermelho consistente.
+- Shaders navy, slate, vermelho Guardian e microacento ciano estão visíveis, integrados ao cenário e com contraste suficiente.
 - A imagem funciona em thumbnail e em 4:5 depois do crop.
 
 **Aprovação não é automática.** A execução de crop pixel-perfect comprova apenas a divisão matemática. A direção visual, a representação humana, a relevância do serviço, a tipografia e a qualidade social precisam de aprovação independente.
