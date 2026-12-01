@@ -114,6 +114,18 @@ Para posts, anúncios e pôsteres, a nota de tipografia não pode passar apenas 
 Se qualquer bloqueador ocorrer, refazer o bloco tipográfico e recompor a peça antes da entrega.
 
 
+## Campaign consistency gate — eight-slide social series
+
+For a campaign built from multiple Flow generations, review the whole series as one visual system, not only each image separately.
+
+- Compare all slides side by side for art-direction continuity: same image language, realism level, light quality, color grade, contrast, texture, material response and depth.
+- Compare character identity whenever a recurring person appears. The same face, age, proportions, hair, wardrobe and signature accessory must be preserved through the approved MASTER reference.
+- Compare typography across all slides: same family/pairing, weight roles, hierarchy, tracking, leading, text color, margin and logo treatment. Font drift or different typographic styles without approval is a blocker.
+- Check the cover separately at thumbnail size. It must stop the scroll with one clear focal point, an immediately relevant condominium/security context and a memorable human or service-led idea. It must not resemble a technical drawing, machinery catalogue, metalworking poster, dashboard or abstract art study.
+- Confirm every visual asset relates to Guardian's actual service and public. An attractive image that does not communicate condominium management, monitoring or the stated solution fails the relevance test.
+- Do not mistake variation for inconsistency: vary framing, point of view, action, subject scale and scene while keeping the campaign's art direction locked.
+- Confirm copy and brand assets were added in the deterministic editable layer when the campaign used generated image-only masters.
+
 ## Gate de continuidade entre slides
 
 Quando houver composição panorâmica ou elementos atravessando emendas, revisar além dos critérios gerais:
