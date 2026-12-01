@@ -273,3 +273,11 @@ Fonte LangSmith: [Remote MCP servers — Static Headers](https://docs.langchain.
 - Corrigida a orientação anterior: usar **Static Headers → Key `X-API-Key` → Value = API key integral**, sem `Bearer`. Não usar `Authorization: Bearer` para a API key do FlipHTML5.
 - Por prudência, revogar a chave que ficou visível no contexto da inspeção e gerar outra. Nunca copiar o segredo para GitHub/chat.
 - Ainda falta validar descoberta MCP e leitura de flipbook; não declarar a integração funcional só pelo status Connected.
+
+## Carrosséis panorâmicos e continuidade matemática
+
+- Skill: seamless-carousel-engine/SKILL.md.
+- Motor open source sem API paga: vector-studio/seamless_carousel.py (Python, CairoSVG e Pillow).
+- Execução/QA: GitHub Actions Seamless Carousel — math and render validation; master SVG, fatias SVG/PNG, reconstrução e manifesto saem como artifact.
+- Critério: master único com coordenadas globais e viewports viewBox para cortes determinísticos. Panorama por IA é uma opção de geração de fonte, não uma promessa de emenda visual correta.
+- Não duplicar manualmente o mesmo elemento por slide nem estimar offsets negativos; derivar cada recorte de i × W.
