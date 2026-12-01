@@ -75,9 +75,9 @@ Não entregar uma fotografia vazia quando o usuário pede um anúncio final. Dis
 - **Modo image-only:** somente quando o usuário pedir fotografia-base, asset visual ou fundo sem texto. Não usar esse modo como entrega final quando o briefing pede anúncio completo.
 - Em todas as modalidades, usar a mesma família, papéis, escala relativa, tracking, leading, margem, cores e tratamento em todos os slides. Não permitir que cada geração invente uma fonte.
 - Respeitar a fonte oficial quando houver. Se o Brand Profile não declarar fonte, escolher uma direção provisória, documentar que não é oficial e manter a escolha em todos os slides.
-- Para a Guardian, o Brand Profile consultado não identifica uma fonte oficial. A direção provisória desta campanha usa **uma única família Manrope**, com pesos 400/500/700/800 e papéis constantes. Não declarar Manrope como fonte oficial.
-- Aplicar junto ao texto o **Brand Shader System** da marca: overlays/degradês translúcidos, gradação tonal, reflexos cromáticos e edge light integrados à fotografia. Cores, posição, intensidade e função precisam ser descritas, não apenas listadas em HEX. Evitar neon, HUD e efeitos industriais sem relação com o conceito.
-- A primeira dupla deve ser um piloto de arte com copy e shaders reais. Aprovar a capa e usar sua imagem como Campaign Visual Master para as gerações seguintes.
+Para a campanha Guardian Condomínio na Mão v2, documentada em `examples/guardian-condominio-na-mao-advertising-rebuild.md`, o Brand Profile não identifica uma fonte oficial. Usar **Archivo Black / Archivo 900** para display e **DM Sans 600–700** para apoio e CTA, como direção provisória desta campanha, não como tipografia oficial. A antiga direção Manrope/native-ad está obsoleta.
+Aplicar a identidade cromática na composição final, não automaticamente no prompt fotográfico. Na Guardian v2, usar navy para máscaras locais de legibilidade, vermelho como bloco tipográfico/acento, branco como cor principal de texto e ciano apenas se houver função visual clara. Não exigir todos os efeitos em cada slide:
+A primeira dupla deve ser um piloto fotográfico. Após aprovação, aplicar copy, máscaras de contraste e logo em camada editável e aprovar a peça publicitária final. Salvar a fotografia aprovada como Campaign Photo Master.
 - O logo oficial pode ser inserido depois a partir do arquivo original; nunca pedir ao modelo para redesenhá-lo.
 
 #### Geometria de cada par
