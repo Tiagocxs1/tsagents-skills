@@ -61,11 +61,21 @@ For every two-slide pair:
 - Describe two equal logical crop zones: left half = first slide; right half = second slide.
 - The zones are invisible crop regions, not framed posters. Do not draw panel borders, gutters, dividers, crop marks or slide numbers.
 - The image will be center-cropped after generation to ratio 8:5, then split exactly in half. Keep critical content away from the outer crop edges and from the central seam.
-- Reserve a deliberate negative-space area for the copy on each half. Do not draw text or placeholder panels; insert the approved copy later using the campaign-wide typography lock.
+- When the user requests finished ad artwork, render the exact approved copy in each crop directly in Flow. Specify the campaign-wide font family, weight, deliberate line breaks, white/red colour roles and safe zones. Do not leave a photo-only background.
 - The left and right halves must belong to the same visual language and continuous environment. Vary narrative and framing, never the artistic style between halves.
-- Specify the shared brand palette, contrast, photographic treatment and a clean copy-safe area. Do not render typography, labels, logos, interfaces or signs; copy and the official logo will be added after cropping in one consistent editable layout.
+- Specify the complete campaign-wide palette and chromatic shader stack: translucent navy gradient for readability, slate shadow/midtone grade, controlled Guardian-red reflected light, restrained cyan edge highlight and white typography. Render only the approved slide copy, once per crop; no invented labels, signs, UI or slogans. The official logo is added later from the original asset.
 - Never invent or approximate the brand logo. Leave space for the official asset to be inserted later.
 - Avoid fictional product interfaces, unsupported feature claims and imaginary model names.
+
+## Ad copy and chromatic shader mode
+
+When the requested output is a finished social ad rather than a photo base:
+- Use `native-ad` mode and include exact copy for the left and right crop zones.
+- Define one type family and repeat the same roles, weights, scale, line breaks, colour emphasis and margins in every prompt. Do not rely on the image model to invent a new font on each generation.
+- Define actual color treatments as a stack of overlays/shaders, not just a hex palette: tonal navy gradient, slate midtone/shadow grade, Guardian-red reflected wash, restrained cyan rim/edge light, white headline. Specify location, strength, blend/transition and readability function.
+- Save the first pair as a **Campaign Visual Master**, then use it as a visual reference for the remaining pairs. If people recur, attach their approved character MASTER separately.
+- Keep the official logo as a later original-asset placement, unless the actual logo file is supplied as a reference and preserved intact.
+- If text rendering fails, repair the text only in an editable layer; do not return to photo-only output without the user's approval.
 
 ## Limits and QA
 
