@@ -17,9 +17,12 @@ A **Estrutura de Artigo** é a referência transversal para todos os artigos e t
 |---|---|
 | [Google Trends Research](./google-trends-research/SKILL.md) | Trendspyg 1.9.0 (MIT), compatibilidade para projetos Pytrends, comparação de interesse e tendências |
 | [Technical SEO Audit](./technical-seo-audit/SKILL.md) | Lighthouse 13.6.0 para lab de 1–5 URLs e SiteOne Crawler v2.5.1 para crawls limitados do site; relatórios HTML/JSON sem servidor permanente |
+| [AI Readiness Master](./ai-readiness-master/SKILL.md) | Auditoria cruzada GEO/Agent Readiness com Cloudflare, Website AI Score, Convertlyft e Geeks Accelerator; inclui matriz de evidências e plano seguro de correções |
 | [Coletor Google Trends](./.github/workflows/google-trends-collect.yml) | GitHub Actions reutilizável, execução mensal/manual e relatórios numa branch privada separada, sem tocar na branch de deploy |
 | [Coletor Lighthouse](./.github/workflows/lighthouse-collect.yml) | GitHub Actions reutilizável, até cinco URLs por execução, mobile/desktop e relatórios na branch separada seo-reports |
 | [Coletor SiteOne](./.github/workflows/siteone-crawler-audit.yml) | GitHub Actions reutilizável, crawler Rust MIT com URL/depth/rate limits e relatório de site inteiro na branch separada seo-reports |
+
+Para auditoria de GEO e prontidão para agentes, consultar também [AI Readiness Master](./ai-readiness-master/SKILL.md), [crosswalk das quatro auditorias](./ai-readiness-master/references/audit-crosswalk.md) e [configuração dos MCPs](./ai-readiness-master/references/mcp-setup.md). O OpenCode deste repositório tem configuração de projeto em [opencode.json](./opencode.json): registra Cloudflare e Convertlyft em modo de auditoria; Website AI Score continua na interface web e Geeks Accelerator usa CLI. Registro de configuração não comprova handshake nem conexão ativa.
 
 Google Trends fornece índice relativo 0–100, não volume absoluto, CPC ou concorrência de anúncios. Lighthouse fornece medições de laboratório, não dados de campo nem garantia de ranking. SiteOne usa uma escala própria de qualidade de 0–10; não comparar diretamente com Lighthouse. Os workflows dos repositórios privados consomem minutos da cota incluída do GitHub Actions; não são execução ilimitada. O Pytrends original está arquivado; projetos novos devem usar Trendspyg e a camada de compatibilidade quando aplicável.
 

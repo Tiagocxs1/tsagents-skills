@@ -160,6 +160,27 @@ O experimento Cloudflare Python Worker permanece em `runtimes/cloudflare-mcp-bra
 - **Skills de social/marketing/UX e Superpowers:** são fontes de instruções e não exigem servidor MCP permanente. Devem ser carregadas seletivamente no runtime que executa o trabalho.
 
 
+## 7. GEO / AI Readiness — auditorias e MCPs
+
+**Integração de referência:** `ai-readiness-master/SKILL.md`, com crosswalk em `ai-readiness-master/references/audit-crosswalk.md` e setup em `ai-readiness-master/references/mcp-setup.md`.
+
+| Fonte | Interface integrada | Escopo e limites | Estado no repositório |
+|---|---|---|---|
+| [Cloudflare Is It Agent Ready](https://isitagentready.com/) | MCP Streamable HTTP `https://isitagentready.com/mcp`; descoberta em `/.well-known/mcp.json` | Scanner com níveis 0–5, 24 padrões e quatro dimensões pontuadas; padrões comerciais são verificados fora do score principal. A API também oferece prompts/fix recipes. | Registrado em `opencode.json`; handshake ainda precisa ser verificado no OpenCode. |
+| [Website AI Score](https://www.websiteaiscore.com/) | UI web pública | 61 verificações anunciadas: 16 site-wide, 36 page-level e 9 avaliações editoriais por modelo. A página pública gratuita audita uma página sem JS/cookies; as 9 avaliações de modelo são pagas. | Execução manual pela interface; não foi identificado MCP/API oficial documentado. |
+| [Convertlyft Agent Readiness](https://convertlyft.com/agent-readiness) | MCP read-only `https://mcp.convertlyft.com/mcp?read_only=true` | Scan público até 16 páginas e 103 critérios; estados não executados são mantidos como tal. O scan público sem Chrome cobre L0–L3; L4/WebMCP em runtime exige crawl autenticado com navegador. | Registrado em `opencode.json` com `read_only=true`; handshake e catálogo de ferramentas ainda precisam ser verificados. |
+| [Geeks Accelerator Agent and Search Readiness](https://github.com/geeks-accelerator/agent-and-search-readiness) | CLI npm `readiness-audit` | Scorecard read-only Required / Recommended / Next; não é a mesma escala das outras ferramentas. Pacote correto: `npx readiness-audit@2 <dominio> --json`; exige Node compatível com `engines` publicado. | Documentado na skill; não requer MCP nem serviço persistente. |
+
+### Configuração e segurança
+
+- O arquivo `opencode.json` no root registra somente os dois servidores MCP remotos. Não cria contas, não ativa um serviço nosso, não concede acesso ao repositório do site auditado e não prova conexão até o handshake ser realizado.
+- Cloudflare usa o endpoint Streamable HTTP `/mcp`; o endereço `/.well-known/mcp.json` é o manifesto de descoberta e não deve ser usado como URL de conexão.
+- Convertlyft usa obrigatoriamente o endpoint com `?read_only=true` para esse fluxo. Não remover o parâmetro e não executar o instalador geral do provedor sem revisão de permissões.
+- Website AI Score fica na UI gratuita; não presumir API/MCP nem consumir créditos ou assinar plano.
+- Geeks Accelerator é CLI read-only e não precisa de chave ou servidor permanente. Antes de rodar, verificar versão do pacote, requisito Node e usar major pinada.
+- Após abrir o repositório no OpenCode, validar com `opencode mcp list`. Só registrar como conectado quando o cliente confirmar o status e a descoberta de ferramentas. Não guardar tokens, cookies ou relatórios com dados sensíveis no Git.
+- Essas integrações são dependências externas e podem ter rate limits/indisponibilidade. Preferir os caminhos gratuitos, interromper em 429 e não criar conta, comprar créditos ou ativar serviços pagos sem autorização.
+
 ## Catálogos específicos de fornecedores de skills
 
 - [Corey Haines — inventário completo de repositórios e skills](./COREY-HAINES-REPOSITORY-CATALOG.md): 38 repositórios visíveis no perfil em 29/11/2026, distinção entre as duas coleções mantidas, catálogos de terceiros, fork e projetos independentes.
