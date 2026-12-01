@@ -19,7 +19,7 @@ O master final de cada par será recortado ao centro para 8:5 e dividido ao meio
 ---
 
 ## PROMPT 1 — slides 1 e 2
-<text>Direções: Swiss editorial architecture + cinematic architectural photography</text>
+**Direções:** Swiss editorial architecture + cinematic architectural photography
 
 ```text
 GOOGLE FLOW — NANO BANANA 2.1
@@ -64,7 +64,7 @@ High-end campaign art direction, intentional composition, realistic materials, s
 ---
 
 ## PROMPT 2 — slides 3 e 4
-<text>Direções: technical blueprint illustration + premium 3D architectural miniature</text>
+**Direções:** technical blueprint illustration + premium 3D architectural miniature
 
 ```text
 GOOGLE FLOW — NANO BANANA 2.1
@@ -107,7 +107,7 @@ Excellent technical clarity, distinct visual languages, connected composition, b
 ---
 
 ## PROMPT 3 — slides 5 e 6
-<text>Direções: tactile cut-paper editorial collage + macro industrial/product photography</text>
+**Direções:** tactile cut-paper editorial collage + macro industrial/product photography
 
 ```text
 GOOGLE FLOW — NANO BANANA 2.1
@@ -150,7 +150,7 @@ Tactile realism, crisp art direction, premium macro photography, strong focal hi
 ---
 
 ## PROMPT 4 — slides 7 e 8
-<text>Direções: brutalist typographic poster + surreal monumental architectural sculpture</text>
+**Direções:** brutalist typographic poster + surreal monumental architectural sculpture
 
 ```text
 GOOGLE FLOW — NANO BANANA 2.1
