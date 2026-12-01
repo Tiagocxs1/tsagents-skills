@@ -148,3 +148,15 @@ Avaliar:
 **Bloqueadores:** cidade, monumento ou evento incorreto; mistura acidental de lugares; paisagem/arquitetura incompatível; cenário genérico quando a localidade é parte da mensagem; caracterização humana estereotipada; símbolo comunitário usado fora de contexto; ou asset sem permissão de publicação.
 
 A pergunta final é: **uma pessoa que vive naquela região reconheceria a relação da arte com seu cotidiano, sem precisar ler a legenda?**
+
+## Gate de panorama gerado no Google Flow
+
+Quando o carrossel vier de uma imagem panorâmica do Flow:
+- conferir o modelo/proporção selecionados e os percentuais das emendas;
+- confirmar que a fonte é uma única imagem, não outputs independentes;
+- confirmar que o crop não deformou a imagem e registrar qualquer recorte central;
+- validar dimensões iguais e reconstrução pixel a pixel dos slides contra o master normalizado;
+- ampliar cada emenda e revisar geometria, linha, perspectiva, iluminação e objetos duplicados;
+- avaliar cada slide como peça independente e o panorama como composição única.
+
+A igualdade de pixels comprova somente a divisão da imagem; não aprova automaticamente a coerência visual criada pelo modelo.
