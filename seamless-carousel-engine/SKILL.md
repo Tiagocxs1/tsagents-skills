@@ -42,14 +42,28 @@ Esta é a rota recomendada quando o briefing pede oito slides com variedade visu
 - Executar o fatiador uma vez para cada imagem, com `--slides 2 --slide-width 1080 --slide-height 1350 --fit cover`, ou usar o workflow batch `Google Flow — Four Pair / Eight Slide Carousel` para processar os quatro arquivos numa única execução.
 - **Não selecionar 9:16 para criar um par lado a lado.** 9:16 é vertical e serve para uma arte individual; não tem geometria compatível com duas telas 4:5 lado a lado. Se a interface estiver em 9:16, mudar para 16:9 antes de gerar.
 
-#### Quatro prompts versus oito direções visuais
+#### Uma única direção de arte para os oito slides
 
-Quatro prompts geram quatro imagens-mestre e oito slides, mas isso **não produz automaticamente oito estilos**:
+**Não interpretar oito slides como oito estilos visuais.** Em uma campanha de marca, isso fragmenta o conjunto, quebra a hierarquia, confunde a identidade e pode produzir uma colagem de linguagens sem coerência. O padrão obrigatório é um único *Campaign Art Direction Lock* aplicado a todos os prompts e a todos os slides.
 
-- Modo `pair-style` (padrão): cada par tem uma direção de arte única e coesa. Resultado: quatro direções visuais para oito slides.
-- Modo `style-per-slide`: cada prompt define uma linguagem visual própria para a metade esquerda e outra para a metade direita. Resultado desejado: oito direções visuais, duas por par. A transição entre as duas linguagens deve acontecer no objeto/linha que cruza a emenda, não por uma moldura ou divisor.
-- No modo `style-per-slide`, preserve um pequeno sistema de marca comum (paleta, contraste, tom, regras tipográficas e tratamento do logo), mas varie composição, material, fotografia, técnica e ritmo visual. O motivo que atravessa o centro deve manter a mesma silhueta, posição, escala e trajetória; sua textura ou linguagem de renderização pode se transformar gradualmente.
-- Não prometa continuidade perfeita só por ter usado uma imagem única. O corte será matemático; a continuidade semântica da cena ainda precisa de inspeção visual.
+- Os quatro prompts devem repetir as mesmas regras de linguagem visual, renderização, paleta, luz, contraste, materialidade, tratamento tonal e identidade da marca.
+- A variação acontece por meio da narrativa, do ambiente, do protagonista, da ação, do plano, do ângulo, da escala e do enquadramento — não pela troca de estilo (ex.: blueprint, brutalismo, colagem, fotografia macro) a cada slide.
+- Dentro de cada panorama de duas telas, ambas as metades pertencem à mesma cena e à mesma linguagem fotográfica. A transição é espacial/narrativa, nunca uma mudança brusca de técnica ou estética.
+- Entre os quatro panoramas, manter a mesma assinatura de campanha. Pode mudar o cenário específico e a ação, mas não a lente/família de câmera sem motivo, a lógica de luz, o tratamento de cor, o tipo de render ou o padrão de contraste.
+- Não usar oito estilos, oito fontes, oito layouts pré-formatados nem oito protagonistas aleatórios. Só variar estilos se o usuário solicitar explicitamente uma campanha multiestilo e aprovar essa escolha antes da geração.
+- A matriz dos oito slides deve ser revisada como uma campanha única antes de escrever prompts: função narrativa, assunto, cenário, personagem/produto, plano, ação, ponto focal e área de copy.
+
+#### Tipografia de campanha — não delegar consistência ao gerador
+
+Quando o mesmo carrossel vier de quatro gerações independentes, não pedir ao modelo para inventar/desenhar a tipografia em cada imagem.
+
+- Gerar as quatro imagens-mestre como fotografia/CGI sem texto, letras, números, logotipos, selos ou interfaces.
+- Preservar áreas negativas planejadas para os blocos de copy, mas não desenhar caixas ou placeholders.
+- Depois da geração e do crop, aplicar copy, CTA e logo em camada editável única por slide, com os mesmos tokens tipográficos e a mesma família/pairing em todo o carrossel.
+- Respeitar a fonte oficial quando houver. Se o Brand Profile não declarar fonte, escolher uma direção provisória, documentar que não é oficial e manter a mesma escolha em todos os slides.
+- Para a Guardian, o Brand Profile consultado não identifica uma fonte oficial. A ficha de testes de novembro lista Oswald + Manrope como escolha provisória anterior; para evitar a aparência industrial/condensada criticada nesta campanha, a direção provisória desta versão usa **uma única família Manrope**, com pesos 400/500/700/800 e papéis constantes. Não declarar Manrope como fonte oficial da marca.
+- A IA não pode variar fonte, peso, tracking, caixa, estilo de lettering ou tratamento de headline entre prompts. Não usar metal, stencil, serif, display condensada ou fontes decorativas como variações de estilo.
+- Se o destino exigir texto dentro da imagem, testar uma imagem-piloto primeiro. Para campanhas multi-imagem, preferir o modo híbrido/editável para preservar fidelidade da copy e unidade tipográfica.
 
 #### Geometria de cada par
 
