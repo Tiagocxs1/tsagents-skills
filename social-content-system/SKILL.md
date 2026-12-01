@@ -64,7 +64,7 @@ O agente social-copywriter.md trabalha hooks por mecanismos diferentes, escolhe 
 
 **Formato obrigatório dos prompts de imagem:** quando a peça for um carrossel, entregar todos os prompts dos slides dentro de um único bloco de texto copiável, com separadores e identificação `SLIDE 01`, `SLIDE 02` etc. Explicitar que devem ser geradas imagens independentes, não uma colagem/prancha única. Em Stories ou posts avulsos, manter um prompt por imagem quando isso facilitar a geração individual.
 
-**Continuidade espacial entre slides:** quando o briefing ou a direção de arte pedir uma linha, objeto, fotografia, arquitetura ou grafismo atravessando a borda, ativar seamless-carousel-engine/SKILL.md. A skill decide entre panorama gerado, master SVG/HTML ou composição híbrida. Calcular W_total = N × W, H_total = H e os offsets i × W; preservar textos e CTAs dentro de cada slide; exportar fatias da mesma origem espacial. Não tratar apenas paleta, tipografia ou repetição de motivo como continuidade panorâmica. Não prometer emendas coerentes apenas porque o corte é matematicamente correto.
+**Continuidade espacial entre slides:** ativar seamless-carousel-engine/SKILL.md. Se o usuário escolher Google Flow/Nano Banana, gerar uma única imagem panorâmica diretamente no Flow, calcular proporção e percentuais de cada painel e depois fatiar a fonte exportada. Para cinco slides 4:5, usar 4:1 e cinco regiões de 20%. O master SVG/HTML fica como fallback. Nunca gerar imagens separadas e alegar continuidade espacial.
 
 ### E. Prompt de imagem e direção tipográfica
 
