@@ -1,0 +1,134 @@
+name: Google Flow — Four Pair / Eight Slide Carousel
+
+on:
+  workflow_dispatch:
+    inputs:
+      pair_1_source:
+        description: Private-repo path to the 16:9 Flow image for slides 1–2
+        required: true
+        type: string
+      pair_2_source:
+        description: Private-repo path to the 16:9 Flow image for slides 3–4
+        required: true
+        type: string
+      pair_3_source:
+        description: Private-repo path to the 16:9 Flow image for slides 5–6
+        required: true
+        type: string
+      pair_4_source:
+        description: Private-repo path to the 16:9 Flow image for slides 7–8
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: google-flow-eight-slide-pairs-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  slice-four-pairs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Install image processing dependency
+        run: python -m pip install "Pillow>=11,<13"
+      - name: Normalize and slice four Flow panoramas
+        env:
+          PAIR_1: ${{ inputs.pair_1_source }}
+          PAIR_2: ${{ inputs.pair_2_source }}
+          PAIR_3: ${{ inputs.pair_3_source }}
+          PAIR_4: ${{ inputs.pair_4_source }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p output/google-flow-eight-slide/slides
+          for pair in 1 2 3 4; do
+            case "$pair" in
+              1) source_image="$PAIR_1" ;;
+              2) source_image="$PAIR_2" ;;
+              3) source_image="$PAIR_3" ;;
+              4) source_image="$PAIR_4" ;;
+            esac
+
+            test -f "$source_image" || {
+              echo "Source image not found in the checked-out repository: $source_image" >&2
+              exit 1
+            }
+
+            pair_name=$(printf "pair-%02d" "$pair")
+            pair_dir="output/google-flow-eight-slide/$pair_name"
+            python vector-studio/slice_panorama.py               --input "$source_image"               --slides 2               --slide-width 1080               --slide-height 1350               --prefix "$pair_name"               --fit cover               --out-dir "$pair_dir"
+
+            for half in 1 2; do
+              global_index=$(((pair - 1) * 2 + half))
+              global_name=$(printf "slide-%02d.png" "$global_index")
+              pair_slide=$(printf "%s-slide-%02d.png" "$pair_name" "$half")
+              cp "$pair_dir/$pair_slide" "output/google-flow-eight-slide/slides/$global_name"
+            done
+          done
+      - name: Build campaign manifest
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("output/google-flow-eight-slide")
+          pairs = []
+          slides = []
+          for pair_index in range(1, 5):
+              pair_name = f"pair-{pair_index:02d}"
+              manifest_path = root / pair_name / f"{pair_name}-manifest.json"
+              manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+              pairs.append({
+                  "pair": pair_index,
+                  "slides": [2 * pair_index - 1, 2 * pair_index],
+                  "source_file": manifest["source_file"],
+                  "source_dimensions": manifest["source_dimensions"],
+                  "source_aspect_ratio": manifest["source_aspect_ratio"],
+                  "crop_box_source_pixels": manifest["crop_box_source_pixels"],
+                  "normalized_master": manifest["normalized_master"],
+                  "pixel_exact_reconstruction": manifest["reconstruction"]["pixel_exact"],
+              })
+              for slide in manifest["slides"]["files"]:
+                  global_index = 2 * (pair_index - 1) + slide["index"]
+                  slides.append({
+                      "index": global_index,
+                      "file": f"slides/slide-{global_index:02d}.png",
+                      "dimensions": slide["dimensions"],
+                      "pair": pair_index,
+                      "pair_local_index": slide["index"],
+                  })
+
+          result = {
+              "schema_version": 1,
+              "workflow": "Google Flow — Four Pair / Eight Slide Carousel",
+              "slide_count": 8,
+              "slide_dimensions": [1080, 1350],
+              "pair_count": 4,
+              "pairs": pairs,
+              "slides": slides,
+              "mathematical_checks": {
+                  "all_pair_reconstructions_pixel_exact": all(p["pixel_exact_reconstruction"] for p in pairs),
+                  "visual_seam_review_required": True,
+              },
+          }
+          (root / "campaign-manifest.json").write_text(
+              json.dumps(result, ensure_ascii=False, indent=2) + "\n",
+              encoding="utf-8",
+          )
+          PY
+      - name: Upload eight slides, pair masters and manifests
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: google-flow-eight-slide-carousel-${{ github.run_number }}
+          path: output/google-flow-eight-slide/
+          if-no-files-found: error
+          retention-days: 30
