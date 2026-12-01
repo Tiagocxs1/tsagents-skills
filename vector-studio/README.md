@@ -77,11 +77,12 @@ Quando o objetivo for oito slides com variedade visual, use quatro prompts indep
 
 A proporção final de cada par é 8:5 (2160 × 1350 px), que não aparece na lista documentada de proporções nativas do Nano Banana 2.1. Por isso, gere em 16:9 e use o corte central `cover` para ajustar o arquivo real a 8:5 sem deformação. O master normalizado é dividido exatamente ao meio; cada saída tem 1080 × 1350 px.
 
-Para oito estilos distintos, defina uma linguagem visual independente para a metade esquerda e outra para a metade direita em cada prompt. Quatro prompts geram quatro imagens-mestre e oito slides; a existência de oito estilos depende dessas oito instruções de arte separadas. Preserve um sistema de marca comum e um elemento visual contínuo em cada emenda. A aprovação visual da emenda continua obrigatória.
+Para a campanha Guardian, os oito slides devem seguir **uma única direção de arte e um único sistema tipográfico**. A variação vem de cenas, personagens, ações, enquadramentos e etapas da narrativa — nunca de dois estilos diferentes na mesma imagem nem de uma nova estética por slide. O primeiro par deve ser gerado como piloto; após aprovação, sua imagem servirá como Campaign Visual Master para orientar as outras três gerações no Flow. Use a referência MASTER do personagem Pedro quando ele aparecer. Gere as imagens sem texto ou logo e aplique a copy aprovada depois em camada editável, com a mesma fonte Manrope provisória em todos os slides.
 
 - Skill: `seamless-carousel-engine/SKILL.md`
 - Adapter: `seamless-carousel-engine/adapters/google-flow-nano-banana-2.1.md`
-- Quatro prompts Guardian com oito direções: `seamless-carousel-engine/examples/guardian-eight-slide-four-pair-eight-style-prompts.md`
+- [Nova direção Guardian: oito slides, quatro pares, uma única arte](../seamless-carousel-engine/examples/guardian-eight-slide-single-art-direction.md)
+- [Human Forge](../human-forge/SKILL.md) e [ficha do personagem Pedro COM-09](../brands/guardianseg/characters/05-prompts-google-flow/humanos/COM-09-pedro-sindico-profissional.md)
 - Exemplo de panorama longo com cinco slides: `seamless-carousel-engine/examples/guardian-five-slide-flow-prompt.md`
 
 ### Fatiar um único par manualmente
