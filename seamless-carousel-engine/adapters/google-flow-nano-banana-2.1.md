@@ -41,6 +41,19 @@ Four prompts produce four image masters and eight slides, but they all belong to
 
 Do not use the Flow Agent when the model must be fixed: Flow documents that its Agent routes an image request to the model it considers best, while the standard prompt box lets the user pick the model and image preferences.
 
+## Reference workflow for campaign consistency
+
+For four independent generations, do not rely on text-only repetition to preserve the art direction.
+
+1. Generate pair 1 as a visual pilot using the complete campaign art-direction lock.
+2. Review and approve that first master before generating pairs 2–4. Reject it if the cover is generic, industrial, visually weak, or unrelated to the real service.
+3. Save the approved pair 1 master as the **Campaign Visual Master** in the same Flow project.
+4. Attach this same Campaign Visual Master as a visual reference to prompts 2–4. It controls only photographic/CGI language, realism, light, materials, tonal treatment, contrast and palette. It must not force the same scene or layout.
+5. If the same fictional human appears across pairs, attach that character's approved MASTER portrait as a separate reference. It controls only identity (face, age, anatomy, hair, wardrobe and signature accessory).
+6. Never chain the last generated variation as the next reference. Keep the approved Campaign Visual Master and character MASTER fixed for the entire campaign.
+7. Explicitly tell Flow what each reference controls and what must change in the new scene. The reference must not copy the pilot's composition, pose or exclusive objects.
+8. If the Flow UI/model cannot accept the necessary references, stop before batch generation and report the limitation; do not claim that text-only prompts guarantee identity or style consistency.
+
 ## Prompt adapter rules
 
 For every two-slide pair:
