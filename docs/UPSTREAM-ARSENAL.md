@@ -44,6 +44,10 @@ O arquivo `.gitmodules` lista os endereços originais. O commit gravado em cada 
 | [Asaas MCP](https://github.com/theYahia/asaas-mcp) | MIT | Integração independente para cobranças, Pix, clientes, assinaturas e estorno. Exige chave Asaas. Como inclui ações financeiras e irreversíveis, testar em sandbox e exigir confirmação explícita antes de qualquer escrita. |
 | [Hotmart MCP](https://github.com/thaleslaray/hotmart-mcp) | MIT | Integra vendas, assinaturas, produtos, área de membros, cupons e eventos. Algumas ferramentas cancelam, estornam ou alteram dados; usar leitura primeiro, proteger credenciais e pedir confirmação explícita antes de toda ação de escrita. |
 
+### Copywriting multilíngue
+
+O inventário detalhado está em [docs/COPYWRITING-REGISTRY.md](./COPYWRITING-REGISTRY.md). Os submódulos originais em inglês permanecem preservados e fixados em commits específicos; as adaptações para PT-BR ficam em diretórios locais separados: `copywriting-pt-br`, `humanizer-pt-br` e `prose-quality-pt-br`. Não editar os submódulos para criar traduções. Os scripts Hedgehog e validadores analisados usam heurísticas específicas de inglês e não podem ser usados como avaliadores automáticos de português sem validação linguística independente.
+
 ### Critérios de roteamento
 
 - **Post, carrossel, story e calendário editorial:** social-media-skills + skills-marketing-br quando o texto/destino for PT-BR + Corey/Kostja para estratégia e copy + visual-design/social-media-creative + visual-quality-review.
