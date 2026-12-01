@@ -70,3 +70,14 @@ Exemplo com o master de demonstração versionado:
     python -m unittest discover -s vector-studio/tests -v
 
 O resultado contém o master PNG, cinco SVGs/PNGs, a imagem reconstruída e um manifesto. O master é rasterizado uma única vez; cada PNG de slide é um recorte inteiro desse mesmo raster. O comando falha se a reconstrução horizontal não for pixel a pixel idêntica ao master. Isso comprova o corte, não substitui a revisão visual das emendas e de cada slide. O workflow GitHub Actions Seamless Carousel — math and render validation executa os testes e publica um artefato sem consumir APIs de geração de imagem ou credenciais pagas.
+
+## Google Flow — panorama único para carrossel
+
+Quando a direção de arte pedir continuidade entre slides e o destino for Google Flow/Nano Banana 2.1, gere uma única imagem panorâmica com a proporção calculada. O adapter está em `seamless-carousel-engine/adapters/google-flow-nano-banana-2.1.md`; o teste de prompt Guardian (cinco slides 4:5 em 4:1) está em `seamless-carousel-engine/examples/guardian-five-slide-flow-prompt.md`.
+
+Depois de exportar a imagem no Flow, use `vector-studio/slice_panorama.py` para cortar a fonte em slides com dimensões iguais. O comando renderiza/normaliza o panorama uma vez, fatia em limites inteiros e valida a reconstrução pixel a pixel:
+
+    python -m pip install "Pillow>=11,<13"
+    python vector-studio/slice_panorama.py --input PANORAMA_DO_FLOW.png --slides 5 --slide-width 1080 --slide-height 1350 --prefix campanha --fit cover --out-dir output/carousel
+
+O workflow manual `Google Flow Panorama — Carousel Slicer` aceita uma imagem de origem já presente no repositório e publica um artefato com as cinco imagens e o manifesto. Não commitar arte privada de clientes no repositório público; usar anexo de trabalho ou repositório privado. Para arte vetorial programática, o fluxo SVG existente continua disponível.
