@@ -1,6 +1,32 @@
 # Adapter — Google Flow / Nano Banana 2.1
 
-Use when the user explicitly selects Google Flow with Nano Banana 2.1. This adapter generates one panoramic source image, not separate slide outputs.
+Use when the user explicitly selects Google Flow with Nano Banana 2.1. The adapter supports both long panoramas and the preferred four-pair workflow for an eight-slide Instagram carousel.
+
+## Choose the correct geometry first
+
+Instagram portrait target: each final slide is 1080 × 1350 px (4:5).
+
+### One generated image = two adjacent slides
+
+- Target master: 2160 × 1350 px, ratio 8:5 (1.6).
+- 8:5 is not in the currently documented Nano Banana 2.1 ratio list.
+- Select **16:9 landscape** in Flow. Do not select 9:16 for a side-by-side pair.
+- The raster slicer center-crops the actual source dimensions to exact 8:5 without stretching, then splits the normalized master at x = 50%.
+- Each half becomes exactly 1080 × 1350 px.
+- Keep the central seam free of mandatory text, logo, faces and critical product details. A decorative object, light trail, architectural line or other visual motif may cross the seam.
+- Do not hardcode the amount of pixels removed from the source. The slicer computes it from the actual downloaded dimensions.
+
+A 9:16 image is a vertical asset for one slide or story. It cannot be divided into two adjacent 4:5 portrait slides without changing the geometry.
+
+### Eight-slide campaign = four generated panoramas
+
+Generate four independent 16:9 images, one per prompt. Each image creates two slides:
+- Pair 1 → slides 1–2
+- Pair 2 → slides 3–4
+- Pair 3 → slides 5–6
+- Pair 4 → slides 7–8
+
+Four prompts give four paired art directions by default. To deliver **eight different visual styles**, explicitly assign a distinct left-side style and right-side style in every prompt. Maintain brand constants across all eight designs and connect each pair with one continuous motif. A style change across the seam is allowed; the bridging motif must preserve silhouette, scale, placement and trajectory while its material or rendering language transitions intentionally.
 
 ## Interface setup
 
@@ -8,31 +34,44 @@ Use when the user explicitly selects Google Flow with Nano Banana 2.1. This adap
 2. Open a project and use the standard prompt box.
 3. Select the model manually: Nano Banana 2.1.
 4. Select Image.
-5. Select the calculated aspect ratio and one output image.
-6. Use the resolution suitable for the final crop. Start at 2K; use 4K only when available and the detail warrants it.
-7. Paste the complete panorama prompt.
+5. For a two-slide pair, select **16:9** (landscape), not 9:16.
+6. Select one output image per prompt.
+7. Prefer 2K when available; use 4K only when available and the detail warrants it.
+8. Paste one complete pair prompt.
 
-Do not use the Flow Agent when the model must be fixed: Flow documents that its Agent routes an image request to the model it considers best, while the standard prompt box lets the user pick the model and aspect ratio.
+Do not use the Flow Agent when the model must be fixed: Flow documents that its Agent routes an image request to the model it considers best, while the standard prompt box lets the user pick the model and image preferences.
 
 ## Prompt adapter rules
 
-- Ask for one continuous image at the selected supported ratio.
-- Describe N equal vertical crop regions as percentage ranges; do not draw panel borders.
-- Put each slide's complete copy in its own region.
-- Keep essential objects, headlines and CTAs away from crop boundaries.
-- Specify a recurring visual element that crosses the boundaries continuously, with consistent geometry, scale, direction, color and illumination.
-- Each crop must work as a standalone portrait page and the full panorama must read as one connected composition.
-- For five 4:5 slides, set 4:1. Each slide equals exactly 20% of the panorama width. Boundaries: 0%, 20%, 40%, 60%, 80%, 100%.
-- Do not request separate image outputs, collages, contact sheets, grids, storyboards, frames, gutters, crop marks or slide numbers.
-- Render approved Portuguese copy literally. Do not translate, paraphrase, omit, duplicate or add text.
+For every two-slide pair:
+- Request one continuous horizontal 16:9 image, not two files.
+- Describe two equal logical crop zones: left half = first slide; right half = second slide.
+- The zones are invisible crop regions, not framed posters. Do not draw panel borders, gutters, dividers, crop marks or slide numbers.
+- The image will be center-cropped after generation to ratio 8:5, then split exactly in half. Keep critical content away from the outer crop edges and from the central seam.
+- Keep each slide's full copy inside its own half. Render all approved Portuguese text literally; do not translate, paraphrase, omit, duplicate or invent text.
+- State the individual style for the left and right half when eight distinct styles are requested. Explain how the connecting motif carries through the style transition.
+- Specify the shared brand palette, contrast, typography principles and logo-safe area.
+- Never invent or approximate the brand logo. Leave space for the official asset to be inserted later.
+- Avoid fictional product interfaces, unsupported feature claims and imaginary model names.
 
-## Limits
+## Limits and QA
 
-Nano Banana 2.1 documentation lists 4:1 and 8:1 among supported ratios, along with 21:9 and other standard ratios. The Google Flow selector may expose a different set depending on feature and session; the selector shown in Flow is authoritative. A precise pixel crop does not ensure the image model made a visually coherent seam. Always inspect the junctions after slicing.
+The raster crop is deterministic; the image model's visual continuity is not. A mathematically exact cut can still reveal a broken line, mismatched perspective, duplicated object or incoherent style transition.
 
-## After generation
+After generation:
+1. Inspect the original 16:9 image and verify that it contains one composition, not a collage or two framed posters.
+2. Run `vector-studio/slice_panorama.py` with `--slides 2 --slide-width 1080 --slide-height 1350 --fit cover`.
+3. Inspect each individual crop at feed size and inspect the center seam at enlarged scale.
+4. Confirm copy, logo-safe areas, product details and outer crop boundaries.
+5. Keep mathematical crop QA and visual continuity QA as separate results.
 
-Download the source image without manually cropping or resizing it. Use `vector-studio/slice_panorama.py` to normalize the full panorama once, split equal crops, create individual PNGs and verify pixel-exact reconstruction. Keep the source image out of public repositories when it contains private client artwork.
+## Four-pair batch workflow
+
+For an eight-slide campaign, put the four source images in a private repository (or use an approved private working attachment workflow), then run the GitHub Actions workflow `Google Flow — Four Pair / Eight Slide Carousel`. It processes all four sources into eight numbered 1080 × 1350 PNGs and retains the individual pair masters and manifests. Do not commit private client artwork to the public `tsagents-skills` repository.
+
+## Existing long-panorama route
+
+For three or more slides that must form one continuous scene, use the supported panorama ratios in Flow and crop with `vector-studio/slice_panorama.py`. A five-slide 4:5 panorama uses a 4:1 source and five equal 20% crops.
 
 ## Official documentation
 
