@@ -38,6 +38,15 @@ jobs:
         uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.12"
+      - name: Refuse client-art processing in a public repository
+        env:
+          REPOSITORY_PRIVATE: ${{ github.event.repository.private }}
+        run: |
+          if [[ "$REPOSITORY_PRIVATE" != "true" ]]; then
+            echo "::error::This workflow handles campaign artwork and must run in a private repository."
+            echo "Copy this workflow and vector-studio/slice_panorama.py into the private working repository, then run it there."
+            exit 1
+          fi
       - name: Install image processing dependency
         run: python -m pip install "Pillow>=11,<13"
       - name: Normalize and slice four Flow panoramas
