@@ -63,7 +63,7 @@ Depois da geração, baixar a imagem original e executar `vector-studio/slice_pa
 
 Se o usuário escolheu explicitamente Google Flow, não substituir essa rota por SVG como solução principal. SVG permanece fallback quando a proporção necessária não for viável ou quando o conteúdo exigir coordenadas/vetores precisos.
 
-## 3. Decisão de método
+## 2. Decisão de método
 
 1. Use panorama gerado por IA quando a cena for pictórica, a interface/documentação aceitar a proporção calculada e a coerência nas emendas puder ser revisada.
 2. Use master SVG/HTML quando posição, corte, texto ou geometria exigirem precisão determinística.
