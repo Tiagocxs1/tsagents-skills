@@ -268,7 +268,7 @@ DÁ SINAIS."
 Use a bold navy type area in the right frame and set "DÁ SINAIS." in large white display on a Guardian-red slab. The maintenance professional and environmental detail support the message; do not add false alerts, warning icons or invented equipment.
 
 PAIR 3 — SLIDES 5 + 6 — ONE PHONE / DEVICE MOMENT:
-Create ONE continuous medium-wide advertising scene in a condominium common area. A real person's hand and forearm hold a smartphone prominently near the centre seam (around x=45–55%). Show the same physical phone and hand naturally continuing across the two frames; do not cut the screen or wrist awkwardly at the seam. The background is one continuous residential environment. Show an actual-type access reader/intercom in context, never an invented device. Keep the phone screen neutral and do not invent the App Guardian interface or notifications. A broad red diagonal graphic band crosses x=50% behind the phone.
+Create ONE continuous medium-wide advertising scene in a condominium common area. A real person's hand holds a smartphone fully inside the LEFT frame, near its right edge (around x=40–47%). Keep the entire phone silhouette, screen and fingers intact in that crop. The same forearm extends naturally across x=50% into the RIGHT frame, forming a physical bridge without awkwardly cutting a wrist or joint. The background is one continuous residential environment. Show an actual-type access reader/intercom in context, never an invented device. Keep the phone screen neutral and do not invent the App Guardian interface or notifications. A broad red diagonal graphic band also crosses x=50% behind the forearm.
 LEFT FRAME — SLIDE 5 COPY:
 "MONITORAMENTO
 DE DISPOSITIVOS."
