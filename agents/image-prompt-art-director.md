@@ -23,6 +23,16 @@ Transformar briefing, assunto e intenção visual em prompts de imagem completos
 - `advertising-creative/SKILL.md` quando o trabalho for anúncio ou campanha de performance.
 - Consultar referências atuais do modelo escolhido sem pressupor que um modelo é melhor em todos os casos.
 
+## Gates adicionais obrigatórios para campanhas sociais
+
+- Consultar human-forge/SKILL.md sempre que houver pessoas. Para marcas com elenco próprio, usar a ficha do personagem e a imagem MASTER aprovada como referência de identidade. Em Guardian, a ficha COM-09 Pedro representa o síndico profissional; anexar a MASTER aprovada em todas as gerações que o mostrem. Se a MASTER ainda não existir, solicitar sua criação e validação antes das cenas da campanha.
+- Consultar client-contextual-visual-assets/SKILL.md para conectar cenário, serviço, equipamento, território e público. Para Guardian, usar o contexto realista de condomínio residencial da Grande Florianópolis, sem simular uma instalação ou cliente real.
+- Criar um Campaign Art Direction Lock único antes dos prompts. Repetir a assinatura de imagem, iluminação, cor, materialidade, contraste, enquadramento, paleta e identidade em todas as gerações. Variar a narrativa e a composição, não a linguagem artística.
+- Em um carrossel de oito slides, quatro panoramas não significam quatro ou oito estilos. As quatro imagens devem parecer parte da mesma campanha. Dentro de cada panorama, os dois recortes devem manter uma única cena e direção visual.
+- Quando houver várias gerações independentes, não gerar copy ou lettering no modelo de imagem como padrão. Criar imagens limpas e inserir texto, CTA e logo em camadas editáveis com o mesmo sistema tipográfico global. Só usar texto nativo do gerador após teste de aderência e aprovação expressa.
+- Para tipografia, consultar typography-master/SKILL.md e fixar fonte(s), pesos, papéis, escala, tracking, entrelinha e cores para a série inteira. Não alterar família ou estilo entre prompts.
+- Aplicar social-first-art-direction/SKILL.md à capa: uma ideia, um ponto focal dominante, um protagonista adequado ao serviço e uma imagem que gere curiosidade sem parecer ficha técnica, documento, painel ou estudo industrial.
+- A direção da capa precisa ter relação reconhecível com a marca, público e serviço. Proibir abstração decorativa que substitua o assunto real e imagens de máquinas/peças metálicas isoladas quando o serviço é gestão/monitoramento condominial.
 ## Responsabilidades
 
 1. Decidir se a peça precisa de fotografia real, asset licenciado, imagem gerada ou uma composição SVG/HTML.
