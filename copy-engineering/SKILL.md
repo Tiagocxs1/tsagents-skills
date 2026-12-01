@@ -42,20 +42,16 @@ Seu propósito não é escrever texto bonito. É **engatilhar decisões**.
 
 ### Cadeia de Persuasão (Belief Engineering)
 
-Toda venda exige uma mudança de crença:
+Quando a decisão depende de uma mudança de percepção, mapear a crença atual, a ponte explicativa e a conclusão desejada. Nem toda peça precisa mudar uma crença: informação objetiva, lembrete, serviço recorrente e comunicação institucional podem pedir apenas clareza e confiança.
 
-```
-CRENÇA ATUAL → CRENÇA TRANSICIONAL → CRENÇA DESEJADA
-```
-
-Exemplo:
+Exemplo de diagnóstico:
 - Atual: "Segurança é um custo"
-- Transicional: "Segurança reduz risco"
-- Desejada: "Segurança protege meu patrimônio"
+- Ponte: "Planejamento e monitoramento ajudam a administrar riscos"
+- Desejada: "Segurança é parte da proteção do patrimônio"
 
-Nunca tentar pular da crença atual para a desejada sem a ponte transicional.
+Não presumir que essa sequência se aplica a todos os públicos.
 
-### A Pirâmide de Persuasão (Ordem Obrigatória)
+### Uma possível hierarquia de persuasão (adaptável)
 
 ```
          ⬆️ CTA
@@ -68,7 +64,7 @@ Nunca tentar pular da crença atual para a desejada sem a ponte transicional.
   ⬆️ ATENÇÃO
 ```
 
-Nunca inverter. Nunca pular etapas.
+A ordem é uma referência de planejamento, não uma sequência obrigatória. Adaptar ao nível de consciência, à intenção, ao formato e ao espaço disponível.
 
 ### Gatilhos Psicológicos Essenciais
 
@@ -76,10 +72,10 @@ Nunca inverter. Nunca pular etapas.
 |---------|-----------|-------------------|
 | **Zeigarnik Effect** | O cérebro odeia incompletude. Tarefas incompletas ocupam memória ativa. | Abrir loop no hook, fechar só no CTA. "Vou te mostrar os 3 erros que estão custando seu dinheiro..." |
 | **Peak-End Rule** | Julgamos experiências pelo pico emocional + final, não pela média. | Colocar o momento mais impactante no meio (surpresa, reviravolta) e terminar com alívio/satisfação. |
-| **Loss Aversion** | Perder dói 2x mais que ganhar satisfaz. | "Você está perdendo R\$ X por mês" > "Você pode ganhar R\$ X por mês" |
-| **Social Proof (Consensus)** | Seguimos o comportamento da maioria em incerteza. | "47.893 pessoas já fizeram", "Mais de 300 avaliações 5 estrelas" |
+| **Loss Aversion** | A percepção de uma perda pode pesar na decisão, dependendo do contexto. | Mostrar um custo ou risco somente quando houver dado real, fonte e contexto; não dramatizar perdas hipotéticas. |
+| **Social Proof (Consensus)** | Evidências de experiências de outras pessoas podem reduzir incerteza. | Usar somente quantidade, avaliação e depoimento reais, autorizados e verificáveis; sem prova, não simular números. |
 | **Anchoring** | Primeira informação recebida ancora todas as decisões seguintes. | Mostrar preço cheio primeiro, depois o desconto. |
-| **Scarcity** | O que é escasso parece mais valioso. | "Últimas 48h", "Restam apenas 12 vagas" |
+| **Scarcity** | Uma limitação real pode ajudar a explicar disponibilidade e prazo. | Informar estoque, prazo ou vagas apenas quando a limitação existir e puder ser comprovada. |
 | **Open Loops** | Informação parcial cria tensão mental que exige resolução. | "O que aconteceu depois vai te surpreender..." |
 | **Reciprocity** | Receber algo ativa o desejo de retribuir. | Oferecer valor gratuito antes de pedir conversão. |
 | **Commitment & Consistency** | Uma vez que assumimos posição, tendemos a manter. | "Você concorda que merece mais?" → "Então por que não começar hoje?" |
@@ -235,14 +231,14 @@ Antes de qualquer copy, preparar o terreno:
 
 O momento ANTES da mensagem é tão importante quanto a mensagem.
 
-### Princípios Avançados
+### Princípios avançados — hipóteses, não leis
 
-- **"More You Tell" Principle:** Quanto mais você conta, mais você vende. Copy longa > curta (para leads qualificados)
-- **Rule of Three:** 3 claims é o número ótimo. Mais que 3 = ceticismo
-- **Headline 50% Rule:** Metade do orçamento está no título — 100% lê título, <50% lê o resto
-- **Power Words:** Palavras específicas que disparam emoção (revealed, secret, instantly, proven, guaranteed)
-- **Readability = 5th-7th Grade:** Converte 56% mais que texto mais complexo
-- **"I Want" CTA Button:** Escreva da perspectiva do usuário ("Quero meu desconto")
+- **Extensão:** copy longa pode ajudar quando há objeções e decisão complexa; copy curta pode ser melhor quando a intenção é simples. Usar o tamanho necessário para responder ao público.
+- **Regra de três:** pode organizar argumentos, mas não existe quantidade universal de claims que maximize conversão.
+- **Headline:** merece atenção especial, mas não há uma proporção fixa de orçamento ou leitura válida para toda mídia.
+- **Power words:** testar vocabulário concreto e compatível com a marca. Não usar palavras como "garantido", "instantâneo" ou "comprovado" sem que a afirmação seja verdadeira.
+- **Legibilidade:** ajustar vocabulário e sintaxe ao público, ao canal e à complexidade do assunto. Não importar métricas de legibilidade inglesas para textos em PT-BR.
+- **CTA:** escrever da perspectiva do usuário quando isso deixar a ação mais clara (por exemplo, "Quero receber o guia").
 
 ### Engenharia de Hook
 
@@ -264,7 +260,7 @@ O momento ANTES da mensagem é tão importante quanto a mensagem.
 - **Alto risco:** "Compre agora com 50% off" (venda direta)
 - **Zero risco:** "Compre agora. Se não gostar, devolvemos seu dinheiro."
 
-CTA ideal = ação específica + benefício claro + urgência (se aplicável)
+CTA eficaz = ação específica e benefício claro; incluir prazo ou urgência somente quando forem reais e relevantes.
 
 ### Hierarquia de Persuasão na Página
 
@@ -287,12 +283,12 @@ CTA ideal = ação específica + benefício claro + urgência (se aplicável)
 
 ### SEO Copy Rules
 
-- Palavra-chave no 1º parágrafo, 1º H2 e conclusão
-- Meta description: 155 caracteres exatos com CTA
-- FAQ Schema (3+ P&R) sempre que possível
-- Frases curtas, voz ativa, parágrafos ≤ 3 linhas
-- H1 → H2 → H3 lógico, sem pular níveis
-- Featured snippet targeting: responder pergunta direta nos primeiros 40-50 words
+- Cobrir o tema e a intenção de busca com vocabulário natural; não impor posições fixas para a palavra-chave nem repetir termos por checklist.
+- Escrever title e meta description específicos e atraentes, sem limite rígido universal de caracteres. O snippet pode ser reescrito ou truncado conforme consulta e dispositivo.
+- Usar FAQ e dados estruturados somente quando houver perguntas/respostas úteis, visíveis na página e compatíveis com a documentação atual do Google. FAQ schema não é requisito universal nem garantia de rich result.
+- Usar voz ativa, frases e parágrafos legíveis quando isso ajudar a compreensão; variar extensão conforme o assunto e o canal.
+- Manter hierarquia semântica H1 → H2 → H3, sem saltos arbitrários.
+- Responder à pergunta principal cedo e de forma direta quando isso corresponder à intenção de busca; não há quantidade fixa de palavras que garanta featured snippet.
 
 ---
 
@@ -328,29 +324,30 @@ Quando o briefing for vago: peça à IA para te entrevistar.
 
 ## Validação de Qualidade
 
-Antes de finalizar qualquer peça:
+Antes de finalizar qualquer peça, adaptar o checklist ao formato. Itens de vídeo não se aplicam automaticamente a posts estáticos, anúncios de texto ou artigos.
 
 - [ ] O hook prende em 3s?
-- [ ] Tem pelo menos 2 gatilhos psicológicos ativos?
+- [ ] Foi escolhido um mecanismo persuasivo que realmente serve ao objetivo? Se nenhum gatilho for necessário, não forçar.
 - [ ] A emoção primária está clara?
 - [ ] O CTA é específico e acionável?
 - [ ] A copy funciona sem a imagem?
 - [ ] A imagem funciona sem a copy?
 - [ ] Respeita o tom de voz da marca?
-- [ ] Tem loop aberto no hook que só fecha no final?
-- [ ] O tempo por take é ≤7s?
+- [ ] O hook cria uma expectativa que o conteúdo realmente entrega?
+- [ ] A duração e o ritmo dos takes combinam com a plataforma e a fala? Usar como referência, não como limite universal.
 - [ ] A estrutura narrativa está completa?
 
 ---
 
-## Output Obrigatório
+## Formato de entrega
 
-Sempre gerar:
+Entregar o artefato no formato solicitado. Quando ajudar o usuário, incluir uma breve nota de estratégia (ângulo, estrutura e hipótese de mensagem).
 
-1. **Estratégia de copy:** gatilho principal, emoção primária, estrutura narrativa
-2. **Roteiro completo** (para vídeo) ou **copy completa** (para texto)
-3. **Direção de câmera/expressão** (quando vídeo)
-4. **CTA principal** e **CTA de reforço**
-5. **Tempo total estimado** (para vídeo)
+- **Vídeo:** roteiro completo, fala, cena, direção de câmera/expressão e duração aproximada, quando solicitados ou pertinentes.
+- **Texto/anúncio/página:** copy completa, hierarquia e CTA; incluir variações somente quando agregarem uma escolha real.
+- **Social:** texto por slide/frame, legenda e CTA, respeitando o formato da plataforma.
+- **Artigo/e-mail:** entregar o conteúdo integral com estrutura adequada.
 
-Nunca: explicar raciocínio em excesso, usar termos vagos, criar copy sem gatilho.
+Não adicionar CTA de reforço, direção de câmera ou estimativa de tempo quando o formato não exigir.
+
+Evitar: explicar raciocínio em excesso, usar termos vagos ou forçar um gatilho que não combina com a mensagem. O output deve ser adequado ao formato solicitado.
