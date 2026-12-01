@@ -22,7 +22,7 @@ A v2 errou porque mandou o Flow produzir uma fotografia sem texto e sem grafismo
 
 ## 2. Conceito criativo
 
-**Big idea:** o condomínio não pode depender de o síndico estar disponível para tudo, o tempo todo. A campanha transforma essa tensão em uma apresentação clara do **App Guardian**, comunica o benefício de ter o condomínio na palma da mão, explica o que o aplicativo acompanha e termina convidando o público a falar com a Guardian.
+**Big idea:** o condomínio não pode depender de o síndico estar disponível para tudo, o tempo todo. A campanha transforma essa tensão em uma apresentação clara do **App Guardian**, comunica o benefício de ter o condomínio na palma da mão, explica o que o aplicativo acompanha e termina convidando o público a conhecer o App Guardian.
 
 A campanha contrapõe a rotina operacional do condomínio à possibilidade de o síndico ter mais visibilidade e foco na gestão, apresentando o App Guardian sem inventar funcionalidades além da descrição aprovada.
 
@@ -134,7 +134,7 @@ As orientações abaixo descrevem a peça final, não apenas a fotografia de fun
 
 ## 6. Prompts executáveis — anúncio completo no Google Flow
 
-**Modo obrigatório desta campanha: native-ad.** O Flow deve compor fotografia, headline e grafismos na própria imagem. Não gerar apenas fotografia e não deixar espaço vazio para um designer preencher depois. A composição deve sair como peça publicitária final, com copy presente e elementos gráficos visíveis. O produto deve ser identificado como aplicativo da Guardian no slide 2, e o slide 8 deve conter um CTA explícito para falar com a Guardian.
+**Modo obrigatório desta campanha: native-ad.** O Flow deve compor fotografia, headline e grafismos na própria imagem. Não gerar apenas fotografia e não deixar espaço vazio para um designer preencher depois. A composição deve sair como peça publicitária final, com copy presente e elementos gráficos visíveis. O produto deve ser identificado como aplicativo da Guardian no slide 2, e o slide 8 deve conter a CTA literal “Conheça o App Guardian e tenha o condomínio na palma da mão.”.
 
 Executar um prompt por par:
 - Par 1 gera slides 1 e 2.
