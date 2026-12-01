@@ -47,8 +47,10 @@ jobs:
               "references/research-sources.md",
               "references/_template-estado.md",
               "references/pilotos/seis-versoes.md",
+    "references/ATTRIBUTIONS.md",
+    "references/LICENSE-APACHE-2.0.txt",
           ]
-          missing = [p for p in required if not (root / p.removeprefix("references/")).is_file()]
+          missing = [p for p in required if not (root / p).is_file()]
           assert not missing, f"Missing reference files: {missing}"
           pilot = (root / "references/pilotos/seis-versoes.md").read_text(encoding="utf-8")
           for label in ["Nacional", "Santa Catarina", "Rio Grande do Sul", "Rio de Janeiro", "São Paulo", "Bahia"]:
