@@ -283,6 +283,19 @@ Usuário: "a tipografia dos posts está ruim, espaçamento estranho"
 ```
 
 
+## Campaign-wide typography lock for AI-generated carousels
+
+When a carousel is assembled from multiple independent image generations, typography must be a deterministic, campaign-level system rather than a per-prompt experiment.
+
+- Set one global type family or one fixed display/body pairing before writing image prompts. Keep the same family, roles, weights, scale logic, tracking, leading, alignment rules and color roles across every slide.
+- Do not let the image generator invent fonts, lettering, type effects or hierarchy independently for each output. The same prompt wording does not guarantee the same glyph design across separate generations.
+- Preferred workflow for multi-image campaigns: generate clean image masters with no words, letters, numbers, logos, interface labels or fake signage; add all approved copy in editable SVG/Figma/Canva layers after the image crop.
+- Use the Brand Kit font when confirmed. If the brand has no confirmed font, choose a temporary direction, document that it is not official, and do not change it mid-campaign.
+- For the Guardian eight-slide campaign discussed in December 2026, the Brand Profile does not list an official font. The prior November test described Oswald + Manrope as provisional only. To avoid the condensed/industrial feel and stop font variation, use **Manrope as the single provisional family** for all roles: 800 for display, 700 for emphasis/CTA, 500 for support and 400 for secondary copy. This is a campaign direction, not a statement that Manrope is Guardian's official font.
+- Text scale can change by narrative importance, but the typographic voice cannot. Use a stable margin, baseline logic, text colors and CTA treatment.
+- Do not mix serif, stencil, metal, techno, condensed display, handwritten and geometric families in a single campaign unless the approved concept explicitly requires that combination.
+- Review all eight slides side by side before export. Any unexplained change of family, width, weight, tracking, outline, shadow, case or letterform is a blocker.
+
 ## Tipografia de campanha — auditoria obrigatória para social, ads e pôsteres
 
 As regras gerais de texto corrido não podem ser aplicadas automaticamente a peças publicitárias.
