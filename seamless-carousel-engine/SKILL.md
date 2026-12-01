@@ -53,6 +53,19 @@ Esta é a rota recomendada quando o briefing pede oito slides com variedade visu
 - Não usar oito estilos, oito fontes, oito layouts pré-formatados nem oito protagonistas aleatórios. Só variar estilos se o usuário solicitar explicitamente uma campanha multiestilo e aprovar essa escolha antes da geração.
 - A matriz dos oito slides deve ser revisada como uma campanha única antes de escrever prompts: função narrativa, assunto, cenário, personagem/produto, plano, ação, ponto focal e área de copy.
 
+#### Referências persistentes no Google Flow — piloto antes do lote
+
+Quando forem necessárias quatro gerações independentes, não confiar apenas na repetição textual do prompt para manter identidade e estilo.
+
+1. Se houver um personagem humano recorrente, consultar `human-forge/SKILL.md` e a ficha individual em `brands/<slug>/characters/`. Gerar e aprovar primeiro a imagem MASTER do personagem, se ainda não existir. Para Guardian/Condomínio na Mão, usar a ficha COM-09 Pedro; anexar a mesma MASTER em todas as gerações em que Pedro aparecer.
+2. Gerar a primeira dupla como piloto, com a direção de arte completa. Revisar capa, cena, realismo, materiais, luz, paleta, profundidade, emenda e adequação ao serviço. Não iniciar os outros seis slides enquanto o piloto não estiver aprovado.
+3. Após a aprovação, definir o panorama do piloto como **Campaign Visual Master**. Guardar essa referência no mesmo projeto Flow.
+4. Em cada prompt posterior, anexar o Campaign Visual Master para controlar apenas linguagem de imagem, realismo, iluminação, materialidade, contraste, tratamento tonal e paleta. Anexar também a MASTER do personagem quando ele aparecer, controlando exclusivamente identidade humana.
+5. Não usar a geração mais recente como nova referência. O Campaign Visual Master e a personagem MASTER permanecem constantes para todo o lote; isso evita deriva progressiva.
+6. Explicitar no prompt o papel de cada referência: visual master controla o tratamento; character master controla somente a identidade; o novo prompt controla cena, ação, enquadramento e composição. Não copiar a composição da imagem piloto nem introduzir personagens/cenas que não pertencem ao slide atual.
+7. Se a interface ou o modelo não permitir anexar e reutilizar as referências necessárias, interromper o lote e informar a limitação. Não alegar consistência garantida só por repetir o texto.
+
+
 #### Tipografia de campanha — não delegar consistência ao gerador
 
 Quando o mesmo carrossel vier de quatro gerações independentes, não pedir ao modelo para inventar/desenhar a tipografia em cada imagem.
@@ -73,7 +86,7 @@ No prompt, descrever duas zonas lógicas iguais, esquerda e direita, sem desenha
 
 ### Rota B — um panorama longo para vários slides
 
-Use quando o usuário pedir uma única cena contínua em três ou mais slides, sem precisar de oito linguagens visuais separadas.
+Use quando o usuário pedir uma única cena contínua em três ou mais slides, com origem visual única.
 
 Defina `N` = número de slides, `W` = largura de cada slide e `H` = altura de cada slide. O panorama alvo é `W_total = N × W`, `H_total = H`, `R_alvo = N × W / H`. Para slides 4:5, `R_alvo = 0,8 × N`.
 
