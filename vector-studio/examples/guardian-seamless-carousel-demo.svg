@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="5400" height="1350" viewBox="0 0 5400 1350" role="img" aria-labelledby="title desc">
+  <title id="title">Guardian — protótipo de carrossel contínuo</title>
+  <desc id="desc">Demonstração técnica de cinco slides 4:5 com copy em português. A linha ciano, a linha vermelha e a estrutura arquitetônica atravessam as emendas por coordenadas globais. Protótipo, não arte final aprovada.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#032638"/><stop offset=".50" stop-color="#04344C"/><stop offset="1" stop-color="#071F30"/></linearGradient>
+    <linearGradient id="slate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#506A76" stop-opacity=".05"/><stop offset="1" stop-color="#AFC2CB" stop-opacity=".35"/></linearGradient>
+    <clipPath id="frame"><rect width="5400" height="1350"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="5400" height="1350" fill="url(#background)"/>
+    <path d="M0 960 H5400" stroke="#506A76" stroke-width="2" opacity=".28"/>
+    <path d="M0 1080 C260 1055 390 880 650 920 S1000 1115 1240 1040 S1650 820 1900 900 S2180 1120 2450 1060 S2800 880 3100 930 S3470 1135 3740 1050 S4110 820 4410 905 S4960 1130 5400 1010" fill="none" stroke="#00FFFF" stroke-width="8" stroke-linecap="round" opacity=".78"/>
+    <path d="M0 1195 C480 1120 680 1260 1030 1190 S1570 1080 1900 1160 S2380 1270 2700 1180 S3260 1060 3590 1170 S4160 1280 4500 1190 S5080 1100 5400 1160" fill="none" stroke="#CB3033" stroke-width="4" opacity=".92"/>
+    <path d="M0 875 V585 H290 V725 H590 V505 H870 V875 H1120 V620 H1400 V875 H1680 V540 H1950 V875 H2220 V610 H2500 V875 H2780 V500 H3070 V875 H3340 V625 H3620 V875 H3910 V540 H4200 V875 H4470 V605 H4750 V875 H5030 V520 H5320 V875" fill="none" stroke="#9EB2BC" stroke-width="5" opacity=".31"/>
+    <path d="M0 875 H5400" fill="none" stroke="#9EB2BC" stroke-width="5" opacity=".31"/>
+    <g fill="none" stroke="#CB3033" stroke-width="5" opacity=".95"><circle cx="1080" cy="1080" r="82"/><circle cx="2160" cy="1080" r="82"/><circle cx="3240" cy="1080" r="82"/><circle cx="4320" cy="1080" r="82"/></g>
+    <g fill="#00FFFF"><circle cx="1080" cy="1080" r="9"/><circle cx="2160" cy="1080" r="9"/><circle cx="3240" cy="1080" r="9"/><circle cx="4320" cy="1080" r="9"/></g>
+    <g stroke="#FFFFFF" stroke-width="2" opacity=".12"><path d="M1080 0 V1350 M2160 0 V1350 M3240 0 V1350 M4320 0 V1350"/></g>
+    <g transform="translate(0 0)">
+      <path d="M96 132 H182" stroke="#CB3033" stroke-width="12"/>
+      <text x="215" y="144" fill="#C7D6DE" font-family="DejaVu Sans" font-size="24" font-weight="700" letter-spacing="4">GESTÃO CONDOMINIAL</text>
+      <text x="92" y="365" fill="#FFFFFF" font-family="DejaVu Sans" font-size="100" font-weight="900">O SÍNDICO</text>
+      <text x="92" y="485" fill="#CB3033" font-family="DejaVu Sans" font-size="94" font-weight="900">NÃO FOI ELEITO</text>
+      <text x="92" y="605" fill="#FFFFFF" font-family="DejaVu Sans" font-size="88" font-weight="900">PARA SER O</text>
+      <text x="92" y="715" fill="#FFFFFF" font-family="DejaVu Sans" font-size="88" font-weight="900">PLANTÃO DO</text>
+      <text x="92" y="825" fill="#FFFFFF" font-family="DejaVu Sans" font-size="88" font-weight="900">CONDOMÍNIO.</text>
+      <text x="92" y="1015" fill="#AFC2CB" font-family="DejaVu Sans" font-size="25" letter-spacing="3">01 / 05</text>
+    </g>
+    <g transform="translate(1080 0)">
+      <path d="M96 132 H182" stroke="#CB3033" stroke-width="12"/>
+      <text x="215" y="144" fill="#C7D6DE" font-family="DejaVu Sans" font-size="24" font-weight="700" letter-spacing="4">A ROTINA DA GESTÃO</text>
+      <text x="92" y="365" fill="#FFFFFF" font-family="DejaVu Sans" font-size="82" font-weight="900">QUANDO TUDO</text>
+      <text x="92" y="475" fill="#FFFFFF" font-family="DejaVu Sans" font-size="88" font-weight="900">DEPENDE DE</text>
+      <text x="92" y="585" fill="#CB3033" font-family="DejaVu Sans" font-size="102" font-weight="900">VOCÊ,</text>
+      <text x="92" y="695" fill="#FFFFFF" font-family="DejaVu Sans" font-size="82" font-weight="900">A GESTÃO</text>
+      <text x="92" y="805" fill="#FFFFFF" font-family="DejaVu Sans" font-size="92" font-weight="900">VIRA URGÊNCIA.</text>
+      <text x="92" y="1015" fill="#AFC2CB" font-family="DejaVu Sans" font-size="25" letter-spacing="3">02 / 05</text>
+    </g>
+    <g transform="translate(2160 0)">
+      <path d="M96 132 H182" stroke="#CB3033" stroke-width="12"/>
+      <text x="215" y="144" fill="#C7D6DE" font-family="DejaVu Sans" font-size="24" font-weight="700" letter-spacing="4">SINAIS DA OPERAÇÃO</text>
+      <text x="92" y="355" fill="#FFFFFF" font-family="DejaVu Sans" font-size="92" font-weight="900">PORTÕES.</text>
+      <text x="92" y="475" fill="#FFFFFF" font-family="DejaVu Sans" font-size="92" font-weight="900">MOTORES.</text>
+      <text x="92" y="595" fill="#CB3033" font-family="DejaVu Sans" font-size="82" font-weight="900">RESERVATÓRIOS.</text>
+      <text x="92" y="755" fill="#FFFFFF" font-family="DejaVu Sans" font-size="76" font-weight="900">A OPERAÇÃO</text>
+      <text x="92" y="855" fill="#FFFFFF" font-family="DejaVu Sans" font-size="92" font-weight="900">DÁ SINAIS.</text>
+      <text x="92" y="1015" fill="#AFC2CB" font-family="DejaVu Sans" font-size="25" letter-spacing="3">03 / 05</text>
+    </g>
+    <g transform="translate(3240 0)">
+      <path d="M96 132 H182" stroke="#CB3033" stroke-width="12"/>
+      <text x="215" y="144" fill="#C7D6DE" font-family="DejaVu Sans" font-size="22" font-weight="700" letter-spacing="3">TECNOLOGIA A FAVOR DA GESTÃO</text>
+      <text x="92" y="355" fill="#FFFFFF" font-family="DejaVu Sans" font-size="78" font-weight="900">CONDOMÍNIO</text>
+      <text x="92" y="475" fill="#CB3033" font-family="DejaVu Sans" font-size="112" font-weight="900">NA MÃO.</text>
+      <text x="92" y="650" fill="#FFFFFF" font-family="DejaVu Sans" font-size="42" font-weight="700">Monitoramento de dispositivos</text>
+      <text x="92" y="710" fill="#FFFFFF" font-family="DejaVu Sans" font-size="42" font-weight="700">e avisos sobre eventos</text>
+      <text x="92" y="770" fill="#FFFFFF" font-family="DejaVu Sans" font-size="42" font-weight="700">importantes.</text>
+      <text x="92" y="1015" fill="#AFC2CB" font-family="DejaVu Sans" font-size="25" letter-spacing="3">04 / 05</text>
+    </g>
+    <g transform="translate(4320 0)">
+      <path d="M96 132 H182" stroke="#CB3033" stroke-width="12"/>
+      <text x="215" y="144" fill="#C7D6DE" font-family="DejaVu Sans" font-size="22" font-weight="700" letter-spacing="3">GUARDIAN · CONDOMÍNIO NA MÃO</text>
+      <text x="92" y="355" fill="#FFFFFF" font-family="DejaVu Sans" font-size="74" font-weight="900">MAIS VISIBILIDADE</text>
+      <text x="92" y="465" fill="#FFFFFF" font-family="DejaVu Sans" font-size="76" font-weight="900">PARA A OPERAÇÃO.</text>
+      <text x="92" y="615" fill="#CB3033" font-family="DejaVu Sans" font-size="90" font-weight="900">MAIS FOCO</text>
+      <text x="92" y="725" fill="#FFFFFF" font-family="DejaVu Sans" font-size="90" font-weight="900">NA GESTÃO.</text>
+      <text x="92" y="885" fill="#FFFFFF" font-family="DejaVu Sans" font-size="30" font-weight="700">Conheça o Condomínio na Mão</text>
+      <text x="92" y="930" fill="#FFFFFF" font-family="DejaVu Sans" font-size="30" font-weight="700">com a Guardian.</text>
+      <text x="92" y="1015" fill="#AFC2CB" font-family="DejaVu Sans" font-size="25" letter-spacing="3">05 / 05</text>
+    </g>
+  </g>
+</svg>
