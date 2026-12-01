@@ -40,7 +40,7 @@ A campanha não deve misturar blueprint, colagem, brutalismo, fotografia macro i
 
 **Foreground:** pessoa, dispositivo ou objeto de uso real, sempre com escala suficiente para ser reconhecido. **Midground:** acesso, hall, circulação, garagem ou área comum. **Background:** arquitetura que contextualiza a rotina. Não usar uma placa de metal abstrata como protagonista.
 
-**Proibido:** estética de metalúrgica, placas metálicas, peças industriais isoladas, engrenagens gigantes, faíscas, solda, blueprint, desenho técnico, brutalismo como estilo de cartaz, colagem de papel, split-screen, tela de dashboard inventada, UI falsa de aplicativo, equipamentos de outra marca, logos fictícios, texto, letreiros, numeração e slogans gerados.
+**Proibido:** estética de metalúrgica, placas metálicas, peças industriais isoladas, engrenagens gigantes, faíscas, solda, blueprint, desenho técnico, brutalismo como estilo de cartaz, colagem de papel, split-screen, tela de dashboard inventada, UI falsa de aplicativo, equipamentos de outra marca, logos fictícios, qualquer texto além da copy aprovada literalmente indicada no prompt, letreiros, numeração, labels, hashtags ou slogans extras.
 
 ## Copy, tipografia, shaders e marca — peça publicitária completa
 
