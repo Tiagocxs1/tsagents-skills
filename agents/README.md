@@ -2,6 +2,7 @@
 
 Estes arquivos são briefs de papel reutilizáveis para subagentes ou etapas especializadas de revisão. Não são processos autônomos nem MCPs instalados por si só. Quando a plataforma suportar delegação, podem ser usados como prompts de subagentes; caso contrário, executar os papéis em sequência.
 
+- copy-chief.md — roteamento de copy por formato, mercado e idioma; coordenação de revisão factual e editorial.
 - creative-director.md — conceito, narrativa visual e direção de arte.
 - brand-guardian.md — ativos e consistência da marca.
 - ad-creative-strategist.md — mensagem, hooks, oferta e experimentos criativos.
