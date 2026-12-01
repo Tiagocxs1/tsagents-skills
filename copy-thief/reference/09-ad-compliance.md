@@ -14,9 +14,9 @@ políticas oficiais vigentes nem uma revisão especializada em categorias regula
 **Atributos pessoais.** O anúncio não pode **afirmar nem dar a entender**
 que conhece um atributo pessoal do usuário: raça, etnia, religião, idade, orientação sexual,
 identidade de gênero, condição de saúde, situação financeira, etc. Evite "você" + atributo.
-- ❌ "Está acima do peso e cansado de dietas?" → ✅ "Cansado de dietas que não funcionam?"
-- ❌ "Está endividado?" → ✅ "Quer organizar as finanças e sair do vermelho?"
-- ❌ "Tem mais de 50 e dor no joelho?" → ✅ "Soluções de mobilidade para uma vida confortável."
+- ❌ "Está acima do peso e cansado de dietas?" → ✅ "Programas de alimentação equilibrada para diferentes rotinas."
+- ❌ "Está endividado?" → ✅ "Conheça recursos para organizar o orçamento e planejar despesas."
+- ❌ "Tem mais de 50 e dor no joelho?" → ✅ "Opções de mobilidade e conforto para o dia a dia."
 - Padrão seguro: fale do **problema/desejo em geral**, não do **estado pessoal presumido da pessoa**.
 
 **Claims enganosos / promessas exageradas.**
