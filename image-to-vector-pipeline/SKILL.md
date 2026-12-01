@@ -143,3 +143,15 @@ Antes de cada adoção, conferir upstream:
 - manutenção e issues abertas.
 
 Este documento roteia decisões e não prova que uma ferramenta está instalada, conectada ou testada. Sempre declarar o que foi realmente instalado e validado.
+
+## 9. Master contínuo e exportação de carrosséis
+
+Quando o mesmo objeto, imagem, linha ou estrutura arquitetônica atravessar páginas, consultar seamless-carousel-engine/SKILL.md e tratar o carrossel como um único espaço de coordenadas.
+
+- Criar um master SVG/HTML com viewBox total igual a N × W por H.
+- Posicionar o raster fotográfico uma única vez no master.
+- Compor logo original, texto, linhas e formas vetoriais no mesmo sistema global. Copy e CTA ficam dentro das safe zones individuais.
+- Gerar cada página alterando apenas o viewBox para x = i × W, com largura W e altura H.
+- Executar vector-studio/seamless_carousel.py; exigir dimensões exatas e reconstrução PNG pixel a pixel igual ao master.
+- Preservar master editável, fontes raster, fatias SVG/PNG e manifesto de hashes/offsets.
+- Uma imagem panorâmica gerada por IA pode ser incorporada como fundo, mas a coerência semântica nas emendas exige inspeção visual; crop perfeito não repara inconsistências criadas pelo modelo.
