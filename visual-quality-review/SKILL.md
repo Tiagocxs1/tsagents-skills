@@ -124,7 +124,9 @@ For a campaign built from multiple Flow generations, review the whole series as 
 - Check the cover separately at thumbnail size. It must stop the scroll with one clear focal point, an immediately relevant condominium/security context and a memorable human or service-led idea. It must not resemble a technical drawing, machinery catalogue, metalworking poster, dashboard or abstract art study.
 - Confirm every visual asset relates to Guardian's actual service and public. An attractive image that does not communicate condominium management, monitoring or the stated solution fails the relevance test.
 - Do not mistake variation for inconsistency: vary framing, point of view, action, subject scale and scene while keeping the campaign's art direction locked.
-- Confirm copy and brand assets were added in the deterministic editable layer when the campaign used generated image-only masters.
+- Confirm the approved copy is actually visible in each requested finished-ad slide (native generated lettering or a faithful hybrid correction), not absent as in a photo-only base. Check exact wording, accents, punctuation, line breaks and one-time placement.
+- Confirm the Guardian brand shader stack is present and coherent in every slide: translucent navy readability gradient, slate-blue shadow/midtone treatment, controlled Guardian-red chromatic reflection/wash, restrained cyan edge light and white type. Check intensity, integration with architecture/photography and contrast; reject plain neutral photos that only happen to contain a few brand-coloured objects.
+- If the campaign was explicitly requested as image-only, do not require copy; verify the mode was intentional.
 
 ## Gate de continuidade entre slides
 
