@@ -1,0 +1,60 @@
+name: Copy Transcreation Skill CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "copy-transcreation-br/**"
+      - ".github/workflows/copy-transcreation-skill-ci.yml"
+  pull_request:
+    paths:
+      - "copy-transcreation-br/**"
+      - ".github/workflows/copy-transcreation-skill-ci.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-skill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate skill structure and references
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          root = Path("copy-transcreation-br")
+          skill = root / "SKILL.md"
+          assert skill.is_file(), "SKILL.md missing"
+          text = skill.read_text(encoding="utf-8")
+          assert text.startswith("---\nname: copy-transcreation-br\n"), "Invalid frontmatter/name"
+          assert "Nível 1" in text and "Nível 2" in text and "Nível 3" in text, "Intensity levels missing"
+          required = [
+              "references/README.md",
+              "references/hook-patterns.md",
+              "references/voice-levels.md",
+              "references/compliance-brasil.md",
+              "references/sul-santa-catarina.md",
+              "references/sul-rio-grande-do-sul.md",
+              "references/sudeste-rio-de-janeiro.md",
+              "references/sudeste-sao-paulo.md",
+              "references/nordeste-bahia.md",
+              "references/research-sources.md",
+              "references/_template-estado.md",
+              "references/pilotos/seis-versoes.md",
+          ]
+          missing = [p for p in required if not (root / p.removeprefix("references/")).is_file()]
+          assert not missing, f"Missing reference files: {missing}"
+          pilot = (root / "references/pilotos/seis-versoes.md").read_text(encoding="utf-8")
+          for label in ["Nacional", "Santa Catarina", "Rio Grande do Sul", "Rio de Janeiro", "São Paulo", "Bahia"]:
+              assert label in pilot, f"Pilot version missing: {label}"
+          assert "compliance-brasil.md" in text and "hook-patterns.md" in text, "Cross-references missing"
+          forbidden = re.search(r"\bTODO\b|TBD|lorem ipsum", text, re.I)
+          assert not forbidden, f"Placeholder found in main skill: {forbidden.group(0)}"
+          print(f"OK: {len(required)} reference files, 6 sample variants, 3 intensity levels.")
+          PY
