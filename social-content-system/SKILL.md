@@ -11,6 +11,10 @@ Sistema reutilizável e independente de marca para transformar contexto de negó
 
 Não começar pelo calendário nem por frases de efeito. Começar pela marca, pelos públicos, pelos problemas reais e pelas provas disponíveis. Skills e agentes especializados devem melhorar decisões editoriais; não produzir volume por volume.
 
+## Idioma e mercado
+
+Definir o idioma pelo pedido, público, mercado e materiais aprovados da marca. Para público brasileiro, usar PT-BR e consultar `copywriting-pt-br/SKILL.md`; para público anglófono, produzir diretamente em inglês e usar os módulos upstream em inglês. Quando a marca atender mais de um mercado, manter versões independentes e revisar cada uma na sua língua. Não traduzir literalmente hooks, humor, expressões idiomáticas ou CTAs.
+
 ## 1. Resolver o contexto da marca
 
 Para uma marca chamada <slug>, consultar nesta ordem:
@@ -46,7 +50,7 @@ Os originais estão preservados no submódulo MIT upstream/social-media-skills/,
 
 Complementos do submódulo upstream/marketing-skills-corey/: skills/content-strategy/SKILL.md, skills/customer-research/SKILL.md, skills/copywriting/SKILL.md e skills/social/SKILL.md. Usar como segunda opinião para estratégia/copy, não como substituto do brief da marca ou das skills específicas de formato.
 
-Não carregar todos os módulos em todas as tarefas. Abrir os arquivos exatos da etapa que está sendo executada. Em clone novo, inicializar com git submodule update --init --recursive.
+Não carregar todos os módulos em todas as tarefas. Abrir os arquivos exatos da etapa que está sendo executada. Inicializar somente o submódulo necessário, sem `--recursive`, para evitar baixar coleções grandes que não serão usadas. Exemplo: `git submodule update --init upstream/social-media-skills`.
 
 ## 3. Ordem de trabalho
 
@@ -97,7 +101,7 @@ Não entregar apenas títulos de pauta, temas amplos ou frases soltas como se fo
 
 ## 5. Regras de qualidade de copy
 
-- Usar português brasileiro natural e vocabulário do público.
+- Usar o idioma de destino e vocabulário real do público. Para PT-BR, aplicar `copywriting-pt-br/SKILL.md`; para inglês, usar amostras e revisão em inglês. Não presumir uma única variante de português ou inglês.
 - Uma ideia principal por peça; cada slide/frame avança a narrativa.
 - Evitar clichês de IA, slogans vazios, perguntas retóricas em série e fórmulas repetidas.
 - Evitar estruturas artificiais como “não é X, é Y” e listas de negações.
