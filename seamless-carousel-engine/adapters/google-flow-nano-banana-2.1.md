@@ -13,7 +13,8 @@ Instagram portrait target: each final slide is 1080 × 1350 px (4:5).
 - Select **16:9 landscape** in Flow. Do not select 9:16 for a side-by-side pair.
 - The raster slicer center-crops the actual source dimensions to exact 8:5 without stretching, then splits the normalized master at x = 50%.
 - Each half becomes exactly 1080 × 1350 px.
-- Keep the central seam free of mandatory text, logo, faces and critical product details. A decorative object, light trail, architectural line or other visual motif may cross the seam.
+- Reserve two invisible 4:5 artboards within the source: left x=5–50%, right x=50–95%; the outer 5% on either side is expendable bleed. Each artboard has its own complete copy block and safe zone. Do not put mandatory copy across x=50%.
+- The entire panorama must be ONE coherent scene. At least one intentional visual bridge (a red diagonal slab, architectural edge, rail, arm/phone or other meaningful element) crosses x=50% and continues with matching perspective, scale, contour, material and light. Never cut a face, logo, app name or critical detail at the seam.
 - Do not hardcode the amount of pixels removed from the source. The slicer computes it from the actual downloaded dimensions.
 
 A 9:16 image is a vertical asset for one slide or story. It cannot be divided into two adjacent 4:5 portrait slides without changing the geometry.
@@ -26,7 +27,7 @@ Generate four independent 16:9 images, one per prompt. Each image creates two sl
 - Pair 3 → slides 5–6
 - Pair 4 → slides 7–8
 
-Four prompts produce four image masters and eight slides, but they all belong to **one single campaign art direction**. Do not assign a different visual style to each half. Maintain the same photographic/CGI language, lighting family, color grade, materials, contrast, visual texture and typography system across all eight slides. Vary only the scene, subject, action, camera distance/angle and narrative focus. Within each panorama, both halves must belong to one continuous environment and one coherent visual treatment.
+Four prompts produce four image masters and eight slides, but they all belong to **one single campaign art direction**. Do not assign a different visual style to each half. Maintain the same photographic/CGI language, lighting family, color grade, materials, contrast, visual texture and typography system across all eight slides. Vary only the scene, subject, action, camera distance/angle and narrative focus. Within each panorama, both halves must belong to one continuous environment and one coherent visual treatment. It is one scene with two separate 4:5 advertising compositions and two different copy blocks, not a diptych of unrelated photos.
 
 ## Interface setup
 
@@ -58,10 +59,12 @@ For four independent generations, do not rely on text-only repetition to preserv
 
 For every two-slide pair:
 - Request one continuous horizontal 16:9 image, not two files.
-- Describe two equal logical crop zones: left half = first slide; right half = second slide.
-- The zones are invisible crop regions, not framed posters. Do not draw panel borders, gutters, dividers, crop marks or slide numbers.
-- The image will be center-cropped after generation to ratio 8:5, then split exactly in half. Keep critical content away from the outer crop edges and from the central seam.
-- For finished ad artwork, **hybrid/editable** is the general default when precision/brand quality requires it. Exception: the Guardian Condomínio na Mão v3 campaign explicitly requires **native-ad** in Flow: the generated image must already contain the exact Portuguese headline, bold display typography, Red Slabs, Navy Cutouts, angular photo masks, layered visual elements and a complete ad layout in both crop zones. Follow the four executable prompts and eight slide layouts in [Guardian Condomínio na Mão — campaign v3](../examples/guardian-condominio-na-mao-ad-campaign-v3.md). Never accept a photo-only output. If a text glyph is wrong, repair only that typography layer in SVG; keep the entire graphic composition. Use native text in Flow only when the user explicitly asks for it or when the model has demonstrated reliable text rendering for that exact task.
+- Define the two logical 4:5 artboards inside the 16:9 source: left frame x=5–50%, right frame x=50–95%; outer 5% on each side is expendable bleed.
+- Crop the 16:9 source centrally to 8:5 FIRST, then split that retained canvas at 50%. Each half is exactly 4:5. Never split the un-cropped 16:9 source directly.
+- Each frame gets its own complete literal copy, headline hierarchy and negative space. Text must stay within its own crop and never cross the central seam.
+- The entire source is one continuous scene, not two separate photos. Specify at least one bridge element that crosses x=50% with matching contour, scale, perspective, colour and light. Do not split faces, logos or critical product details.
+- Artboards are invisible. Never draw borders, gutters, dividers, crop marks, panels or slide numbers.
+- For finished ad artwork, **hybrid/editable** is the general default when precision/brand quality requires it. Exception: the Guardian App Guardian v6 campaign explicitly requires **native-ad** in Flow: each 16:9 image is one continuous scene containing two invisible 4:5 ad frames, one independent copy block per frame and a deliberate visual bridge crossing the seam. The generated image must already contain exact Portuguese copy, bold display typography, Guardian-red slabs, navy cutouts, photo masks and complete advertising compositions in both frames. Follow [Guardian App Guardian — campaign v6](../examples/guardian-app-guardian-ad-campaign-v6.md). Never accept a photo-only output. If a text glyph is wrong, repair only that typography layer in SVG; keep the entire graphic composition. Use native text in Flow only when the user explicitly asks for it or when the model has demonstrated reliable text rendering for that exact task.
 - The left and right halves must belong to the same visual language and continuous environment. Vary narrative and framing, never the artistic style between halves.
 - For the photo-generation stage, specify photographic colour and light only. Then execute the design-layer stage as part of the same production task: exact approved copy, oversized display type, Red Slab, Navy Cutout, angular architectural masks, layered image crops and original logo. Do not stop after generating the photograph; the photo is an ingredient, not the deliverable.
 - Never invent or approximate the brand logo. Leave space for the official asset to be inserted later.
@@ -71,7 +74,7 @@ For every two-slide pair:
 
 When the requested output is a finished social ad:
 - Default to **hybrid/editable** when legibility, brand precision or typography quality matters. Generate the photograph and build a complete, designed final composition in editable layers. The final output must never stop at an uncomposed photo.
-- Use `native-ad` when the user explicitly requests finished copy and graphic elements rendered inside Flow, as in the Guardian Condomínio na Mão v3 campaign. In that case, the Flow output itself must be a fully composed ad, not a photo-only image.
+- Use `native-ad` when the user explicitly requests finished copy and graphic elements rendered inside Flow, as in the Guardian App Guardian v6 campaign. In that case, the Flow output itself must contain two fully composed 4:5 ads inside one continuous 16:9 scene, not a photo-only image or unrelated diptych.
 - Define display typography as a deliberate advertising composition: family, weight, scale, manual line breaks, optical balance, colour roles and safe zones. Avoid small interface labels, document-like headings and auto-fit.
 - Set contrast by actual foreground/background pair. Prefer white on navy or white on Guardian-red solid blocks; do not use Guardian red on navy for essential text.
 - Use colour treatments with photographic purpose, not a mandatory stack of decorative effects. Navy can shape a local readability gradient; slate can grade shadows; red can appear as a controlled reflected accent or solid text block; cyan is rare. Never add arbitrary waves, circles, target rings, grids or floating lines.
@@ -85,7 +88,7 @@ The raster crop is deterministic; the image model's visual continuity is not. A 
 
 After generation:
 1. Inspect the original 16:9 image and verify that it contains one composition, not a collage or two framed posters.
-2. Run `vector-studio/slice_panorama.py` with `--slides 2 --slide-width 1080 --slide-height 1350 --fit cover`.
+2. Run `vector-studio/slice_panorama.py` with `--slides 2 --slide-width 1080 --slide-height 1350 --fit cover`. The script crops 16:9 to 8:5 first, then creates the two 4:5 outputs.
 3. Inspect each individual crop at feed size and inspect the center seam at enlarged scale.
 4. Confirm copy, logo-safe areas, product details and outer crop boundaries.
 5. Keep mathematical crop QA and visual continuity QA as separate results.
