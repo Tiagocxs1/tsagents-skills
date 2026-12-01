@@ -1,7 +1,11 @@
-# DEPRECATED — Guardian Condomínio na Mão
+# DEPRECATED — Guardian eight-slide native-ad prompt
 
-Esta direção foi substituída porque o resultado visual ficou com aparência de template técnico, baixo contraste e pouca presença publicitária.
+This prompt was replaced after repeated visual failures: low advertising impact, weak contrast, overuse of decorative technical motifs and inconsistent typographic results.
 
-**Não usar estes prompts nem a arte resultante como referência visual.**
+Do not use this prompt or its generated artwork as a visual master.
 
-Use a reconstrução v2: [Guardian — Condomínio na Mão: fotografia protagonista + composição tipográfica editável](./guardian-condominio-na-mao-advertising-rebuild.md).
+Use the current fully art-directed campaign specification instead:
+
+[Guardian — Condomínio na Mão · Campanha publicitária v3](./guardian-condominio-na-mao-ad-campaign-v3.md)
+
+The final deliverable is eight fully composed advertising artworks: photograph + approved copy + designed graphic elements + Guardian identity + original logo. The Flow photographs are source assets only, not finished posts.
