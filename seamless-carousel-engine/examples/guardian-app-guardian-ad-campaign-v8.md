@@ -148,9 +148,9 @@ As orientações abaixo descrevem a peça final, não apenas a fotografia de fun
 **Como usar:** copie apenas um dos quatro blocos abaixo por geração. Cada bloco é completo e independente: já contém o Campaign Art Direction Lock, a geometria dos três retângulos, as áreas seguras, a cena e as duas copies. Não cole os quatro prompts juntos. Gere primeiro o Par 1; revise e fatie os dois posts. Só depois de aprovar o piloto, use-o como Campaign Visual Master para os pares 2–4.
 
 **Referências obrigatórias:**
-- Par 1: anexar Pedro COM-09 MASTER e o arquivo original do logo Guardian. O logo deve aparecer no slide 1 junto do botão “Arraste para o lado →”.
-- Par 3: anexar a fotografia real da central de alarme fornecida pelo usuário; ela controla exclusivamente a identidade visual do equipamento.
-- Par 4: anexar Pedro COM-09 MASTER e o mesmo arquivo original do logo Guardian; o logo aparece no slide 8.
+- Par 1: anexar Pedro COM-09 MASTER e o arquivo `guardian-logo-original.png` (ou SVG original) da pasta privada de referências. O logo deve aparecer no slide 1 junto do botão “Arraste para o lado →”.
+- Par 3: anexar `central-de-alarme-reference.jpg` (ou PNG) da pasta privada de referências; ela controla exclusivamente a identidade visual do equipamento do slide 5.
+- Par 4: anexar Pedro COM-09 MASTER e o mesmo `guardian-logo-original.png` (ou SVG original); o logo aparece no slide 8.
 - Pares 2–4: anexar o panorama aprovado do Par 1 como Campaign Visual Master para controlar tratamento visual, luz e materialidade; não copiar sua composição. Sempre manter os assets específicos de personagem, logo e equipamento separados e com papéis explícitos.
 
 Não usar como referência nenhuma das gerações anteriores que falharam.
@@ -405,7 +405,7 @@ FINAL SELF-CHECK BEFORE RETURNING THE IMAGE:
 If any answer is no, redesign the composition before generating. Never solve a fit problem by breaking the safe zones or omitting the copy.
 ```
 
-### PAIR 3 — ONE PHONE / DEVICE MOMENT
+### PAIR 3 — ONE ALARM-CENTRAL HERO SCENE
 
 ```text
 GUARDIAN — APP GUARDIAN
