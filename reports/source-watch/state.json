@@ -42,17 +42,17 @@
       "repo": "tabler/tabler-icons",
       "branch": "main",
       "release": {
-        "tag": "v3.54.0",
-        "published_at": "2026-11-29T19:49:45Z",
-        "html_url": "https://github.com/tabler/tabler-icons/releases/tag/v3.54.0",
-        "name": "Release 3.54.0"
+        "tag": "v3.55.0",
+        "published_at": "2026-12-01T12:40:38Z",
+        "html_url": "https://github.com/tabler/tabler-icons/releases/tag/v3.55.0",
+        "name": "Release 3.55.0"
       },
       "commit": {
-        "sha": "a4b20d8a8238bf9a8695159eae02e1724e1a1f7a",
-        "short_sha": "a4b20d8a8238",
-        "date": "2026-11-30T23:55:16Z",
-        "message": "Draw the head as a ring in 15 figure icons (#1801)",
-        "html_url": "https://github.com/tabler/tabler-icons/commit/a4b20d8a8238bf9a8695159eae02e1724e1a1f7a"
+        "sha": "61253b1946364dd4bb187b423eb43ff5b52ed8fd",
+        "short_sha": "61253b194636",
+        "date": "2026-12-01T12:33:17Z",
+        "message": "Release (#1798)",
+        "html_url": "https://github.com/tabler/tabler-icons/commit/61253b1946364dd4bb187b423eb43ff5b52ed8fd"
       }
     },
     "iconoir-icons/iconoir": {
@@ -99,7 +99,7 @@
     }
   },
   "polyhaven": {
-    "texture_count": 873,
+    "texture_count": 874,
     "texture_ids": [
       "aerial_asphalt_01",
       "aerial_beach_01",
@@ -351,6 +351,7 @@
       "denmin_fabric_02",
       "dense_sand",
       "diagonal_parquet",
+      "diamond_concrete_pavers",
       "dirt",
       "dirt_aerial_02",
       "dirt_aerial_03",
