@@ -121,7 +121,7 @@ As orientações abaixo descrevem a peça final, não apenas a fotografia de fun
 
 **Fotografia:** usar a imagem de referência real da central de alarme anexada pelo usuário. Reproduzir o mesmo equipamento — silhueta, proporções, cor, acabamento, botões, inscrições e detalhes visíveis — sem substituir por sensor genérico, roteador, teclado fictício ou outro painel. Colocar a central em contexto plausível de condomínio/residência, fotografada como protagonista de produto. Não inventar marca/modelo, luzes, cabos, displays ou funções que não apareçam na referência.
 
-**Composição:** a central de alarme é o protagonista físico da peça. Integrá-la a um plano navy angular e a um Red Slab que destaque uma parte da headline sem esconder o produto. A copy exata “MONITORE SUA CENTRAL DE ALARME EM TEMPO REAL.” deve aparecer em linhas curtas, todas dentro da coluna máxima de 702 px. Não mostrar smartphone, dashboard, notificações ou uma interface inventada. Esta peça comunica a função de monitoramento da central de alarme, não monitorar a central de alarme genéricos.
+**Composição:** a central de alarme é o protagonista físico da peça. Integrá-la a um plano navy angular e a um Red Slab que destaque uma parte da headline sem esconder o produto. A copy exata “MONITORE SUA CENTRAL DE ALARME EM TEMPO REAL.” deve aparecer em linhas curtas, todas dentro da coluna máxima de 702 px. Não mostrar smartphone, dashboard, notificações ou uma interface inventada. Esta peça comunica a função de monitorar a central de alarme em tempo real, usando o equipamento real da referência e sem inventar interfaces ou alertas.
 
 ### Slide 6 — avisos sobre eventos importantes
 
