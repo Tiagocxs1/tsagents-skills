@@ -87,7 +87,7 @@ Usar uma família coerente de formas, variando sua escala e posição por slide:
 | 7 | Mais visibilidade para a operação. Mais foco na gestão. |
 | 8 | Conheça o App Guardian e tenha o condomínio na palma da mão. |
 
-A apresentação do app não pode ser adiada: o público precisa entender que o produto se chama App Guardian já no segundo slide. “Condomínio na palma da mão” é benefício/copy, não nome de produto. Slides 5 e 6 aprofundam, sem repetir o nome do app, duas capacidades: monitorar a central de alarme em tempo real e avisar sobre eventos importantes. O último slide deve conter a CTA literal “Conheça o App Guardian e tenha o condomínio na palma da mão.” Não inventar claims, dados, depoimentos, funcionalidades, telas de app ou estatísticas.
+A apresentação do app não pode ser adiada: o público precisa entender que o produto se chama App Guardian já no segundo slide. “Condomínio na palma da mão” é benefício/copy, não nome de produto. Slides 5 e 6 aprofundam, sem repetir o nome do app, duas mensagens: monitorar a central de alarme em tempo real e avisar sobre eventos importantes. O último slide deve conter a CTA literal “Conheça o App Guardian e tenha o condomínio na palma da mão.” Não inventar claims, dados, depoimentos, funcionalidades, telas de app ou estatísticas.
 
 ## 5. Direção visual de cada slide — layout obrigatório
 
@@ -97,7 +97,7 @@ As orientações abaixo descrevem a peça final, não apenas a fotografia de fun
 
 **Fotografia:** Pedro COM-09 em primeiro plano no acesso de um condomínio contemporâneo, plano médio/americano, corpo em três quartos, expressão atenta e natural. A arquitetura residencial precisa ser reconhecível. Personagem é protagonista, não decoração.
 
-**Composição:** Pedro ocupa o terço direito e invade levemente o centro. Um grande Navy Cutout diagonal ocupa a esquerda e a base, sem cobrir o rosto. Headline em quatro blocos grandes à esquerda: “O SÍNDICO / NÃO FOI ELEITO / PARA SER O / PLANTÃO DO CONDOMÍNIO.” A expressão “PLANTÃO” entra em Red Slab angular com texto branco. Palavra “CONDOMÍNIO.” fica grande e próxima da base. No rodapé da capa, usar o logo Guardian oficial fornecido como referência e um botão em formato pill com a copy literal “ARRASTE PARA O LADO” e uma seta apontando para a direita. Logo e botão precisam estar visíveis, alinhados e sem competir com a headline. A headline deve ser a primeira leitura; Pedro, a segunda.
+**Composição:** Pedro ocupa o terço direito e invade levemente o centro. Um grande Navy Cutout diagonal ocupa a esquerda e a base, sem cobrir o rosto. Headline em quatro blocos grandes à esquerda: “O SÍNDICO / NÃO FOI ELEITO / PARA SER O / PLANTÃO DO CONDOMÍNIO.” A expressão “PLANTÃO” entra em Red Slab angular com texto branco. Palavra “CONDOMÍNIO.” fica grande e próxima da base. No rodapé da capa, usar o logo Guardian oficial fornecido como referência e um botão em formato pill com a copy literal “ARRASTE PARA O LADO” e uma seta simples apontando para a direita “→”. Logo e botão precisam estar visíveis, alinhados e sem competir com a headline. A headline deve ser a primeira leitura; Pedro, a segunda.
 
 ### Slide 2 — problema + apresentação explícita do aplicativo
 
@@ -139,7 +139,7 @@ As orientações abaixo descrevem a peça final, não apenas a fotografia de fun
 
 **Fotografia:** ambiente comum residencial convidativo; Pedro e interlocutor em segundo plano, composição aberta, deixando área suficiente para tipografia. Foto com presença, não wallpaper vazio.
 
-**Composição:** esta é a peça de conversão, não apenas uma assinatura de campanha. Usar uma grande placa vermelha diagonal como suporte para a CTA completa, em tipografia branca: “CONHEÇA O APP GUARDIAN / E TENHA O CONDOMÍNIO / NA PALMA DA MÃO.”. Fazer “APP GUARDIAN” e “NA PALMA DA MÃO” dominarem a hierarquia, com quebras expressivas e leitura imediata. Inserir o logo Guardian oficial fornecido como referência visual, exatamente como no asset original, no rodapé da peça. Não redesenhar, reescrever, estilizar ou aproximar o logo. Não inventar telefone, URL, WhatsApp ou oferta; a chamada é conhecer o app.
+**Composição:** esta é a peça de conversão, não apenas uma assinatura de campanha. Usar uma grande placa vermelha diagonal como suporte para a CTA completa, em tipografia branca: “CONHEÇA O APP GUARDIAN / E TENHA O CONDOMÍNIO / NA PALMA DA MÃO.”. Fazer “APP GUARDIAN” e “NA PALMA DA MÃO” dominarem a hierarquia, com quebras expressivas e leitura imediata. “NA PALMA DA MÃO” deve ser branca sobre Red Slab Guardian ou navy sobre branco; nunca vermelha sobre navy. Aplicar o arquivo oficial Guardian fornecido como referência no rodapé, sem redesenhar, reescrever, estilizar ou aproximar o logo. Não inventar telefone, URL, WhatsApp ou oferta; a chamada é conhecer o app.
 
 ## 6. Prompts executáveis — quatro prompts independentes para Google Flow
 
@@ -187,17 +187,19 @@ CENTRAL COPY EXCLUSION — 160 UNITS TOTAL:
 The seam is x=1200. Keep an empty 160-unit text corridor around it: x=1120 to x=1280. This is 80 units of clear margin on the LEFT of the seam and 80 units on the RIGHT. This 160-unit gap is already deducted from the 1940-unit inner frame; do not deduct another 160 units from the outside edges.
 
 EXACT COPY ZONES — ONE ZONE PER FINAL SLIDE:
-LEFT FRAME / SLIDE 1: x=230 to x=1120, y=50 to y=1300. Usable copy zone = 890 × 1250 reference units.
-RIGHT FRAME / SLIDE 2: x=1280 to x=2170, y=50 to y=1300. Usable copy zone = 890 × 1250 reference units.
-Every letter, accent, punctuation mark, headline, support line, CTA, number and text-bearing graphic must stay completely inside its assigned copy zone. Never let copy enter the 160-unit central exclusion corridor, the outer bleed or the other slide's zone. Each slide's text is independent and complete.
+LEFT FRAME / SLIDE 1 — OUTER SAFE ZONE: x=230–1120, y=50–1300 (890 × 1250).
+LEFT FRAME / SLIDE 1 — MAXIMUM COPY COLUMN: x=324–1026, y=50–1300 (702 × 1250).
+RIGHT FRAME / SLIDE 2 — OUTER SAFE ZONE: x=1280–2170, y=50–1300 (890 × 1250).
+RIGHT FRAME / SLIDE 2 — MAXIMUM COPY COLUMN: x=1374–2076, y=50–1300 (702 × 1250).
+The text column is centered inside its 890-unit safe zone. 702 units = exactly 65% of the final 1080 px slide. Every line of copy and every text-bearing graphic must fit inside the 702-unit column; do not use the full 890-unit safe zone for typography. The logo is a separate official image asset and must stay inside the relevant slide's outer safe zone. Never let copy enter the 160-unit central exclusion corridor, the outer bleed or the other slide's zone. Each slide's text is independent and complete.
 
 PROPORTIONAL GUIDES FOR ANY 16:9 RENDER SIZE:
 Rectangle 2: x=5%–95%, y=0%–100%.
 Rectangle 3: x=9.5833%–90.4167%, y=3.7037%–96.2963%.
 Outer left safe zone: x=9.5833%–46.6667%, y=3.7037%–96.2963%.
 Outer right safe zone: x=53.3333%–90.4167%, y=3.7037%–96.2963%.
-Maximum left copy column: x=13.5%–42.75%, y=3.7037%–96.2963%.
-Maximum right copy column: x=57.25%–86.5%, y=3.7037%–96.2963%.
+Maximum left copy column: x=13.5%–42.75%, y=3.7037%–96.2963% (702 units wide).
+Maximum right copy column: x=57.25%–86.5%, y=3.7037%–96.2963% (702 units wide).
 Central no-copy corridor: x=46.6667%–53.3333%.
 These percentages are the controlling geometry if the output is not literally 2400 × 1350 pixels.
 
@@ -225,7 +227,7 @@ TYPOGRAPHY:
 Use Archivo Black / Archivo 900 for display and DM Sans 700 for supporting copy. These are provisional campaign choices, NOT official Guardian fonts. Maintain this exact typographic pairing and voice across all four panoramas. Use strong but legible display scale, deliberate line breaks, optical balance and consistent hierarchy. Do not stretch, compress, outline, bevel, extrude or shrink text to force a fit. If copy does not fit, redesign its line breaks and composition inside the assigned 702-unit maximum column; never move it outside the safe zone, omit words or make it tiny. Preserve every Portuguese accent, punctuation mark and approved word exactly.
 
 LOGO:
-Never generate, imitate or approximate the Guardian logo. Leave a clean reserved logo area near the bottom of each frame, entirely inside that frame's safe area, for the official original logo to be applied afterward. Do not put a fake wordmark or placeholder text there.
+Never generate, imitate or approximate the Guardian logo. The official logo must appear on slide 1 and slide 8 only, using the attached original logo asset/reference. Preserve its source artwork exactly; do not retype, redraw, distort or recolour it. Keep both logo placements inside their respective safe zones. If native placement is inaccurate, reserve the area and apply the original asset after generation. No fake wordmark or placeholder.
 
 TEXT ACCURACY:
 Render each supplied copy block exactly once, in Brazilian Portuguese. Do not paraphrase, translate, duplicate, complete, abbreviate or invent copy. No extra slogans, claims, labels, numbers, URLs, phone numbers, testimonials, interface text or notifications.
@@ -317,17 +319,19 @@ CENTRAL COPY EXCLUSION — 160 UNITS TOTAL:
 The seam is x=1200. Keep an empty 160-unit text corridor around it: x=1120 to x=1280. This is 80 units of clear margin on the LEFT of the seam and 80 units on the RIGHT. This 160-unit gap is already deducted from the 1940-unit inner frame; do not deduct another 160 units from the outside edges.
 
 EXACT COPY ZONES — ONE ZONE PER FINAL SLIDE:
-LEFT FRAME / SLIDE 3: x=230 to x=1120, y=50 to y=1300. Usable copy zone = 890 × 1250 reference units.
-RIGHT FRAME / SLIDE 4: x=1280 to x=2170, y=50 to y=1300. Usable copy zone = 890 × 1250 reference units.
-Every letter, accent, punctuation mark, headline, support line, CTA, number and text-bearing graphic must stay completely inside its assigned copy zone. Never let copy enter the 160-unit central exclusion corridor, the outer bleed or the other slide's zone. Each slide's text is independent and complete.
+LEFT FRAME / SLIDE 3 — OUTER SAFE ZONE: x=230–1120, y=50–1300 (890 × 1250).
+LEFT FRAME / SLIDE 3 — MAXIMUM COPY COLUMN: x=324–1026, y=50–1300 (702 × 1250).
+RIGHT FRAME / SLIDE 4 — OUTER SAFE ZONE: x=1280–2170, y=50–1300 (890 × 1250).
+RIGHT FRAME / SLIDE 4 — MAXIMUM COPY COLUMN: x=1374–2076, y=50–1300 (702 × 1250).
+The text column is centered inside its 890-unit safe zone. 702 units = exactly 65% of the final 1080 px slide. Every line of copy and every text-bearing graphic must fit inside the 702-unit column; do not use the full 890-unit safe zone for typography. The logo is a separate official image asset and must stay inside the relevant slide's outer safe zone. Never let copy enter the 160-unit central exclusion corridor, the outer bleed or the other slide's zone. Each slide's text is independent and complete.
 
 PROPORTIONAL GUIDES FOR ANY 16:9 RENDER SIZE:
 Rectangle 2: x=5%–95%, y=0%–100%.
 Rectangle 3: x=9.5833%–90.4167%, y=3.7037%–96.2963%.
 Outer left safe zone: x=9.5833%–46.6667%, y=3.7037%–96.2963%.
 Outer right safe zone: x=53.3333%–90.4167%, y=3.7037%–96.2963%.
-Maximum left copy column: x=13.5%–42.75%, y=3.7037%–96.2963%.
-Maximum right copy column: x=57.25%–86.5%, y=3.7037%–96.2963%.
+Maximum left copy column: x=13.5%–42.75%, y=3.7037%–96.2963% (702 units wide).
+Maximum right copy column: x=57.25%–86.5%, y=3.7037%–96.2963% (702 units wide).
 Central no-copy corridor: x=46.6667%–53.3333%.
 These percentages are the controlling geometry if the output is not literally 2400 × 1350 pixels.
 
@@ -355,7 +359,7 @@ TYPOGRAPHY:
 Use Archivo Black / Archivo 900 for display and DM Sans 700 for supporting copy. These are provisional campaign choices, NOT official Guardian fonts. Maintain this exact typographic pairing and voice across all four panoramas. Use strong but legible display scale, deliberate line breaks, optical balance and consistent hierarchy. Do not stretch, compress, outline, bevel, extrude or shrink text to force a fit. If copy does not fit, redesign its line breaks and composition inside the assigned 702-unit maximum column; never move it outside the safe zone, omit words or make it tiny. Preserve every Portuguese accent, punctuation mark and approved word exactly.
 
 LOGO:
-Never generate, imitate or approximate the Guardian logo. Leave a clean reserved logo area near the bottom of each frame, entirely inside that frame's safe area, for the official original logo to be applied afterward. Do not put a fake wordmark or placeholder text there.
+Never generate, imitate or approximate the Guardian logo. The official logo must appear on slide 1 and slide 8 only, using the attached original logo asset/reference. Preserve its source artwork exactly; do not retype, redraw, distort or recolour it. Keep both logo placements inside their respective safe zones. If native placement is inaccurate, reserve the area and apply the original asset after generation. No fake wordmark or placeholder.
 
 TEXT ACCURACY:
 Render each supplied copy block exactly once, in Brazilian Portuguese. Do not paraphrase, translate, duplicate, complete, abbreviate or invent copy. No extra slogans, claims, labels, numbers, URLs, phone numbers, testimonials, interface text or notifications.
@@ -364,7 +368,11 @@ SCENE CONTINUITY:
 Both frames are two adjacent windows into ONE physical moment, with one camera position, one perspective, one architectural space, one lighting setup, one horizon and one colour treatment. The scene must continue naturally across x=50% of the source. The chosen bridge element must match perfectly in contour, scale, direction, perspective, colour, material and lighting across the seam. Never create two camera views, two separate rooms or two independent photographs.
 
 REFERENCE CONTROL:
-For a frame containing Pedro, attach the approved Pedro COM-09 MASTER image. It controls Pedro's identity only. After Pair 1 is approved, attach that approved panorama as Campaign Visual Master to Pairs 2–4; it controls the campaign's rendering, light, colour, materiality and contrast only. The current pair prompt controls its own scene, action and layout. Do not use failed previous generations as a visual master and do not copy the pilot's scene composition.
+- For a frame containing Pedro, attach the approved Pedro COM-09 MASTER image; it controls Pedro's identity only.
+- Attach the official Guardian logo asset to Pair 1 and Pair 4; it controls the exact logo artwork and must be placed on slide 1 and slide 8 respectively.
+- Attach the user-supplied real alarm-central photograph to Pair 3; it controls the exact equipment appearance on slide 5.
+- After Pair 1 is approved, attach that approved panorama as Campaign Visual Master to Pairs 2–4; it controls campaign rendering, light, colour, materiality and contrast only.
+- The current pair prompt controls its own scene, action and layout. Do not use failed previous generations as a visual master and do not copy the pilot's scene composition.
 
 STRICT REJECTION:
 Reject your own composition before output if any copy crosses a zone boundary, enters the center gap, touches the bleed, becomes illegible, is duplicated, changes wording or is missing. Reject split-screen/diptych, broken scene continuity, absent bridge, photo-only output, fake app UI, fake logo, green, low contrast or missing Guardian graphic language.
@@ -429,17 +437,19 @@ CENTRAL COPY EXCLUSION — 160 UNITS TOTAL:
 The seam is x=1200. Keep an empty 160-unit text corridor around it: x=1120 to x=1280. This is 80 units of clear margin on the LEFT of the seam and 80 units on the RIGHT. This 160-unit gap is already deducted from the 1940-unit inner frame; do not deduct another 160 units from the outside edges.
 
 EXACT COPY ZONES — ONE ZONE PER FINAL SLIDE:
-LEFT FRAME / SLIDE 5: x=230 to x=1120, y=50 to y=1300. Usable copy zone = 890 × 1250 reference units.
-RIGHT FRAME / SLIDE 6: x=1280 to x=2170, y=50 to y=1300. Usable copy zone = 890 × 1250 reference units.
-Every letter, accent, punctuation mark, headline, support line, CTA, number and text-bearing graphic must stay completely inside its assigned copy zone. Never let copy enter the 160-unit central exclusion corridor, the outer bleed or the other slide's zone. Each slide's text is independent and complete.
+LEFT FRAME / SLIDE 5 — OUTER SAFE ZONE: x=230–1120, y=50–1300 (890 × 1250).
+LEFT FRAME / SLIDE 5 — MAXIMUM COPY COLUMN: x=324–1026, y=50–1300 (702 × 1250).
+RIGHT FRAME / SLIDE 6 — OUTER SAFE ZONE: x=1280–2170, y=50–1300 (890 × 1250).
+RIGHT FRAME / SLIDE 6 — MAXIMUM COPY COLUMN: x=1374–2076, y=50–1300 (702 × 1250).
+The text column is centered inside its 890-unit safe zone. 702 units = exactly 65% of the final 1080 px slide. Every line of copy and every text-bearing graphic must fit inside the 702-unit column; do not use the full 890-unit safe zone for typography. The logo is a separate official image asset and must stay inside the relevant slide's outer safe zone. Never let copy enter the 160-unit central exclusion corridor, the outer bleed or the other slide's zone. Each slide's text is independent and complete.
 
 PROPORTIONAL GUIDES FOR ANY 16:9 RENDER SIZE:
 Rectangle 2: x=5%–95%, y=0%–100%.
 Rectangle 3: x=9.5833%–90.4167%, y=3.7037%–96.2963%.
 Outer left safe zone: x=9.5833%–46.6667%, y=3.7037%–96.2963%.
 Outer right safe zone: x=53.3333%–90.4167%, y=3.7037%–96.2963%.
-Maximum left copy column: x=13.5%–42.75%, y=3.7037%–96.2963%.
-Maximum right copy column: x=57.25%–86.5%, y=3.7037%–96.2963%.
+Maximum left copy column: x=13.5%–42.75%, y=3.7037%–96.2963% (702 units wide).
+Maximum right copy column: x=57.25%–86.5%, y=3.7037%–96.2963% (702 units wide).
 Central no-copy corridor: x=46.6667%–53.3333%.
 These percentages are the controlling geometry if the output is not literally 2400 × 1350 pixels.
 
@@ -467,7 +477,7 @@ TYPOGRAPHY:
 Use Archivo Black / Archivo 900 for display and DM Sans 700 for supporting copy. These are provisional campaign choices, NOT official Guardian fonts. Maintain this exact typographic pairing and voice across all four panoramas. Use strong but legible display scale, deliberate line breaks, optical balance and consistent hierarchy. Do not stretch, compress, outline, bevel, extrude or shrink text to force a fit. If copy does not fit, redesign its line breaks and composition inside the assigned 702-unit maximum column; never move it outside the safe zone, omit words or make it tiny. Preserve every Portuguese accent, punctuation mark and approved word exactly.
 
 LOGO:
-Never generate, imitate or approximate the Guardian logo. Leave a clean reserved logo area near the bottom of each frame, entirely inside that frame's safe area, for the official original logo to be applied afterward. Do not put a fake wordmark or placeholder text there.
+Never generate, imitate or approximate the Guardian logo. The official logo must appear on slide 1 and slide 8 only, using the attached original logo asset/reference. Preserve its source artwork exactly; do not retype, redraw, distort or recolour it. Keep both logo placements inside their respective safe zones. If native placement is inaccurate, reserve the area and apply the original asset after generation. No fake wordmark or placeholder.
 
 TEXT ACCURACY:
 Render each supplied copy block exactly once, in Brazilian Portuguese. Do not paraphrase, translate, duplicate, complete, abbreviate or invent copy. No extra slogans, claims, labels, numbers, URLs, phone numbers, testimonials, interface text or notifications.
@@ -476,26 +486,33 @@ SCENE CONTINUITY:
 Both frames are two adjacent windows into ONE physical moment, with one camera position, one perspective, one architectural space, one lighting setup, one horizon and one colour treatment. The scene must continue naturally across x=50% of the source. The chosen bridge element must match perfectly in contour, scale, direction, perspective, colour, material and lighting across the seam. Never create two camera views, two separate rooms or two independent photographs.
 
 REFERENCE CONTROL:
-For a frame containing Pedro, attach the approved Pedro COM-09 MASTER image. It controls Pedro's identity only. After Pair 1 is approved, attach that approved panorama as Campaign Visual Master to Pairs 2–4; it controls the campaign's rendering, light, colour, materiality and contrast only. The current pair prompt controls its own scene, action and layout. Do not use failed previous generations as a visual master and do not copy the pilot's scene composition.
+- For a frame containing Pedro, attach the approved Pedro COM-09 MASTER image; it controls Pedro's identity only.
+- Attach the official Guardian logo asset to Pair 1 and Pair 4; it controls the exact logo artwork and must be placed on slide 1 and slide 8 respectively.
+- Attach the user-supplied real alarm-central photograph to Pair 3; it controls the exact equipment appearance on slide 5.
+- After Pair 1 is approved, attach that approved panorama as Campaign Visual Master to Pairs 2–4; it controls campaign rendering, light, colour, materiality and contrast only.
+- The current pair prompt controls its own scene, action and layout. Do not use failed previous generations as a visual master and do not copy the pilot's scene composition.
 
 STRICT REJECTION:
 Reject your own composition before output if any copy crosses a zone boundary, enters the center gap, touches the bleed, becomes illegible, is duplicated, changes wording or is missing. Reject split-screen/diptych, broken scene continuity, absent bridge, photo-only output, fake app UI, fake logo, green, low contrast or missing Guardian graphic language.
 
-PAIR 3 — ONE PHONE / DEVICE MOMENT:
-Create ONE continuous medium-wide advertising scene in a condominium common area. A real person's hand holds a realistic smartphone fully inside the LEFT FRAME, near its right side, but outside the left copy zone. Keep the complete phone silhouette, screen and fingers intact. The same forearm extends naturally across the center seam into the RIGHT FRAME, forming a physical bridge without awkwardly cutting a wrist or joint. The background is one continuous residential environment. Show an access reader or intercom only as a contextual, plausible device; do not invent a specific brand/model. Keep the phone screen neutral, reflective or out of focus; never fabricate the App Guardian interface or notifications. A broad Guardian-red diagonal graphic band crosses the center seam behind the forearm. Reserve each copy zone for typography only; do not place the hand or phone over required words.
+PAIR 3 — ONE ALARM-CENTRAL HERO SCENE:
+Attach the real alarm-central reference image supplied by the user. This reference controls the physical device identity only.
+Create ONE continuous advertising scene in a plausible condominium/residential technical area in Greater Florianópolis. The exact alarm control panel/central from the attached reference is the physical hero in the LEFT FRAME. Reproduce the same equipment with matching silhouette, proportions, casing colour, materials, buttons, labels and visible details. Do not replace it with a generic white box, motion sensor, router, intercom, keypad or unrelated panel. Do not invent a brand/model, display, LEDs, cabling, text or features not visible in the reference. Show the complete device, in a believable real-world context, with a clear product angle and enough light to identify it. The environment, camera perspective, architectural lines, floor and lighting continue naturally from left to right. A broad Guardian-red graphic plane or architectural line crosses the central seam as a visual bridge; it contains no copy. The RIGHT FRAME may show a resident or administrator in the same common area, calmly checking a phone with its screen off or turned away. Keep the equipment fully inside the left frame and the person fully inside the right frame. Leave both copy columns unobstructed.
 
 LEFT FRAME — SLIDE 5 — render exactly:
-“MONITORAMENTO
-DE DISPOSITIVOS.”
+“MONITORE SUA
+CENTRAL DE
+ALARME EM
+TEMPO REAL.”
 
-Make “DISPOSITIVOS.” dominant in white on a Guardian-red slab. Keep the entire message inside the LEFT 702-UNIT COPY COLUMN. Show the condominium infrastructure as context, not as an isolated equipment catalogue.
+Use these four line breaks exactly. Keep every line inside the LEFT 702-UNIT COPY COLUMN. Make “CENTRAL DE ALARME” the dominant idea using scale and a red/navy graphic treatment, but never put the full phrase on a single line if it exceeds 702 units. The central alarm reference must remain clearly recognizable and must not be substituted.
 
 RIGHT FRAME — SLIDE 6 — render exactly:
 “AVISOS SOBRE
 EVENTOS
 IMPORTANTES.”
 
-Give “EVENTOS IMPORTANTES” the strongest typographic weight, with “IMPORTANTES.” in white on red. Keep every line inside the RIGHT 702-UNIT COPY COLUMN. The same phone/hand and environment remain visible as a continuous scene, connecting the two ideas. Do not add a fake alert, notification or screen content.
+Give “EVENTOS IMPORTANTES” the strongest typographic weight, with “IMPORTANTES.” in white on red. Keep every line inside the RIGHT 702-UNIT COPY COLUMN. The same environment continues across the panorama; the phone is contextual only and must not display a fabricated App Guardian screen, alert, notification or readable interface.
 
 FINAL SELF-CHECK BEFORE RETURNING THE IMAGE:
 - Is this one continuous scene across the complete 16:9 canvas?
@@ -541,17 +558,19 @@ CENTRAL COPY EXCLUSION — 160 UNITS TOTAL:
 The seam is x=1200. Keep an empty 160-unit text corridor around it: x=1120 to x=1280. This is 80 units of clear margin on the LEFT of the seam and 80 units on the RIGHT. This 160-unit gap is already deducted from the 1940-unit inner frame; do not deduct another 160 units from the outside edges.
 
 EXACT COPY ZONES — ONE ZONE PER FINAL SLIDE:
-LEFT FRAME / SLIDE 7: x=230 to x=1120, y=50 to y=1300. Usable copy zone = 890 × 1250 reference units.
-RIGHT FRAME / SLIDE 8: x=1280 to x=2170, y=50 to y=1300. Usable copy zone = 890 × 1250 reference units.
-Every letter, accent, punctuation mark, headline, support line, CTA, number and text-bearing graphic must stay completely inside its assigned copy zone. Never let copy enter the 160-unit central exclusion corridor, the outer bleed or the other slide's zone. Each slide's text is independent and complete.
+LEFT FRAME / SLIDE 7 — OUTER SAFE ZONE: x=230–1120, y=50–1300 (890 × 1250).
+LEFT FRAME / SLIDE 7 — MAXIMUM COPY COLUMN: x=324–1026, y=50–1300 (702 × 1250).
+RIGHT FRAME / SLIDE 8 — OUTER SAFE ZONE: x=1280–2170, y=50–1300 (890 × 1250).
+RIGHT FRAME / SLIDE 8 — MAXIMUM COPY COLUMN: x=1374–2076, y=50–1300 (702 × 1250).
+The text column is centered inside its 890-unit safe zone. 702 units = exactly 65% of the final 1080 px slide. Every line of copy and every text-bearing graphic must fit inside the 702-unit column; do not use the full 890-unit safe zone for typography. The logo is a separate official image asset and must stay inside the relevant slide's outer safe zone. Never let copy enter the 160-unit central exclusion corridor, the outer bleed or the other slide's zone. Each slide's text is independent and complete.
 
 PROPORTIONAL GUIDES FOR ANY 16:9 RENDER SIZE:
 Rectangle 2: x=5%–95%, y=0%–100%.
 Rectangle 3: x=9.5833%–90.4167%, y=3.7037%–96.2963%.
 Outer left safe zone: x=9.5833%–46.6667%, y=3.7037%–96.2963%.
 Outer right safe zone: x=53.3333%–90.4167%, y=3.7037%–96.2963%.
-Maximum left copy column: x=13.5%–42.75%, y=3.7037%–96.2963%.
-Maximum right copy column: x=57.25%–86.5%, y=3.7037%–96.2963%.
+Maximum left copy column: x=13.5%–42.75%, y=3.7037%–96.2963% (702 units wide).
+Maximum right copy column: x=57.25%–86.5%, y=3.7037%–96.2963% (702 units wide).
 Central no-copy corridor: x=46.6667%–53.3333%.
 These percentages are the controlling geometry if the output is not literally 2400 × 1350 pixels.
 
@@ -579,7 +598,7 @@ TYPOGRAPHY:
 Use Archivo Black / Archivo 900 for display and DM Sans 700 for supporting copy. These are provisional campaign choices, NOT official Guardian fonts. Maintain this exact typographic pairing and voice across all four panoramas. Use strong but legible display scale, deliberate line breaks, optical balance and consistent hierarchy. Do not stretch, compress, outline, bevel, extrude or shrink text to force a fit. If copy does not fit, redesign its line breaks and composition inside the assigned 702-unit maximum column; never move it outside the safe zone, omit words or make it tiny. Preserve every Portuguese accent, punctuation mark and approved word exactly.
 
 LOGO:
-Never generate, imitate or approximate the Guardian logo. Leave a clean reserved logo area near the bottom of each frame, entirely inside that frame's safe area, for the official original logo to be applied afterward. Do not put a fake wordmark or placeholder text there.
+Never generate, imitate or approximate the Guardian logo. The official logo must appear on slide 1 and slide 8 only, using the attached original logo asset/reference. Preserve its source artwork exactly; do not retype, redraw, distort or recolour it. Keep both logo placements inside their respective safe zones. If native placement is inaccurate, reserve the area and apply the original asset after generation. No fake wordmark or placeholder.
 
 TEXT ACCURACY:
 Render each supplied copy block exactly once, in Brazilian Portuguese. Do not paraphrase, translate, duplicate, complete, abbreviate or invent copy. No extra slogans, claims, labels, numbers, URLs, phone numbers, testimonials, interface text or notifications.
@@ -588,7 +607,11 @@ SCENE CONTINUITY:
 Both frames are two adjacent windows into ONE physical moment, with one camera position, one perspective, one architectural space, one lighting setup, one horizon and one colour treatment. The scene must continue naturally across x=50% of the source. The chosen bridge element must match perfectly in contour, scale, direction, perspective, colour, material and lighting across the seam. Never create two camera views, two separate rooms or two independent photographs.
 
 REFERENCE CONTROL:
-For a frame containing Pedro, attach the approved Pedro COM-09 MASTER image. It controls Pedro's identity only. After Pair 1 is approved, attach that approved panorama as Campaign Visual Master to Pairs 2–4; it controls the campaign's rendering, light, colour, materiality and contrast only. The current pair prompt controls its own scene, action and layout. Do not use failed previous generations as a visual master and do not copy the pilot's scene composition.
+- For a frame containing Pedro, attach the approved Pedro COM-09 MASTER image; it controls Pedro's identity only.
+- Attach the official Guardian logo asset to Pair 1 and Pair 4; it controls the exact logo artwork and must be placed on slide 1 and slide 8 respectively.
+- Attach the user-supplied real alarm-central photograph to Pair 3; it controls the exact equipment appearance on slide 5.
+- After Pair 1 is approved, attach that approved panorama as Campaign Visual Master to Pairs 2–4; it controls campaign rendering, light, colour, materiality and contrast only.
+- The current pair prompt controls its own scene, action and layout. Do not use failed previous generations as a visual master and do not copy the pilot's scene composition.
 
 STRICT REJECTION:
 Reject your own composition before output if any copy crosses a zone boundary, enters the center gap, touches the bleed, becomes illegible, is duplicated, changes wording or is missing. Reject split-screen/diptych, broken scene continuity, absent bridge, photo-only output, fake app UI, fake logo, green, low contrast or missing Guardian graphic language.
