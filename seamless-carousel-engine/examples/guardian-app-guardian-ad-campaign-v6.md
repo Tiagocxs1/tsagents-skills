@@ -1,4 +1,6 @@
-# Guardian — App Guardian
+# Guardian — App Guardian v6 (arquivo histórico)
+
+> **DEPRECATED — 02/12/2026.** Esta versão usa a geometria anterior de corte e safe zones. Não copiar nem executar estes prompts. A direção ativa e os quatro prompts prontos estão em [Guardian — App Guardian v7](./guardian-app-guardian-ad-campaign-v7.md).
 ## Campanha publicitária v6 · dois frames 4:5 em uma cena panorâmica contínua
 
 **Status:** direção ativa da campanha. Cada prompt gera uma única cena 16:9 que contém duas pranchas verticais 4:5 lado a lado, cortadas matematicamente em dois posts de 1080 × 1350 px. A cena continua de um frame para o outro; cada frame tem sua própria copy e pelo menos um elemento visual de ligação atravessa a emenda. O aplicativo se chama **App Guardian**; “condomínio na palma da mão” é benefício, não nome do produto.  
