@@ -1,5 +1,5 @@
 # Guardian — App Guardian
-## Campanha publicitária v8 · copy até 65%, logo e CTA de swipe
+## Campanha publicitária v8 · copy até 65%, swipe na capa e CTA final
 
 **Status:** direção ativa a partir de 02/12/2026. Cada prompt gera uma única cena 16:9 com três retângulos-guia invisíveis: origem 2400 × 1350; crop central 2160 × 1350; área protegida 1940 × 1250. O vão central sem texto mede 160 px (80 px por lado). Cada slide conserva uma safe zone de 890 × 1250, mas a coluna de copy fica limitada a 702 × 1250 — exatamente 65% da largura final de 1080 px — centralizada dentro da safe zone. Em todo carrossel de dois ou mais slides, somente a capa do carrossel inteiro (slide 1) leva o logo oficial e o botão “Arraste para o lado →”; somente o último slide do carrossel inteiro (slide 8) leva novamente o logo oficial e um botão/pill de CTA “FALE CONOSCO PELO LINK NA BIO →”. Os pares intermediários não repetem logo, botão de swipe nem botão de CTA. A origem é uma única arte panorâmica contínua: a mesma imagem-base, cena, enquadramento e composição global atravessam os dois recortes. Somente a copy muda entre o slide esquerdo e o direito. A emenda é invisível e nunca recebe linha, faixa, barra, borda, gutter ou espaço vazio. O aplicativo se chama **App Guardian**; “condomínio na palma da mão” é benefício, não nome do produto.  
 **Entrega exigida:** quatro prompts autônomos, cada um pronto para colar separadamente no Google Flow / Nano Banana 2.1 e gerar um panorama 16:9. Os quatro panoramas produzem oito artes independentes de 1080 × 1350 px. Nenhum slide pode ser entregue como fotografia isolada.
@@ -227,8 +227,8 @@ Do not add HUDs, dashboards, wireframes, concentric circles, targets, decorative
 TYPOGRAPHY:
 Use Archivo Black / Archivo 900 for display and DM Sans 700 for supporting copy. These are provisional campaign choices, NOT official Guardian fonts. Maintain this exact typographic pairing and voice across all four panoramas. Use strong but legible display scale, deliberate line breaks, optical balance and consistent hierarchy. Do not stretch, compress, outline, bevel, extrude or shrink text to force a fit. If copy does not fit, redesign its line breaks and composition inside the assigned 702-unit maximum column; never move it outside the safe zone, omit words or make it tiny. Preserve every Portuguese accent, punctuation mark and approved word exactly.
 
-LOGO:
-Never generate, imitate or approximate the Guardian logo. The official logo must appear only on slide 1 (the cover of the complete carousel) and slide 8 (the final slide of the complete carousel), using the attached original logo asset/reference. Preserve its source artwork exactly; do not retype, redraw, distort or recolour it. Keep both logo placements inside their respective safe zones. Do not place the logo on slides 2–7. If native placement is inaccurate, reserve the area and apply the original asset after generation. No fake wordmark or placeholder.
+LOGO AND SWIPE — THIS PAIR:
+Use the attached original Guardian logo asset on slide 1 only, because slide 1 is the cover of the COMPLETE carousel. Preserve the source artwork, proportions, lettering and colours exactly. Do not redraw, retype, stylize, distort or recolour it. Keep it inside slide 1's safe zone, beside the swipe button without overlap. Slide 2 must have no Guardian logo, no swipe button and no final CTA button. If Flow cannot reproduce the logo faithfully, reserve a clean area on slide 1 and apply the original PNG in post-production. Never create a fake wordmark or placeholder.
 
 TEXT ACCURACY:
 Render each supplied copy block exactly once, in Brazilian Portuguese. Do not paraphrase, translate, duplicate, complete, abbreviate or invent copy. No extra slogans, claims, labels, numbers, URLs, phone numbers, testimonials, interface text or notifications.
@@ -237,7 +237,11 @@ SCENE CONTINUITY:
 The full 16:9 source is ONE uninterrupted photograph/scene and ONE global art composition, viewed through a single camera position, perspective, architectural space, horizon, lighting setup and colour treatment. The left and right crops are simply two adjacent portions of this same image. Preserve all scene geometry, background, light and graphic layers seamlessly across x=50%. The seam is only a later mathematical crop and must be visually undetectable. The copy changes between crops; the image and composition do not. Never create two camera views, separate rooms, separate photographs, split-screen panels, or any visible divider, stripe, bar, border, gutter, blank gap or center marker. The copy-exclusion corridor stays visually filled by the same scene.
 
 REFERENCE CONTROL:
-For a frame containing Pedro, attach the approved Pedro COM-09 MASTER image. It controls Pedro's identity only. After Pair 1 is approved, attach that approved panorama as Campaign Visual Master to Pairs 2–4; it controls the campaign's rendering, light, colour, materiality and contrast only. Attach the official Guardian logo reference to Pair 1 and Pair 4; attach the real alarm-central reference to Pair 3. The current pair prompt controls its own scene, action and layout. Do not use failed previous generations as a visual master and do not copy the pilot's scene composition.
+- Attach the approved Pedro COM-09 MASTER image; it controls Pedro's identity only.
+- Attach the original Guardian logo file `guardian-logo-original.png`; it is used only on slide 1, the cover of the complete carousel.
+- Do not attach any failed v7 image as a visual master. Pair 1 is the pilot. Only after approval, attach this complete approved panorama as Campaign Visual Master to Pairs 2–4.
+- Do not attach the alarm-central reference to this pair.
+- On slide 2, do not add a logo, swipe button or final CTA button.
 
 STRICT REJECTION:
 Reject your own composition before output if any copy crosses a zone boundary, enters the copy-exclusion corridor, touches the bleed, becomes illegible, is duplicated, changes wording or is missing. Reject any visible center divider, line, stripe, bar, slab used as separator, border, frame, gutter, blank gap, split-screen/diptych, separate background, duplicated/mirrored photo, change of scene or broken continuity. Reject photo-only output, fake app UI, fake logo, green, low contrast or missing Guardian graphic language.
@@ -359,8 +363,8 @@ Do not add HUDs, dashboards, wireframes, concentric circles, targets, decorative
 TYPOGRAPHY:
 Use Archivo Black / Archivo 900 for display and DM Sans 700 for supporting copy. These are provisional campaign choices, NOT official Guardian fonts. Maintain this exact typographic pairing and voice across all four panoramas. Use strong but legible display scale, deliberate line breaks, optical balance and consistent hierarchy. Do not stretch, compress, outline, bevel, extrude or shrink text to force a fit. If copy does not fit, redesign its line breaks and composition inside the assigned 702-unit maximum column; never move it outside the safe zone, omit words or make it tiny. Preserve every Portuguese accent, punctuation mark and approved word exactly.
 
-LOGO:
-Never generate, imitate or approximate the Guardian logo. The official logo must appear on slide 1 and slide 8 only, using the attached original logo asset/reference. Preserve its source artwork exactly; do not retype, redraw, distort or recolour it. Keep both logo placements inside their respective safe zones. If native placement is inaccurate, reserve the area and apply the original asset after generation. No fake wordmark or placeholder.
+LOGO AND BUTTONS — THIS PAIR:
+Slides 3 and 4 are intermediate slides of the complete carousel. Do not display any Guardian logo, swipe button, “ARRASTE PARA O LADO” control or final CTA button on either slide. Do not generate, imitate or approximate a logo or wordmark in this pair.
 
 TEXT ACCURACY:
 Render each supplied copy block exactly once, in Brazilian Portuguese. Do not paraphrase, translate, duplicate, complete, abbreviate or invent copy. No extra slogans, claims, labels, numbers, URLs, phone numbers, testimonials, interface text or notifications.
@@ -369,11 +373,9 @@ SCENE CONTINUITY:
 The full 16:9 source is ONE uninterrupted photograph/scene and ONE global art composition, viewed through a single camera position, perspective, architectural space, horizon, lighting setup and colour treatment. The left and right crops are simply two adjacent portions of this same image. Preserve all scene geometry, background, light and graphic layers seamlessly across x=50%. The seam is only a later mathematical crop and must be visually undetectable. The copy changes between crops; the image and composition do not. Never create two camera views, separate rooms, separate photographs, split-screen panels, or any visible divider, stripe, bar, border, gutter, blank gap or center marker. The copy-exclusion corridor stays visually filled by the same scene.
 
 REFERENCE CONTROL:
-- For a frame containing Pedro, attach the approved Pedro COM-09 MASTER image; it controls Pedro's identity only.
-- Attach the official Guardian logo asset to Pair 1 and Pair 4; it controls the exact logo artwork and must be placed on slide 1 and slide 8 respectively.
-- Attach the user-supplied real alarm-central photograph to Pair 3; it controls the exact equipment appearance on slide 5.
-- After Pair 1 is approved, attach that approved panorama as Campaign Visual Master to Pairs 2–4; it controls campaign rendering, light, colour, materiality and contrast only.
-- The current pair prompt controls its own scene, action and layout. Do not use failed previous generations as a visual master and do not copy the pilot's scene composition.
+- Attach the approved Pair 1 panorama as the Campaign Visual Master; it controls campaign rendering, light, colour, materiality and contrast only, not this pair's composition.
+- Do not attach the Guardian logo or alarm-central reference to this pair.
+- Slides 3 and 4 are intermediate slides of the complete carousel: do not show a logo, “ARRASTE PARA O LADO”, a swipe button or the final CTA button.
 
 STRICT REJECTION:
 Reject your own composition before output if any copy crosses a zone boundary, enters the copy-exclusion corridor, touches the bleed, becomes illegible, is duplicated, changes wording or is missing. Reject any visible center divider, line, stripe, bar, slab used as separator, border, frame, gutter, blank gap, split-screen/diptych, separate background, duplicated/mirrored photo, change of scene or broken continuity. Reject photo-only output, fake app UI, fake logo, green, low contrast or missing Guardian graphic language.
@@ -477,8 +479,8 @@ Do not add HUDs, dashboards, wireframes, concentric circles, targets, decorative
 TYPOGRAPHY:
 Use Archivo Black / Archivo 900 for display and DM Sans 700 for supporting copy. These are provisional campaign choices, NOT official Guardian fonts. Maintain this exact typographic pairing and voice across all four panoramas. Use strong but legible display scale, deliberate line breaks, optical balance and consistent hierarchy. Do not stretch, compress, outline, bevel, extrude or shrink text to force a fit. If copy does not fit, redesign its line breaks and composition inside the assigned 702-unit maximum column; never move it outside the safe zone, omit words or make it tiny. Preserve every Portuguese accent, punctuation mark and approved word exactly.
 
-LOGO:
-Never generate, imitate or approximate the Guardian logo. The official logo must appear on slide 1 and slide 8 only, using the attached original logo asset/reference. Preserve its source artwork exactly; do not retype, redraw, distort or recolour it. Keep both logo placements inside their respective safe zones. If native placement is inaccurate, reserve the area and apply the original asset after generation. No fake wordmark or placeholder.
+LOGO AND BUTTONS — THIS PAIR:
+Slides 5 and 6 are intermediate slides of the complete carousel. Do not display any Guardian logo, swipe button, “ARRASTE PARA O LADO” control or final CTA button on either slide. Preserve only the genuine Intelbras marking that is visible on the real equipment reference; do not invent or alter product markings.
 
 TEXT ACCURACY:
 Render each supplied copy block exactly once, in Brazilian Portuguese. Do not paraphrase, translate, duplicate, complete, abbreviate or invent copy. No extra slogans, claims, labels, numbers, URLs, phone numbers, testimonials, interface text or notifications.
@@ -487,11 +489,10 @@ SCENE CONTINUITY:
 The full 16:9 source is ONE uninterrupted photograph/scene and ONE global art composition, viewed through a single camera position, perspective, architectural space, horizon, lighting setup and colour treatment. The left and right crops are simply two adjacent portions of this same image. Preserve all scene geometry, background, light and graphic layers seamlessly across x=50%. The seam is only a later mathematical crop and must be visually undetectable. The copy changes between crops; the image and composition do not. Never create two camera views, separate rooms, separate photographs, split-screen panels, or any visible divider, stripe, bar, border, gutter, blank gap or center marker. The copy-exclusion corridor stays visually filled by the same scene.
 
 REFERENCE CONTROL:
-- For a frame containing Pedro, attach the approved Pedro COM-09 MASTER image; it controls Pedro's identity only.
-- Attach the official Guardian logo asset to Pair 1 and Pair 4; it controls the exact logo artwork and must be placed on slide 1 and slide 8 respectively.
-- Attach the user-supplied real alarm-central photograph to Pair 3; it controls the exact equipment appearance on slide 5.
-- After Pair 1 is approved, attach that approved panorama as Campaign Visual Master to Pairs 2–4; it controls campaign rendering, light, colour, materiality and contrast only.
-- The current pair prompt controls its own scene, action and layout. Do not use failed previous generations as a visual master and do not copy the pilot's scene composition.
+- Attach the approved Pair 1 panorama as the Campaign Visual Master; it controls campaign rendering, light, colour, materiality and contrast only, not this pair's composition.
+- Attach the user's real Intelbras alarm-central photograph; it controls only the physical equipment on slide 5.
+- Do not attach the Guardian logo to this pair.
+- Slides 5 and 6 are intermediate slides of the complete carousel: do not show a logo, “ARRASTE PARA O LADO”, a swipe button or the final CTA button.
 
 STRICT REJECTION:
 Reject your own composition before output if any copy crosses a zone boundary, enters the copy-exclusion corridor, touches the bleed, becomes illegible, is duplicated, changes wording or is missing. Reject any visible center divider, line, stripe, bar, slab used as separator, border, frame, gutter, blank gap, split-screen/diptych, separate background, duplicated/mirrored photo, change of scene or broken continuity. Reject photo-only output, fake app UI, fake logo, green, low contrast or missing Guardian graphic language.
@@ -598,8 +599,8 @@ Do not add HUDs, dashboards, wireframes, concentric circles, targets, decorative
 TYPOGRAPHY:
 Use Archivo Black / Archivo 900 for display and DM Sans 700 for supporting copy. These are provisional campaign choices, NOT official Guardian fonts. Maintain this exact typographic pairing and voice across all four panoramas. Use strong but legible display scale, deliberate line breaks, optical balance and consistent hierarchy. Do not stretch, compress, outline, bevel, extrude or shrink text to force a fit. If copy does not fit, redesign its line breaks and composition inside the assigned 702-unit maximum column; never move it outside the safe zone, omit words or make it tiny. Preserve every Portuguese accent, punctuation mark and approved word exactly.
 
-LOGO:
-Never generate, imitate or approximate the Guardian logo. The official logo must appear on slide 1 and slide 8 only, using the attached original logo asset/reference. Preserve its source artwork exactly; do not retype, redraw, distort or recolour it. Keep both logo placements inside their respective safe zones. If native placement is inaccurate, reserve the area and apply the original asset after generation. No fake wordmark or placeholder.
+LOGO AND FINAL CTA — THIS PAIR:
+Use the attached original Guardian logo asset on slide 8 only, because slide 8 is the FINAL slide of the COMPLETE carousel. Preserve its source artwork, proportions, lettering and colours exactly. Do not redraw, retype, stylize, distort or recolour it. Keep it fully inside slide 8's safe zone, visibly placed in the reserved lower logo area. Slide 7 must have no Guardian logo, swipe button or CTA button. If Flow cannot reproduce the logo faithfully, reserve a clean area on slide 8 and apply the original PNG in post-production. Never create a fake wordmark or placeholder.
 
 TEXT ACCURACY:
 Render each supplied copy block exactly once, in Brazilian Portuguese. Do not paraphrase, translate, duplicate, complete, abbreviate or invent copy. No extra slogans, claims, labels, numbers, URLs, phone numbers, testimonials, interface text or notifications.
@@ -608,11 +609,11 @@ SCENE CONTINUITY:
 The full 16:9 source is ONE uninterrupted photograph/scene and ONE global art composition, viewed through a single camera position, perspective, architectural space, horizon, lighting setup and colour treatment. The left and right crops are simply two adjacent portions of this same image. Preserve all scene geometry, background, light and graphic layers seamlessly across x=50%. The seam is only a later mathematical crop and must be visually undetectable. The copy changes between crops; the image and composition do not. Never create two camera views, separate rooms, separate photographs, split-screen panels, or any visible divider, stripe, bar, border, gutter, blank gap or center marker. The copy-exclusion corridor stays visually filled by the same scene.
 
 REFERENCE CONTROL:
-- For a frame containing Pedro, attach the approved Pedro COM-09 MASTER image; it controls Pedro's identity only.
-- Attach the official Guardian logo asset to Pair 1 and Pair 4; it controls the exact logo artwork and must be placed on slide 1 and slide 8 respectively.
-- Attach the user-supplied real alarm-central photograph to Pair 3; it controls the exact equipment appearance on slide 5.
-- After Pair 1 is approved, attach that approved panorama as Campaign Visual Master to Pairs 2–4; it controls campaign rendering, light, colour, materiality and contrast only.
-- The current pair prompt controls its own scene, action and layout. Do not use failed previous generations as a visual master and do not copy the pilot's scene composition.
+- Attach the approved Pair 1 panorama as the Campaign Visual Master; it controls campaign rendering, light, colour, materiality and contrast only, not this pair's composition.
+- Attach the approved Pedro COM-09 MASTER image; it controls Pedro's identity only.
+- Attach the original Guardian logo file `guardian-logo-original.png`; it is used only on slide 8, the final slide of the complete carousel.
+- Do not attach the alarm-central reference to this pair.
+- Slide 7 is an intermediate slide: no logo, swipe button or CTA button. Slide 8 receives the logo and the final CTA button “FALE CONOSCO PELO LINK NA BIO →”.
 
 STRICT REJECTION:
 Reject your own composition before output if any copy crosses a zone boundary, enters the copy-exclusion corridor, touches the bleed, becomes illegible, is duplicated, changes wording or is missing. Reject any visible center divider, line, stripe, bar, slab used as separator, border, frame, gutter, blank gap, split-screen/diptych, separate background, duplicated/mirrored photo, change of scene or broken continuity. Reject photo-only output, fake app UI, fake logo, green, low contrast or missing Guardian graphic language.
@@ -636,6 +637,9 @@ NA PALMA DA MÃO.”
 This is the campaign CTA. Make “APP GUARDIAN” and “NA PALMA DA MÃO” the most prominent phrases, with bold, high-contrast display type. Keep the complete CTA inside the RIGHT 702-UNIT COPY COLUMN. The words “NA PALMA DA MÃO” must be white on a Guardian-red slab or navy on white — NEVER red text on navy. Use the attached OFFICIAL GUARDIAN LOGO image reference as an exact asset, placed visibly in the lower logo area of slide 8. Preserve its exact lettering, symbol, proportions and colours; do not redraw, retype or approximate. If the model distorts it, leave a clean reserved region and apply the original file in post-production. Do not omit the logo from the final slide.
 
 FINAL CTA BUTTON — SLIDE 8 ONLY:
+Add one clearly identifiable, premium pill-shaped CTA button in the lower portion of slide 8, within its 702-unit copy column and visually coordinated with the official Guardian logo. Render the exact Brazilian Portuguese CTA label “FALE CONOSCO PELO LINK NA BIO →”. It may wrap into two balanced lines — “FALE CONOSCO” / “PELO LINK NA BIO →” — if this improves legibility and fit. Use high-contrast white lettering on a solid Guardian-red (#CB3033) or navy (#04344C) button; keep it comfortably readable on a phone. Keep it separate from the main headline, do not overlap the logo and do not move it into the central copy-exclusion corridor. This is the ONLY CTA button of the complete carousel. Do not add a swipe button to slide 8 or a CTA button to slide 7.
+
+FINAL CTA BUTTON — SLIDE 8 ONLY:
 Add one clearly identifiable, premium pill-shaped CTA button in the lower portion of slide 8, within its 702-unit copy column and visually coordinated with the official Guardian logo. Render the exact Brazilian Portuguese label “FALE CONOSCO PELO LINK NA BIO →”. The button may use two balanced lines — “FALE CONOSCO” / “PELO LINK NA BIO →” — if this improves legibility and fit. Use high-contrast white lettering on a solid Guardian-red (#CB3033) or navy (#04344C) button; keep it compact but comfortably readable on a phone. It must look like a deliberate advertising CTA, not an app control. Keep it separate from the main headline, do not overlap the logo, and do not move it into the central copy-exclusion corridor. This is the ONLY CTA button of the carousel. Do not add a swipe button to slide 8 and do not add any CTA button to slide 7.
 
 FINAL SELF-CHECK BEFORE RETURNING THE IMAGE:
@@ -646,6 +650,8 @@ FINAL SELF-CHECK BEFORE RETURNING THE IMAGE:
 - Is the 160-unit central text exclusion respected as 80 units on each side of the seam?
 - Is all copy exact, once only, readable, and free of the crop bleed?
 - Is the same single image and global composition continuous through the crop coordinate, with absolutely no visible divider, stripe, bar, border, gutter or blank gap?
+- Is the original logo present on slide 8 only, and is the final CTA button “FALE CONOSCO PELO LINK NA BIO →” clearly visible?
+- Is slide 7 free of logo, swipe and CTA buttons?
 - Are the Guardian palette, typography, logo restrictions and ad graphics correct?
 If any answer is no, redesign the composition before generating. Never solve a fit problem by breaking the safe zones or omitting the copy.
 ```
