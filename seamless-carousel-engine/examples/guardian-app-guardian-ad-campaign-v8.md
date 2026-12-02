@@ -1,7 +1,7 @@
 # Guardian — App Guardian
 ## Campanha publicitária v8 · copy até 65%, logo e CTA de swipe
 
-**Status:** direção ativa a partir de 02/12/2026. Cada prompt gera uma única cena 16:9 com três retângulos-guia invisíveis: origem 2400 × 1350; crop central 2160 × 1350; área protegida 1940 × 1250. O vão central sem texto mede 160 px (80 px por lado). Cada slide conserva uma safe zone de 890 × 1250, mas a coluna de copy fica limitada a 702 × 1250 — exatamente 65% da largura final de 1080 px — centralizada dentro da safe zone. Em todo carrossel de dois ou mais slides, a capa leva o botão “Arraste para o lado →” e o logo oficial do cliente; o último slide também leva o logo oficial. A origem é uma única arte panorâmica contínua: a mesma imagem-base, cena, enquadramento e composição global atravessam os dois recortes. Somente a copy muda entre o slide esquerdo e o direito. A emenda é invisível e nunca recebe linha, faixa, barra, borda, gutter ou espaço vazio. O aplicativo se chama **App Guardian**; “condomínio na palma da mão” é benefício, não nome do produto.  
+**Status:** direção ativa a partir de 02/12/2026. Cada prompt gera uma única cena 16:9 com três retângulos-guia invisíveis: origem 2400 × 1350; crop central 2160 × 1350; área protegida 1940 × 1250. O vão central sem texto mede 160 px (80 px por lado). Cada slide conserva uma safe zone de 890 × 1250, mas a coluna de copy fica limitada a 702 × 1250 — exatamente 65% da largura final de 1080 px — centralizada dentro da safe zone. Em todo carrossel de dois ou mais slides, somente a capa do carrossel inteiro (slide 1) leva o logo oficial e o botão “Arraste para o lado →”; somente o último slide do carrossel inteiro (slide 8) leva novamente o logo oficial e um botão/pill de CTA “FALE CONOSCO PELO LINK NA BIO →”. Os pares intermediários não repetem logo, botão de swipe nem botão de CTA. A origem é uma única arte panorâmica contínua: a mesma imagem-base, cena, enquadramento e composição global atravessam os dois recortes. Somente a copy muda entre o slide esquerdo e o direito. A emenda é invisível e nunca recebe linha, faixa, barra, borda, gutter ou espaço vazio. O aplicativo se chama **App Guardian**; “condomínio na palma da mão” é benefício, não nome do produto.  
 **Entrega exigida:** quatro prompts autônomos, cada um pronto para colar separadamente no Google Flow / Nano Banana 2.1 e gerar um panorama 16:9. Os quatro panoramas produzem oito artes independentes de 1080 × 1350 px. Nenhum slide pode ser entregue como fotografia isolada.
 
 ## 1. Papel da imagem e papel do design
@@ -24,8 +24,9 @@ A v2 errou porque mandou o Flow produzir uma fotografia sem texto e sem grafismo
 
 ### Acabamento universal obrigatório de carrossel — todos os clientes
 Para qualquer carrossel social com dois ou mais slides, independente da marca ou do setor:
-- A capa deve conter um botão/pill de navegação com a frase localizada para o idioma do público (PT-BR padrão: “Arraste para o lado”) e uma seta simples apontando para a direita.
-- A capa deve exibir o logo oficial da marca; o último slide também deve exibir o logo oficial.
+- Somente o slide 1 do carrossel inteiro deve conter o logo oficial e o botão/pill “Arraste para o lado →”.
+- Somente o último slide do carrossel inteiro deve conter novamente o logo oficial e um botão/pill com CTA comercial (PT-BR padrão: “FALE CONOSCO PELO LINK NA BIO →”).
+- Não repetir logo, botão de swipe ou CTA final nos slides intermediários. Em carrosséis gerados em vários prompts/pares, não reiniciar a regra em cada par: slides 3, 5 e 7 são intermediários, não novas capas.
 - Usar o arquivo original do cliente como referência visual/asset, sem redesenhar, reescrever, distorcer ou trocar cores. Se o gerador não mantiver a fidelidade do arquivo, reservar a área e aplicar o logo original em pós-produção. O resultado final nunca pode ficar sem o logo.
 - O botão de navegação deve ser legível, discreto e claramente identificável como instrução de swipe; não deve competir com a headline nem parecer controle de interface de aplicativo.
 
@@ -139,7 +140,7 @@ As orientações abaixo descrevem a peça final, não apenas a fotografia de fun
 
 **Fotografia:** ambiente comum residencial convidativo; Pedro e interlocutor em segundo plano, composição aberta, deixando área suficiente para tipografia. Foto com presença, não wallpaper vazio.
 
-**Composição:** esta é a peça de conversão, não apenas uma assinatura de campanha. Usar uma grande placa vermelha diagonal como suporte para a CTA completa, em tipografia branca: “CONHEÇA O APP GUARDIAN / E TENHA O CONDOMÍNIO / NA PALMA DA MÃO.”. Fazer “APP GUARDIAN” e “NA PALMA DA MÃO” dominarem a hierarquia, com quebras expressivas e leitura imediata. “NA PALMA DA MÃO” deve ser branca sobre Red Slab Guardian ou navy sobre branco; nunca vermelha sobre navy. Aplicar o arquivo oficial Guardian fornecido como referência no rodapé, sem redesenhar, reescrever, estilizar ou aproximar o logo. Não inventar telefone, URL, WhatsApp ou oferta; a chamada é conhecer o app.
+**Composição:** esta é a peça de conversão final. Usar uma grande placa vermelha diagonal como suporte para a CTA principal completa, em tipografia branca: “CONHEÇA O APP GUARDIAN / E TENHA O CONDOMÍNIO / NA PALMA DA MÃO.”. Fazer “APP GUARDIAN” e “NA PALMA DA MÃO” dominarem a hierarquia, com quebras expressivas e leitura imediata. “NA PALMA DA MÃO” deve ser branca sobre Red Slab Guardian ou navy sobre branco; nunca vermelha sobre navy. Aplicar o arquivo oficial Guardian fornecido como referência no rodapé, sem redesenhar, reescrever, estilizar ou aproximar o logo. Incluir abaixo/ao lado, dentro da coluna máxima de 702 px, um botão/pill de CTA comercial com a copy exata “FALE CONOSCO PELO LINK NA BIO →”. O botão deve ter contraste alto, área de toque visualmente clara e escala legível em celular, sem competir com a CTA principal nem sobrepor o logo. Esse é o único botão de CTA comercial do carrossel inteiro; o slide 7 não recebe botão, swipe ou logo. Não inventar telefone, URL ou WhatsApp.
 
 ## 6. Prompts executáveis — quatro prompts independentes para Google Flow
 
@@ -227,7 +228,7 @@ TYPOGRAPHY:
 Use Archivo Black / Archivo 900 for display and DM Sans 700 for supporting copy. These are provisional campaign choices, NOT official Guardian fonts. Maintain this exact typographic pairing and voice across all four panoramas. Use strong but legible display scale, deliberate line breaks, optical balance and consistent hierarchy. Do not stretch, compress, outline, bevel, extrude or shrink text to force a fit. If copy does not fit, redesign its line breaks and composition inside the assigned 702-unit maximum column; never move it outside the safe zone, omit words or make it tiny. Preserve every Portuguese accent, punctuation mark and approved word exactly.
 
 LOGO:
-Never generate, imitate or approximate the Guardian logo. The official logo must appear on slide 1 and slide 8 only, using the attached original logo asset/reference. Preserve its source artwork exactly; do not retype, redraw, distort or recolour it. Keep both logo placements inside their respective safe zones. If native placement is inaccurate, reserve the area and apply the original asset after generation. No fake wordmark or placeholder.
+Never generate, imitate or approximate the Guardian logo. The official logo must appear only on slide 1 (the cover of the complete carousel) and slide 8 (the final slide of the complete carousel), using the attached original logo asset/reference. Preserve its source artwork exactly; do not retype, redraw, distort or recolour it. Keep both logo placements inside their respective safe zones. Do not place the logo on slides 2–7. If native placement is inaccurate, reserve the area and apply the original asset after generation. No fake wordmark or placeholder.
 
 TEXT ACCURACY:
 Render each supplied copy block exactly once, in Brazilian Portuguese. Do not paraphrase, translate, duplicate, complete, abbreviate or invent copy. No extra slogans, claims, labels, numbers, URLs, phone numbers, testimonials, interface text or notifications.
@@ -279,7 +280,7 @@ FINAL SELF-CHECK BEFORE RETURNING THE IMAGE:
 - Is the 160-unit central text exclusion respected as 80 units on each side of the seam?
 - Is every text line at most 702 reference units wide (65% of one 1080 px slide), centered inside its 890-unit safe zone?
 - Does slide 1 contain both the official Guardian logo and the “ARRASTE PARA O LADO →” pill?
-- Does slide 8 contain the official Guardian logo?
+- Does slide 8 contain the official Guardian logo and the only final CTA button “FALE CONOSCO PELO LINK NA BIO →”?
 - Does slide 5 reproduce the exact user-supplied alarm central reference instead of generic equipment?
 - Is all copy exact, once only, readable, and free of the crop bleed?
 - Is the same single image and global composition continuous through the crop coordinate, with absolutely no visible divider, stripe, bar, border, gutter or blank gap?
@@ -633,6 +634,9 @@ E TENHA O CONDOMÍNIO
 NA PALMA DA MÃO.”
 
 This is the campaign CTA. Make “APP GUARDIAN” and “NA PALMA DA MÃO” the most prominent phrases, with bold, high-contrast display type. Keep the complete CTA inside the RIGHT 702-UNIT COPY COLUMN. The words “NA PALMA DA MÃO” must be white on a Guardian-red slab or navy on white — NEVER red text on navy. Use the attached OFFICIAL GUARDIAN LOGO image reference as an exact asset, placed visibly in the lower logo area of slide 8. Preserve its exact lettering, symbol, proportions and colours; do not redraw, retype or approximate. If the model distorts it, leave a clean reserved region and apply the original file in post-production. Do not omit the logo from the final slide.
+
+FINAL CTA BUTTON — SLIDE 8 ONLY:
+Add one clearly identifiable, premium pill-shaped CTA button in the lower portion of slide 8, within its 702-unit copy column and visually coordinated with the official Guardian logo. Render the exact Brazilian Portuguese label “FALE CONOSCO PELO LINK NA BIO →”. The button may use two balanced lines — “FALE CONOSCO” / “PELO LINK NA BIO →” — if this improves legibility and fit. Use high-contrast white lettering on a solid Guardian-red (#CB3033) or navy (#04344C) button; keep it compact but comfortably readable on a phone. It must look like a deliberate advertising CTA, not an app control. Keep it separate from the main headline, do not overlap the logo, and do not move it into the central copy-exclusion corridor. This is the ONLY CTA button of the carousel. Do not add a swipe button to slide 8 and do not add any CTA button to slide 7.
 
 FINAL SELF-CHECK BEFORE RETURNING THE IMAGE:
 - Is this one continuous scene across the complete 16:9 canvas?
