@@ -75,41 +75,37 @@ Não entregar uma fotografia vazia quando o usuário pede um anúncio final. Dis
 - **Modo image-only:** somente quando o usuário pedir fotografia-base, asset visual ou fundo sem texto. Não usar esse modo como entrega final quando o briefing pede anúncio completo.
 - Em todas as modalidades, usar a mesma família, papéis, escala relativa, tracking, leading, margem, cores e tratamento em todos os slides. Não permitir que cada geração invente uma fonte.
 - Respeitar a fonte oficial quando houver. Se o Brand Profile não declarar fonte, escolher uma direção provisória, documentar que não é oficial e manter a escolha em todos os slides.
-Para a campanha Guardian/App Guardian, documentada em `examples/guardian-app-guardian-ad-campaign-v6.md`, o Brand Profile não identifica uma fonte oficial. Usar **Archivo Black / Archivo 900** para display e **DM Sans 600–700** para apoio e CTA, como direção provisória desta campanha, não como tipografia oficial. A antiga direção Manrope/native-ad está obsoleta.
+Para a campanha Guardian/App Guardian, documentada em `examples/guardian-app-guardian-ad-campaign-v7.md`, o Brand Profile não identifica uma fonte oficial. Usar **Archivo Black / Archivo 900** para display e **DM Sans 600–700** para apoio e CTA, como direção provisória desta campanha, não como tipografia oficial. A antiga direção Manrope/native-ad está obsoleta.
 Na campanha App Guardian, a identidade cromática deve estar presente no próprio anúncio: navy em grandes planos/máscaras, vermelho como Red Slab/diagonal tipográfica, branco como cor principal de texto e ciano apenas como marcador de precisão quando houver função visual clara. Cada arte precisa conter uma composição gráfica própria — tipografia display, recortes fotográficos e formas sólidas — e não apenas texto sobre fotografia. Não exigir todos os efeitos em cada slide:
 A campanha App Guardian é uma exceção deliberada ao modo hybrid/editable padrão: o usuário quer ver a copy e os elementos gráficos dentro da imagem gerada no Flow, portanto executar primeiro em native-ad. Cada metade do panorama deve sair como anúncio completo, com headline literal, tipografia display, Red Slabs, Navy Cutouts, recortes fotográficos e hierarquia publicitária. O SVG editável é fallback exclusivo para corrigir erros de caracteres ou logo, preservando o restante da composição. A primeira dupla deve ser um piloto publicitário completo: slides 1 e 2 com fotografia, copy, formas gráficas, tratamento cromático e logo original reservado para aplicação do arquivo oficial. O slide 2 deve apresentar o nome App Guardian; “condomínio na palma da mão” é benefício, não nome de produto. O slide 8 deve usar a CTA aprovada “Conheça o App Guardian e tenha o condomínio na palma da mão.” Não aprovar nem mostrar apenas o panorama fotográfico como peça pronta. Salvar a imagem aprovada como Campaign Visual Master.
 - O logo oficial pode ser inserido depois a partir do arquivo original; nunca pedir ao modelo para redesenhá-lo.
 
-#### Geometria de cada par — duas pranchas 4:5 dentro de uma origem 16:9
+#### Geometria Guardian — três retângulos invisíveis em uma origem 16:9
 
-O prompt solicita uma única imagem horizontal `16:9`, mas a arte é desenhada sobre duas pranchas verticais invisíveis de `4:5`, lado a lado. Cada prancha recebe sua copy independente. A imagem inteira é uma única cena contínua, não um diptych.
+Para a campanha Guardian App Guardian v7, cada prompt deve gerar uma única imagem horizontal 16:9. A composição usa três retângulos concêntricos de referência, invisíveis no resultado:
 
-**Ordem matemática obrigatória:**
-1. Fazer o corte central horizontal da origem 16:9 para obter o master `8:5`.
-2. Dividir o master 8:5 exatamente ao meio, na vertical.
-3. Exportar cada metade em `1080 × 1350 px` (`4:5`).
-4. Nunca dividir a origem 16:9 diretamente ao meio antes de fazer o crop central.
+1. **Retângulo 1 — origem:** 2400 × 1350 unidades (16:9).
+2. **Retângulo 2 — crop final:** 2160 × 1350 unidades, centralizado em x=120–2280 e y=0–1350. Os 120 px externos de cada lado são sangria descartável. O crop contém duas pranchas finais 4:5: esquerda x=120–1200; direita x=1200–2280.
+3. **Retângulo 3 — área interna protegida:** 1940 × 1250 unidades, centralizado no crop, em x=230–2170 e y=50–1300.
 
-Exemplo em 3840 × 2160: o master retido mede 3456 × 2160 e ocupa x=192–3648; as bordas x=0–192 e x=3648–3840 são sangria descartável de 5% em cada lado. A prancha esquerda é x=192–1920; a direita x=1920–3648. Cada uma mede 1728 × 2160, exatamente 4:5.
+**Vão central de copy:** a emenda está em x=1200. Reservar um corredor sem texto de 160 px, de x=1120 a x=1280 — exatamente 80 px para cada lado da emenda. Esse corredor já está descontado do retângulo interno; não descontar outra margem de 160 px nas bordas externas.
 
-| Área na origem 16:9 | Função |
-|---|---|
-| x=0–5% | sangria lateral esquerda, sem conteúdo essencial |
-| x=5–50% | frame esquerdo, post A |
-| x=50% | emenda real entre os posts |
-| x=50–95% | frame direito, post B |
-| x=95–100% | sangria lateral direita, sem conteúdo essencial |
+**Zonas de copy independentes:**
+- Slide esquerdo: x=230–1120, y=50–1300; largura útil 890 px.
+- Slide direito: x=1280–2170, y=50–1300; largura útil 890 px.
 
-**Composição no prompt:**
-- Tratar os dois frames como duas pranchas de design independentes dentro de uma fotografia panorâmica única.
-- Frame esquerdo: copy A completa dentro da sua safe zone. Frame direito: copy B completa dentro da sua safe zone. Não dividir uma frase entre os dois.
-- A cena, câmera, perspectiva, arquitetura, luz e momento são contínuos de ponta a ponta. Não criar duas fotos, ambientes ou enquadramentos.
-- Definir pelo menos um *bridge element* que atravesse intencionalmente x=50% — uma faixa diagonal Guardian, plano arquitetônico, corrimão, balcão, braço/objeto ou outro elemento narrativo. A continuação deve coincidir em direção, escala, perspectiva, cor, material e luz.
-- O elemento que atravessa pode ser fotográfico ou gráfico. Ele conecta os posts no swipe, mas nunca carrega texto obrigatório. Não cortar rostos, logotipos, nomes do app, telas ou detalhes críticos pela emenda.
-- Manter copy, logo e elementos essenciais fora da sangria de 5% e afastados da emenda central. Não desenhar borda, gutter, moldura, linha divisória, marca de corte ou número.
-- Cada crop precisa funcionar sozinho no feed e também revelar continuidade quando o usuário deslizar para o próximo.
+Cada caractere, acento, pontuação, bloco de texto e forma gráfica que carregue texto deve permanecer inteiramente na zona do slide correspondente. Elementos de fotografia e grafismos sem texto podem atravessar a emenda quando forem o bridge element.
 
-O fatiador `vector-studio/slice_panorama.py` já calcula o crop pela dimensão real do arquivo, normaliza para `2160 × 1350` e divide em duas imagens `1080 × 1350`. Não inventar pixels de corte nem deformar a imagem.
+**Percentuais para renderizações com resolução diferente de 2400 × 1350:**
+- Crop central: x=5%–95%, y=0%–100%.
+- Área interna: x=9,5833%–90,4167%, y=3,7037%–96,2963%.
+- Copy esquerda: x=9,5833%–46,6667%, y=3,7037%–96,2963%.
+- Copy direita: x=53,3333%–90,4167%, y=3,7037%–96,2963%.
+- Corredor sem texto: x=46,6667%–53,3333%.
+
+Guias são instruções geométricas, não elementos gráficos: jamais desenhar molduras, retângulos, bordas, divisores, gutters visíveis, linhas de corte, números ou rótulos.
+
+**Pós-geração:** o fatiador vector-studio/slice_panorama.py faz crop central da origem 16:9 para master 2160 × 1350 e divide em duas imagens 1080 × 1350. Executar com --slides 2 --slide-width 1080 --slide-height 1350 --fit cover. O script calcula a janela com base nos pixels reais; não fixar coordenadas de origem nem esticar a imagem. Depois, verificar se a composição respeitou as zonas da copy — corte matemático correto não corrige texto fora de área.
 
 ### Rota B — um panorama longo para vários slides
 
@@ -245,6 +241,6 @@ Quando o fluxo for executado, entregar master editável, PNGs individuais, previ
 
 ## Brief ativo — campanha Guardian App Guardian
 
-Para a campanha atual de oito slides da Guardian, usar o briefing específico [Guardian — App Guardian / campanha publicitária v6](./examples/guardian-app-guardian-ad-campaign-v6.md). Não usar os briefings v3, v4 e v5, que foram descontinuados.
+Para a campanha atual de oito slides da Guardian, usar o briefing específico [Guardian — App Guardian / campanha publicitária v6](./examples/guardian-app-guardian-ad-campaign-v7.md). Não usar os briefings v3, v4 e v5, que foram descontinuados.
 
-Cada prompt gera uma única cena contínua 16:9 com dois frames 4:5 invisíveis; cada frame tem sua própria copy, e pelo menos um elemento fotográfico ou gráfico cruza a emenda central como bridge element. O corte é primeiro para 8:5 e só depois dividido em duas metades 4:5. A progressão é: slide 1 apresenta a dor; slide 2 apresenta o App Guardian e o benefício “condomínio na palma da mão”; slides 3–4 contextualizam a operação; slides 5–6 mostram monitoramento de dispositivos e avisos sobre eventos importantes; slide 7 apresenta o benefício para a gestão; slide 8 usa a CTA “Conheça o App Guardian e tenha o condomínio na palma da mão.”
+Cada prompt gera uma única cena contínua 16:9 com dois frames 4:5 invisíveis e copy independente. Aplicar o gabarito Guardian de três retângulos: origem 2400×1350; crop central 2160×1350; área interna 1940×1250; vão central sem copy de 160 px (80 px por lado); zonas de copy de 890×1250 por slide. O fatiador normaliza para 2160×1350 e então divide em duas metades 1080×1350. A progressão é: slide 1 apresenta a dor; slide 2 apresenta o App Guardian e o benefício “condomínio na palma da mão”; slides 3–4 contextualizam a operação; slides 5–6 mostram monitoramento de dispositivos e avisos sobre eventos importantes; slide 7 apresenta o benefício para a gestão; slide 8 usa a CTA “Conheça o App Guardian e tenha o condomínio na palma da mão.”
