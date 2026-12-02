@@ -284,8 +284,7 @@ FINAL SELF-CHECK BEFORE RETURNING THE IMAGE:
 - Is the 160-unit central text exclusion respected as 80 units on each side of the seam?
 - Is every text line at most 702 reference units wide (65% of one 1080 px slide), centered inside its 890-unit safe zone?
 - Does slide 1 contain both the official Guardian logo and the “ARRASTE PARA O LADO →” pill?
-- Does slide 8 contain the official Guardian logo and the only final CTA button “FALE CONOSCO PELO LINK NA BIO →”?
-- Does slide 5 reproduce the exact user-supplied alarm central reference instead of generic equipment?
+- Is slide 2 free of a duplicate logo, swipe button or final CTA button?
 - Is all copy exact, once only, readable, and free of the crop bleed?
 - Is the same single image and global composition continuous through the crop coordinate, with absolutely no visible divider, stripe, bar, border, gutter or blank gap?
 - Are the Guardian palette, typography, logo restrictions and ad graphics correct?
@@ -404,7 +403,7 @@ FINAL SELF-CHECK BEFORE RETURNING THE IMAGE:
 - Is the 160-unit central text exclusion respected as 80 units on each side of the seam?
 - Is all copy exact, once only, readable, and free of the crop bleed?
 - Is the same single image and global composition continuous through the crop coordinate, with absolutely no visible divider, stripe, bar, border, gutter or blank gap?
-- Are the Guardian palette, typography, logo restrictions and ad graphics correct?
+- Are the Guardian palette, typography and advertising graphics correct, with no logo, swipe button or CTA button on slides 3 and 4?
 If any answer is no, redesign the composition before generating. Never solve a fit problem by breaking the safe zones or omitting the copy.
 ```
 
@@ -524,7 +523,7 @@ FINAL SELF-CHECK BEFORE RETURNING THE IMAGE:
 - Is the 160-unit central text exclusion respected as 80 units on each side of the seam?
 - Is all copy exact, once only, readable, and free of the crop bleed?
 - Is the same single image and global composition continuous through the crop coordinate, with absolutely no visible divider, stripe, bar, border, gutter or blank gap?
-- Are the Guardian palette, typography, logo restrictions and ad graphics correct?
+- Are the Guardian palette, typography and advertising graphics correct, with no Guardian logo, swipe button or CTA button on slides 5 and 6?
 If any answer is no, redesign the composition before generating. Never solve a fit problem by breaking the safe zones or omitting the copy.
 ```
 
@@ -638,9 +637,6 @@ This is the campaign CTA. Make “APP GUARDIAN” and “NA PALMA DA MÃO” the
 
 FINAL CTA BUTTON — SLIDE 8 ONLY:
 Add one clearly identifiable, premium pill-shaped CTA button in the lower portion of slide 8, within its 702-unit copy column and visually coordinated with the official Guardian logo. Render the exact Brazilian Portuguese CTA label “FALE CONOSCO PELO LINK NA BIO →”. It may wrap into two balanced lines — “FALE CONOSCO” / “PELO LINK NA BIO →” — if this improves legibility and fit. Use high-contrast white lettering on a solid Guardian-red (#CB3033) or navy (#04344C) button; keep it comfortably readable on a phone. Keep it separate from the main headline, do not overlap the logo and do not move it into the central copy-exclusion corridor. This is the ONLY CTA button of the complete carousel. Do not add a swipe button to slide 8 or a CTA button to slide 7.
-
-FINAL CTA BUTTON — SLIDE 8 ONLY:
-Add one clearly identifiable, premium pill-shaped CTA button in the lower portion of slide 8, within its 702-unit copy column and visually coordinated with the official Guardian logo. Render the exact Brazilian Portuguese label “FALE CONOSCO PELO LINK NA BIO →”. The button may use two balanced lines — “FALE CONOSCO” / “PELO LINK NA BIO →” — if this improves legibility and fit. Use high-contrast white lettering on a solid Guardian-red (#CB3033) or navy (#04344C) button; keep it compact but comfortably readable on a phone. It must look like a deliberate advertising CTA, not an app control. Keep it separate from the main headline, do not overlap the logo, and do not move it into the central copy-exclusion corridor. This is the ONLY CTA button of the carousel. Do not add a swipe button to slide 8 and do not add any CTA button to slide 7.
 
 FINAL SELF-CHECK BEFORE RETURNING THE IMAGE:
 - Is this one continuous scene across the complete 16:9 canvas?
