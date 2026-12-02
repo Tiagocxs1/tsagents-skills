@@ -1,7 +1,7 @@
 # Guardian — App Guardian
 ## Campanha publicitária v8 · copy até 65%, logo e CTA de swipe
 
-**Status:** direção ativa a partir de 02/12/2026. Cada prompt gera uma única cena 16:9 com três retângulos-guia invisíveis: origem 2400 × 1350; crop central 2160 × 1350; área protegida 1940 × 1250. O vão central sem texto mede 160 px (80 px por lado). Cada slide conserva uma safe zone de 890 × 1250, mas a coluna de copy fica limitada a 702 × 1250 — exatamente 65% da largura final de 1080 px — centralizada dentro da safe zone. Em todo carrossel de dois ou mais slides, a capa leva o botão “Arraste para o lado →” e o logo oficial do cliente; o último slide também leva o logo oficial. A cena continua de um frame para o outro; cada frame tem sua própria copy e pelo menos um elemento visual de ligação atravessa a emenda. O aplicativo se chama **App Guardian**; “condomínio na palma da mão” é benefício, não nome do produto.  
+**Status:** direção ativa a partir de 02/12/2026. Cada prompt gera uma única cena 16:9 com três retângulos-guia invisíveis: origem 2400 × 1350; crop central 2160 × 1350; área protegida 1940 × 1250. O vão central sem texto mede 160 px (80 px por lado). Cada slide conserva uma safe zone de 890 × 1250, mas a coluna de copy fica limitada a 702 × 1250 — exatamente 65% da largura final de 1080 px — centralizada dentro da safe zone. Em todo carrossel de dois ou mais slides, a capa leva o botão “Arraste para o lado →” e o logo oficial do cliente; o último slide também leva o logo oficial. A origem é uma única arte panorâmica contínua: a mesma imagem-base, cena, enquadramento e composição global atravessam os dois recortes. Somente a copy muda entre o slide esquerdo e o direito. A emenda é invisível e nunca recebe linha, faixa, barra, borda, gutter ou espaço vazio. O aplicativo se chama **App Guardian**; “condomínio na palma da mão” é benefício, não nome do produto.  
 **Entrega exigida:** quatro prompts autônomos, cada um pronto para colar separadamente no Google Flow / Nano Banana 2.1 e gerar um panorama 16:9. Os quatro panoramas produzem oito artes independentes de 1080 × 1350 px. Nenhum slide pode ser entregue como fotografia isolada.
 
 ## 1. Papel da imagem e papel do design
@@ -164,7 +164,7 @@ GOOGLE FLOW / NANO BANANA 2.1
 ONE LANDSCAPE 16:9 IMAGE — ONE OUTPUT — NATIVE AD MODE
 
 MISSION — FINISHED ADVERTISEMENT, NOT SOURCE PHOTOGRAPHY
-Create one finished, high-impact advertising panorama containing two complete, independent 4:5 advertisements. The panorama is one coherent scene, not a diptych. Both frames must contain their exact Portuguese copy, bold display typography, Guardian graphic language and integrated photography. Never return a photo-only image, blank photo, moodboard, mockup, storyboard or collage.
+Create ONE finished advertising artwork as a single uninterrupted 16:9 panoramic composition. It will later be cropped into two 4:5 posts, but it must never look like two independent posters joined together. Use one shared image, one scene, one camera view, one background and one continuous global graphic composition across the full canvas. The same photographic/illustrative content and design treatment must flow naturally from the left crop into the right crop. The ONLY intentional content change between the two resulting slides is the copy assigned to each crop. Never return a diptych, split-screen, two separate photos, mirrored/duplicated backgrounds, blank gap, divider, frame, collage, moodboard, mockup or storyboard.
 
 THREE-RECTANGLE GEOMETRY LOCK — NON-NEGOTIABLE
 Use a reference master canvas of 2400 × 1350 units (16:9). If the rendered file has another pixel resolution, scale every coordinate proportionally; do not change the geometry or proportions. These three rectangles are invisible layout guides. NEVER draw their outlines, grids, crop marks, labels or guides.
@@ -184,7 +184,7 @@ Reference coordinates on Rectangle 1: x=230 to x=2170; y=50 to y=1300.
 All copy, text-bearing shapes and essential information must remain inside this rectangle.
 
 CENTRAL COPY EXCLUSION — 160 UNITS TOTAL:
-The seam is x=1200. Keep an empty 160-unit text corridor around it: x=1120 to x=1280. This is 80 units of clear margin on the LEFT of the seam and 80 units on the RIGHT. This 160-unit gap is already deducted from the 1940-unit inner frame; do not deduct another 160 units from the outside edges.
+The seam is x=1200. Reserve x=1120 to x=1280 as a COPY-EXCLUSION corridor only: 80 units on each side of the crop coordinate contain no letters or text-bearing graphics. This is NOT a blank visual gap. The same photograph, background, architecture, lighting, texture and continuous graphic composition must remain visible and uninterrupted through this entire corridor. Never insert a divider, stripe, bar, border, gutter, blank area or change of scene there. This corridor is already deducted from the 1940-unit inner frame; do not deduct another 160 units from the outside edges.
 
 EXACT COPY ZONES — ONE ZONE PER FINAL SLIDE:
 LEFT FRAME / SLIDE 1 — OUTER SAFE ZONE: x=230–1120, y=50–1300 (890 × 1250).
@@ -212,7 +212,7 @@ One plausible contemporary Brazilian residential condominium in Greater Florian�
 
 GUARDIAN COLOUR SYSTEM:
 - Navy #04344C: substantial architectural backdrop, strong typography field and cutout planes.
-- Guardian red #CB3033: bold diagonal slab, angular banner, visual anchor and bridge shape.
+- Guardian red #CB3033: bold diagonal slab, angular banner and visual anchor within the continuous composition; never a seam divider.
 - White #FFFFFF: primary headline and support copy.
 - Slate #506A76: material/shadow treatment only; never low-contrast small text on navy.
 - Cyan #00FFFF: tiny functional precision accent only; never neon glow or dominant decoration.
@@ -220,7 +220,7 @@ GUARDIAN COLOUR SYSTEM:
 Use only high-contrast text pairs: white on navy, white on red, or navy on white. Never red text on navy for essential copy.
 
 GRAPHIC LANGUAGE:
-Use visible, purposeful design elements: oversized display words, large asymmetric navy cutouts, broad Guardian-red angular slabs, architectural masks and photo cutouts with believable depth. Each slide must look like a finished advertising poster, not a UI, report or presentation. Vary composition between the two frames while preserving the same visual language. At least one meaningful physical or graphic bridge crosses the central seam continuously; it must carry no text.
+Use visible, purposeful design elements as ONE integrated panoramic composition: oversized display words, large asymmetric navy cutouts, broad Guardian-red angular slabs, architectural masks and photo cutouts with believable depth. The global composition, image treatment and graphic shapes must flow continuously across both future crops; do not design a separate layout for each half. The two copy blocks occupy their own 702-unit columns, but the image and overall artwork remain one shared composition. Do not create any line, bar, strip, border, frame, gutter, empty panel or colour break to mark the crop coordinate. Do not invent a bridge element or add a graphic solely to point at the center seam.
 Do not add HUDs, dashboards, wireframes, concentric circles, targets, decorative grids, repeated cards, slide numbers, footers, micro-labels, fake controls or ornamental lines without a clear function.
 
 TYPOGRAPHY:
@@ -233,16 +233,16 @@ TEXT ACCURACY:
 Render each supplied copy block exactly once, in Brazilian Portuguese. Do not paraphrase, translate, duplicate, complete, abbreviate or invent copy. No extra slogans, claims, labels, numbers, URLs, phone numbers, testimonials, interface text or notifications.
 
 SCENE CONTINUITY:
-Both frames are two adjacent windows into ONE physical moment, with one camera position, one perspective, one architectural space, one lighting setup, one horizon and one colour treatment. The scene must continue naturally across x=50% of the source. The chosen bridge element must match perfectly in contour, scale, direction, perspective, colour, material and lighting across the seam. Never create two camera views, two separate rooms or two independent photographs.
+The full 16:9 source is ONE uninterrupted photograph/scene and ONE global art composition, viewed through a single camera position, perspective, architectural space, horizon, lighting setup and colour treatment. The left and right crops are simply two adjacent portions of this same image. Preserve all scene geometry, background, light and graphic layers seamlessly across x=50%. The seam is only a later mathematical crop and must be visually undetectable. The copy changes between crops; the image and composition do not. Never create two camera views, separate rooms, separate photographs, split-screen panels, or any visible divider, stripe, bar, border, gutter, blank gap or center marker. The copy-exclusion corridor stays visually filled by the same scene.
 
 REFERENCE CONTROL:
 For a frame containing Pedro, attach the approved Pedro COM-09 MASTER image. It controls Pedro's identity only. After Pair 1 is approved, attach that approved panorama as Campaign Visual Master to Pairs 2–4; it controls the campaign's rendering, light, colour, materiality and contrast only. Attach the official Guardian logo reference to Pair 1 and Pair 4; attach the real alarm-central reference to Pair 3. The current pair prompt controls its own scene, action and layout. Do not use failed previous generations as a visual master and do not copy the pilot's scene composition.
 
 STRICT REJECTION:
-Reject your own composition before output if any copy crosses a zone boundary, enters the center gap, touches the bleed, becomes illegible, is duplicated, changes wording or is missing. Reject split-screen/diptych, broken scene continuity, absent bridge, photo-only output, fake app UI, fake logo, green, low contrast or missing Guardian graphic language.
+Reject your own composition before output if any copy crosses a zone boundary, enters the copy-exclusion corridor, touches the bleed, becomes illegible, is duplicated, changes wording or is missing. Reject any visible center divider, line, stripe, bar, slab used as separator, border, frame, gutter, blank gap, split-screen/diptych, separate background, duplicated/mirrored photo, change of scene or broken continuity. Reject photo-only output, fake app UI, fake logo, green, low contrast or missing Guardian graphic language.
 
 PAIR 1 — ONE LOBBY MOMENT:
-Create ONE continuous wide shot of a contemporary residential condominium entrance and reception in Greater Florianópolis. The same lobby, glass access doors, reception counter, floor, ceiling and warm interior depth continue from far left to far right. Pedro COM-09 from the attached approved MASTER stands in the LEFT FRAME near its right side, but keep his face and torso fully inside the left 4:5 frame. His arm reaches naturally toward the RIGHT FRAME holding a realistic smartphone; the forearm and phone create the physical visual bridge across the center seam. Keep the phone and hand anatomically intact. CRITICAL: the smartphone screen must be OFF, dark and reflective, or turned away from camera; show absolutely no app interface, icons, labels, notification, text or invented UI. A broad Guardian-red diagonal slab also crosses the center seam behind the phone, with uninterrupted geometry and colour. Keep all copy in the 702-unit columns only; do not let any line approach the center seam. Reserve a compact footer row inside the left safe zone for the official logo and swipe CTA.
+Create ONE continuous wide shot of a contemporary residential condominium entrance and reception in Greater Florianópolis. The same lobby, glass access doors, reception counter, floor, ceiling and warm interior depth continue from far left to far right. Pedro COM-09 from the attached approved MASTER is the human protagonist within this ONE wide lobby scene. Keep his face and body fully intact and naturally placed in the overall composition; do not split his body at the crop coordinate. A realistic smartphone may appear naturally in his hand, but it does not need to reach or cross the center of the panorama. CRITICAL: the smartphone screen must be OFF, dark and reflective, or turned away from camera; show absolutely no app interface, icons, labels, notification, text or invented UI. The same lobby architecture, floor, ceiling, reception, lighting and background continue uninterrupted behind both copy zones. Do not add any line, red bar, diagonal stripe, border or graphic to mark the center crop. Keep all copy inside the 702-unit columns. Reserve the official logo and swipe CTA footer within slide 1's safe zone.
 
 LEFT FRAME — SLIDE 1 — render exactly:
 “O SÍNDICO
@@ -282,7 +282,7 @@ FINAL SELF-CHECK BEFORE RETURNING THE IMAGE:
 - Does slide 8 contain the official Guardian logo?
 - Does slide 5 reproduce the exact user-supplied alarm central reference instead of generic equipment?
 - Is all copy exact, once only, readable, and free of the crop bleed?
-- Does a physical or graphic bridge cross the seam without carrying text?
+- Is the same single image and global composition continuous through the crop coordinate, with absolutely no visible divider, stripe, bar, border, gutter or blank gap?
 - Are the Guardian palette, typography, logo restrictions and ad graphics correct?
 If any answer is no, redesign the composition before generating. Never solve a fit problem by breaking the safe zones or omitting the copy.
 ```
@@ -296,7 +296,7 @@ GOOGLE FLOW / NANO BANANA 2.1
 ONE LANDSCAPE 16:9 IMAGE — ONE OUTPUT — NATIVE AD MODE
 
 MISSION — FINISHED ADVERTISEMENT, NOT SOURCE PHOTOGRAPHY
-Create one finished, high-impact advertising panorama containing two complete, independent 4:5 advertisements. The panorama is one coherent scene, not a diptych. Both frames must contain their exact Portuguese copy, bold display typography, Guardian graphic language and integrated photography. Never return a photo-only image, blank photo, moodboard, mockup, storyboard or collage.
+Create ONE finished advertising artwork as a single uninterrupted 16:9 panoramic composition. It will later be cropped into two 4:5 posts, but it must never look like two independent posters joined together. Use one shared image, one scene, one camera view, one background and one continuous global graphic composition across the full canvas. The same photographic/illustrative content and design treatment must flow naturally from the left crop into the right crop. The ONLY intentional content change between the two resulting slides is the copy assigned to each crop. Never return a diptych, split-screen, two separate photos, mirrored/duplicated backgrounds, blank gap, divider, frame, collage, moodboard, mockup or storyboard.
 
 THREE-RECTANGLE GEOMETRY LOCK — NON-NEGOTIABLE
 Use a reference master canvas of 2400 × 1350 units (16:9). If the rendered file has another pixel resolution, scale every coordinate proportionally; do not change the geometry or proportions. These three rectangles are invisible layout guides. NEVER draw their outlines, grids, crop marks, labels or guides.
@@ -316,7 +316,7 @@ Reference coordinates on Rectangle 1: x=230 to x=2170; y=50 to y=1300.
 All copy, text-bearing shapes and essential information must remain inside this rectangle.
 
 CENTRAL COPY EXCLUSION — 160 UNITS TOTAL:
-The seam is x=1200. Keep an empty 160-unit text corridor around it: x=1120 to x=1280. This is 80 units of clear margin on the LEFT of the seam and 80 units on the RIGHT. This 160-unit gap is already deducted from the 1940-unit inner frame; do not deduct another 160 units from the outside edges.
+The seam is x=1200. Reserve x=1120 to x=1280 as a COPY-EXCLUSION corridor only: 80 units on each side of the crop coordinate contain no letters or text-bearing graphics. This is NOT a blank visual gap. The same photograph, background, architecture, lighting, texture and continuous graphic composition must remain visible and uninterrupted through this entire corridor. Never insert a divider, stripe, bar, border, gutter, blank area or change of scene there. This corridor is already deducted from the 1940-unit inner frame; do not deduct another 160 units from the outside edges.
 
 EXACT COPY ZONES — ONE ZONE PER FINAL SLIDE:
 LEFT FRAME / SLIDE 3 — OUTER SAFE ZONE: x=230–1120, y=50–1300 (890 × 1250).
@@ -344,7 +344,7 @@ One plausible contemporary Brazilian residential condominium in Greater Florian�
 
 GUARDIAN COLOUR SYSTEM:
 - Navy #04344C: substantial architectural backdrop, strong typography field and cutout planes.
-- Guardian red #CB3033: bold diagonal slab, angular banner, visual anchor and bridge shape.
+- Guardian red #CB3033: bold diagonal slab, angular banner and visual anchor within the continuous composition; never a seam divider.
 - White #FFFFFF: primary headline and support copy.
 - Slate #506A76: material/shadow treatment only; never low-contrast small text on navy.
 - Cyan #00FFFF: tiny functional precision accent only; never neon glow or dominant decoration.
@@ -352,7 +352,7 @@ GUARDIAN COLOUR SYSTEM:
 Use only high-contrast text pairs: white on navy, white on red, or navy on white. Never red text on navy for essential copy.
 
 GRAPHIC LANGUAGE:
-Use visible, purposeful design elements: oversized display words, large asymmetric navy cutouts, broad Guardian-red angular slabs, architectural masks and photo cutouts with believable depth. Each slide must look like a finished advertising poster, not a UI, report or presentation. Vary composition between the two frames while preserving the same visual language. At least one meaningful physical or graphic bridge crosses the central seam continuously; it must carry no text.
+Use visible, purposeful design elements as ONE integrated panoramic composition: oversized display words, large asymmetric navy cutouts, broad Guardian-red angular slabs, architectural masks and photo cutouts with believable depth. The global composition, image treatment and graphic shapes must flow continuously across both future crops; do not design a separate layout for each half. The two copy blocks occupy their own 702-unit columns, but the image and overall artwork remain one shared composition. Do not create any line, bar, strip, border, frame, gutter, empty panel or colour break to mark the crop coordinate. Do not invent a bridge element or add a graphic solely to point at the center seam.
 Do not add HUDs, dashboards, wireframes, concentric circles, targets, decorative grids, repeated cards, slide numbers, footers, micro-labels, fake controls or ornamental lines without a clear function.
 
 TYPOGRAPHY:
@@ -365,7 +365,7 @@ TEXT ACCURACY:
 Render each supplied copy block exactly once, in Brazilian Portuguese. Do not paraphrase, translate, duplicate, complete, abbreviate or invent copy. No extra slogans, claims, labels, numbers, URLs, phone numbers, testimonials, interface text or notifications.
 
 SCENE CONTINUITY:
-Both frames are two adjacent windows into ONE physical moment, with one camera position, one perspective, one architectural space, one lighting setup, one horizon and one colour treatment. The scene must continue naturally across x=50% of the source. The chosen bridge element must match perfectly in contour, scale, direction, perspective, colour, material and lighting across the seam. Never create two camera views, two separate rooms or two independent photographs.
+The full 16:9 source is ONE uninterrupted photograph/scene and ONE global art composition, viewed through a single camera position, perspective, architectural space, horizon, lighting setup and colour treatment. The left and right crops are simply two adjacent portions of this same image. Preserve all scene geometry, background, light and graphic layers seamlessly across x=50%. The seam is only a later mathematical crop and must be visually undetectable. The copy changes between crops; the image and composition do not. Never create two camera views, separate rooms, separate photographs, split-screen panels, or any visible divider, stripe, bar, border, gutter, blank gap or center marker. The copy-exclusion corridor stays visually filled by the same scene.
 
 REFERENCE CONTROL:
 - For a frame containing Pedro, attach the approved Pedro COM-09 MASTER image; it controls Pedro's identity only.
@@ -375,10 +375,10 @@ REFERENCE CONTROL:
 - The current pair prompt controls its own scene, action and layout. Do not use failed previous generations as a visual master and do not copy the pilot's scene composition.
 
 STRICT REJECTION:
-Reject your own composition before output if any copy crosses a zone boundary, enters the center gap, touches the bleed, becomes illegible, is duplicated, changes wording or is missing. Reject split-screen/diptych, broken scene continuity, absent bridge, photo-only output, fake app UI, fake logo, green, low contrast or missing Guardian graphic language.
+Reject your own composition before output if any copy crosses a zone boundary, enters the copy-exclusion corridor, touches the bleed, becomes illegible, is duplicated, changes wording or is missing. Reject any visible center divider, line, stripe, bar, slab used as separator, border, frame, gutter, blank gap, split-screen/diptych, separate background, duplicated/mirrored photo, change of scene or broken continuity. Reject photo-only output, fake app UI, fake logo, green, low contrast or missing Guardian graphic language.
 
 PAIR 2 — ONE SERVICE-AREA SCENE:
-Create ONE continuous wide advertising scene of a plausible residential condominium vehicle-access and service area. Show a residential vehicle gate integrated into its actual architecture, its automatic mechanism installed in context (never a floating isolated motor), and a believable view toward building reservoir/pump infrastructure. A maintenance professional observes one ordinary operational detail, naturally and without alarm. The same camera, perspective, lighting, architecture, floor and ceiling continue across both frames. A long Guardian-red architectural slab/beam and one continuous architectural line cross the central seam without interruption. The image must feel like a real condominium environment in Greater Florianópolis, not a factory or equipment catalogue.
+Create ONE continuous wide advertising scene of a plausible residential condominium vehicle-access and service area. Show a residential vehicle gate integrated into its actual architecture, its automatic mechanism installed in context (never a floating isolated motor), and a believable view toward building reservoir/pump infrastructure. A maintenance professional observes one ordinary operational detail, naturally and without alarm. The same camera, perspective, lighting, architecture, floor and ceiling form one uninterrupted wide condominium scene across the full panorama. Do not add a red slab, beam, architectural line or other feature specifically to cross or mark the crop coordinate. The image must feel like a real condominium environment in Greater Florianópolis, not a factory or equipment catalogue; both resulting slides are simply adjacent crops from this one composition.
 
 LEFT FRAME — SLIDE 3 — render exactly:
 “PORTÕES.
@@ -400,7 +400,7 @@ FINAL SELF-CHECK BEFORE RETURNING THE IMAGE:
 - Is every left text line inside x=324–1026 and every right text line inside x=1374–2076, y=50–1300 on the 2400 × 1350 reference grid (maximum 702 units / 65% of one slide)?
 - Is the 160-unit central text exclusion respected as 80 units on each side of the seam?
 - Is all copy exact, once only, readable, and free of the crop bleed?
-- Does a physical or graphic bridge cross the seam without carrying text?
+- Is the same single image and global composition continuous through the crop coordinate, with absolutely no visible divider, stripe, bar, border, gutter or blank gap?
 - Are the Guardian palette, typography, logo restrictions and ad graphics correct?
 If any answer is no, redesign the composition before generating. Never solve a fit problem by breaking the safe zones or omitting the copy.
 ```
@@ -414,7 +414,7 @@ GOOGLE FLOW / NANO BANANA 2.1
 ONE LANDSCAPE 16:9 IMAGE — ONE OUTPUT — NATIVE AD MODE
 
 MISSION — FINISHED ADVERTISEMENT, NOT SOURCE PHOTOGRAPHY
-Create one finished, high-impact advertising panorama containing two complete, independent 4:5 advertisements. The panorama is one coherent scene, not a diptych. Both frames must contain their exact Portuguese copy, bold display typography, Guardian graphic language and integrated photography. Never return a photo-only image, blank photo, moodboard, mockup, storyboard or collage.
+Create ONE finished advertising artwork as a single uninterrupted 16:9 panoramic composition. It will later be cropped into two 4:5 posts, but it must never look like two independent posters joined together. Use one shared image, one scene, one camera view, one background and one continuous global graphic composition across the full canvas. The same photographic/illustrative content and design treatment must flow naturally from the left crop into the right crop. The ONLY intentional content change between the two resulting slides is the copy assigned to each crop. Never return a diptych, split-screen, two separate photos, mirrored/duplicated backgrounds, blank gap, divider, frame, collage, moodboard, mockup or storyboard.
 
 THREE-RECTANGLE GEOMETRY LOCK — NON-NEGOTIABLE
 Use a reference master canvas of 2400 × 1350 units (16:9). If the rendered file has another pixel resolution, scale every coordinate proportionally; do not change the geometry or proportions. These three rectangles are invisible layout guides. NEVER draw their outlines, grids, crop marks, labels or guides.
@@ -434,7 +434,7 @@ Reference coordinates on Rectangle 1: x=230 to x=2170; y=50 to y=1300.
 All copy, text-bearing shapes and essential information must remain inside this rectangle.
 
 CENTRAL COPY EXCLUSION — 160 UNITS TOTAL:
-The seam is x=1200. Keep an empty 160-unit text corridor around it: x=1120 to x=1280. This is 80 units of clear margin on the LEFT of the seam and 80 units on the RIGHT. This 160-unit gap is already deducted from the 1940-unit inner frame; do not deduct another 160 units from the outside edges.
+The seam is x=1200. Reserve x=1120 to x=1280 as a COPY-EXCLUSION corridor only: 80 units on each side of the crop coordinate contain no letters or text-bearing graphics. This is NOT a blank visual gap. The same photograph, background, architecture, lighting, texture and continuous graphic composition must remain visible and uninterrupted through this entire corridor. Never insert a divider, stripe, bar, border, gutter, blank area or change of scene there. This corridor is already deducted from the 1940-unit inner frame; do not deduct another 160 units from the outside edges.
 
 EXACT COPY ZONES — ONE ZONE PER FINAL SLIDE:
 LEFT FRAME / SLIDE 5 — OUTER SAFE ZONE: x=230–1120, y=50–1300 (890 × 1250).
@@ -462,7 +462,7 @@ One plausible contemporary Brazilian residential condominium in Greater Florian�
 
 GUARDIAN COLOUR SYSTEM:
 - Navy #04344C: substantial architectural backdrop, strong typography field and cutout planes.
-- Guardian red #CB3033: bold diagonal slab, angular banner, visual anchor and bridge shape.
+- Guardian red #CB3033: bold diagonal slab, angular banner and visual anchor within the continuous composition; never a seam divider.
 - White #FFFFFF: primary headline and support copy.
 - Slate #506A76: material/shadow treatment only; never low-contrast small text on navy.
 - Cyan #00FFFF: tiny functional precision accent only; never neon glow or dominant decoration.
@@ -470,7 +470,7 @@ GUARDIAN COLOUR SYSTEM:
 Use only high-contrast text pairs: white on navy, white on red, or navy on white. Never red text on navy for essential copy.
 
 GRAPHIC LANGUAGE:
-Use visible, purposeful design elements: oversized display words, large asymmetric navy cutouts, broad Guardian-red angular slabs, architectural masks and photo cutouts with believable depth. Each slide must look like a finished advertising poster, not a UI, report or presentation. Vary composition between the two frames while preserving the same visual language. At least one meaningful physical or graphic bridge crosses the central seam continuously; it must carry no text.
+Use visible, purposeful design elements as ONE integrated panoramic composition: oversized display words, large asymmetric navy cutouts, broad Guardian-red angular slabs, architectural masks and photo cutouts with believable depth. The global composition, image treatment and graphic shapes must flow continuously across both future crops; do not design a separate layout for each half. The two copy blocks occupy their own 702-unit columns, but the image and overall artwork remain one shared composition. Do not create any line, bar, strip, border, frame, gutter, empty panel or colour break to mark the crop coordinate. Do not invent a bridge element or add a graphic solely to point at the center seam.
 Do not add HUDs, dashboards, wireframes, concentric circles, targets, decorative grids, repeated cards, slide numbers, footers, micro-labels, fake controls or ornamental lines without a clear function.
 
 TYPOGRAPHY:
@@ -483,7 +483,7 @@ TEXT ACCURACY:
 Render each supplied copy block exactly once, in Brazilian Portuguese. Do not paraphrase, translate, duplicate, complete, abbreviate or invent copy. No extra slogans, claims, labels, numbers, URLs, phone numbers, testimonials, interface text or notifications.
 
 SCENE CONTINUITY:
-Both frames are two adjacent windows into ONE physical moment, with one camera position, one perspective, one architectural space, one lighting setup, one horizon and one colour treatment. The scene must continue naturally across x=50% of the source. The chosen bridge element must match perfectly in contour, scale, direction, perspective, colour, material and lighting across the seam. Never create two camera views, two separate rooms or two independent photographs.
+The full 16:9 source is ONE uninterrupted photograph/scene and ONE global art composition, viewed through a single camera position, perspective, architectural space, horizon, lighting setup and colour treatment. The left and right crops are simply two adjacent portions of this same image. Preserve all scene geometry, background, light and graphic layers seamlessly across x=50%. The seam is only a later mathematical crop and must be visually undetectable. The copy changes between crops; the image and composition do not. Never create two camera views, separate rooms, separate photographs, split-screen panels, or any visible divider, stripe, bar, border, gutter, blank gap or center marker. The copy-exclusion corridor stays visually filled by the same scene.
 
 REFERENCE CONTROL:
 - For a frame containing Pedro, attach the approved Pedro COM-09 MASTER image; it controls Pedro's identity only.
@@ -493,11 +493,11 @@ REFERENCE CONTROL:
 - The current pair prompt controls its own scene, action and layout. Do not use failed previous generations as a visual master and do not copy the pilot's scene composition.
 
 STRICT REJECTION:
-Reject your own composition before output if any copy crosses a zone boundary, enters the center gap, touches the bleed, becomes illegible, is duplicated, changes wording or is missing. Reject split-screen/diptych, broken scene continuity, absent bridge, photo-only output, fake app UI, fake logo, green, low contrast or missing Guardian graphic language.
+Reject your own composition before output if any copy crosses a zone boundary, enters the copy-exclusion corridor, touches the bleed, becomes illegible, is duplicated, changes wording or is missing. Reject any visible center divider, line, stripe, bar, slab used as separator, border, frame, gutter, blank gap, split-screen/diptych, separate background, duplicated/mirrored photo, change of scene or broken continuity. Reject photo-only output, fake app UI, fake logo, green, low contrast or missing Guardian graphic language.
 
 PAIR 3 — ONE ALARM-CENTRAL HERO SCENE:
 Attach the real alarm-central reference image supplied by the user. This reference controls the physical device identity only.
-Create ONE continuous advertising scene in a plausible condominium/residential technical area in Greater Florianópolis. The exact alarm control panel/central from the attached reference is the physical hero in the LEFT FRAME. Reproduce the same equipment with matching silhouette, proportions, casing colour, materials, buttons, labels and visible details. Do not replace it with a generic white box, motion sensor, router, intercom, keypad or unrelated panel. Do not invent a brand/model, display, LEDs, cabling, text or features not visible in the reference. Show the complete device, in a believable real-world context, with a clear product angle and enough light to identify it. The environment, camera perspective, architectural lines, floor and lighting continue naturally from left to right. A broad Guardian-red graphic plane or architectural line crosses the central seam as a visual bridge; it contains no copy. The RIGHT FRAME may show a resident or administrator in the same common area, calmly checking a phone with its screen off or turned away. Keep the equipment fully inside the left frame and the person fully inside the right frame. Leave both copy columns unobstructed.
+Create ONE continuous advertising scene in a plausible condominium/residential technical area in Greater Florianópolis. The exact alarm control panel/central from the attached reference is the physical hero in the LEFT FRAME. Reproduce the same equipment with matching silhouette, proportions, casing colour, materials, buttons, labels and visible details. Do not replace it with a generic white box, motion sensor, router, intercom, keypad or unrelated panel. Do not invent a brand/model, display, LEDs, cabling, text or features not visible in the reference. Show the complete device, in a believable real-world context, with a clear product angle and enough light to identify it. The environment, camera perspective, architecture, floor and lighting form one uninterrupted scene across the entire panorama. Do not add a red plane, architectural line or any special graphic to mark the crop coordinate. The central copy-exclusion corridor remains filled by the same background and visual composition. A resident or administrator may appear naturally in the same common area, calmly checking a phone with its screen off or turned away; do not stage the image as two separate left/right scenes. Keep the equipment recognisable and avoid placing critical product details on the crop boundary. Leave both copy columns unobstructed.
 
 LEFT FRAME — SLIDE 5 — render exactly:
 “MONITORE SUA
@@ -521,7 +521,7 @@ FINAL SELF-CHECK BEFORE RETURNING THE IMAGE:
 - Is every left text line inside x=324–1026 and every right text line inside x=1374–2076, y=50–1300 on the 2400 × 1350 reference grid (maximum 702 units / 65% of one slide)?
 - Is the 160-unit central text exclusion respected as 80 units on each side of the seam?
 - Is all copy exact, once only, readable, and free of the crop bleed?
-- Does a physical or graphic bridge cross the seam without carrying text?
+- Is the same single image and global composition continuous through the crop coordinate, with absolutely no visible divider, stripe, bar, border, gutter or blank gap?
 - Are the Guardian palette, typography, logo restrictions and ad graphics correct?
 If any answer is no, redesign the composition before generating. Never solve a fit problem by breaking the safe zones or omitting the copy.
 ```
@@ -535,7 +535,7 @@ GOOGLE FLOW / NANO BANANA 2.1
 ONE LANDSCAPE 16:9 IMAGE — ONE OUTPUT — NATIVE AD MODE
 
 MISSION — FINISHED ADVERTISEMENT, NOT SOURCE PHOTOGRAPHY
-Create one finished, high-impact advertising panorama containing two complete, independent 4:5 advertisements. The panorama is one coherent scene, not a diptych. Both frames must contain their exact Portuguese copy, bold display typography, Guardian graphic language and integrated photography. Never return a photo-only image, blank photo, moodboard, mockup, storyboard or collage.
+Create ONE finished advertising artwork as a single uninterrupted 16:9 panoramic composition. It will later be cropped into two 4:5 posts, but it must never look like two independent posters joined together. Use one shared image, one scene, one camera view, one background and one continuous global graphic composition across the full canvas. The same photographic/illustrative content and design treatment must flow naturally from the left crop into the right crop. The ONLY intentional content change between the two resulting slides is the copy assigned to each crop. Never return a diptych, split-screen, two separate photos, mirrored/duplicated backgrounds, blank gap, divider, frame, collage, moodboard, mockup or storyboard.
 
 THREE-RECTANGLE GEOMETRY LOCK — NON-NEGOTIABLE
 Use a reference master canvas of 2400 × 1350 units (16:9). If the rendered file has another pixel resolution, scale every coordinate proportionally; do not change the geometry or proportions. These three rectangles are invisible layout guides. NEVER draw their outlines, grids, crop marks, labels or guides.
@@ -555,7 +555,7 @@ Reference coordinates on Rectangle 1: x=230 to x=2170; y=50 to y=1300.
 All copy, text-bearing shapes and essential information must remain inside this rectangle.
 
 CENTRAL COPY EXCLUSION — 160 UNITS TOTAL:
-The seam is x=1200. Keep an empty 160-unit text corridor around it: x=1120 to x=1280. This is 80 units of clear margin on the LEFT of the seam and 80 units on the RIGHT. This 160-unit gap is already deducted from the 1940-unit inner frame; do not deduct another 160 units from the outside edges.
+The seam is x=1200. Reserve x=1120 to x=1280 as a COPY-EXCLUSION corridor only: 80 units on each side of the crop coordinate contain no letters or text-bearing graphics. This is NOT a blank visual gap. The same photograph, background, architecture, lighting, texture and continuous graphic composition must remain visible and uninterrupted through this entire corridor. Never insert a divider, stripe, bar, border, gutter, blank area or change of scene there. This corridor is already deducted from the 1940-unit inner frame; do not deduct another 160 units from the outside edges.
 
 EXACT COPY ZONES — ONE ZONE PER FINAL SLIDE:
 LEFT FRAME / SLIDE 7 — OUTER SAFE ZONE: x=230–1120, y=50–1300 (890 × 1250).
@@ -583,7 +583,7 @@ One plausible contemporary Brazilian residential condominium in Greater Florian�
 
 GUARDIAN COLOUR SYSTEM:
 - Navy #04344C: substantial architectural backdrop, strong typography field and cutout planes.
-- Guardian red #CB3033: bold diagonal slab, angular banner, visual anchor and bridge shape.
+- Guardian red #CB3033: bold diagonal slab, angular banner and visual anchor within the continuous composition; never a seam divider.
 - White #FFFFFF: primary headline and support copy.
 - Slate #506A76: material/shadow treatment only; never low-contrast small text on navy.
 - Cyan #00FFFF: tiny functional precision accent only; never neon glow or dominant decoration.
@@ -591,7 +591,7 @@ GUARDIAN COLOUR SYSTEM:
 Use only high-contrast text pairs: white on navy, white on red, or navy on white. Never red text on navy for essential copy.
 
 GRAPHIC LANGUAGE:
-Use visible, purposeful design elements: oversized display words, large asymmetric navy cutouts, broad Guardian-red angular slabs, architectural masks and photo cutouts with believable depth. Each slide must look like a finished advertising poster, not a UI, report or presentation. Vary composition between the two frames while preserving the same visual language. At least one meaningful physical or graphic bridge crosses the central seam continuously; it must carry no text.
+Use visible, purposeful design elements as ONE integrated panoramic composition: oversized display words, large asymmetric navy cutouts, broad Guardian-red angular slabs, architectural masks and photo cutouts with believable depth. The global composition, image treatment and graphic shapes must flow continuously across both future crops; do not design a separate layout for each half. The two copy blocks occupy their own 702-unit columns, but the image and overall artwork remain one shared composition. Do not create any line, bar, strip, border, frame, gutter, empty panel or colour break to mark the crop coordinate. Do not invent a bridge element or add a graphic solely to point at the center seam.
 Do not add HUDs, dashboards, wireframes, concentric circles, targets, decorative grids, repeated cards, slide numbers, footers, micro-labels, fake controls or ornamental lines without a clear function.
 
 TYPOGRAPHY:
@@ -604,7 +604,7 @@ TEXT ACCURACY:
 Render each supplied copy block exactly once, in Brazilian Portuguese. Do not paraphrase, translate, duplicate, complete, abbreviate or invent copy. No extra slogans, claims, labels, numbers, URLs, phone numbers, testimonials, interface text or notifications.
 
 SCENE CONTINUITY:
-Both frames are two adjacent windows into ONE physical moment, with one camera position, one perspective, one architectural space, one lighting setup, one horizon and one colour treatment. The scene must continue naturally across x=50% of the source. The chosen bridge element must match perfectly in contour, scale, direction, perspective, colour, material and lighting across the seam. Never create two camera views, two separate rooms or two independent photographs.
+The full 16:9 source is ONE uninterrupted photograph/scene and ONE global art composition, viewed through a single camera position, perspective, architectural space, horizon, lighting setup and colour treatment. The left and right crops are simply two adjacent portions of this same image. Preserve all scene geometry, background, light and graphic layers seamlessly across x=50%. The seam is only a later mathematical crop and must be visually undetectable. The copy changes between crops; the image and composition do not. Never create two camera views, separate rooms, separate photographs, split-screen panels, or any visible divider, stripe, bar, border, gutter, blank gap or center marker. The copy-exclusion corridor stays visually filled by the same scene.
 
 REFERENCE CONTROL:
 - For a frame containing Pedro, attach the approved Pedro COM-09 MASTER image; it controls Pedro's identity only.
@@ -614,10 +614,10 @@ REFERENCE CONTROL:
 - The current pair prompt controls its own scene, action and layout. Do not use failed previous generations as a visual master and do not copy the pilot's scene composition.
 
 STRICT REJECTION:
-Reject your own composition before output if any copy crosses a zone boundary, enters the center gap, touches the bleed, becomes illegible, is duplicated, changes wording or is missing. Reject split-screen/diptych, broken scene continuity, absent bridge, photo-only output, fake app UI, fake logo, green, low contrast or missing Guardian graphic language.
+Reject your own composition before output if any copy crosses a zone boundary, enters the copy-exclusion corridor, touches the bleed, becomes illegible, is duplicated, changes wording or is missing. Reject any visible center divider, line, stripe, bar, slab used as separator, border, frame, gutter, blank gap, split-screen/diptych, separate background, duplicated/mirrored photo, change of scene or broken continuity. Reject photo-only output, fake app UI, fake logo, green, low contrast or missing Guardian graphic language.
 
 PAIR 4 — ONE CONVERSATION MOMENT:
-Create ONE continuous wide advertising scene in an inviting condominium common area. Pedro COM-09 (use the same approved Pedro MASTER) speaks naturally with another adult resident or administrator. This is one coherent conversation, not two separate poses. Keep both faces intact and fully visible; neither face may be split by or placed in the central seam. Body language is attentive and confident, never a staged corporate handshake. One architectural handrail or window mullion and one broad Guardian-red diagonal slab continue from left to right through the seam. Use one consistent perspective, camera and lighting across the panorama. Keep both copy zones visually clear and unobstructed.
+Create ONE continuous wide advertising scene in an inviting condominium common area. Pedro COM-09 (use the same approved Pedro MASTER) speaks naturally with another adult resident or administrator. This is one coherent conversation, not two separate poses. Keep both faces intact and fully visible; neither face may be split by or placed in the central seam. Body language is attentive and confident, never a staged corporate handshake. The shared common-area architecture and background remain one continuous image across the full panorama, with one perspective, camera and lighting setup. Do not introduce a handrail, mullion, red slab, line or graphic solely to cross or mark the crop coordinate. Keep both copy zones visually clear and unobstructed; the two crops must look like adjacent portions of the same finished artwork.
 
 LEFT FRAME — SLIDE 7 — render exactly:
 “MAIS VISIBILIDADE
@@ -641,22 +641,22 @@ FINAL SELF-CHECK BEFORE RETURNING THE IMAGE:
 - Is every left text line inside x=324–1026 and every right text line inside x=1374–2076, y=50–1300 on the 2400 × 1350 reference grid (maximum 702 units / 65% of one slide)?
 - Is the 160-unit central text exclusion respected as 80 units on each side of the seam?
 - Is all copy exact, once only, readable, and free of the crop bleed?
-- Does a physical or graphic bridge cross the seam without carrying text?
+- Is the same single image and global composition continuous through the crop coordinate, with absolutely no visible divider, stripe, bar, border, gutter or blank gap?
 - Are the Guardian palette, typography, logo restrictions and ad graphics correct?
 If any answer is no, redesign the composition before generating. Never solve a fit problem by breaking the safe zones or omitting the copy.
 ```
 
 ## 7. Aprovação do piloto e validação geométrica
 
-O piloto é o panorama do Par 1, fatiado em dois PNGs de 1080 × 1350 px. Aprovar apenas se todos os critérios abaixo passarem:
+O piloto é uma única arte panorâmica do Par 1, fatiada em dois PNGs de 1080 × 1350 px. Os dois arquivos são recortes adjacentes da mesma imagem; não são composições independentes. Aprovar apenas se todos os critérios abaixo passarem:
 
 1. O panorama é uma única cena contínua, sem diptych ou troca de perspectiva.
 2. O fatiador normaliza a origem 16:9 por crop central para 2160 × 1350 e divide em duas imagens 1080 × 1350.
 3. Rectangle 3 (1940 × 1250) permanece como área interna protegida, centralizada no crop.
 4. A copy do slide esquerdo está integralmente dentro da zona de 890 × 1250 à esquerda; a copy do slide direito está integralmente dentro da zona de 890 × 1250 à direita.
-5. O vão central de 160 px é respeitado: 80 px sem texto de cada lado da emenda.
+5. O corredor central de 160 px fica sem copy, mas continua preenchido pela mesma imagem e composição visual.
 6. Nenhuma copy, rosto, logo ou detalhe crítico ocupa a sangria externa.
-7. O elemento de ligação atravessa a emenda sem carregar texto, e não corta rosto, mão, telefone ou detalhe essencial.
+7. A imagem continua sem interrupção através do crop; nenhuma linha, barra, borda ou vazio revela a posição da emenda.
 8. A copy está literal, completa, legível e com alto contraste; as duas artes funcionam isoladamente.
 9. O conjunto tem presença publicitária real, com fotografia, tipografia display, planos navy, placas vermelhas e recortes integrados — não apenas foto + frase.
 
