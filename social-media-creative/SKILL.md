@@ -27,6 +27,14 @@ Usar junto com visual-design/SKILL.md. A peça precisa ser compreendida rapidame
 5. Continuidade de tipografia, grid, margens, paleta e motivo recorrente.
 6. Variar ritmo e composição; não transformar todos os slides em cartões idênticos.
 
+### Acabamento universal de carrossel — obrigatório para todos os clientes
+Para qualquer carrossel de dois ou mais slides:
+- A capa deve mostrar um botão/pill de navegação com a mensagem “Arraste para o lado →” em PT-BR (ou tradução natural no idioma do público), com seta clara para a direita.
+- O logo oficial da marca deve aparecer na capa e novamente no último slide.
+- Usar o arquivo original do logo como asset/referência. Não redesenhar, reescrever, aproximar, distorcer ou recolorir. Se o gerador não preservar a identidade do logo, compor o arquivo original na pós-produção; não aprovar a arte sem ele.
+- O botão deve ser visível e legível em celular, mas discreto em relação à headline e não pode parecer botão de aplicativo.
+- Conferir os dois requisitos antes de exportar todos os slides. Só omitir mediante instrução expressa ou restrição documentada da marca.
+
 Títulos devem ser curtos e corpo conciso. Reduzir o texto em vez de comprimir fontes até ficarem ilegíveis. Textos longos pertencem à legenda.
 
 ## 3. Formato e plataforma
