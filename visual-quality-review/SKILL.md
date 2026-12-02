@@ -175,3 +175,12 @@ Quando o carrossel vier de uma imagem panorâmica do Flow:
 - avaliar cada slide como peça independente e o panorama como composição única.
 
 A igualdade de pixels comprova somente a divisão da imagem; não aprova automaticamente a coerência visual criada pelo modelo.
+
+## Universal carousel finish gate — all clients
+For every social carousel with two or more slides, regardless of brand:
+- The cover includes a legible, discreet swipe cue/button and right arrow (PT-BR default: “Arraste para o lado →”, localized when needed).
+- The official client logo appears on the cover and final slide.
+- Logo artwork matches the supplied original asset; no redrawn, retyped, approximated, stretched or recoloured logo passes review.
+- If native generation distorts the logo, the original asset is composited in post-production before approval.
+- The swipe button does not compete with the cover headline or resemble a fake app control.
+Missing swipe cue or missing logo on either required slide is a blocker unless explicitly waived by the user or documented brand rules.
