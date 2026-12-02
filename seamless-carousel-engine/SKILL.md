@@ -12,7 +12,7 @@ Ativar quando um carrossel precisa manter continuidade visual/espacial entre sli
 Em qualquer carrossel, as regras de navegação e identidade são aplicadas uma única vez por carrossel completo, nunca uma vez por prompt, panorama ou par:
 - **Slide 1 geral:** logo oficial + botão/pill “Arraste para o lado →” (ou equivalente localizado).
 - **Slides intermediários:** não repetir o logo da marca, o botão de swipe nem o CTA final, salvo se o briefing pedir expressamente uma assinatura recorrente.
-- **Último slide geral:** logo oficial + botão/pill de CTA comercial. Usar a chamada aprovada; na ausência de texto específico, uma opção padrão é “FALE CONOSCO PELO LINK NA BIO →”.
+- **Último slide geral:** logo oficial + botão/pill de CTA comercial. Usar a chamada aprovada; na ausência de texto específico, uma opção padrão é “FALE CONOSCO PELO LINK NA BIO”.
 - Quando um carrossel de oito slides for gerado em quatro panoramas, Pair 1 = slides 1–2, Pair 2 = 3–4, Pair 3 = 5–6 e Pair 4 = 7–8. Portanto, só o slide 1 do Pair 1 recebe swipe/logo; somente o slide 8 do Pair 4 recebe logo/CTA final. Os slides 3, 5 e 7 não são capas.
 - O prompt de cada par deve declarar explicitamente quais elementos pertencem ao slide daquele par e proibir os elementos de capa/encerramento nos demais slides.
 
