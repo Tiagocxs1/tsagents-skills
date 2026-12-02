@@ -31,7 +31,7 @@ Usar junto com visual-design/SKILL.md. A peça precisa ser compreendida rapidame
 Aplicar uma única vez por carrossel completo, nunca por prompt, panorama ou par:
 - **Somente a capa geral (slide 1):** logo oficial + botão/pill “Arraste para o lado →” (ou equivalente natural no idioma do público).
 - **Slides intermediários:** não repetir logo, botão de swipe nem CTA final.
-- **Somente o último slide geral:** logo oficial + botão/pill de CTA comercial com a chamada aprovada. Quando não houver copy específica, usar uma chamada direta como “FALE CONOSCO PELO LINK NA BIO →”, adaptada ao canal/idioma.
+- **Somente o último slide geral:** logo oficial + botão/pill de CTA comercial com a chamada aprovada. Quando não houver copy específica, usar uma chamada direta como “FALE CONOSCO PELO LINK NA BIO”, adaptada ao canal/idioma.
 - Em carrosséis de oito slides produzidos em quatro pares, a regra é: Par 1 = slides 1–2; Par 2 = slides 3–4; Par 3 = slides 5–6; Par 4 = slides 7–8. Portanto, swipe/logo apenas no slide 1 do Par 1; logo/CTA apenas no slide 8 do Par 4. Slides 3, 5 e 7 não são novas capas.
 - Usar o arquivo original do logo como asset/referência. Não redesenhar, reescrever, aproximar, distorcer ou recolorir. Se o gerador não preservar a identidade do logo, compor o arquivo original na pós-produção; não aprovar a arte sem ele.
 - Os botões devem ser visíveis e legíveis em celular, subordinados à hierarquia da peça e não podem parecer controles de um aplicativo.
