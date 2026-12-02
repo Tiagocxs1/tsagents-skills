@@ -42,6 +42,18 @@ Ajustar à prioridade comercial da Guardian e ao desempenho do perfil. Não inve
 - Não criar vagas, “trabalhe conosco” ou material de recrutamento.
 - Não agendar nem publicar sem aprovação expressa.
 
+## Legendas, Social SEO e acessibilidade — padrão obrigatório
+
+Aplicar em toda legenda da Guardian, especialmente em posts e carrosséis do Instagram:
+
+- **100–150 palavras por legenda**, sem contar hashtags.
+- **Até cinco hashtags** pertinentes à pauta, ao público e à região; usar menos quando bastarem.
+- Aplicar Social SEO com termo principal de busca no início e variações semânticas naturais, considerando serviço/produto, público e localização quando relevantes (por exemplo: App Guardian, aplicativo para condomínio, gestão condominial, monitoramento de alarme, Florianópolis e Grande Florianópolis).
+- Não repetir palavras-chave artificialmente nem tratar a seleção editorial como pesquisa de volume. Para alegar volume/tendência, pesquisar e documentar fonte e data.
+- Entregar **alt text individual para cada slide/imagem**. Descrever o que realmente aparece e o texto essencial da arte; acessibilidade tem prioridade sobre SEO.
+- Alt text escrito antes dos arquivos finais é provisório. Conferir cada descrição com o respectivo render antes da aprovação e publicação.
+- Se uma plataforma tiver limite rígido de caracteres incompatível com 100–150 palavras, adaptar apenas o necessário e registrar a exceção.
+
 ## Indicadores para avaliação
 
 Quando a equipe compartilhar dados do Instagram, analisar por formato e pilar: alcance, visualizações, retenção de vídeo, salvamentos, compartilhamentos, visitas ao perfil, cliques e contatos. Não atribuir leads a uma publicação sem evidência de origem.
