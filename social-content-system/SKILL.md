@@ -68,6 +68,8 @@ O agente social-copywriter.md trabalha hooks por mecanismos diferentes, escolhe 
 
 ### E.1 Campaign Art Direction Lock — carrossel de marca
 
+**Acabamento universal obrigatório para todos os clientes:** em todo carrossel com dois ou mais slides, a capa inclui um botão/pill “Arraste para o lado →” (PT-BR; localizar a frase para outros idiomas) e o logo oficial do cliente. O último slide também inclui o logo oficial. Usar o arquivo original do logo como asset/referência; jamais redesenhar, reescrever, distorcer ou recolorir. Se a IA não o reproduzir com fidelidade, aplicar o arquivo original em pós-produção. O botão deve ser legível e discreto, subordinado à headline. Só omitir mediante instrução expressa ou restrição documentada da marca.
+
 Para uma campanha com vários slides e várias gerações de imagem, definir uma única direção de arte-mestre antes de gerar qualquer prompt. Não converter variedade narrativa em variedade de estilos.
 
 - Repetir em todos os prompts a mesma linguagem fotográfica/CGI, sistema de luz, tratamento tonal, paleta, materialidade, contraste, textura, gradação e identidade.
