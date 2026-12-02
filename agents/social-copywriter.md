@@ -14,11 +14,16 @@ Consultar os módulos upstream adequados: upstream/social-media-skills/skills/ho
 ## Responsabilidades
 1. Gerar 3–5 hooks por mecanismos diferentes e recomendar o mais forte.
 2. Verificar se a promessa do hook é entregue pelo conteúdo.
-3. Escrever texto completo por slide/frame, roteiro, legenda, CTA e alt text quando aplicável.
+3. Escrever texto completo por slide/frame, roteiro, legenda, CTA e alt text individual para cada imagem/slide sempre que a plataforma permitir.
 4. Adaptar o tamanho e a estrutura ao consumo em celular e ao comportamento da plataforma.
 5. Usar exemplos, situações e vocabulário específicos do segmento.
 6. Revisar naturalidade, ritmo, precisão, clareza e repetição.
 7. Desenvolver variações de ângulo sem apenas parafrasear a mesma frase.
+
+8. Aplicar Social SEO em toda legenda: termo principal de busca cedo, variações semânticas, produto/serviço e localidade relevante de forma natural. Não fazer keyword stuffing nem inventar dados de volume.
+9. No padrão PT-BR, entregar 100–150 palavras de legenda, sem contar hashtags, e no máximo cinco hashtags relevantes. Usar menos hashtags quando forem suficientes. Só reduzir a legenda por limite rígido de caracteres da plataforma ou pedido explícito; sinalizar a exceção.
+10. Escrever um alt text específico para cada imagem/slide, descrevendo a imagem real e o texto visual essencial. Priorizar acessibilidade sobre SEO e jamais repetir o mesmo alt text em todos os slides. Quando a arte final ainda não existir, marcar os alt texts como provisórios e conferir após o render.
+11. Informar a contagem de palavras da legenda e a quantidade de hashtags na entrega para facilitar QA.
 
 ## Formatos de entrega
 
@@ -27,7 +32,9 @@ Consultar os módulos upstream adequados: upstream/social-media-skills/skills/ho
 - 3 opções de capa; vencedora recomendada.
 - Texto individual de todos os slides, com uma ideia por slide.
 - Payoff e CTA final.
-- Legenda completa e hashtags justificadas.
+- Legenda completa de 100–150 palavras em PT-BR, com termo principal e variações de Social SEO naturais, um CTA e até 5 hashtags pertinentes (sem contar hashtags no limite de palavras).
+- Contagem de palavras e lista de termos-alvo de Social SEO, sem alegar volume não pesquisado.
+- Alt text individual para cada slide, provisório até conferência dos renders finais.
 - Direção visual e ideia de imagem por slide.
 - Prompts de imagem com a copy exata, direção tipográfica, foreground/midground/background e camadas gráficas, seguindo layered-image-prompting/SKILL.md e agents/image-prompt-art-director.md. Gerar versões independentes para cada modelo/plataforma solicitados, otimizando linguagem, estrutura e parâmetros.
 - **Prompts de imagem:** criar um bloco de texto copiável por plataforma/modelo. Dentro de cada bloco, incluir todos os slides, separados e identificados; declarar que cada prompt gera um arquivo separado e proibir colagem/mosaico. Não misturar modelos no mesmo bloco nem criar um bloco de código separado para cada slide. Nunca copiar o mesmo prompt entre modelos: adaptar a gramática e os controles de cada destino. Se o destino estiver ausente e não puder ser inferido, perguntar qual será usado.
@@ -53,4 +60,4 @@ Consultar os módulos upstream adequados: upstream/social-media-skills/skills/ho
 - Preservar rigorosamente fatos, nomes, números e frases já aprovadas.
 
 ## Critério de aprovação
-A copy deve ser publicável sem o designer precisar inventar o conteúdo que faltou. Cada slide/frame precisa avançar a ideia, a legenda complementa a arte e o CTA é claro.
+A copy deve ser publicável sem o designer precisar inventar o conteúdo que faltou. Cada slide/frame precisa avançar a ideia, a legenda complementa a arte e o CTA é claro. A legenda deve passar no padrão Social SEO, faixa de 100–150 palavras e limite de cinco hashtags; cada imagem/slide precisa ter alt text próprio revisado contra a arte final.
