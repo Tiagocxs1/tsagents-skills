@@ -62,6 +62,10 @@ Selecionar pautas que respondam a uma tensão, pergunta ou tarefa concreta de um
 ### D. Copy
 O agente social-copywriter.md trabalha hooks por mecanismos diferentes, escolhe o melhor, escreve todos os textos por frame/slide e a legenda, adapta o CTA ao objetivo e remove frases genéricas/automatizadas. A copy deve ser específica, natural e verificável.
 
+**Padrão obrigatório de legenda + Social SEO (PT-BR):** toda entrega que acompanha uma peça social deve incluir legenda completa entre 100 e 150 palavras, sem contar hashtags, e até cinco hashtags relevantes (zero também é válido quando nenhuma acrescenta valor). O termo principal de busca deve aparecer cedo e naturalmente; usar variações semânticas, serviço/produto, público e localização apenas quando forem pertinentes. Não repetir palavras-chave mecanicamente nem afirmar que um termo tem alto volume sem pesquisa que demonstre isso. Adaptar a extensão somente quando o canal tiver limite rígido de caracteres ou o briefing pedir outro tamanho; documentar a exceção.
+
+**Alt text obrigatório para conteúdo visual:** entregar um texto alternativo individual para cada imagem/slide sempre que a plataforma aceitar. Descrever os elementos realmente visíveis e incluir o texto essencial incorporado na arte quando necessário. Acessibilidade é a finalidade principal; palavras-chave só entram quando fizerem sentido na descrição. Alt texts criados antes de receber/inspecionar as artes finais devem ser marcados como provisórios e revistos contra cada render antes da publicação. Para imagens complexas ou carrosséis com mais informação do que cabe no alt text, considerar uma descrição longa complementar separada.
+
 **Formato obrigatório dos prompts de imagem:** quando a peça for um carrossel, entregar todos os prompts dos slides dentro de um único bloco de texto copiável, com separadores e identificação `SLIDE 01`, `SLIDE 02` etc. Explicitar que devem ser geradas imagens independentes, não uma colagem/prancha única. Em Stories ou posts avulsos, manter um prompt por imagem quando isso facilitar a geração individual.
 
 **Continuidade espacial entre slides:** ativar seamless-carousel-engine/SKILL.md. Se o usuário escolher Google Flow/Nano Banana, gerar uma única imagem panorâmica diretamente no Flow, calcular proporção e percentuais de cada painel e depois fatiar a fonte exportada. Para cinco slides 4:5, usar 4:1 e cinco regiões de 20%. O master SVG/HTML fica como fallback. Nunca gerar imagens separadas e alegar continuidade espacial.
@@ -105,7 +109,8 @@ Uma pauta só está pronta para produção quando contém:
 - Formato recomendado e justificativa.
 - Hook/headline e promessa que o conteúdo efetivamente entrega.
 - Estrutura completa de slides/frames ou roteiro.
-- Legenda pronta, CTA único e hashtags apenas quando úteis.
+- Legenda pronta com Social SEO, 100–150 palavras em PT-BR (hashtags fora da contagem), até 5 hashtags relevantes e um CTA único; registrar exceção quando limite de plataforma exigir menos.
+- Alt text individual para cada imagem/slide, revisado contra os renders finais; marcar rascunhos como provisórios.
 - Fontes e claims que precisam de validação, quando aplicável.
 - Direção visual e requisitos de assets.
 - Status de revisão editorial, factual e visual.
@@ -122,6 +127,9 @@ Não entregar apenas títulos de pauta, temas amplos ou frases soltas como se fo
 - Não inventar depoimentos, estatísticas, resultados, credenciais, garantias ou comparações.
 - Escrever primeiro para a pessoa e seu contexto; mencionar o serviço apenas quando ele for uma solução pertinente.
 - Um CTA específico, proporcional à etapa de decisão.
+- Incluir o termo principal de busca cedo e de forma natural, além de variações semânticas pertinentes; nunca fazer keyword stuffing.
+- Contar 100–150 palavras na legenda sem hashtags e limitar hashtags a cinco.
+- Criar alt text por imagem/slide, factual, acessível e conferido contra o arquivo final.
 
 ## 6. Regras para calendário
 
