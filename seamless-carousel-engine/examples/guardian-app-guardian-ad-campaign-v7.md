@@ -1,4 +1,6 @@
-# Guardian — App Guardian
+# Guardian — App Guardian v7 (arquivo histórico)
+
+> **DEPRECATED — 02/12/2026.** Esta versão não inclui o limite de 65% para a copy, o logo na capa e no encerramento, nem a copy revisada da central de alarme. Não usar. Consulte [Guardian App Guardian v8](./guardian-app-guardian-ad-campaign-v8.md).
 ## Campanha publicitária v7 · gabarito de três retângulos
 
 **Status:** direção ativa a partir de 02/12/2026. Cada prompt gera uma única cena 16:9 com três retângulos-guia invisíveis: origem de referência 2400 × 1350; crop central 2160 × 1350; área protegida 1940 × 1250. O vão central sem texto mede 160 px (80 px por lado), deixando duas zonas de copy independentes de 890 × 1250 unidades. A cena continua de um frame para o outro; cada frame tem sua própria copy e pelo menos um elemento visual de ligação atravessa a emenda. O aplicativo se chama **App Guardian**; “condomínio na palma da mão” é benefício, não nome do produto.  
