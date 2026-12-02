@@ -50,8 +50,10 @@ Títulos devem ser curtos e corpo conciso. Reduzir o texto em vez de comprimir f
 - Conferir nome, data, preço, telefone, URL, perfil, números, pontuação e acentos.
 - Não inventar fatos, tendências, depoimentos, resultados ou promessas.
 - Preservar texto aprovado literalmente.
-- Entregar legenda com gancho, informação útil e CTA coerente.
-- Incluir alt text quando for apropriado.
+- Entregar legenda com gancho, informação útil e um CTA coerente.
+- **Social SEO obrigatório:** inserir o termo principal de busca naturalmente na primeira linha ou no início da legenda, distribuir variações semânticas, produto/serviço e localização pertinente sem repetição artificial. Não declarar volume de busca sem pesquisa.
+- **Extensão padrão PT-BR:** 100–150 palavras na legenda, sem contar hashtags. Usar no máximo 5 hashtags, escolhidas por relevância; não é obrigatório preencher as cinco. Reduzir apenas quando houver limite rígido de caracteres da plataforma ou pedido explícito, registrando a exceção.
+- **Alt text obrigatório:** um texto alternativo individual para cada imagem/slide sempre que a plataforma permitir. Descrever com precisão o conteúdo visual e a informação essencial escrita na imagem. Acessibilidade vem primeiro; não usar alt text como campo de keyword stuffing. Revisar depois de ver cada export final; rascunho feito antes das imagens deve estar identificado como provisório.
 
 ## 5. Adaptações
 Não apenas cortar a mesma arte para todo canal. Adaptar hierarquia e linguagem para cada placement. Nomear exports por plataforma e proporção, preservar o master editável e revisar cada versão separadamente.
@@ -62,7 +64,9 @@ Não apenas cortar a mesma arte para todo canal. Adaptar hierarquia e linguagem 
 - Texto e logo ficam fora das sobreposições da plataforma?
 - A leitura funciona em tela pequena?
 - O carrossel tem ritmo e continuidade?
-- Marca, copy, legenda, CTA e alt text estão corretos?
+- Marca, copy e CTA estão corretos?
+- A legenda tem 100–150 palavras, Social SEO natural e até 5 hashtags?
+- Cada imagem/slide tem alt text próprio e conferido com o render final?
 - Todos os previews foram abertos e inspecionados?
 
 Não publicar ou agendar sem autorização expressa.
