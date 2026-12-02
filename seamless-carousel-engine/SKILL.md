@@ -5,7 +5,7 @@ description: Planejar, construir, fatiar e validar carrosséis com continuidade 
 
 # Seamless Carousel Engine — TS Digitais
 
-Ativar quando um elemento visual — linha, arquitetura, ilustração, fotografia, objeto ou cena — precisa atravessar a borda entre slides. Não confundir continuidade de identidade (mesma paleta/tipografia) com continuidade espacial (o mesmo elemento continua do outro lado da emenda).
+Ativar quando um carrossel precisa manter continuidade visual/espacial entre slides. Em panorama fatiado, a origem deve ser uma única arte contínua: a mesma imagem-base, cena, composição global, enquadramento, luz e tratamento atravessam os recortes. A emenda é apenas uma coordenada de corte invisível, nunca uma divisão desenhada. A copy muda por slide; a imagem e a composição visual não viram duas peças independentes.
 
 ## 1. Classificar antes de produzir
 
@@ -96,7 +96,7 @@ Para a campanha Guardian App Guardian v8, cada prompt deve gerar uma única imag
 - Safe zone do slide direito: x=1280–2170, y=50–1300; largura 890 px.
 - Coluna máxima de copy do slide direito: x=1374–2076, y=50–1300; largura 702 px.
 
-A coluna de 702 px equivale a 65% da largura final de cada slide (1080 px) e fica centralizada dentro da safe zone de 890 px. Nenhuma linha de copy ou forma gráfica que carregue texto pode ultrapassar 702 px de largura. Se uma palavra não couber, alterar escala/entrelinha/quebra, mantendo legibilidade — nunca esticar, comprimir ou deslocar texto para a emenda. Elementos de fotografia e grafismos sem texto podem atravessar a emenda quando forem o bridge element.
+A coluna de 702 px equivale a 65% da largura final de cada slide (1080 px) e fica centralizada dentro da safe zone de 890 px. Nenhuma linha de copy ou forma gráfica que carregue texto pode ultrapassar 702 px de largura. Se uma palavra não couber, alterar escala/entrelinha/quebra, mantendo legibilidade — nunca esticar, comprimir ou deslocar texto para a emenda. O corredor central de exclusão tipográfica não é um espaço visual vazio: fotografia, fundo e grafismos continuam através dele. Não é necessário criar um bridge element; a própria arte panorâmica contínua garante a continuidade.
 
 **Percentuais para renderizações com resolução diferente de 2400 × 1350:**
 - Crop central: x=5%–95%, y=0%–100%.
@@ -107,7 +107,7 @@ A coluna de 702 px equivale a 65% da largura final de cada slide (1080 px) e fic
 - Coluna máxima de copy direita: x=57,25%–86,5%, y=3,7037%–96,2963%.
 - Corredor sem texto: x=46,6667%–53,3333%.
 
-Guias são instruções geométricas, não elementos gráficos: jamais desenhar molduras, retângulos, bordas, divisores, gutters visíveis, linhas de corte, números ou rótulos.
+Guias são instruções geométricas, não elementos gráficos: jamais desenhar molduras, retângulos, bordas, divisores, gutters visíveis, linhas de corte, números ou rótulos. A posição da emenda deve ser visualmente imperceptível; a imagem não pode parar, clarear, escurecer ou mudar de composição no centro.
 
 **Pós-geração:** o fatiador vector-studio/slice_panorama.py faz crop central da origem 16:9 para master 2160 × 1350 e divide em duas imagens 1080 × 1350. Executar com --slides 2 --slide-width 1080 --slide-height 1350 --fit cover. O script calcula a janela com base nos pixels reais; não fixar coordenadas de origem nem esticar a imagem. Depois, verificar se a composição respeitou as zonas da copy — corte matemático correto não corrige texto fora de área.
 
@@ -134,9 +134,9 @@ Escolha a proporção suportada que maximize a área retida sem deformar. Calcul
 - Pedir uma única imagem na proporção selecionada; nunca solicitar uma imagem por slide quando a continuidade espacial for necessária.
 - Declarar quantidade de zonas de corte, dimensões finais e limites percentuais de cada região.
 - Colocar a copy completa de cada slide dentro de sua própria região, literal e em português brasileiro.
-- Especificar o elemento gráfico/cênico que atravessa cada emenda e descrever a continuidade exata de forma, escala, cor e direção.
+- Descrever a imagem e a composição globais como uma única arte contínua, sem desenhar nem enfatizar a emenda; não exigir um objeto/traço de ligação artificial.
 - Cada recorte precisa funcionar isoladamente; a imagem inteira deve formar uma composição conectada.
-- Emendas são coordenadas invisíveis de corte, não separadores desenhados.
+- Emendas são coordenadas invisíveis de corte, não separadores desenhados. O corredor central sem copy continua preenchido pela mesma imagem e pela composição global; não criar ali uma faixa vazia.
 - Proibir numeração, marcas de corte, pseudo-texto, colagens, storyboards, duplicação de objetos e copy cruzando emendas.
 
 Depois da geração, baixar a imagem original e executar `vector-studio/slice_panorama.py`. O script ajusta o panorama sem esticá-lo, redimensiona a fonte inteira uma única vez, corta cada segmento e comprova a reconstrução pixel a pixel.
@@ -183,7 +183,7 @@ Use apenas se o modelo/plataforma aceitar a proporção calculada. O prompt deve
 - uma única imagem panorâmica sem bordas ou divisórias;
 - proporção total, quantidade de painéis e dimensões de destino;
 - coordenadas e percentuais das emendas (x = k × W; percentual = 100 × k/N);
-- o elemento que cruza cada emenda e sua continuação do outro lado;
+- a continuidade da imagem-base/composição através de cada recorte; qualquer elemento que cruze a emenda deve fazê-lo naturalmente, sem ser criado como marcador;
 - elementos que precisam permanecer inteiros dentro de um slide;
 - safe zones para headline, logo, CTA e informação essencial;
 - perspectiva, luz, materiais, paleta e linguagem contínuas.
@@ -216,7 +216,7 @@ Não produzir cinco crops independentes com enquadramentos divergentes. Se a ima
 
 - Cada slide precisa funcionar individualmente e manter sua própria leitura.
 - Headline, logo, CTA, rosto, produto e informação essencial ficam dentro das safe zones de cada slide.
-- Elementos decorativos podem atravessar a emenda; texto essencial não deve ser dividido entre slides, salvo solicitação explícita.
+- A imagem-base, cenário e composição gráfica continuam sem interrupção entre os slides; a emenda não aparece na arte. Somente a copy muda entre recortes; texto essencial não deve ser dividido, salvo solicitação explícita.
 - Preservar literalmente copy aprovada, acentos, pontuação, nomes e números.
 - Continuidade nunca justifica reduzir texto a ponto de prejudicar a legibilidade.
 
