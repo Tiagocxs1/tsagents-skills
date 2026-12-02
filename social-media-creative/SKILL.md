@@ -28,12 +28,14 @@ Usar junto com visual-design/SKILL.md. A peça precisa ser compreendida rapidame
 6. Variar ritmo e composição; não transformar todos os slides em cartões idênticos.
 
 ### Acabamento universal de carrossel — obrigatório para todos os clientes
-Para qualquer carrossel de dois ou mais slides:
-- A capa deve mostrar um botão/pill de navegação com a mensagem “Arraste para o lado →” em PT-BR (ou tradução natural no idioma do público), com seta clara para a direita.
-- O logo oficial da marca deve aparecer na capa e novamente no último slide.
+Aplicar uma única vez por carrossel completo, nunca por prompt, panorama ou par:
+- **Somente a capa geral (slide 1):** logo oficial + botão/pill “Arraste para o lado →” (ou equivalente natural no idioma do público).
+- **Slides intermediários:** não repetir logo, botão de swipe nem CTA final.
+- **Somente o último slide geral:** logo oficial + botão/pill de CTA comercial com a chamada aprovada. Quando não houver copy específica, usar uma chamada direta como “FALE CONOSCO PELO LINK NA BIO →”, adaptada ao canal/idioma.
+- Em carrosséis de oito slides produzidos em quatro pares, a regra é: Par 1 = slides 1–2; Par 2 = slides 3–4; Par 3 = slides 5–6; Par 4 = slides 7–8. Portanto, swipe/logo apenas no slide 1 do Par 1; logo/CTA apenas no slide 8 do Par 4. Slides 3, 5 e 7 não são novas capas.
 - Usar o arquivo original do logo como asset/referência. Não redesenhar, reescrever, aproximar, distorcer ou recolorir. Se o gerador não preservar a identidade do logo, compor o arquivo original na pós-produção; não aprovar a arte sem ele.
-- O botão deve ser visível e legível em celular, mas discreto em relação à headline e não pode parecer botão de aplicativo.
-- Conferir os dois requisitos antes de exportar todos os slides. Só omitir mediante instrução expressa ou restrição documentada da marca.
+- Os botões devem ser visíveis e legíveis em celular, subordinados à hierarquia da peça e não podem parecer controles de um aplicativo.
+- Conferir a distribuição antes de exportar todos os slides. Só omitir mediante instrução expressa ou restrição documentada da marca.
 
 Títulos devem ser curtos e corpo conciso. Reduzir o texto em vez de comprimir fontes até ficarem ilegíveis. Textos longos pertencem à legenda.
 
