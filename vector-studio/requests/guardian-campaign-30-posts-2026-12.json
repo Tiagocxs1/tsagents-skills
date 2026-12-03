@@ -117,8 +117,8 @@
         "CLARO"
       ],
       "support": [
-        "Critérios claros para acessar.",
-        "Procedimentos definidos em equipe."
+        "Critérios de acesso definidos.",
+        "Comunicação com fluxo claro."
       ],
       "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
       "category": "condominio",
@@ -129,7 +129,8 @@
         "#Condominios",
         "#Florianopolis"
       ],
-      "alt_text": "Arte publicitária 4:5 da Guardian sobre visitantes com fluxo claro. A fotografia mostra um hall residencial ilustrativo, sem identificar cliente ou instalação Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: VISITANTES COM FLUXO CLARO."
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre visitantes com fluxo claro. A fotografia mostra um hall residencial ilustrativo, sem identificar cliente ou instalação Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: VISITANTES COM FLUXO CLARO.",
+      "title_size": 72
     },
     {
       "slug": "portaria-remota-24h",
@@ -383,7 +384,7 @@
         "#GrandeFlorianopolis"
       ],
       "alt_text": "Arte publicitária 4:5 da Guardian sobre monitoramento de alarme 24h. A fotografia de sala de monitoramento é ilustrativa e não representa a central Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: MONITORAMENTO DE ALARME 24 HORAS.",
-      "title_size": 88
+      "title_size": 68
     },
     {
       "slug": "imagem-complementa-a-analise",
@@ -602,7 +603,7 @@
         "#Florianopolis"
       ],
       "alt_text": "Arte publicitária 4:5 da Guardian sobre manutenção também é planejamento. A fotografia mostra um técnico em infraestrutura e é ilustrativa, sem representar colaborador Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: MANUTENÇÃO TAMBÉM É PLANEJAMENTO.",
-      "title_size": 60
+      "title_size": 50
     },
     {
       "slug": "sistema-em-dia",
@@ -661,8 +662,8 @@
         "REVISÃO"
       ],
       "support": [
-        "Imagem e infraestrutura em revisão.",
-        "Equipe técnica avalia o sistema."
+        "Revisão de imagem e cabos.",
+        "Equipe avalia o sistema."
       ],
       "cta": "SOLICITE UMA AVALIAÇÃO TÉCNICA",
       "category": "manutencao",
@@ -1026,8 +1027,8 @@
         "ORIENTAÇÃO"
       ],
       "support": [
-        "Equipamentos conforme o projeto.",
-        "Avaliação técnica da aplicação."
+        "Tecnologia conforme o projeto.",
+        "Avaliação da aplicação."
       ],
       "cta": "CONVERSE COM A GUARDIAN",
       "category": "local",
@@ -1039,7 +1040,7 @@
         "#Florianopolis"
       ],
       "alt_text": "Arte publicitária 4:5 da Guardian sobre tecnologia com orientação técnica. A imagem de referência apresenta tecnologia de controle de acesso e não comprova uma instalação Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: INTELBRAS COM ORIENTAÇÃO.",
-      "title_size": 66
+      "title_size": 52
     },
     {
       "slug": "guardian-em-florianopolis-e-regiao",
