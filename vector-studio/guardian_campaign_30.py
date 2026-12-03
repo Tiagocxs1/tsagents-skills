@@ -80,8 +80,6 @@ def campaign_svg(post, photo_uri, fonts):
         f'width="{box["width"]}" height="{box["height"]}" href="{photo_uri}" '
         f'preserveAspectRatio="none" clip-path="url(#clip-{slug})"/>'
     )
-    parts.append(image)
-
     if layout == "poster_left":
         parts += [
             f'<rect width="{W}" height="{H}" fill="{NAVY}"/>',
