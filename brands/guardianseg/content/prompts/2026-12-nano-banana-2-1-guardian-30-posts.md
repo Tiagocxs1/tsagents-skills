@@ -1,109 +1,21 @@
 # Guardian — 30 Nano Banana 2.1 Social Ad Prompts
 
-**Status:** prompt pack prepared from the approved 30-post Guardian brief.  
-**Target:** Google Flow with the model explicitly set to **Nano Banana 2.1**.  
-**Output:** 30 independent vertical 4:5 advertising artworks.  
-**Prompt language:** English. **Text rendered inside the artwork:** Brazilian Portuguese, exactly as provided in each prompt.
+**Revised delivery format:** one single continuous text block containing all 30 prompts, ready to copy as one piece.
+**Target:** Google Flow with Nano Banana 2.1 explicitly selected.
+**Output:** 30 independent vertical 4:5 artworks; each [POST NN] section is a separate image-generation instruction.
+**Prompt language:** English. **Visible advertising copy:** Brazilian Portuguese, exactly as written.
 
----
+## How to use
 
-## 1. How to run the prompts
+Copy the entire single block below as one text document. When generating, use the relevant [POST NN] section as the instruction for that individual image. Do not ask the model to generate 30 images as a collage or one combined canvas. Generate one post per run, 4:5 portrait, one image per run. Attach each named character MASTER, authentic Intelbras product reference, App Guardian reference or approved campaign style reference where specified. Add the original Guardian logo after generation; never ask the model to redraw it.
 
-1. In Google Flow, select **Nano Banana 2.1** explicitly. Do not assume that choosing Flow automatically selects this model.
-2. Set the output to **4:5 portrait**, preferably **2K** for the first pilot. Use one image per generation, not a multi-image grid.
-3. Generate one pilot first (recommended: post 01, then product post 23). Inspect typography, character identity, product fidelity and the logo-safe area before producing the remaining posts.
-4. Paste one complete prompt per generation. Do not combine several prompts into one generation.
-5. For character-led posts, attach the approved MASTER image named in the prompt. The MASTER is the identity source of truth. If the MASTER is unavailable, do not invent a replacement character; create and approve the MASTER first or use the no-character alternative.
-6. When a post names a specific Intelbras product, attach its exact authentic reference image. That reference controls the hardware geometry and visible product markings, not the general art style.
-7. Attach one previously approved Guardian artwork as a style reference when available. It controls the campaign's colour, graphic language and finish only; do not copy its exact layout.
-8. The official Guardian logo must be added from the original file after generation. The prompts reserve a clean area for it and prohibit AI-redrawn logos.
+For the character-led pieces, the approved MASTER images must be attached from the existing Guardian character library. Do not substitute a newly invented look-alike.
 
-### Reference assets
-
-- **Official Guardian logo:** https://res.cloudinary.com/dhfek3urm/image/upload/v1786481463/guardianseg/images/logo-guardian.png
-- **App Guardian visual reference:** https://res.cloudinary.com/dhfek3urm/image/upload/v1786481462/guardianseg/images/app-frame.webp
-- **Intelbras DFC 421 UN smoke detector:** https://res.cloudinary.com/dhfek3urm/image/upload/v1794666647/guardianseg/blog/sistemas-incendio/detector-fumaca-intelbras-dfc-421-un.webp
-- **Intelbras CIC 06L fire alarm panel:** https://res.cloudinary.com/dhfek3urm/image/upload/v1794666642/guardianseg/blog/sistemas-incendio/central-incendio-intelbras-cic-06l.webp
-- **Intelbras AMC 421 manual call point:** https://res.cloudinary.com/dhfek3urm/image/upload/v1794666652/guardianseg/blog/sistemas-incendio/acionador-incendio-intelbras-amc-421.webp
-- **Guardian access-control editorial reference:** https://res.cloudinary.com/dhfek3urm/image/upload/v1795919231/guardianseg/blog/controle-acesso-condominial-intelbras-cap.webp
-
-**Character MASTER note:** the current public Guardian Cloudinary asset search did not surface the character MASTER images. The prompts below identify which approved MASTER must be attached; retrieve those originals from the existing character library before generation. Do not use a previous AI variation as a new MASTER.
-
----
-
-## 2. Campaign art direction lock
-
-The following visual rules are repeated inside every prompt so each one can be copied and run independently:
-
-Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
-
-CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
-
-GUARDIAN BRAND PALETTE: Guardian red #CB3033, deep navy #04344C, blue-grey #506A76, white #FFFFFF and tiny cyan accents #00FFFF. No green in graphic design, brand shapes or typography. Natural green foliage or an animal's natural colour is allowed. Use red and navy as deliberate architectural colour planes, not as random gradients. Cyan is a tiny precision accent only; never build a neon interface.
-
-GRAPHIC DESIGN LANGUAGE: Combine expressive display typography with one or two purposeful devices from this family: a bold red angular slab, a deep-navy cutout, an architectural frame, an integrated photo cutout or one tiny signal marker. Vary the scale, position and balance for the specific scene. Avoid dashboards, cards, grids, thin decorative HUD lines, concentric circles, generic icons, fake app widgets, excessive glow, glassmorphism, ornamental tech patterns and identical split layouts.
-
-TYPOGRAPHY SYSTEM: Use Archivo Black / Archivo 900 for the main display headline and DM Sans 600/700 for supporting copy and CTA. These are campaign working fonts, not confirmed corporate fonts. The headline is the visual shape of the composition: deliberate word grouping, strong contrast, clean kerning, intentional rag and natural line wrapping. NEVER force a headline onto one line. NEVER prescribe a fixed number of lines. Let the words wrap into as many lines as the phrase and composition require. Never compress, stretch, squeeze or shrink typography to force a fit; reorganize the layout instead. Supporting copy and CTA must remain comfortably readable on a phone; no microtype or decorative tiny footnotes.
-
-TEXT AND LOGO RULES: Render only the exact Portuguese text listed below, preserving every accent, punctuation mark and word. Do not translate, paraphrase, duplicate or invent any additional text, labels, numbers, interface copy or brand slogan. Do not generate or redraw the Guardian logo. Leave a clean, uncluttered logo area near the lower edge so the original official logo can be composited afterward. Do not create fake logos or watermarks.
-
-LAYOUT SAFETY: Keep all essential words and the CTA inside a generous inner safe area, at least 7% from every canvas edge. Maintain a clear hierarchy: one dominant headline, a smaller but readable support message, and a visible CTA. The art should communicate its main idea within two seconds at feed-thumbnail size. The scene and typography must feel like one integrated advertisement.
-
-CHARACTER / PRODUCT INTEGRITY: Fictional Guardian-universe characters are not real employees, customers or installations. Do not present an illustrative scene as a documented Guardian project. Only show a named Intelbras product when its authentic reference image is attached; preserve the real device exactly and do not invent specifications. No frightening intruders, violence, panic, false emergency, fake testimonial, certification, performance statistic or absolute security promise.
-
-CAMPAIGN CONSISTENCY: Maintain the same rendering quality, material response, colour grade, display typography family, navy/red/white palette and restrained cyan accent across all 30 posts. Achieve variety through the story, protagonist, camera position, framing, visual scale and graphic composition — never by changing the campaign's visual identity.
-
-OUTPUT: One complete 4:5 advertising artwork, sharp and high-resolution, ready for final text/logo inspection. No border, mockup frame, device mockup or extra white margin.
-
----
-
-## 3. Visual variation map
-
-The 30 pieces share one campaign identity but intentionally vary in narrative, protagonist, camera angle, visual scale and graphic composition.
-
-| # | Post | Main visual idea | Reference |
-|---:|---|---|---|
-| 1 | Segurança começa no projeto | A large construction project at the planning stage | Nando |
-| 2 | Cada acesso tem sua rotina | Capi, the same anthropomorphic capybara from the MASTER, stands naturally at the entrance of a contemporary residential condominium | Capi |
-| 3 | Visitantes com fluxo claro | Léo arrives at a well-designed condominium lobby carrying his neutral square delivery backpack and one unbranded parcel | Léo |
-| 4 | Portaria remota 24h | Jô, the exact fictional remote-access attendant from the MASTER, works calmly in a professional remote concierge environment | Jô |
-| 5 | Portaria remota ou autônoma? | Pedro evaluates two different condominium access arrangements using architectural plans and two small physical entrance models on a single worktable | Pedro |
-| 6 | Entregas com fluxo organizado | A delivery moment at a contemporary condominium entrance | Léo |
-| 7 | Controle de acesso faz parte da gestão | Pedro stands in a condominium access area where pedestrian entry, vehicle circulation and communication points connect into one coherent architectural system | Pedro |
-| 8 | Gestão no bolso | Capi presents a smartphone in a modern condominium common area | Capi |
-| 9 | O alerta chega à central | Dani, the exact fictional monitoring operator from the MASTER, is seated at a professional monitoring workstation as a single incoming alarm event appears on a restrained, non-readable monitor glow | Dani |
-| 10 | Monitoramento de alarme 24h | A night-shift monitoring scene that communicates continuous 24-hour service | Dani |
-| 11 | Imagem complementa a análise | Dani reviews a generic live view of a quiet condominium entrance on a monitor | Dani |
-| 12 | Câmera é parte do sistema | Beto inspects a camera system mounted on a real building exterior | Beto |
-| 13 | Seu negócio tem uma rotina única | A locally plausible small business exterior in Florianópolis or Greater Florianópolis, shown as a real operating environment rather than a dramatic threat scene | No character reference. Use architecture and the business environment as the protagonist. |
-| 14 | O cuidado continua | A contemporary commercial building after business hours | No character reference. Let the closed business and its architecture carry the idea. |
-| 15 | Segurança para a sua casa | Camila is at home in a calm, contemporary Brazilian residence | Camila Oliveira |
-| 16 | Manutenção também é planejamento | Beto organizes tools and checks a security system at a clean workbench before a maintenance visit | Beto |
-| 17 | Sistema em dia | Nati performs a professional visual inspection at a condominium technical area, with an organized checklist in hand and visible but non-readable security equipment in the background | Nati |
-| 18 | Câmera merece revisão técnica | Beto carefully checks a CCTV camera and its cable connection during a technical review | Beto |
-| 19 | Portão automático também é acesso | A contemporary condominium garage entrance with an automatic vehicle gate in motion, seen from a safe exterior angle | No character reference. Architecture and the automated gate are the protagonists. |
-| 20 | Interfonia conecta a rotina | Seu Neco, the exact fictional condominium doorman from the MASTER, stands by an entry intercom in a bright, well-designed lobby | Seu Neco |
-| 21 | Quando foi a última revisão? | Nati performs a scheduled technical assessment of the building's security infrastructure | Nati |
-| 22 | Detecção de fumaça é projeto | A professional inspection of a building corridor where a smoke detector is part of the ceiling infrastructure | Nati |
-| 23 | Tecnologia para detectar fumaça | Create a high-end, physically accurate product advertisement centered on the Intelbras DFC 421 UN smoke detector | Product hero |
-| 24 | Central de alarme de incêndio | Create a high-end product advertisement for the Intelbras CIC 06L fire alarm control panel | Product hero |
-| 25 | Acionamento manual em sistemas de incêndio | Create a precise product-led advertisement for the Intelbras AMC 421 manual fire alarm call point | Product hero |
-| 26 | Cada ambiente pede uma avaliação | Nati studies a building's use and circulation while reviewing a technical plan for fire-prevention requirements | Nati |
-| 27 | Antes de escolher, avalie | Pedro stands at a residential or commercial building entrance, comparing the real property conditions with a clean architectural plan on a clipboard | Pedro |
-| 28 | Tecnologia com orientação técnica | Beto presents a real access-control solution in a condominium environment | Beto |
-| 29 | Florianópolis e região | Capi appears in a contemporary residential environment inspired by Florianópolis and Greater Florianópolis: subtropical coastal light, a believable Brazilian condominium and understated local vegetation | Capi |
-| 30 | Vamos planejar sua segurança? | A planning conversation at a table with Pedro, an architectural model of a condominium and a clear set of site plans | Pedro |
-
----
-
-## 4. Complete prompts
-
-### 01. Segurança começa no projeto
-
-**Category:** condominio · **Concept:** A large construction project at the planning stage.  
-**Character / product reference:** Nando — PES-11 MASTER.
+## Single copy block — all 30 prompts
 
 ~~~text
+[POST 01]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -145,14 +57,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 02. Cada acesso tem sua rotina
 
-**Category:** condominio · **Concept:** Capi, the same anthropomorphic capybara from the MASTER, stands naturally at the entrance of a contemporary residential condominium.  
-**Character / product reference:** Capi — FAU-01 MASTER.
+============================================================================
 
-~~~text
+
+[POST 02]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -194,14 +105,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 03. Visitantes com fluxo claro
 
-**Category:** condominio · **Concept:** Léo arrives at a well-designed condominium lobby carrying his neutral square delivery backpack and one unbranded parcel.  
-**Character / product reference:** Léo — COM-06 MASTER.
+============================================================================
 
-~~~text
+
+[POST 03]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -243,14 +153,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 04. Portaria remota 24h
 
-**Category:** condominio · **Concept:** Jô, the exact fictional remote-access attendant from the MASTER, works calmly in a professional remote concierge environment.  
-**Character / product reference:** Jô — PES-06 MASTER.
+============================================================================
 
-~~~text
+
+[POST 04]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -292,14 +201,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 05. Portaria remota ou autônoma?
 
-**Category:** condominio · **Concept:** Pedro evaluates two different condominium access arrangements using architectural plans and two small physical entrance models on a single worktable.  
-**Character / product reference:** Pedro — COM-09 MASTER.
+============================================================================
 
-~~~text
+
+[POST 05]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -341,14 +249,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 06. Entregas com fluxo organizado
 
-**Category:** condominio · **Concept:** A delivery moment at a contemporary condominium entrance.  
-**Character / product reference:** Léo — COM-06 MASTER.
+============================================================================
 
-~~~text
+
+[POST 06]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -390,14 +297,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 07. Controle de acesso faz parte da gestão
 
-**Category:** condominio · **Concept:** Pedro stands in a condominium access area where pedestrian entry, vehicle circulation and communication points connect into one coherent architectural system.  
-**Character / product reference:** Pedro — COM-09 MASTER.
+============================================================================
 
-~~~text
+
+[POST 07]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -439,14 +345,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 08. Gestão no bolso
 
-**Category:** condominio · **Concept:** Capi presents a smartphone in a modern condominium common area.  
-**Character / product reference:** Capi — FAU-01 MASTER.
+============================================================================
 
-~~~text
+
+[POST 08]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -488,14 +393,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 09. O alerta chega à central
 
-**Category:** empresa · **Concept:** Dani, the exact fictional monitoring operator from the MASTER, is seated at a professional monitoring workstation as a single incoming alarm event appears on a restrained, non-readable monitor glow.  
-**Character / product reference:** Dani — PES-02 MASTER.
+============================================================================
 
-~~~text
+
+[POST 09]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -537,14 +441,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 10. Monitoramento de alarme 24h
 
-**Category:** empresa · **Concept:** A night-shift monitoring scene that communicates continuous 24-hour service.  
-**Character / product reference:** Dani — PES-02 MASTER.
+============================================================================
 
-~~~text
+
+[POST 10]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -586,14 +489,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 11. Imagem complementa a análise
 
-**Category:** empresa · **Concept:** Dani reviews a generic live view of a quiet condominium entrance on a monitor.  
-**Character / product reference:** Dani — PES-02 MASTER.
+============================================================================
 
-~~~text
+
+[POST 11]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -635,14 +537,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 12. Câmera é parte do sistema
 
-**Category:** empresa · **Concept:** Beto inspects a camera system mounted on a real building exterior.  
-**Character / product reference:** Beto — PES-07 MASTER.
+============================================================================
 
-~~~text
+
+[POST 12]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -684,14 +585,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 13. Seu negócio tem uma rotina única
 
-**Category:** empresa · **Concept:** A locally plausible small business exterior in Florianópolis or Greater Florianópolis, shown as a real operating environment rather than a dramatic threat scene.  
-**Character / product reference:** No character reference. Use architecture and the business environment as the protagonist..
+============================================================================
 
-~~~text
+
+[POST 13]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -733,14 +633,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 14. O cuidado continua
 
-**Category:** empresa · **Concept:** A contemporary commercial building after business hours.  
-**Character / product reference:** No character reference. Let the closed business and its architecture carry the idea..
+============================================================================
 
-~~~text
+
+[POST 14]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -782,14 +681,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 15. Segurança para a sua casa
 
-**Category:** residencia · **Concept:** Camila is at home in a calm, contemporary Brazilian residence.  
-**Character / product reference:** Camila Oliveira — FAM-01 MASTER.
+============================================================================
 
-~~~text
+
+[POST 15]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -831,14 +729,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 16. Manutenção também é planejamento
 
-**Category:** manutencao · **Concept:** Beto organizes tools and checks a security system at a clean workbench before a maintenance visit.  
-**Character / product reference:** Beto — PES-07 MASTER.
+============================================================================
 
-~~~text
+
+[POST 16]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -880,14 +777,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 17. Sistema em dia
 
-**Category:** manutencao · **Concept:** Nati performs a professional visual inspection at a condominium technical area, with an organized checklist in hand and visible but non-readable security equipment in the background.  
-**Character / product reference:** Nati — PES-08 MASTER.
+============================================================================
 
-~~~text
+
+[POST 17]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -929,14 +825,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 18. Câmera merece revisão técnica
 
-**Category:** manutencao · **Concept:** Beto carefully checks a CCTV camera and its cable connection during a technical review.  
-**Character / product reference:** Beto — PES-07 MASTER.
+============================================================================
 
-~~~text
+
+[POST 18]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -978,14 +873,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 19. Portão automático também é acesso
 
-**Category:** manutencao · **Concept:** A contemporary condominium garage entrance with an automatic vehicle gate in motion, seen from a safe exterior angle.  
-**Character / product reference:** No character reference. Architecture and the automated gate are the protagonists..
+============================================================================
 
-~~~text
+
+[POST 19]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -1027,14 +921,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 20. Interfonia conecta a rotina
 
-**Category:** manutencao · **Concept:** Seu Neco, the exact fictional condominium doorman from the MASTER, stands by an entry intercom in a bright, well-designed lobby.  
-**Character / product reference:** Seu Neco — PES-01 MASTER.
+============================================================================
 
-~~~text
+
+[POST 20]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -1076,14 +969,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 21. Quando foi a última revisão?
 
-**Category:** manutencao · **Concept:** Nati performs a scheduled technical assessment of the building's security infrastructure.  
-**Character / product reference:** Nati — PES-08 MASTER.
+============================================================================
 
-~~~text
+
+[POST 21]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -1125,14 +1017,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 22. Detecção de fumaça é projeto
 
-**Category:** incendio · **Concept:** A professional inspection of a building corridor where a smoke detector is part of the ceiling infrastructure.  
-**Character / product reference:** Nati — PES-08 MASTER.
+============================================================================
 
-~~~text
+
+[POST 22]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -1174,14 +1065,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 23. Tecnologia para detectar fumaça
 
-**Category:** incendio · **Concept:** Create a high-end, physically accurate product advertisement centered on the Intelbras DFC 421 UN smoke detector.  
-**Character / product reference:** Product hero — no character required..
+============================================================================
 
-~~~text
+
+[POST 23]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -1223,14 +1113,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 24. Central de alarme de incêndio
 
-**Category:** incendio · **Concept:** Create a high-end product advertisement for the Intelbras CIC 06L fire alarm control panel.  
-**Character / product reference:** Product hero — no character required..
+============================================================================
 
-~~~text
+
+[POST 24]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -1272,14 +1161,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 25. Acionamento manual em sistemas de incêndio
 
-**Category:** incendio · **Concept:** Create a precise product-led advertisement for the Intelbras AMC 421 manual fire alarm call point.  
-**Character / product reference:** Product hero — no character required..
+============================================================================
 
-~~~text
+
+[POST 25]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -1321,14 +1209,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 26. Cada ambiente pede uma avaliação
 
-**Category:** incendio · **Concept:** Nati studies a building's use and circulation while reviewing a technical plan for fire-prevention requirements.  
-**Character / product reference:** Nati — PES-08 MASTER.
+============================================================================
 
-~~~text
+
+[POST 26]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -1370,14 +1257,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 27. Antes de escolher, avalie
 
-**Category:** local · **Concept:** Pedro stands at a residential or commercial building entrance, comparing the real property conditions with a clean architectural plan on a clipboard.  
-**Character / product reference:** Pedro — COM-09 MASTER.
+============================================================================
 
-~~~text
+
+[POST 27]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -1419,14 +1305,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 28. Tecnologia com orientação técnica
 
-**Category:** local · **Concept:** Beto presents a real access-control solution in a condominium environment.  
-**Character / product reference:** Beto — PES-07 MASTER.
+============================================================================
 
-~~~text
+
+[POST 28]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -1468,14 +1353,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 29. Florianópolis e região
 
-**Category:** local · **Concept:** Capi appears in a contemporary residential environment inspired by Florianópolis and Greater Florianópolis: subtropical coastal light, a believable Brazilian condominium and understated local vegetation.  
-**Character / product reference:** Capi — FAU-01 MASTER.
+============================================================================
 
-~~~text
+
+[POST 29]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -1517,14 +1401,13 @@ Treat the headline as a designed display shape, not a caption. Allow flexible li
 
 FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
-~~~
 
-### 30. Vamos planejar sua segurança?
 
-**Category:** local · **Concept:** A planning conversation at a table with Pedro, an architectural model of a condominium and a clear set of site plans.  
-**Character / product reference:** Pedro — COM-09 MASTER.
+============================================================================
 
-~~~text
+
+[POST 30]
+
 Create exactly ONE finished vertical social-ad artwork for Guardian Seg, not a raw photograph, collage, contact sheet, storyboard, carousel or multi-panel layout. Generate one independent 4:5 portrait image.
 
 CAMPAIGN ART DIRECTION LOCK: Use the Guardian visual universe: physically grounded cinematic 3D CGI, approximately 85–90% realism and 10–15% restrained poetic surrealism. PBR materials, believable scale, perspective, gravity, contact shadows, reflections and microtexture. Characters must follow their attached approved MASTER exactly; never redesign their face, anatomy, proportions, colours, signature marks or accessories. The result must feel like premium commercial advertising created by a high-end art direction studio, not a children's cartoon, toy, generic AI mascot or stock-photo template.
@@ -1568,25 +1451,22 @@ FINAL INTEGRITY CHECK:
 The visual must express the scene above and remain a finished Guardian advertisement. Keep all essential copy readable at phone size. Preserve the attached character or product identity. Do not generate a Guardian logo, any extra writing, a fake user interface, a fake customer installation, or an invented product feature. Output one image only.
 ~~~
 
----
+## Reference assets
 
-## 5. Final QA before approving a generated post
+- Official Guardian logo: https://res.cloudinary.com/dhfek3urm/image/upload/v1786481463/guardianseg/images/logo-guardian.png
+- App Guardian visual reference: https://res.cloudinary.com/dhfek3urm/image/upload/v1786481462/guardianseg/images/app-frame.webp
+- Intelbras DFC 421 UN: https://res.cloudinary.com/dhfek3urm/image/upload/v1794666647/guardianseg/blog/sistemas-incendio/detector-fumaca-intelbras-dfc-421-un.webp
+- Intelbras CIC 06L: https://res.cloudinary.com/dhfek3urm/image/upload/v1794666642/guardianseg/blog/sistemas-incendio/central-incendio-intelbras-cic-06l.webp
+- Intelbras AMC 421: https://res.cloudinary.com/dhfek3urm/image/upload/v1794666652/guardianseg/blog/sistemas-incendio/acionador-incendio-intelbras-amc-421.webp
+- Guardian access-control visual reference: https://res.cloudinary.com/dhfek3urm/image/upload/v1795919231/guardianseg/blog/controle-acesso-condominial-intelbras-cap.webp
 
-Review the actual exported image, not just the prompt or the model's completion message.
+## Quality-control checklist
 
-- **Copy accuracy:** every Portuguese word, accent, punctuation mark and CTA is exact; no missing, duplicated or hallucinated text.
-- **Typography:** Archivo Black / Archivo 900 display and DM Sans supporting text remain consistent; headline wraps naturally; no forced one-line treatment, squeezed glyphs, cut accents or unreadable small text.
-- **Composition:** one clear focal point; social-first impact at thumbnail size; safe margins respected; varied composition across the series; no repeated template grid.
-- **Guardian identity:** red #CB3033, navy #04344C, blue-grey #506A76, white #FFFFFF and restrained cyan #00FFFF; no green graphic elements.
-- **Character identity:** match the approved MASTER in face, anatomy, proportions, fur/skin, clothing and signature details.
-- **Product identity:** Intelbras hardware must match its attached reference. No invented labels, buttons, parts, model numbers or performance claims.
-- **Logo:** the original logo is composited afterward without redraw, distortion or recolouring.
-- **Authenticity:** do not publish a generated scene as a real Guardian employee, client, installation, property, inspection or case.
-- **Technical delivery:** one 4:5 image per post; inspect at 100% and at phone-feed size; keep the prompt and approved reference version recorded.
+- Check all Portuguese spelling, accents, punctuation, headline words and CTAs.
+- Preserve the campaign typography system and natural line wrapping. No forced one-line headline, no fixed number of lines, no squeezed or auto-shrunk text.
+- Check the 4:5 crop, safe margins and mobile-size readability.
+- Ensure the official logo is added from its original file.
+- Validate the character MASTER or authentic Intelbras product reference.
+- Do not publish generated illustrations as real Guardian staff, clients, installations, inspections or case studies.
+- Inspect every exported result at 100% and at feed-thumbnail size before approval.
 
-**Model note:** Nano Banana 2.1 can render quoted multilingual text and accepts image references, but exact text and reference fidelity still require visual inspection. Google documentation recommends specifying subject, action, setting, composition and exact quoted text. Sources:  
-- https://deepmind.google/models/gemini-image/prompt-guide/  
-- https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana  
-- https://firebase.google.com/docs/ai-logic/generate-images-gemini
-
-**Source brief:** `vector-studio/requests/guardian-campaign-30-posts-2026-12.json`  
