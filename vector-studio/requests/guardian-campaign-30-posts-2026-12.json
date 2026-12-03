@@ -93,7 +93,7 @@
         "#GrandeFlorianopolis"
       ],
       "alt_text": "Arte publicitária 4:5 da Guardian sobre cada acesso tem sua rotina. A fotografia mostra uma situação ilustrativa de entrega na entrada de um edifício residencial. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: CADA ACESSO TEM SUA ROTINA.",
-      "title_size": 86
+      "title_size": 78
     },
     {
       "slug": "visitantes-com-fluxo-claro",
@@ -239,7 +239,7 @@
         "#Florianopolis"
       ],
       "alt_text": "Arte publicitária 4:5 da Guardian sobre entregas com fluxo organizado. A fotografia mostra um equipamento de interfonia em ambiente residencial, sem representar instalação Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: ENTREGAS COM FLUXO ORGANIZADO.",
-      "title_size": 78
+      "title_size": 74
     },
     {
       "slug": "controle-de-acesso-e-gestao",
@@ -365,8 +365,8 @@
       ],
       "kicker": "OPERAÇÃO 24/7",
       "headline": [
-        "MONITORAMENTO",
-        "DE ALARME",
+        "ALARME",
+        "MONITORADO",
         "24 HORAS"
       ],
       "support": [
@@ -382,7 +382,8 @@
         "#SegurancaEletronica",
         "#GrandeFlorianopolis"
       ],
-      "alt_text": "Arte publicitária 4:5 da Guardian sobre monitoramento de alarme 24h. A fotografia de sala de monitoramento é ilustrativa e não representa a central Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: MONITORAMENTO DE ALARME 24 HORAS."
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre monitoramento de alarme 24h. A fotografia de sala de monitoramento é ilustrativa e não representa a central Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: MONITORAMENTO DE ALARME 24 HORAS.",
+      "title_size": 88
     },
     {
       "slug": "imagem-complementa-a-analise",
@@ -563,7 +564,8 @@
         "#CamerasDeSeguranca",
         "#Florianopolis"
       ],
-      "alt_text": "Arte publicitária 4:5 da Guardian sobre segurança para a sua casa. A fotografia de hall residencial é ilustrativa e não representa residência de cliente Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: SEGURANÇA PARA A SUA CASA."
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre segurança para a sua casa. A fotografia de hall residencial é ilustrativa e não representa residência de cliente Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: SEGURANÇA PARA A SUA CASA.",
+      "title_size": 80
     },
     {
       "slug": "manutencao-e-planejamento",
@@ -599,7 +601,8 @@
         "#Condominios",
         "#Florianopolis"
       ],
-      "alt_text": "Arte publicitária 4:5 da Guardian sobre manutenção também é planejamento. A fotografia mostra um técnico em infraestrutura e é ilustrativa, sem representar colaborador Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: MANUTENÇÃO TAMBÉM É PLANEJAMENTO."
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre manutenção também é planejamento. A fotografia mostra um técnico em infraestrutura e é ilustrativa, sem representar colaborador Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: MANUTENÇÃO TAMBÉM É PLANEJAMENTO.",
+      "title_size": 65
     },
     {
       "slug": "sistema-em-dia",
@@ -751,9 +754,9 @@
       "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795014373/guardianseg/ebook-2026/inspection-checklist.jpg",
       "photo_box": {
         "x": 72,
-        "y": 350,
+        "y": 560,
         "width": 936,
-        "height": 590
+        "height": 410
       },
       "centering": [
         0.5,
@@ -998,7 +1001,8 @@
         "#SegurancaEletronica",
         "#GrandeFlorianopolis"
       ],
-      "alt_text": "Arte publicitária 4:5 da Guardian sobre antes de escolher, avalie. A fotografia apresenta um checklist de inspeção genérico e não representa atendimento Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: ANTES DE ESCOLHER, AVALIE.."
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre antes de escolher, avalie. A fotografia apresenta um checklist de inspeção genérico e não representa atendimento Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: ANTES DE ESCOLHER, AVALIE..",
+      "title_size": 80
     },
     {
       "slug": "tecnologia-intelbras-orientacao-tecnica",
@@ -1035,7 +1039,7 @@
         "#Florianopolis"
       ],
       "alt_text": "Arte publicitária 4:5 da Guardian sobre tecnologia com orientação técnica. A imagem de referência apresenta tecnologia de controle de acesso e não comprova uma instalação Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: INTELBRAS COM ORIENTAÇÃO.",
-      "title_size": 70
+      "title_size": 66
     },
     {
       "slug": "guardian-em-florianopolis-e-regiao",
@@ -1079,9 +1083,9 @@
       "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795013003/guardianseg/ebook-2026/building-exterior.png",
       "photo_box": {
         "x": 72,
-        "y": 350,
+        "y": 560,
         "width": 936,
-        "height": 590
+        "height": 410
       },
       "centering": [
         0.5,
