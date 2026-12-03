@@ -180,20 +180,20 @@ def campaign_svg(post, photo_uri, fonts):
 
     elif layout == "product_right":
         parts += [
-            '<rect width="1080" height="1350" fill="#EAF0F2"/>',
-            '<path d="M0 0H1080V170H0Z" fill="#04344C"/>',
+            f'<rect width="{W}" height="{H}" fill="{NAVY}"/>',
+            '<circle cx="780" cy="515" r="350" fill="#FFFFFF" fill-opacity=".07"/>',
+            '<rect x="520" y="255" width="500" height="520" rx="24" fill="#FFFFFF"/>',
             image,
             '<path d="M0 0H20V1350H0Z" fill="#CB3033"/>',
-            '<circle cx="780" cy="560" r="345" fill="#FFFFFF" fill-opacity=".28"/>',
             '<path d="M76 220H150" stroke="#00FFFF" stroke-width="4"/>'
         ]
         parts += txt(kicker, 76, 192, 18, 22, CYAN, "Manrope", 800, fonts, 900, 1.7)
         parts += txt(headline, 70, 410, post.get("title_size", 76), post.get("title_step", 76), WHITE, "Oswald", 700, fonts, 390, -1.8)
-        parts += txt(support, 74, 1010, 24, 34, NAVY, "Manrope", 700, fonts, 900)
+        parts += txt(support, 74, 960, 24, 34, WHITE, "Manrope", 700, fonts, 900)
         parts += [
-            '<path d="M74 1165H258" stroke="#CB3033" stroke-width="7"/>',
-            *txt(cta, 74, 1220, 20, 26, NAVY, "Manrope", 800, fonts, 900, .7),
-            *txt(local, 74, 1310, 14, 18, SLATE, "Manrope", 700, fonts, 900, .2)
+            '<path d="M74 1155H258" stroke="#CB3033" stroke-width="7"/>',
+            *txt(cta, 74, 1210, 20, 26, WHITE, "Manrope", 800, fonts, 900, .7),
+            *txt(local, 74, 1310, 14, 18, MUTED, "Manrope", 700, fonts, 900, .2)
         ]
 
     elif layout == "vertical_left":
@@ -217,6 +217,7 @@ def campaign_svg(post, photo_uri, fonts):
         parts += [
             f'<rect width="{W}" height="{H}" fill="{NAVY}"/>',
             image,
+            '<rect x="0" y="380" width="1080" height="650" fill="#061C2A" fill-opacity=".46"/>',
             '<rect x="0" y="390" width="1080" height="630" fill="none" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="2"/>',
             '<path d="M72 230H138" stroke="#00FFFF" stroke-width="4"/>',
             '<path d="M0 1030H1080V1350H0Z" fill="#04344C"/>'
