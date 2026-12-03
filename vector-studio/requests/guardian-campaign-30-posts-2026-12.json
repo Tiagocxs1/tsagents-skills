@@ -81,7 +81,7 @@
       ],
       "support": [
         "Moradores, visitantes e prestadores.",
-        "Procedimentos adequados para cada fluxo."
+        "Fluxos com regras claras."
       ],
       "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
       "category": "condominio",
@@ -117,8 +117,8 @@
         "CLARO"
       ],
       "support": [
-        "Comunicação e critérios de acesso.",
-        "Organização começa com procedimentos definidos."
+        "Critérios claros para acessar.",
+        "Procedimentos definidos em equipe."
       ],
       "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
       "category": "condominio",
@@ -370,8 +370,8 @@
         "24 HORAS"
       ],
       "support": [
-        "Acompanhamento de eventos pela central.",
-        "Consulte o escopo do serviço."
+        "Eventos tratados conforme o serviço.",
+        "Monitoramento com regras definidas."
       ],
       "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
       "category": "empresa",
@@ -589,8 +589,8 @@
         "PLANEJAMENTO"
       ],
       "support": [
-        "Alarmes, câmeras e controle de acesso.",
-        "Agende uma avaliação técnica."
+        "Alarmes e câmeras.",
+        "Acesso e automatizadores."
       ],
       "cta": "SOLICITE UMA AVALIAÇÃO TÉCNICA",
       "category": "manutencao",
@@ -602,7 +602,7 @@
         "#Florianopolis"
       ],
       "alt_text": "Arte publicitária 4:5 da Guardian sobre manutenção também é planejamento. A fotografia mostra um técnico em infraestrutura e é ilustrativa, sem representar colaborador Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: MANUTENÇÃO TAMBÉM É PLANEJAMENTO.",
-      "title_size": 65
+      "title_size": 60
     },
     {
       "slug": "sistema-em-dia",
@@ -661,8 +661,8 @@
         "REVISÃO"
       ],
       "support": [
-        "Imagem e infraestrutura precisam de atenção.",
-        "Fale com nossa equipe técnica."
+        "Imagem e infraestrutura em revisão.",
+        "Equipe técnica avalia o sistema."
       ],
       "cta": "SOLICITE UMA AVALIAÇÃO TÉCNICA",
       "category": "manutencao",
@@ -989,8 +989,8 @@
         "AVALIE."
       ],
       "support": [
-        "Entenda o imóvel e os recursos existentes.",
-        "Peça uma avaliação técnica."
+        "Entenda o imóvel e os recursos.",
+        "Priorize as necessidades reais."
       ],
       "cta": "CONVERSE COM A GUARDIAN",
       "category": "local",
@@ -1026,8 +1026,8 @@
         "ORIENTAÇÃO"
       ],
       "support": [
-        "Equipamentos escolhidos conforme o projeto.",
-        "Converse com a Guardian."
+        "Equipamentos conforme o projeto.",
+        "Avaliação técnica da aplicação."
       ],
       "cta": "CONVERSE COM A GUARDIAN",
       "category": "local",
