@@ -291,6 +291,16 @@ def render_guardian_campaign_30(request, out_dir: Path):
 
     if len(request.get("posts", [])) != 30:
         raise ValueError("A campanha deve conter exatamente 30 posts.")
+
+    # Preflight all copy widths before downloading/cropping the full image batch.
+    preflight_errors = []
+    for post in request["posts"]:
+        try:
+            campaign_svg(post, "data:image/jpeg;base64,AA==", fonts)
+        except ValueError as exc:
+            preflight_errors.append(f"{post['slug']}: {exc}")
+    if preflight_errors:
+        raise ValueError("Preflight tipográfico Guardian encontrou problemas:\\n" + "\\n".join(preflight_errors))
     for post in request["posts"]:
         photo_uri, photo_meta = prepare_photo(post)
         svg = campaign_svg(post, photo_uri, fonts)
