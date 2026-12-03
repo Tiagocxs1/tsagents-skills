@@ -189,7 +189,7 @@ def campaign_svg(post, photo_uri, fonts):
         ]
         parts += txt(kicker, 76, 192, 18, 22, CYAN, "Manrope", 800, fonts, 900, 1.7)
         parts += txt(headline, 70, 410, post.get("title_size", 76), post.get("title_step", 76), WHITE, "Oswald", 700, fonts, 390, -1.8)
-        parts += txt(support, 74, 940, 24, 34, NAVY, "Manrope", 700, fonts, 900)
+        parts += txt(support, 74, 1010, 24, 34, NAVY, "Manrope", 700, fonts, 900)
         parts += [
             '<path d="M74 1165H258" stroke="#CB3033" stroke-width="7"/>',
             *txt(cta, 74, 1220, 20, 26, NAVY, "Manrope", 800, fonts, 900, .7),
@@ -238,7 +238,7 @@ def campaign_svg(post, photo_uri, fonts):
             '<path d="M72 960H1008" stroke="#FFFFFF" stroke-opacity=".28" stroke-width="2"/>'
         ]
         parts += txt(kicker, 72, 212, 18, 24, CYAN, "Manrope", 800, fonts, 930, 1.7)
-        parts += txt(headline, 66, 390, post.get("title_size", 96), post.get("title_step", 90), WHITE, "Oswald", 700, fonts, 940, -2.5)
+        parts += txt(headline, 66, 360, post.get("title_size", 88), post.get("title_step", 82), WHITE, "Oswald", 700, fonts, 940, -2.5)
         parts += txt(support, 74, 1090, 24, 33, WHITE, "Manrope", 600, fonts, 930)
         parts += [
             '<path d="M74 1215H267" stroke="#CB3033" stroke-width="7"/>',
