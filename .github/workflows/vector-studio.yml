@@ -11,6 +11,7 @@ on:
   push:
     branches:
       - main
+      - campaign/guardian-30-posts-2026-12
     paths:
       - "vector-studio/requests/**"
       - "vector-studio/guardian_vector_posts.py"
