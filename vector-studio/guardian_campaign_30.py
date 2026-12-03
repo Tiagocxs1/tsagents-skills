@@ -188,7 +188,7 @@ def campaign_svg(post, photo_uri, fonts):
             '<path d="M76 220H150" stroke="#00FFFF" stroke-width="4"/>'
         ]
         parts += txt(kicker, 76, 192, 18, 22, CYAN, "Manrope", 800, fonts, 900, 1.7)
-        parts += txt(headline, 70, 410, post.get("title_size", 90), post.get("title_step", 86), WHITE, "Oswald", 700, fonts, 900, -2.5)
+        parts += txt(headline, 70, 410, post.get("title_size", 76), post.get("title_step", 76), WHITE, "Oswald", 700, fonts, 390, -1.8)
         parts += txt(support, 74, 940, 24, 34, NAVY, "Manrope", 700, fonts, 900)
         parts += [
             '<path d="M74 1165H258" stroke="#CB3033" stroke-width="7"/>',
