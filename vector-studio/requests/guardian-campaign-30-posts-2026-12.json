@@ -1,0 +1,1112 @@
+{
+  "project": "Guardian social campaign",
+  "campaign": "guardian-commercial-premium-30-posts-2026-12",
+  "art_direction": "guardian_campaign_30",
+  "format": {
+    "platform": "Instagram Feed",
+    "width": 1080,
+    "height": 1350,
+    "ratio": "4:5"
+  },
+  "brand": {
+    "name": "Guardian",
+    "colors": {
+      "red": "#CB3033",
+      "navy": "#04344C",
+      "slate": "#506A76",
+      "cyan": "#00FFFF",
+      "white": "#FFFFFF"
+    },
+    "no_green": true,
+    "logo_policy": "Official logo intentionally omitted from these drafts; never invent or redraw a logo."
+  },
+  "editorial_note": "30 individual static post ads. This is not a carousel. Each post has its own composition, CTA, caption and alt text. Stock imagery is illustrative; no customer, installation, monitoring center or employee is implied.",
+  "posts": [
+    {
+      "slug": "seguranca-comeca-no-projeto",
+      "name": "Segurança começa no projeto",
+      "layout": "poster_left",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795013003/guardianseg/ebook-2026/building-exterior.png",
+      "photo_box": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1350
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "GRANDES EMPREENDIMENTOS",
+      "headline": [
+        "SEGURANÇA",
+        "COMEÇA NO",
+        "PROJETO"
+      ],
+      "support": [
+        "Planejar a infraestrutura desde o início.",
+        "Integre os requisitos de segurança à obra."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "condominio",
+      "caption_body": "Projeto de segurança para condomínios precisa entrar na conversa desde as primeiras etapas da obra. A posição dos acessos, a circulação de moradores e prestadores, a infraestrutura de comunicação e a integração entre sistemas influenciam decisões que vêm depois. Antecipar essas necessidades permite avaliar alternativas com mais clareza junto às equipes responsáveis.",
+      "hashtags": [
+        "#SegurancaCondominial",
+        "#Projetos",
+        "#Condominios",
+        "#Florianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre segurança começa no projeto. A fotografia mostra a fachada de um condomínio residencial moderno, usada como imagem ilustrativa. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: SEGURANÇA COMEÇA NO PROJETO."
+    },
+    {
+      "slug": "cada-acesso-tem-sua-rotina",
+      "name": "Cada acesso tem sua rotina",
+      "layout": "split_right",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795013035/guardianseg/ebook-2026/delivery.jpg",
+      "photo_box": {
+        "x": 515,
+        "y": 0,
+        "width": 565,
+        "height": 1350
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "CONTROLE DE ACESSO",
+      "headline": [
+        "CADA ACESSO",
+        "TEM SUA",
+        "ROTINA"
+      ],
+      "support": [
+        "Moradores, visitantes e prestadores.",
+        "Procedimentos adequados para cada fluxo."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "condominio",
+      "caption_body": "Controle de acesso condominial precisa acompanhar o fluxo real de moradores, visitantes e prestadores. Entradas diferentes podem exigir procedimentos diferentes, e a comunicação entre os recursos precisa ser considerada no desenho da operação. Um projeto bem dimensionado começa por entender a rotina do condomínio, a infraestrutura existente e as necessidades de quem utiliza o espaço.",
+      "hashtags": [
+        "#ControleDeAcesso",
+        "#Condominios",
+        "#GestaoCondominial",
+        "#GrandeFlorianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre cada acesso tem sua rotina. A fotografia mostra uma situação ilustrativa de entrega na entrada de um edifício residencial. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: CADA ACESSO TEM SUA ROTINA.",
+      "title_size": 86
+    },
+    {
+      "slug": "visitantes-com-fluxo-claro",
+      "name": "Visitantes com fluxo claro",
+      "layout": "editorial_light",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795013013/guardianseg/ebook-2026/lobby.jpg",
+      "photo_box": {
+        "x": 560,
+        "y": 165,
+        "width": 470,
+        "height": 1025
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "ROTINA CONDOMINIAL",
+      "headline": [
+        "VISITANTES",
+        "COM FLUXO",
+        "CLARO"
+      ],
+      "support": [
+        "Comunicação e critérios de acesso.",
+        "Organização começa com procedimentos definidos."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "condominio",
+      "caption_body": "Portaria remota depende de comunicação clara e procedimentos definidos para o acesso de visitantes. O funcionamento precisa considerar quem recebe, como a solicitação é encaminhada e quais critérios o condomínio estabeleceu para a liberação. A tecnologia integra recursos à rotina, mas os procedimentos devem ser combinados com a administração e os moradores.",
+      "hashtags": [
+        "#PortariaRemota",
+        "#Visitantes",
+        "#Condominios",
+        "#Florianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre visitantes com fluxo claro. A fotografia mostra um hall residencial ilustrativo, sem identificar cliente ou instalação Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: VISITANTES COM FLUXO CLARO."
+    },
+    {
+      "slug": "portaria-remota-24h",
+      "name": "Portaria remota 24h",
+      "layout": "diagonal",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795013017/guardianseg/ebook-2026/control-room.jpg",
+      "photo_box": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1350
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "SOLUÇÕES PARA CONDOMÍNIOS",
+      "headline": [
+        "PORTARIA",
+        "REMOTA",
+        "24H"
+      ],
+      "support": [
+        "Comunicação, câmeras e controle de acesso.",
+        "Operação integrada à rotina do condomínio."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "condominio",
+      "caption_body": "Portaria remota 24h integra comunicação, câmeras e controle de acesso à operação definida para o condomínio. O escopo deve ser avaliado conforme a estrutura, o volume de circulação e os procedimentos adotados. Entender essas variáveis ajuda a escolher uma solução compatível com o dia a dia do empreendimento.",
+      "hashtags": [
+        "#PortariaRemota",
+        "#Monitoramento24h",
+        "#Condominios",
+        "#Florianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre portaria remota 24h. A fotografia de sala de monitoramento é ilustrativa e não representa a central ou a equipe da Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: PORTARIA REMOTA 24H."
+    },
+    {
+      "slug": "portaria-remota-ou-autonoma",
+      "name": "Portaria remota ou autônoma?",
+      "layout": "top_photo",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795013035/guardianseg/ebook-2026/delivery.jpg",
+      "photo_box": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 680
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "ESCOLHA CONSCIENTE",
+      "headline": [
+        "DUAS SOLUÇÕES.",
+        "ROTINAS",
+        "DIFERENTES."
+      ],
+      "support": [
+        "Cada modelo tem um escopo próprio.",
+        "Compare a operação antes de decidir."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "condominio",
+      "caption_body": "Portaria remota e portaria autônoma são soluções diferentes. A escolha depende do nível de apoio remoto, dos recursos disponíveis e da forma como o condomínio organiza seus acessos. Comparar as opções exige olhar para a rotina, a infraestrutura e as responsabilidades de operação, sem tratar os dois modelos como se fossem iguais.",
+      "hashtags": [
+        "#PortariaRemota",
+        "#PortariaAutonoma",
+        "#Condominios",
+        "#GestaoCondominial"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre portaria remota ou autônoma?. A fotografia de acesso residencial é ilustrativa e não representa operação contratada. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: DUAS SOLUÇÕES. ROTINAS DIFERENTES..",
+      "title_size": 92
+    },
+    {
+      "slug": "entregas-com-fluxo-organizado",
+      "name": "Entregas com fluxo organizado",
+      "layout": "split_right",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795013023/guardianseg/ebook-2026/intercom.jpg",
+      "photo_box": {
+        "x": 515,
+        "y": 0,
+        "width": 565,
+        "height": 1350
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "ACESSO E COMUNICAÇÃO",
+      "headline": [
+        "ENTREGAS",
+        "COM FLUXO",
+        "ORGANIZADO"
+      ],
+      "support": [
+        "A rotina também passa pela entrada.",
+        "Defina como cada entrega será recebida."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "condominio",
+      "caption_body": "Gestão de entregas em condomínio precisa de um fluxo conhecido por moradores, administração e prestadores. A comunicação e o controle de acesso fazem parte dessa rotina, especialmente em horários de maior movimento. Avaliar como o recebimento acontece ajuda a definir procedimentos adequados e a integrar os recursos de segurança ao cotidiano.",
+      "hashtags": [
+        "#ControleDeAcesso",
+        "#Condominios",
+        "#Entregas",
+        "#Florianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre entregas com fluxo organizado. A fotografia mostra um equipamento de interfonia em ambiente residencial, sem representar instalação Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: ENTREGAS COM FLUXO ORGANIZADO.",
+      "title_size": 78
+    },
+    {
+      "slug": "controle-de-acesso-e-gestao",
+      "name": "Controle de acesso faz parte da gestão",
+      "layout": "band",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795919231/guardianseg/blog/controle-acesso-condominial-intelbras-cap.webp",
+      "photo_box": {
+        "x": 0,
+        "y": 380,
+        "width": 1080,
+        "height": 650
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "INFRAESTRUTURA CONDOMINIAL",
+      "headline": [
+        "CONTROLE DE",
+        "ACESSO É",
+        "GESTÃO"
+      ],
+      "support": [
+        "Entradas, circulação e integração.",
+        "Tecnologia precisa acompanhar a operação."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "condominio",
+      "caption_body": "Controle de acesso é um componente da gestão condominial. O projeto precisa considerar entradas de pedestres e veículos, visitantes, prestadores, áreas comuns e integração com os demais sistemas. A avaliação técnica identifica o que já existe, o que precisa ser atualizado e quais recursos fazem sentido para a operação.",
+      "hashtags": [
+        "#ControleDeAcesso",
+        "#GestaoCondominial",
+        "#Condominios",
+        "#GrandeFlorianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre controle de acesso faz parte da gestão. A imagem de referência apresenta um tema de controle de acesso; não comprova instalação em cliente Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: CONTROLE DE ACESSO É GESTÃO."
+    },
+    {
+      "slug": "app-guardian-gestao-condominial",
+      "name": "Gestão no bolso",
+      "layout": "product_right",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1786481462/guardianseg/images/app-frame.webp",
+      "photo_box": {
+        "x": 550,
+        "y": 210,
+        "width": 430,
+        "height": 910
+      },
+      "centering": [
+        0.5,
+        0.42
+      ],
+      "kicker": "APP GUARDIAN",
+      "headline": [
+        "GESTÃO",
+        "NO BOLSO."
+      ],
+      "support": [
+        "Comunicação e recursos para o condomínio.",
+        "Conheça as possibilidades do aplicativo."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "condominio",
+      "caption_body": "App Guardian é uma ferramenta voltada à gestão e à comunicação condominial. Recursos digitais podem ajudar a organizar informações e facilitar a rotina de quem administra e utiliza o condomínio. A implantação e as funcionalidades disponíveis devem ser apresentadas conforme a versão e o escopo contratado, respeitando a privacidade dos moradores.",
+      "hashtags": [
+        "#AppGuardian",
+        "#GestaoCondominial",
+        "#Condominios",
+        "#Florianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre gestão no bolso. A imagem apresenta uma tela do App Guardian, sem dados pessoais ou informações de moradores. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: GESTÃO NO BOLSO.."
+    },
+    {
+      "slug": "o-alerta-chega-a-central",
+      "name": "O alerta chega à central",
+      "layout": "poster_left",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1794441601/guardianseg/blog/editorial/lgpd-central-monitoramento.jpg",
+      "photo_box": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1350
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "MONITORAMENTO DE ALARME",
+      "headline": [
+        "O ALERTA",
+        "CHEGA À",
+        "CENTRAL."
+      ],
+      "support": [
+        "Eventos recebidos e tratados conforme o serviço.",
+        "Entenda o monitoramento 24h."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "empresa",
+      "caption_body": "Monitoramento de alarme 24h acompanha eventos recebidos pela central, conforme a estrutura e os procedimentos contratados. A configuração dos sensores e a comunicação do sistema precisam considerar o imóvel e a rotina de uso. Uma avaliação ajuda a entender quais pontos devem ser monitorados e como o serviço se encaixa na operação.",
+      "hashtags": [
+        "#MonitoramentoDeAlarme",
+        "#SegurancaEletronica",
+        "#Empresas",
+        "#Florianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre o alerta chega à central. A fotografia de central de monitoramento é ilustrativa e não representa a central Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: O ALERTA CHEGA À CENTRAL.."
+    },
+    {
+      "slug": "monitoramento-de-alarme-24h",
+      "name": "Monitoramento de alarme 24h",
+      "layout": "split_right",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795013017/guardianseg/ebook-2026/control-room.jpg",
+      "photo_box": {
+        "x": 515,
+        "y": 0,
+        "width": 565,
+        "height": 1350
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "OPERAÇÃO 24/7",
+      "headline": [
+        "MONITORAMENTO",
+        "DE ALARME",
+        "24 HORAS"
+      ],
+      "support": [
+        "Acompanhamento de eventos pela central.",
+        "Consulte o escopo do serviço."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "empresa",
+      "caption_body": "Quando um sistema de alarme registra um evento, a central recebe a informação para tratamento conforme os procedimentos previstos no serviço contratado. Por isso, a configuração do sistema, os contatos e as regras de atendimento precisam estar alinhados. O monitoramento deve fazer parte de um projeto que considere o imóvel e sua rotina.",
+      "hashtags": [
+        "#Monitoramento24h",
+        "#AlarmeMonitorado",
+        "#SegurancaEletronica",
+        "#GrandeFlorianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre monitoramento de alarme 24h. A fotografia de sala de monitoramento é ilustrativa e não representa a central Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: MONITORAMENTO DE ALARME 24 HORAS."
+    },
+    {
+      "slug": "imagem-complementa-a-analise",
+      "name": "Imagem complementa a análise",
+      "layout": "diagonal",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795013008/guardianseg/ebook-2026/cctv-exterior.jpg",
+      "photo_box": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1350
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "MONITORAMENTO DE IMAGEM 24H",
+      "headline": [
+        "IMAGEM",
+        "COMPLEMENTA",
+        "A ANÁLISE"
+      ],
+      "support": [
+        "Câmeras integradas à operação da central.",
+        "Conheça a solução para seu imóvel."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "empresa",
+      "caption_body": "Monitoramento de imagem integra câmeras e eventos à operação da central para apoiar a análise da situação, conforme o projeto e o serviço contratado. O papel das imagens é complementar a leitura do evento. A escolha dos pontos de câmera, da infraestrutura e dos procedimentos precisa ser feita de acordo com cada ambiente.",
+      "hashtags": [
+        "#MonitoramentoDeImagem",
+        "#CamerasDeSeguranca",
+        "#Empresas",
+        "#Florianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre imagem complementa a análise. A fotografia mostra uma câmera de segurança em fachada urbana; não representa instalação Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: IMAGEM COMPLEMENTA A ANÁLISE."
+    },
+    {
+      "slug": "camera-e-parte-do-sistema",
+      "name": "Câmera é parte do sistema",
+      "layout": "bottom_photo",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1794441593/guardianseg/blog/editorial/lgpd-cameras-condominio-cftv.jpg",
+      "photo_box": {
+        "x": 0,
+        "y": 560,
+        "width": 1080,
+        "height": 790
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "PROJETO DE CFTV",
+      "headline": [
+        "CÂMERA É",
+        "PARTE DO",
+        "SISTEMA"
+      ],
+      "support": [
+        "Campo de visão, luz e infraestrutura.",
+        "Avalie o conjunto com um especialista."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "empresa",
+      "caption_body": "Câmeras de segurança funcionam melhor quando fazem parte de um sistema pensado para o ambiente. A posição, o campo de visão, a iluminação, a infraestrutura e a integração com outros recursos influenciam o resultado esperado. Uma avaliação técnica ajuda a identificar os pontos que merecem atenção em condomínios, empresas e residências.",
+      "hashtags": [
+        "#CamerasDeSeguranca",
+        "#CFTV",
+        "#SegurancaEletronica",
+        "#GrandeFlorianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre câmera é parte do sistema. A fotografia mostra uma câmera de CFTV em fachada urbana e é usada como referência ilustrativa. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: CÂMERA É PARTE DO SISTEMA."
+    },
+    {
+      "slug": "seguranca-para-a-rotina-do-negocio",
+      "name": "Seu negócio tem uma rotina única",
+      "layout": "top_photo",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795013027/guardianseg/ebook-2026/parking.jpg",
+      "photo_box": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 680
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "SEGURANÇA PARA EMPRESAS",
+      "headline": [
+        "SEU NEGÓCIO",
+        "TEM UMA",
+        "ROTINA ÚNICA"
+      ],
+      "support": [
+        "Horários, circulação e áreas relevantes.",
+        "Projeto adequado à sua operação."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "empresa",
+      "caption_body": "Segurança eletrônica para empresas precisa acompanhar a rotina da operação. Horários, áreas de circulação, estoque, atendimento ao público e períodos sem funcionários influenciam a escolha dos recursos. O projeto pode combinar monitoramento de alarme, imagens e controle de acesso conforme as necessidades do imóvel, sempre com uma avaliação prévia.",
+      "hashtags": [
+        "#SegurancaParaEmpresas",
+        "#MonitoramentoDeAlarme",
+        "#ControleDeAcesso",
+        "#Florianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre seu negócio tem uma rotina única. A fotografia de garagem é ilustrativa e não representa imóvel atendido pela Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: SEU NEGÓCIO TEM UMA ROTINA ÚNICA."
+    },
+    {
+      "slug": "cuidado-continua-fora-do-expediente",
+      "name": "O cuidado continua",
+      "layout": "poster_left",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795013003/guardianseg/ebook-2026/building-exterior.png",
+      "photo_box": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1350
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "MONITORAMENTO PARA NEGÓCIOS",
+      "headline": [
+        "A EMPRESA",
+        "FECHA.",
+        "O CUIDADO",
+        "CONTINUA."
+      ],
+      "support": [
+        "Recursos planejados para os períodos sem equipe.",
+        "Converse sobre sua operação."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "empresa",
+      "caption_body": "Monitoramento de alarme e imagem pode apoiar a operação de empresas fora do horário de atendimento, conforme o escopo contratado. Cada local tem áreas e processos diferentes, por isso o projeto precisa considerar o fechamento, os acessos e a rotina de reabertura. O objetivo é integrar os recursos às necessidades do negócio.",
+      "hashtags": [
+        "#MonitoramentoDeAlarme",
+        "#SegurancaEmpresarial",
+        "#SegurancaEletronica",
+        "#GrandeFlorianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre o cuidado continua. A fotografia de edifício é ilustrativa e não representa imóvel atendido pela Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: A EMPRESA FECHA. O CUIDADO CONTINUA.."
+    },
+    {
+      "slug": "seguranca-para-sua-casa",
+      "name": "Segurança para a sua casa",
+      "layout": "editorial_light",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1794441608/guardianseg/blog/editorial/lgpd-hall-condominio.jpg",
+      "photo_box": {
+        "x": 560,
+        "y": 165,
+        "width": 470,
+        "height": 1025
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "SOLUÇÕES RESIDENCIAIS",
+      "headline": [
+        "SEGURANÇA",
+        "PARA A",
+        "SUA CASA"
+      ],
+      "support": [
+        "Alarme e câmeras conforme o imóvel.",
+        "Avalie as necessidades da residência."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "residencia",
+      "caption_body": "Segurança residencial começa por entender como a casa é utilizada. Entradas, horários, circulação de pessoas e características do imóvel orientam a avaliação dos recursos de alarme e câmeras. Uma solução bem escolhida considera a rotina dos moradores e a infraestrutura disponível, sem partir de um pacote igual para todas as residências.",
+      "hashtags": [
+        "#SegurancaResidencial",
+        "#AlarmeMonitorado",
+        "#CamerasDeSeguranca",
+        "#Florianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre segurança para a sua casa. A fotografia de hall residencial é ilustrativa e não representa residência de cliente Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: SEGURANÇA PARA A SUA CASA."
+    },
+    {
+      "slug": "manutencao-e-planejamento",
+      "name": "Manutenção também é planejamento",
+      "layout": "vertical_left",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795014368/guardianseg/ebook-2026/server-maintenance.jpg",
+      "photo_box": {
+        "x": 0,
+        "y": 0,
+        "width": 620,
+        "height": 1350
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "CUIDADO COM O SISTEMA",
+      "headline": [
+        "MANUTENÇÃO",
+        "TAMBÉM É",
+        "PLANEJAMENTO"
+      ],
+      "support": [
+        "Alarmes, câmeras e controle de acesso.",
+        "Agende uma avaliação técnica."
+      ],
+      "cta": "SOLICITE UMA AVALIAÇÃO TÉCNICA",
+      "category": "manutencao",
+      "caption_body": "Manutenção preventiva de sistemas de segurança ajuda a verificar condições de uso e necessidades de ajuste antes que uma falha seja percebida na rotina. A avaliação pode envolver alarmes, câmeras, automatizadores, interfonia e controle de acesso. A periodicidade e o escopo dependem dos equipamentos, da instalação e da intensidade de uso.",
+      "hashtags": [
+        "#ManutencaoPreventiva",
+        "#SegurancaEletronica",
+        "#Condominios",
+        "#Florianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre manutenção também é planejamento. A fotografia mostra um técnico em infraestrutura e é ilustrativa, sem representar colaborador Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: MANUTENÇÃO TAMBÉM É PLANEJAMENTO."
+    },
+    {
+      "slug": "sistema-em-dia",
+      "name": "Sistema em dia",
+      "layout": "poster_left",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795014373/guardianseg/ebook-2026/inspection-checklist.jpg",
+      "photo_box": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1350
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "MANUTENÇÃO PREVENTIVA E CORRETIVA",
+      "headline": [
+        "SISTEMA",
+        "EM DIA."
+      ],
+      "support": [
+        "Revisão técnica dos sistemas de segurança.",
+        "Solicite uma avaliação."
+      ],
+      "cta": "SOLICITE UMA AVALIAÇÃO TÉCNICA",
+      "category": "manutencao",
+      "caption_body": "Manutenção corretiva trata problemas identificados no funcionamento dos sistemas. Para orientar o atendimento, é importante avaliar o equipamento, a instalação e o histórico do que aconteceu. A Guardian trabalha com manutenção preventiva e corretiva em sistemas de alarme, câmeras, automatizadores, interfonia e controle de acesso.",
+      "hashtags": [
+        "#ManutencaoCorretiva",
+        "#ManutencaoPreventiva",
+        "#SegurancaEletronica",
+        "#GrandeFlorianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre sistema em dia. A fotografia mostra uma inspeção técnica ilustrativa e não representa serviço executado pela Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: SISTEMA EM DIA.."
+    },
+    {
+      "slug": "camera-merece-revisao",
+      "name": "Câmera merece revisão técnica",
+      "layout": "split_right",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795013008/guardianseg/ebook-2026/cctv-exterior.jpg",
+      "photo_box": {
+        "x": 515,
+        "y": 0,
+        "width": 565,
+        "height": 1350
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "MANUTENÇÃO DE CFTV",
+      "headline": [
+        "CÂMERA",
+        "MERECE",
+        "REVISÃO"
+      ],
+      "support": [
+        "Imagem e infraestrutura precisam de atenção.",
+        "Fale com nossa equipe técnica."
+      ],
+      "cta": "SOLICITE UMA AVALIAÇÃO TÉCNICA",
+      "category": "manutencao",
+      "caption_body": "Manutenção de câmeras inclui verificar as condições do equipamento, da instalação e da infraestrutura que sustenta o sistema. Imagem, foco, fixação, conectividade e alimentação podem exigir avaliação profissional. Quando houver falhas ou mudanças no ambiente, uma revisão técnica ajuda a identificar os ajustes necessários sem expor o sistema a intervenções improvisadas.",
+      "hashtags": [
+        "#ManutencaoDeCameras",
+        "#CFTV",
+        "#SegurancaEletronica",
+        "#Florianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre câmera merece revisão técnica. A fotografia apresenta uma câmera em fachada urbana e não representa instalação Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: CÂMERA MERECE REVISÃO."
+    },
+    {
+      "slug": "portao-automatico-tambem-e-acesso",
+      "name": "Portão automático também é acesso",
+      "layout": "bottom_photo",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795013027/guardianseg/ebook-2026/parking.jpg",
+      "photo_box": {
+        "x": 0,
+        "y": 560,
+        "width": 1080,
+        "height": 790
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "AUTOMATIZADORES E CONTROLE",
+      "headline": [
+        "PORTÃO",
+        "TAMBÉM É",
+        "ACESSO"
+      ],
+      "support": [
+        "Entrada de veículos faz parte do projeto.",
+        "Avalie a integração do sistema."
+      ],
+      "cta": "SOLICITE UMA AVALIAÇÃO TÉCNICA",
+      "category": "manutencao",
+      "caption_body": "Portões automáticos fazem parte do fluxo de entrada e saída de um imóvel. A integração com o controle de acesso precisa considerar a circulação de moradores, visitantes e veículos, além da manutenção do automatizador. Avaliar o conjunto ajuda a alinhar segurança, operação e conservação dos equipamentos.",
+      "hashtags": [
+        "#ControleDeAcesso",
+        "#Automatizadores",
+        "#Condominios",
+        "#GrandeFlorianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre portão automático também é acesso. A fotografia de garagem é ilustrativa e não representa instalação Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: PORTÃO TAMBÉM É ACESSO."
+    },
+    {
+      "slug": "interfonia-conecta-a-rotina",
+      "name": "Interfonia conecta a rotina",
+      "layout": "band",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795013023/guardianseg/ebook-2026/intercom.jpg",
+      "photo_box": {
+        "x": 0,
+        "y": 380,
+        "width": 1080,
+        "height": 650
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "COMUNICAÇÃO E ACESSO",
+      "headline": [
+        "INTERFONIA",
+        "CONECTA",
+        "A ROTINA"
+      ],
+      "support": [
+        "Chamadas integradas ao fluxo do imóvel.",
+        "Conheça as possibilidades para sua estrutura."
+      ],
+      "cta": "SOLICITE UMA AVALIAÇÃO TÉCNICA",
+      "category": "manutencao",
+      "caption_body": "Interfonia e controle de acesso fazem parte da comunicação entre a entrada e os usuários do imóvel. O projeto precisa levar em conta a estrutura existente, a quantidade de pontos e a forma como as chamadas são atendidas. A integração com outros recursos pode simplificar a operação, desde que seja adequada ao cenário.",
+      "hashtags": [
+        "#Interfonia",
+        "#ControleDeAcesso",
+        "#SegurancaEletronica",
+        "#Florianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre interfonia conecta a rotina. A fotografia apresenta um interfone de acesso predial, sem representar equipamento instalado pela Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: INTERFONIA CONECTA A ROTINA."
+    },
+    {
+      "slug": "quando-foi-a-ultima-revisao",
+      "name": "Quando foi a última revisão?",
+      "layout": "frame",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795014373/guardianseg/ebook-2026/inspection-checklist.jpg",
+      "photo_box": {
+        "x": 72,
+        "y": 350,
+        "width": 936,
+        "height": 590
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "AVALIAÇÃO TÉCNICA",
+      "headline": [
+        "QUANDO FOI",
+        "A ÚLTIMA",
+        "REVISÃO?"
+      ],
+      "support": [
+        "Verifique as condições dos sistemas instalados.",
+        "Converse com a Guardian."
+      ],
+      "cta": "SOLICITE UMA AVALIAÇÃO TÉCNICA",
+      "category": "manutencao",
+      "caption_body": "Avaliação técnica de segurança eletrônica ajuda a mapear as condições do imóvel, os recursos existentes e as prioridades de cada operação. O levantamento considera acessos, circulação, equipamentos e infraestrutura. Com essas informações, fica mais fácil discutir alternativas e definir o escopo de uma solução compatível com a necessidade real.",
+      "hashtags": [
+        "#AvaliacaoTecnica",
+        "#ManutencaoPreventiva",
+        "#SegurancaEletronica",
+        "#GrandeFlorianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre quando foi a última revisão?. A fotografia de checklist técnico é ilustrativa e não representa vistoria executada pela Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: QUANDO FOI A ÚLTIMA REVISÃO?.",
+      "title_size": 100
+    },
+    {
+      "slug": "deteccao-de-fumaca-e-projeto",
+      "name": "Detecção de fumaça é projeto",
+      "layout": "diagonal",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1794666637/guardianseg/blog/sistemas-incendio/sistema-incendio-capa-alarme-edificio.webp",
+      "photo_box": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1350
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "PREVENÇÃO CONTRA INCÊNDIO",
+      "headline": [
+        "DETECÇÃO",
+        "DE FUMAÇA",
+        "É PROJETO"
+      ],
+      "support": [
+        "A aplicação orienta a escolha dos componentes.",
+        "Avalie os requisitos da edificação."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "incendio",
+      "caption_body": "Sistemas de detecção de fumaça precisam ser especificados de acordo com o ambiente e o projeto de segurança contra incêndio. Tipo de ocupação, características construtivas e requisitos técnicos influenciam a escolha dos componentes. A avaliação profissional é essencial para definir a solução aplicável e sua integração à infraestrutura do imóvel.",
+      "hashtags": [
+        "#DeteccaoDeFumaca",
+        "#PrevencaoContraIncendio",
+        "#SegurancaPredial",
+        "#Florianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre detecção de fumaça é projeto. A fotografia de edifício com sistema de alarme é ilustrativa e não representa instalação Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: DETECÇÃO DE FUMAÇA É PROJETO."
+    },
+    {
+      "slug": "detector-intelbras-dfc-421-un",
+      "name": "Tecnologia para detectar fumaça",
+      "layout": "product_right",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1794666647/guardianseg/blog/sistemas-incendio/detector-fumaca-intelbras-dfc-421-un.webp",
+      "photo_box": {
+        "x": 520,
+        "y": 255,
+        "width": 500,
+        "height": 520
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "EQUIPAMENTO EM DESTAQUE",
+      "headline": [
+        "DETECTOR",
+        "DE FUMAÇA",
+        "INTELBRAS"
+      ],
+      "support": [
+        "Modelo DFC 421 UN.",
+        "A aplicação depende do projeto técnico."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "incendio",
+      "caption_body": "Detector de fumaça Intelbras DFC 421 UN é um dos equipamentos presentes no acervo de soluções da Guardian. A especificação de um detector depende da aplicação, do ambiente e do projeto técnico. Antes de selecionar o modelo, é necessário avaliar as características do espaço e os requisitos da instalação.",
+      "hashtags": [
+        "#Intelbras",
+        "#DeteccaoDeFumaca",
+        "#PrevencaoContraIncendio",
+        "#SegurancaPredial"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre tecnologia para detectar fumaça. A imagem apresenta o equipamento Intelbras DFC 421 UN em foto de produto; não representa uma instalação. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: DETECTOR DE FUMAÇA INTELBRAS.",
+      "title_size": 74
+    },
+    {
+      "slug": "central-intelbras-cic-06l",
+      "name": "Central de alarme de incêndio",
+      "layout": "product_right",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1794666642/guardianseg/blog/sistemas-incendio/central-incendio-intelbras-cic-06l.webp",
+      "photo_box": {
+        "x": 520,
+        "y": 255,
+        "width": 500,
+        "height": 520
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "EQUIPAMENTO EM DESTAQUE",
+      "headline": [
+        "CENTRAL DE",
+        "ALARME DE",
+        "INCÊNDIO"
+      ],
+      "support": [
+        "Intelbras CIC 06L.",
+        "A especificação depende do sistema completo."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "incendio",
+      "caption_body": "Central de incêndio Intelbras CIC 06L aparece no portfólio de equipamentos utilizado como referência para projetos de detecção. A escolha de uma central depende do dimensionamento do sistema, dos dispositivos associados e das exigências técnicas da edificação. Uma análise profissional determina o conjunto adequado para cada aplicação.",
+      "hashtags": [
+        "#Intelbras",
+        "#AlarmeDeIncendio",
+        "#PrevencaoContraIncendio",
+        "#SegurancaPredial"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre central de alarme de incêndio. A imagem apresenta a central Intelbras CIC 06L em foto de produto; não representa uma instalação. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: CENTRAL DE ALARME DE INCÊNDIO.",
+      "title_size": 75
+    },
+    {
+      "slug": "acionador-intelbras-amc-421",
+      "name": "Acionamento manual em sistemas de incêndio",
+      "layout": "product_right",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1794666652/guardianseg/blog/sistemas-incendio/acionador-incendio-intelbras-amc-421.webp",
+      "photo_box": {
+        "x": 520,
+        "y": 255,
+        "width": 500,
+        "height": 520
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "EQUIPAMENTO EM DESTAQUE",
+      "headline": [
+        "ACIONADOR",
+        "MANUAL",
+        "INTELBRAS"
+      ],
+      "support": [
+        "Intelbras AMC 421.",
+        "A posição e a aplicação seguem o projeto."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "incendio",
+      "caption_body": "Acionador manual Intelbras AMC 421 é um componente utilizado em sistemas de alarme de incêndio. A aplicação correta depende do projeto, da localização prevista e das exigências técnicas do ambiente. Cada edificação precisa de avaliação para definir os dispositivos e procedimentos que devem compor o sistema.",
+      "hashtags": [
+        "#Intelbras",
+        "#AlarmeDeIncendio",
+        "#PrevencaoContraIncendio",
+        "#SegurancaPredial"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre acionamento manual em sistemas de incêndio. A imagem apresenta o acionador Intelbras AMC 421 em foto de produto; não representa uma instalação. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: ACIONADOR MANUAL INTELBRAS.",
+      "title_size": 73
+    },
+    {
+      "slug": "cada-ambiente-pede-avaliacao",
+      "name": "Cada ambiente pede uma avaliação",
+      "layout": "top_photo",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1794666637/guardianseg/blog/sistemas-incendio/sistema-incendio-capa-alarme-edificio.webp",
+      "photo_box": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 680
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "PROJETO DE PREVENÇÃO",
+      "headline": [
+        "CADA AMBIENTE",
+        "PEDE UMA",
+        "AVALIAÇÃO"
+      ],
+      "support": [
+        "O uso do espaço orienta os requisitos.",
+        "Converse com um especialista."
+      ],
+      "cta": "CONHEÇA AS SOLUÇÕES GUARDIAN",
+      "category": "incendio",
+      "caption_body": "Projeto de prevenção e detecção de incêndio precisa considerar o uso do ambiente, a circulação e os requisitos técnicos da edificação. A seleção dos dispositivos é apenas uma parte do trabalho. A integração, a instalação e a manutenção devem seguir o projeto e as normas aplicáveis ao imóvel.",
+      "hashtags": [
+        "#PrevencaoContraIncendio",
+        "#SegurancaPredial",
+        "#ProjetoTecnico",
+        "#Florianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre cada ambiente pede uma avaliação. A fotografia é ilustrativa e não representa uma obra ou instalação da Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: CADA AMBIENTE PEDE UMA AVALIAÇÃO."
+    },
+    {
+      "slug": "antes-de-escolher-avalie",
+      "name": "Antes de escolher, avalie",
+      "layout": "editorial_light",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795014373/guardianseg/ebook-2026/inspection-checklist.jpg",
+      "photo_box": {
+        "x": 560,
+        "y": 165,
+        "width": 470,
+        "height": 1025
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "DIAGNÓSTICO DE SEGURANÇA",
+      "headline": [
+        "ANTES DE",
+        "ESCOLHER,",
+        "AVALIE."
+      ],
+      "support": [
+        "Entenda o imóvel e os recursos existentes.",
+        "Peça uma avaliação técnica."
+      ],
+      "cta": "CONVERSE COM A GUARDIAN",
+      "category": "local",
+      "caption_body": "Antes de escolher câmeras, alarmes ou controle de acesso, vale entender as características do imóvel. Uma avaliação considera os pontos de entrada, a rotina, a infraestrutura e as necessidades de quem utiliza o espaço. Essa conversa ajuda a priorizar recursos e a evitar escolhas desconectadas do funcionamento real.",
+      "hashtags": [
+        "#DiagnosticoDeSeguranca",
+        "#AvaliacaoTecnica",
+        "#SegurancaEletronica",
+        "#GrandeFlorianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre antes de escolher, avalie. A fotografia apresenta um checklist de inspeção genérico e não representa atendimento Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: ANTES DE ESCOLHER, AVALIE.."
+    },
+    {
+      "slug": "tecnologia-intelbras-orientacao-tecnica",
+      "name": "Tecnologia com orientação técnica",
+      "layout": "vertical_left",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795919231/guardianseg/blog/controle-acesso-condominial-intelbras-cap.webp",
+      "photo_box": {
+        "x": 0,
+        "y": 0,
+        "width": 620,
+        "height": 1350
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "TECNOLOGIA APLICADA",
+      "headline": [
+        "INTELBRAS",
+        "COM",
+        "ORIENTAÇÃO"
+      ],
+      "support": [
+        "Equipamentos escolhidos conforme o projeto.",
+        "Converse com a Guardian."
+      ],
+      "cta": "CONVERSE COM A GUARDIAN",
+      "category": "local",
+      "caption_body": "Equipamentos Intelbras fazem parte das soluções de segurança eletrônica trabalhadas pela Guardian. A escolha do modelo e sua aplicação precisam acompanhar o projeto, o ambiente e a integração desejada. Conhecer o equipamento é um passo; avaliar a instalação e a operação é o que orienta a decisão.",
+      "hashtags": [
+        "#Intelbras",
+        "#SegurancaEletronica",
+        "#ControleDeAcesso",
+        "#Florianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre tecnologia com orientação técnica. A imagem de referência apresenta tecnologia de controle de acesso e não comprova uma instalação Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: INTELBRAS COM ORIENTAÇÃO.",
+      "title_size": 70
+    },
+    {
+      "slug": "guardian-em-florianopolis-e-regiao",
+      "name": "Florianópolis e região",
+      "layout": "poster_left",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1793644876/guardianseg/blog/editorial/seguranca-condominios-verao-capa.jpg",
+      "photo_box": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1350
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "ATENDIMENTO REGIONAL",
+      "headline": [
+        "FLORIANÓPOLIS",
+        "E REGIÃO."
+      ],
+      "support": [
+        "Condomínios, empresas e residências.",
+        "Conheça as soluções Guardian."
+      ],
+      "cta": "CONVERSE COM A GUARDIAN",
+      "category": "local",
+      "caption_body": "Segurança eletrônica em Florianópolis e Grande Florianópolis precisa considerar o tipo de imóvel e a dinâmica de cada operação. Condomínios, empresas e residências têm acessos, horários e necessidades diferentes. A Guardian oferece soluções de monitoramento, portaria e manutenção para cenários diversos, conforme o serviço e a disponibilidade técnica.",
+      "hashtags": [
+        "#Florianopolis",
+        "#GrandeFlorianopolis",
+        "#SegurancaEletronica",
+        "#Guardian"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre florianópolis e região. A fotografia mostra um condomínio em cenário de verão e é usada como imagem ilustrativa. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: FLORIANÓPOLIS E REGIÃO.."
+    },
+    {
+      "slug": "vamos-planejar-sua-seguranca",
+      "name": "Vamos planejar sua segurança?",
+      "layout": "frame",
+      "image_url": "https://res.cloudinary.com/dhfek3urm/image/upload/v1795013003/guardianseg/ebook-2026/building-exterior.png",
+      "photo_box": {
+        "x": 72,
+        "y": 350,
+        "width": 936,
+        "height": 590
+      },
+      "centering": [
+        0.5,
+        0.5
+      ],
+      "kicker": "CONVERSE COM A GUARDIAN",
+      "headline": [
+        "VAMOS",
+        "PLANEJAR",
+        "SUA SEGURANÇA?"
+      ],
+      "support": [
+        "Entenda o que faz sentido para o seu imóvel.",
+        "Solicite uma avaliação técnica."
+      ],
+      "cta": "CONVERSE COM A GUARDIAN",
+      "category": "local",
+      "caption_body": "Planejamento de segurança começa por uma conversa sobre o imóvel e a operação. A estrutura, a circulação, a infraestrutura existente e as prioridades ajudam a orientar o projeto. A Guardian pode avaliar as alternativas de monitoramento, portaria, controle de acesso e manutenção, conforme a necessidade identificada.",
+      "hashtags": [
+        "#SegurancaEletronica",
+        "#AvaliacaoTecnica",
+        "#Condominios",
+        "#Florianopolis"
+      ],
+      "alt_text": "Arte publicitária 4:5 da Guardian sobre vamos planejar sua segurança?. A fotografia de edifício é ilustrativa e não representa imóvel atendido pela Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: VAMOS PLANEJAR SUA SEGURANÇA?."
+    }
+  ]
+}
