@@ -593,7 +593,7 @@
         "Alarmes e câmeras.",
         "Acesso e automatizadores."
       ],
-      "cta": "SOLICITE UMA AVALIAÇÃO TÉCNICA",
+      "cta": "AGENDE UMA AVALIAÇÃO",
       "category": "manutencao",
       "caption_body": "Manutenção preventiva de sistemas de segurança ajuda a verificar condições de uso e necessidades de ajuste antes que uma falha seja percebida na rotina. A avaliação pode envolver alarmes, câmeras, automatizadores, interfonia e controle de acesso. A periodicidade e o escopo dependem dos equipamentos, da instalação e da intensidade de uso.",
       "hashtags": [
@@ -1113,5 +1113,6 @@
       ],
       "alt_text": "Arte publicitária 4:5 da Guardian sobre vamos planejar sua segurança?. A fotografia de edifício é ilustrativa e não representa imóvel atendido pela Guardian. A composição usa azul-marinho, vermelho, branco e um pequeno acento ciano, com tipografia Oswald e Manrope. Texto principal: VAMOS PLANEJAR SUA SEGURANÇA?."
     }
-  ]
+  ],
+  "build_revision": "campaign-30-final-copy-preflight-2"
 }
