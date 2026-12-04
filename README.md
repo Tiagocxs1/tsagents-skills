@@ -59,6 +59,16 @@ Para instalar no Codex de um projeto, use `npx skills add google/skills/skills/a
 | [leis-mcp](https://github.com/mazulo/leis-mcp) | MCP opcional e local para consultar e citar legislação brasileira (inclui LGPD); requer configuração no cliente MCP |
 | [messaging-private-storage](./messaging-private-storage/SKILL.md) | Segurança de mensageria, isolamento de usuários, uploads, downloads e retenção |
 
+## Disponibilizar o formato de prompts em todos os agentes
+
+Para agentes compatíveis com a CLI de skills, instale o padrão no escopo global uma vez:
+
+~~~bash
+npx skills add https://github.com/Tiagocxs1/tsagents-skills --skill prompt-batch-output-standard -g -a '*' -y
+~~~
+
+A instalação global disponibiliza a skill aos agentes selecionados pela CLI; ela não altera automaticamente as instruções de todas as IAs. Em ChatGPT, Claude, Gemini ou outros ambientes que não leem esse repositório/skills automaticamente, cole o conteúdo de [MASTER-PROMPT.md](./prompt-batch-output-standard/MASTER-PROMPT.md) nas instruções do projeto ou do sistema. O arquivo acima é a fonte única para copiar e atualizar.
+
 ## Instalação por projeto
 
 Use a CLI de skills para instalar somente o que o projeto precisa:
