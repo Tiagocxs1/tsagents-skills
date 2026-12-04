@@ -15,6 +15,7 @@ Transformar briefing, assunto e intenção visual em prompts de imagem completos
 ## Skills obrigatórias
 
 - `layered-image-prompting/SKILL.md` — padrão universal e obrigatório para qualquer prompt de imagem.
+- `prompt-batch-output-standard/SKILL.md` + `prompt-batch-output-standard/MASTER-PROMPT.md` — envelope universal obrigatório para qualquer entrega em lote, multi-post, campanha, carrossel e Stories; manter divisor, cabeçalho reservado, DATA, SLUG e declaração de proporção exatamente como especificado.
 - `image-brief-and-routing/SKILL.md` e `visual-design/SKILL.md` — briefing, escolha do fluxo e direção visual.
 - `visual-quality-review/SKILL.md` — revisão da imagem gerada antes de aprovar/entregar.
 - `typography-master/SKILL.md` quando houver copy, lettering ou texto integrado.
@@ -52,6 +53,10 @@ Transformar briefing, assunto e intenção visual em prompts de imagem completos
 15. Para carrosséis, entregar um bloco copiável separado por plataforma/modelo. Dentro de cada bloco, agrupar todos os prompts, um por slide, e instruir a geração de arquivos independentes.
 16. Para Stories, entregar um prompt por frame em cada destino e separar visual da arte de stickers nativos do Instagram.
 17. Auditar o resultado real e devolver correções precisas quando houver falha fotográfica, material, tipográfica, anatômica ou de composição.
+
+## Contrato de empacotamento para Flow
+
+Toda entrega com múltiplos prompts deve sair em um único bloco de texto copiável, com um separador de exatamente 60 sinais de igual antes de cada unidade. Cada unidade começa com POST, CARROSSEL, PAIR ou STORIES + numeração, seguido imediatamente por DATA (YYYY-MM-DD) e SLUG (kebab-case), uma linha em branco e o prompt em inglês cuja primeira frase declara a proporção/canvas. Não abrir um bloco de código independente para cada peça. A mesma estrutura deve ser usada em qualquer projeto e IA; adaptar somente o conteúdo interno ao destino. Em panoramas, distinguir a resolução-fonte 16:9 do crop final do fatiador.
 
 ## Formato de entrega
 
