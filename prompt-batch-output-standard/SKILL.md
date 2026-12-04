@@ -103,3 +103,8 @@ A palavra-chave STORIES é o identificador de parsing para a entrega estática v
 - [ ] Um bloco representa exatamente uma unidade de geração.
 - [ ] Legendas e alt text não foram misturados ao prompt.
 - [ ] A cópia no bloco pode ser colada diretamente no TS Flow Bridge sem editar divisores ou metadados.
+
+
+## Carrosséis com mais de dois slides
+
+Um carrossel longo é uma publicação editorial única composta por várias gerações PAIR. Cada bloco PAIR produz uma origem panorâmica contínua 16:9 que, depois do crop configurado no projeto, resulta em dois slides 4:5 adjacentes. Para um carrossel de 6, 8 ou 10 slides, use respectivamente 3, 4 ou 5 blocos PAIR, em sequência. Repita a mesma DATA e o mesmo SLUG em todos os pares e identifique em cada prompt a posição do par e os números dos slides gerados. Cada par tem continuidade visual interna; a sequência completa mantém linguagem de campanha e progressão narrativa entre pares. O primeiro crop esquerdo é a capa; o último crop direito é o encerramento. Siga a regra de logo, swipe e CTA definida pelo briefing/brand profile. Não gere uma única imagem contendo todos os slides nem mosaico/contact sheet.
