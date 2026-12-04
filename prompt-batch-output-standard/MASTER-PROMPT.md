@@ -23,6 +23,8 @@ Comece cada bloco com exatamente uma das palavras-chave abaixo, seguida de numer
 - POST 001, POST 002, etc. — post individual de Instagram Feed 4:5.
 - CARROSSEL 001, CARROSSEL 002, etc. — uma geração panorâmica contínua para um carrossel de dois slides.
 - PAIR 01, PAIR 02, etc. — um par panorâmico que integra um carrossel maior.
+
+Quando um carrossel tiver mais de dois slides, crie um bloco PAIR para cada geração panorâmica de dois slides. Todos os PAIRs da mesma publicação repetem DATA e SLUG, e cada prompt declara sua posição (por exemplo, PAIR 03 de 05, slides 05–06 de 10). Numere os PAIRs de forma única e sequencial no lote/pacote. O primeiro par contém a capa no crop esquerdo; o último par contém o fechamento no crop direito. Nunca tente gerar dez slides em uma única imagem nem use mosaicos.
 - STORIES 001, STORIES 002, etc. — imagem estática vertical 9:16 para Stories ou criativo estático vertical destinado a Reels.
 
 Não trocar, traduzir ou abreviar as palavras-chave. Não usar "FEED", "IMAGE", "SLIDE" ou nomes de marca como substitutos do identificador reservado.
