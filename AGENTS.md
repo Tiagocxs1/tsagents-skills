@@ -2,6 +2,14 @@
 
 Estas regras são obrigatórias para qualquer tarefa que produza, edite, converta ou avalie uma peça visual. Aplicam-se a artes feitas por imagem, SVG, JSON, HTML, CSS, Canvas, Figma, Canva, Adobe, apresentações, vídeos, motion e interfaces.
 
+## Padrão universal de saída para lotes de prompts — obrigatório em todos os projetos
+
+Sempre que criar, organizar ou entregar prompts de imagem para campanhas, posts, carrosséis, Stories ou lotes de conteúdo, em qualquer marca ou projeto TS Digitais, consultar primeiro `prompt-batch-output-standard/SKILL.md` e aplicar o contrato copiável de `prompt-batch-output-standard/MASTER-PROMPT.md`.
+
+O envelope é invariável entre IAs e modelos: divisor de exatamente 60 sinais de igual; cabeçalho reservado POST, CARROSSEL, PAIR ou STORIES com numeração; DATA em YYYY-MM-DD; SLUG em kebab-case; linha em branco; primeira frase do prompt em inglês declarando a proporção e o canvas. Um bloco corresponde a uma unidade de geração. Nunca misturar legendas ou alt text dentro do prompt de imagem; associar o alt text por DATA + SLUG e entregar CSV separado quando solicitado/gerado.
+
+Manter a gramática criativa específica do destino dentro do envelope universal. Não confundir Google Flow (interface) com Nano Banana 2.1 (modelo). Para panoramas, declarar a origem 16:9 e o crop efetivo separadamente: 2160 × 1350 é crop 8:5, não origem 16:9. Esta regra prevalece para todos os projetos, salvo quando o usuário pedir expressamente outro formato de saída.
+
 ## Consulta obrigatória antes de criar
 
 1. Ler visual-design/SKILL.md antes de iniciar qualquer trabalho visual. Para toda peça que contenha texto, consultar também typography-master/SKILL.md; em publicidade, aplicar o protocolo de display typography e integração tipográfica à imagem.
