@@ -104,6 +104,7 @@ O workflow OTTO é opcional e está em [templates/github-actions/otto-privacy-re
 
 | Skill | Uso |
 |---|---|
+| [Prompt Batch Output Standard](./prompt-batch-output-standard/SKILL.md) + [MASTER-PROMPT copiável](./prompt-batch-output-standard/MASTER-PROMPT.md) | Envelope universal dos prompts em lote: separador, identificadores, DATA, SLUG, proporção e estrutura compatível com TS Flow Bridge em todos os projetos/IA |
 | [visual-design](./visual-design/SKILL.md) | Skill obrigatória antes de qualquer arte, SVG, HTML, CSS ou JSON visual |
 | [social-media-creative](./social-media-creative/SKILL.md) | Posts, stories, carrosséis, thumbnails, formatos e safe zones |
 | [social-first-art-direction](./social-first-art-direction/SKILL.md) | Direção de arte social-first transversal; composições de impacto, anti-documento, imagens licenciadas e validação visual real |
