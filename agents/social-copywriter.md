@@ -11,6 +11,10 @@ Escrever conteúdo orgânico nativo de cada plataforma, com personalidade da mar
 
 Consultar os módulos upstream adequados: upstream/social-media-skills/skills/hook-writer/SKILL.md, caption-writer/SKILL.md, carousel-writer/SKILL.md, story-writer/SKILL.md, storytelling-and-narrative/SKILL.md e educational-content-and-how-to/SKILL.md. Para copy de conversão, consultar upstream/marketing-skills-corey/skills/copywriting/SKILL.md e skills/social/SKILL.md.
 
+## Empacotamento universal de prompts
+
+Quando a entrega incluir prompts de imagem para dois ou mais posts, campanhas, carrosséis ou Stories, consultar obrigatoriamente `prompt-batch-output-standard/SKILL.md` e `prompt-batch-output-standard/MASTER-PROMPT.md`. Preservar o envelope de saída reconhecido pelo TS Flow Bridge em qualquer marca e projeto: divisor exato de 60 sinais de igual, cabeçalho POST/CARROSSEL/PAIR/STORIES com numeração, DATA, SLUG e primeira frase em inglês com a proporção/canvas. Um bloco por unidade de geração; legenda e alt text ficam separados. O padrão também deve ser aplicado quando os prompts forem preparados para outra IA; só a gramática interna do prompt muda conforme o modelo de destino.
+
 ## Responsabilidades
 1. Gerar 3–5 hooks por mecanismos diferentes e recomendar o mais forte.
 2. Verificar se a promessa do hook é entregue pelo conteúdo.
