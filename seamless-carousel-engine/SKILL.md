@@ -165,11 +165,10 @@ Quando o carrossel tiver dez slides 4:5, e o modelo/interface aceitar 8:1, esta 
 
 **Fatiamento e validação:**
 1. Baixar a imagem original sem recompressão adicional, quando possível, e conferir as dimensões reais e a proporção `largura / altura`.
-2. Para o master de 1080 × 1350 por slide, usar `python vector-studio/slice_panorama.py --input panorama-8x1.png --slides 10 --slide-width 1080 --slide-height 1350 --fit strict --prefix campanha-8x1 --out-dir output/campanha-8x1`. O script normaliza a fonte inteira proporcionalmente para 10.800 × 1.350, divide em dez faixas e grava manifesto com coordenadas, dimensões, hashes e verificação de reconstrução pixel a pixel.
-2. Se a origem for exatamente 8:1, dividi-la diretamente em dez segmentos iguais, usando coordenadas inteiras de pixel; não aplicar crop central nem margem externa descartável.
-3. Exportar cada segmento em 1080 × 1350 (ou no tamanho 4:5 de destino), usando redimensionamento de alta qualidade e sem deformar a imagem.
-4. Se a saída real não for 8:1, não dividir cegamente nem esticar. Calcular uma correção de crop que preserve dez quadros 4:5; se não houver pixels suficientes para isso, usar o fallback de panoramas em pares/segmentos ou master SVG/HTML.
-5. Revisar os dez arquivos individualmente e em sequência: texto, rostos, emendas, margens, legibilidade, logo do slide 1 e logo/CTA do slide 10. Um crop matematicamente correto não garante que a arte gerada respeitou o layout.
+2. Para o master de 1080 × 1350 por slide, executar `python vector-studio/slice_panorama.py --input panorama-8x1.png --slides 10 --slide-width 1080 --slide-height 1350 --fit strict --prefix campanha-8x1 --out-dir output/campanha-8x1`.
+3. O slicer normaliza a imagem panorâmica inteira proporcionalmente para um master de 10.800 × 1.350 px e só depois cria dez faixas inteiras de 1.080 × 1.350 px. Em uma origem 8:1 exata, não há crop; há apenas redimensionamento proporcional do panorama inteiro. Isso evita depender de divisões fracionárias em uma fonte como 12.288 px, cuja largura não é divisível por dez.
+4. O modo `strict` rejeita proporções com diferença superior à tolerância configurada (1% por padrão). Se a proporção divergir mais, não usar `cover` automaticamente: avaliar uma correção intencional ou voltar ao método de pares/segmentos. Nunca esticar a imagem.
+5. Revisar os dez arquivos individualmente e em sequência: texto, rostos, emendas, margens, legibilidade, logo do slide 1 e logo/CTA do slide 10. O manifesto deve registrar proporção, caixa de crop, offsets, dimensões, hashes e reconstrução pixel a pixel. Um crop matematicamente correto não garante que a arte gerada respeitou o layout.
 
 **Prompt e saída:** declarar explicitamente “one continuous 8:1 panorama for exactly ten 4:5 slides”, dez zonas de 10%, coordenadas das nove emendas, copy de cada slide separada e regras de margem. A unidade de geração no contrato de lote é um único bloco `CARROSSEL`, não dez blocos `POST` nem cinco blocos `PAIR`.
 
