@@ -212,6 +212,31 @@ Consultar o [guia oficial de otimização para recursos generativos do Google Se
 - Restrição crítica: a execução de builds, testes e processos controlados pelo alvo exige sandbox com isolamento de sistema operacional, sem rede externa, ambiente allowlisted, fonte/toolchain somente leitura e escrita isolada. Se o ambiente não oferece essas garantias, não executar código do alvo; registrar `needs_validation` e planejar validação segura. Não usar a skill para probing da produção.
 - Estado TS Digitais: referência externa avaliada, não copiada para dentro do repositório como submódulo nem conectada como MCP. Consultar o original e a licença vigente antes de incorporar/redistribuir arquivos.
 
+## 7.3 Matriz de auditorias independentes e provas de entrega
+
+A seleção oficial de até três verificadores externos por especialidade, os limites gratuitos e os requisitos de arquivamento estão em [Website Build — Independent Audit Matrix](../website-build-workflow/references/audit-tool-matrix.md). O modelo de registro é [Audit Evidence Manifest](../website-build-workflow/templates/audit-evidence-manifest.example.yaml).
+
+Trio inicial por especialidade:
+- Performance: PageSpeed Insights, WebPageTest e GTmetrix.
+- SEO: Google Search Console, Bing Webmaster Site Scan e Ahrefs Free Site Audit.
+- Segurança externa: ImmuniWeb Community Edition, Qualys SSL Labs e MDN HTTP Observatory; complementar com ZAP passivo em staging e revisão source-first Cloudflare.
+- Acessibilidade: WAVE, Microsoft Accessibility Insights e axe/axe-core.
+- UX: Microsoft Clarity, Lyssna e Useberry; os dois últimos são ferramentas de pesquisa com limites gratuitos, não scanners automáticos universais.
+- AI Readiness: Cloudflare Is It Agent Ready, Convertlyft e Website AI Score.
+- Dados estruturados/HTML: Google Rich Results Test, Schema Markup Validator e Nu HTML Checker.
+
+Os trios são seleções recomendadas, não certificações. Ferramentas com motores/medidas sobrepostos não têm suas notas somadas. Uma ferramenta listada não significa que já foi executada ou conectada. A evidência do projeto deve distinguir interface gratuita, plano gratuito limitado, API paga, CLI local, skill e MCP autenticado.
+
+## 7.4 APIs gratuitas e limites relevantes para projetos web
+
+- Google Search Console API: uso sem custo financeiro, com quotas e autorização sobre a propriedade; ver [pricing](https://developers.google.com/webmaster-tools/pricing) e [limits](https://developers.google.com/webmaster-tools/limits).
+- CrUX API: 150 consultas/minuto por projeto sem custo; ver [API quotas](https://developer.chrome.com/docs/crux/api).
+- Cloudflare Turnstile: plano gratuito com até 20 widgets e desafios ilimitados; o backend deve validar cada token; ver [plans](https://developers.cloudflare.com/turnstile/plans/) e [get started](https://developers.cloudflare.com/turnstile/get-started/).
+- Google Developer Knowledge API: quotas padrão documentadas (AnswerQuery 50/dia/projeto; busca/retrieval 100 RPM combinadas); é documentação para engenharia, não auditor de site. Ver [quotas](https://developers.google.com/knowledge/quota).
+- Google Indexing API: mesmo gratuita, somente para `JobPosting` e `BroadcastEvent` embutido em `VideoObject`; nunca usar em páginas institucionais, artigos ou landing pages genéricas. Ver [escopo oficial](https://developers.google.com/search/apis/indexing-api/v3/using-api).
+
+Todos os serviços e quotas devem ser revalidados antes de cada projeto. Não declarar plano pago ou API conectada sem evidência e aprovação.
+
 ## Catálogos específicos de fornecedores de skills
 
 - [Corey Haines — inventário completo de repositórios e skills](./COREY-HAINES-REPOSITORY-CATALOG.md): 38 repositórios visíveis no perfil em 29/11/2026, distinção entre as duas coleções mantidas, catálogos de terceiros, fork e projetos independentes.
