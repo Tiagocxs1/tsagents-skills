@@ -40,6 +40,14 @@ Ambas devem resultar em um único Project Brief normalizado. Consultar `referenc
 - Usar dados sintéticos em testes e demonstrações.
 - Uma resposta do briefing não substitui uma autorização específica para publicar conteúdo, usar fotografia de terceiros, alterar DNS, acessar analytics ou executar uma operação externa.
 
+## Auditorias independentes e evidências
+
+Antes de fechar o escopo, ler integralmente `references/audit-tool-matrix.md`. Selecionar até três verificadores externos prioritários por especialidade, de acordo com o perfil, risco e disponibilidade gratuita. A matriz define o que cada ferramenta realmente mede, limites gratuitos, fontes complementares, APIs, restrições e evidências exigidas.
+
+Não escolher três ferramentas redundantes para fabricar uma nota maior. Não somar notas de fornecedores diferentes. Não apresentar uma ferramenta como conectada ou executada sem confirmação. Toda auditoria que for comunicada ao cliente precisa ter um registro no manifesto `templates/audit-evidence-manifest.example.yaml`, com a URL, data, commit/versão, escopo, configuração, status, relatório original, achados, correções e reteste.
+
+O dossiê é uma entrega do projeto: preservar os relatórios originais e screenshots em armazenamento privado ou branch de relatórios separada, não na branch de deploy. Antes de usar scanners públicos, verificar se o resultado do domínio ficará público e obter autorização para staging/domínio não lançado.
+
 ## Seleção de perfil do site
 
 Escolher um perfil principal e registrar as exceções:
@@ -253,6 +261,11 @@ Google Developer Knowledge MCP é uma fonte oficial de documentação para imple
 
 ### Etapa 12 — Testes automatizados, revisão visual e regressão
 
+Antes de executar, consultar `references/audit-tool-matrix.md` e selecionar o trio externo aplicável para cada especialidade. As categorias mínimas a avaliar são performance, SEO, segurança, acessibilidade, UX/usabilidade e AI Readiness; incluir estrutura de dados, privacidade, DNS/e-mail ou disponibilidade quando pertinentes. "Até três" é um limite por especialidade, não obrigação de executar todos em todo site.
+
+Executar baseline e reteste com condições equivalentes. Guardar relatórios HTML/JSON/PDF ou URLs persistentes, screenshots e identificadores de execução. Separar laboratório de dados de campo, automação de avaliação manual e testes de staging de resultados de produção. O status de cada ferramenta deve ser PASS/PARTIAL/FAIL/NOT_VERIFIED/N/A; ausência de amostra CrUX, limite gratuito ou falha do provedor não vira PASS.
+
+
 Executar as ferramentas compatíveis com a stack:
 
 - instalação reproduzível e build de produção;
@@ -348,6 +361,18 @@ Sem delegação real, executar essas funções em revisões sequenciais e indepe
 6. Plano editorial e páginas de conteúdo quando aplicável.
 7. Relatório de testes, segurança, acessibilidade, performance, SEO e AI Readiness, cada qual em sua escala.
 8. Checklist de lançamento, evidência de deploy somente se realizado e plano de monitoramento.
+
+## Dossiê de auditoria para o cliente
+
+Cada projeto deve produzir um pacote de evidências com:
+- linha de base e estado pós-correção;
+- até três ferramentas externas por especialidade aplicável, mais ferramentas internas;
+- relatórios originais e links compartilháveis quando o provedor permitir;
+- screenshots, data, URL, commit, dispositivo, localidade, configuração e identificadores;
+- lista de achados, prioridade, correção, commit e resultado do reteste;
+- lacunas, serviços indisponíveis, limitações de amostra e itens não verificados.
+
+Copiar `templates/audit-evidence-manifest.example.yaml` e registrar uma execução por ferramenta. Não transformar os resultados em certificação, garantia de segurança, promessa de ranking ou previsão de citações em IA. O modelo de dossiê comercial e os requisitos de privacidade estão definidos em `references/audit-tool-matrix.md`.
 
 ## Limites de automação
 
