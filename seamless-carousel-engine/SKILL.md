@@ -134,9 +134,41 @@ Defina `N` = número de slides, `W` = largura de cada slide e `H` = altura de ca
 | 5 | 4:1 | **4:1 exato** | **cinco faixas de 20%** |
 | 6 | 4,8:1 | 4:1, corte vertical central | seis faixas de 16,667% |
 | 7 | 5,6:1 | comparar 4:1 e 8:1 pela área retida | sete faixas de 14,286% |
-| 8 | 6,4:1 | 8:1, corte lateral central | oito faixas de 12,5% |
+| 8 | 6,4:1 | 8:1 como origem, crop lateral central para reter 80% da largura | oito faixas de 12,5% da área retida |
+| 9 | 7,2:1 | 8:1 como origem, crop lateral central para reter 90% da largura | nove faixas de 11,111% da área retida |
+| 10 | **8:1** | **8:1 exato, sem crop** | **dez faixas iguais de 10%** |
 
 Escolha a proporção suportada que maximize a área retida sem deformar. Calcular e documentar o corte com base nas dimensões reais da imagem. Não deixar copy, rostos, produto ou logo na área descartável.
+
+
+### Rota B1 — panorama único 8:1 para dez slides 4:5
+
+Quando o carrossel tiver dez slides 4:5, e o modelo/interface aceitar 8:1, esta é a rota de geração única: **um prompt, uma imagem panorâmica 8:1 e dez recortes iguais**. Não criar dez imagens independentes nem cinco pares separados.
+
+**Geometria exata (exemplo final 1080 × 1350):**
+- Master: 10.800 × 1.350 px, proporção 8:1.
+- Cada slide: 1.080 × 1.350 px, proporção 4:5.
+- Faixa `i` (índice de 0 a 9): `x = i × 10%` até `(i + 1) × 10%` da largura total, altura integral.
+- Linhas de corte: x = 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80% e 90%.
+- Manter no mínimo 1,5% da largura de cada slide como margem interna livre em cada lateral da faixa. Isso equivale a 0,15% da largura total do panorama por lado. A margem é um mínimo; ampliar quando a copy, o logo ou a safe zone da plataforma exigir.
+
+**Composição e narrativa:**
+- Uma única imagem contínua; a mesma cena, ambiente, direção de arte, luz, perspectiva, paleta e materialidade atravessam os dez recortes.
+- Slide 1: capa com gancho forte, logo oficial e “Arraste para o lado →”. Slides 2–9: progressão narrativa, uma ideia por slide, sem logo repetido, swipe ou CTA final. Slide 10: conclusão, CTA comercial aprovado e logo oficial.
+- Elementos cênicos, arquitetônicos, superfícies e grafismos podem atravessar as linhas de corte para dar sensação de continuidade. Não colocar palavras, headlines, números, rostos principais, logos, CTA ou detalhes indispensáveis exatamente sobre as emendas nem permitir que sejam divididos.
+- Cada faixa precisa funcionar como slide independente e conter a copy completa destinada a ela. A imagem inteira também deve formar uma composição panorâmica coerente.
+- Centralizar frases e headlines no miolo de cada faixa. Usar tipografia compacta e legível em celular; evitar tanto microtexto quanto letras gigantes encostadas às bordas laterais.
+- Não desenhar linhas, guias, divisores, molduras, gutters, cartões, painéis, espaços vazios ou marcadores para indicar os cortes. A continuidade visual passa normalmente pelas emendas.
+- Manter copy dentro da faixa correspondente; o texto de um slide nunca deve invadir a faixa vizinha. Preservar o logo original como asset e, se a geração o alterar, aplicar o PNG original em pós-produção.
+
+**Fatiamento e validação:**
+1. Baixar a imagem original sem recompressão adicional, quando possível, e conferir as dimensões reais e a proporção `largura / altura`.
+2. Se a origem for exatamente 8:1, dividi-la diretamente em dez segmentos iguais, usando coordenadas inteiras de pixel; não aplicar crop central nem margem externa descartável.
+3. Exportar cada segmento em 1080 × 1350 (ou no tamanho 4:5 de destino), usando redimensionamento de alta qualidade e sem deformar a imagem.
+4. Se a saída real não for 8:1, não dividir cegamente nem esticar. Calcular uma correção de crop que preserve dez quadros 4:5; se não houver pixels suficientes para isso, usar o fallback de panoramas em pares/segmentos ou master SVG/HTML.
+5. Revisar os dez arquivos individualmente e em sequência: texto, rostos, emendas, margens, legibilidade, logo do slide 1 e logo/CTA do slide 10. Um crop matematicamente correto não garante que a arte gerada respeitou o layout.
+
+**Prompt e saída:** declarar explicitamente “one continuous 8:1 panorama for exactly ten 4:5 slides”, dez zonas de 10%, coordenadas das nove emendas, copy de cada slide separada e regras de margem. A unidade de geração no contrato de lote é um único bloco `CARROSSEL`, não dez blocos `POST` nem cinco blocos `PAIR`.
 
 ### Estrutura do prompt panorama
 
