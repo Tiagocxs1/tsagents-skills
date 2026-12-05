@@ -1,5 +1,7 @@
 # Exemplo para copiar para .github/workflows/website-ci.yml do repositório do site.
-# Ajuste commands e URLs para a stack real. Este caller não faz deploy.
+# Ajuste comandos e URLs para a stack real. Este caller não faz deploy.
+# Copie config-lighthouse.example.json para .seo/lighthouse.json e
+# config-siteone.example.json para .seo/siteone.json no repositório chamador.
 name: Website CI and scheduled audits
 
 on:
@@ -23,14 +25,14 @@ jobs:
       node_version: "22"
       # Ajuste para o gerenciador de pacotes/lockfile do projeto.
       build_command: "npm run build"
-      # Habilite apenas se estes scripts existirem no package.json.
-      lint_command: "npm run lint"
-      typecheck_command: "npm run typecheck"
-      test_command: "npm test -- --runInBand"
-      # Playwright é opcional; ajuste a instalação e o comando ao projeto.
-      playwright_install_command: "npx playwright install --with-deps chromium"
-      playwright_command: "npx playwright test"
-      dependency_audit_command: "npm audit --omit=dev"
+      # Os checks opcionais começam desativados: habilite comandos reais do projeto.
+      # Exemplo: lint_command: "npm run lint"
+      # Exemplo: typecheck_command: "npx tsc --noEmit"
+      # Exemplo: test_command: "npm test"
+      # Exemplo Playwright:
+      # playwright_install_command: "npx playwright install --with-deps chromium"
+      # playwright_command: "npx playwright test"
+      # Exemplo de auditoria: dependency_audit_command: "npm audit"
       artifact_path: "playwright-report"
 
   lighthouse:
