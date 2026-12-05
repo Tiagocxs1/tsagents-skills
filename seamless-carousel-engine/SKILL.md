@@ -152,6 +152,8 @@ Quando o carrossel tiver dez slides 4:5, e o modelo/interface aceitar 8:1, esta 
 - Linhas de corte: x = 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80% e 90%.
 - Manter no mínimo 1,5% da largura de cada slide como margem interna livre em cada lateral da faixa. Isso equivale a 0,15% da largura total do panorama por lado. A margem é um mínimo; ampliar quando a copy, o logo ou a safe zone da plataforma exigir.
 
+**Resolução da geração — não confundir proporção com resolução:** a tabela oficial do Nano Banana 2.1 informa, para 8:1, aproximadamente 3.072 × 384 px em 1K, 6.144 × 768 px em 2K e 12.288 × 1.536 px em 4K. Assim, cada faixa nativa tem cerca de 307 × 384 px, 614 × 768 px ou 1.229 × 1.536 px, respectivamente. Para export final de 1080 × 1350, priorizar 4K: as faixas oferecem pixels suficientes para reduzir até o tamanho final. 2K e 1K servem para estudo de conceito/layout, não devem ser aprovados como masters finais 1080 × 1350 sem uma etapa de super-resolução validada.
+
 **Composição e narrativa:**
 - Uma única imagem contínua; a mesma cena, ambiente, direção de arte, luz, perspectiva, paleta e materialidade atravessam os dez recortes.
 - Slide 1: capa com gancho forte, logo oficial e “Arraste para o lado →”. Slides 2–9: progressão narrativa, uma ideia por slide, sem logo repetido, swipe ou CTA final. Slide 10: conclusão, CTA comercial aprovado e logo oficial.
@@ -163,6 +165,7 @@ Quando o carrossel tiver dez slides 4:5, e o modelo/interface aceitar 8:1, esta 
 
 **Fatiamento e validação:**
 1. Baixar a imagem original sem recompressão adicional, quando possível, e conferir as dimensões reais e a proporção `largura / altura`.
+2. Para o master de 1080 × 1350 por slide, usar `python vector-studio/slice_panorama.py --input panorama-8x1.png --slides 10 --slide-width 1080 --slide-height 1350 --fit strict --prefix campanha-8x1 --out-dir output/campanha-8x1`. O script normaliza a fonte inteira proporcionalmente para 10.800 × 1.350, divide em dez faixas e grava manifesto com coordenadas, dimensões, hashes e verificação de reconstrução pixel a pixel.
 2. Se a origem for exatamente 8:1, dividi-la diretamente em dez segmentos iguais, usando coordenadas inteiras de pixel; não aplicar crop central nem margem externa descartável.
 3. Exportar cada segmento em 1080 × 1350 (ou no tamanho 4:5 de destino), usando redimensionamento de alta qualidade e sem deformar a imagem.
 4. Se a saída real não for 8:1, não dividir cegamente nem esticar. Calcular uma correção de crop que preserve dez quadros 4:5; se não houver pixels suficientes para isso, usar o fallback de panoramas em pares/segmentos ou master SVG/HTML.
