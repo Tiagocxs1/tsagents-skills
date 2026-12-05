@@ -122,3 +122,8 @@ A palavra-chave STORIES é o identificador de parsing para a entrega estática v
 ## Carrosséis com mais de dois slides
 
 Um carrossel de cinco slides 4:5 deve preferir uma única geração 4:1 quando a plataforma/modelo oferecer essa proporção e o conteúdo beneficiar da continuidade global: um bloco CARROSSEL, uma imagem contínua e cinco faixas iguais de 20%, com margem lateral mínima de 2,0% em cada faixa. Um carrossel de dez slides 4:5 deve preferir uma única geração 8:1 nas mesmas condições: um bloco CARROSSEL, uma imagem contínua e dez faixas iguais de 10%, com margem lateral mínima de 1,5% por faixa. Em ambas as rotas, proteger copy, rostos, produtos, logos e CTA das linhas de corte; permitir que cenário e grafismos atravessem as emendas e validar cada slide isoladamente e em sequência. Para outras quantidades de slides, calcular a proporção-alvo e usar origem compatível ou pares PAIR 16:9. Repetir DATA e SLUG em todos os pares; cada par declara posição e slides produzidos. O primeiro slide geral é a capa; o último é o encerramento. Nunca criar mosaico ou contact sheet.
+
+
+## Campanhas sazonais e coleções globais
+
+Quando um lote vier de Natal, Ano-Novo ou outra data recorrente/comemorativa, consultar `seasonal-campaign-library/SKILL.md` e a coleção correspondente antes de materializar prompts. Os catálogos contêm conceitos e copy reutilizáveis, não substituem a direção de arte nem a transcriação de cada marca. Ler o Brand Profile do projeto e adaptar paleta/voz/protagonistas. Atualizar ano, data, horários, prazos, ofertas e links. Human Forge somente para pessoas humanas; mascotes/animais usam MASTERs próprios. Stories precisam de composição 9:16 nativa e espaço para stickers adicionados na publicação, sem simular interatividade no bitmap.
