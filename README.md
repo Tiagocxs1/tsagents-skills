@@ -2,6 +2,21 @@
 
 Biblioteca reutilizável de skills para os projetos TS Digitais. As skills são organizadas em pastas com um arquivo `SKILL.md` e referências/scripts quando aplicável. Os projetos originais avaliados ficam separados como Git submodules em `upstream/`; nossas adaptações permanecem na raiz.
 
+## Websites: criação e quality gates
+
+O processo oficial de criação, reconstrução e migração de sites está em [Website Build Workflow](./website-build-workflow/SKILL.md). Ele unifica briefing do formulário TS Digitais e instruções diretas no mesmo Project Brief, pesquisa, posicionamento, arquitetura, direção visual, UX, desenvolvimento, artigos, SEO, AI Readiness, segurança, performance, QA, lançamento e monitoramento.
+
+| Recurso | Função |
+|---|---|
+| [Website Build Workflow](./website-build-workflow/SKILL.md) | Orquestração das etapas e seleção das skills por tipo de site |
+| [Intake Contract](./website-build-workflow/references/intake-contract.md) | Normalização do briefing do formulário ou do chat, privacidade e permissões |
+| [Quality Gates](./website-build-workflow/references/quality-gates.md) | Critérios PASS / PARTIAL / FAIL / NOT_VERIFIED / N/A e evidências por etapa |
+| [Website Quality Gate](./.github/workflows/website-quality-gate.yml) | GitHub Actions reutilizável para CI de projetos Node: lint, typecheck, testes, Playwright opcional, auditoria de dependências configurável e build |
+| [Caller example](./website-build-workflow/templates/caller-website-ci.yml) | Exemplo para chamar CI, Lighthouse e SiteOne no repositório de um site |
+| [Project profile](./website-build-workflow/templates/project-profile.example.yaml) | Exemplo de configuração sem segredos ou dados pessoais |
+
+O CI reutilizável não cria sites nem faz deploy. O repositório do site precisa adicionar um caller e adaptar os comandos à sua stack. Os crawlers Lighthouse e SiteOne são jobs distintos e periódicos, não executados a cada commit. Projetos WordPress/PHP e outras stacks precisam de um runner/caller próprio.
+
 ## Conteúdo editorial e artigos
 
 | Recurso | Uso |
