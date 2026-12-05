@@ -94,9 +94,14 @@ jobs:
             npm ci
           elif [ -f yarn.lock ]; then
             corepack enable
-            yarn install --immutable
+            YARN_MAJOR="$(yarn --version | cut -d. -f1)"
+            if [ "$YARN_MAJOR" -ge 2 ]; then
+              yarn install --immutable
+            else
+              yarn install --frozen-lockfile
+            fi
           elif [ -f bun.lock ] || [ -f bun.lockb ]; then
-            echo "Bun lockfile detected. Supply install_command explicitly until the Bun runner is validated." >&2
+            echo "Bun lockfile detected. This reusable Node workflow does not install Bun. Add an approved Bun setup step or use a project-specific caller." >&2
             exit 1
           else
             echo "No recognized lockfile. Add one or supply install_command." >&2
