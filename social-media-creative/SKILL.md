@@ -85,6 +85,11 @@ A capa precisa combinar gancho e promessa específica. Cada slide leva uma ideia
 
 Quando a composição atravessar emendas e o destino for Google Flow, gerar uma única imagem panorâmica diretamente no Flow, com um único prompt e faixas percentuais calculadas. Depois, fatiar a fonte com vector-studio/slice_panorama.py. Usar master SVG/HTML como fallback. Headline, CTA, logo e informação essencial ficam inteiros dentro de cada faixa; elementos cênicos podem cruzar a borda. Revisar emenda ampliada e cada slide isolado.
 
+
+### Panorama 8:1 para dez slides 4:5
+
+Quando um carrossel de dez slides tiver continuidade visual global e o modelo aceitar 8:1, usar uma única imagem panorâmica e um único prompt de geração. Dividir em dez faixas iguais de 10% da largura, cada uma com proporção 4:5. Deixar pelo menos 1,5% da largura de cada slide livre em cada lateral; manter headlines, frases, rostos principais, logo e CTA longe das linhas de corte. Cenário, arquitetura, fundos e grafismos podem atravessar as emendas naturalmente, sem divisores ou gutters. A narrativa começa com a capa no slide 1, progride nos slides 2–9 e encerra com CTA no slide 10. Logo + swipe somente na capa; logo + CTA somente no encerramento. Usar tipografia compacta e legível, nunca microtexto nem display gigante colado às bordas. Conferir dimensões reais antes de fatiar e revisar cada export isolado e em sequência. Para proporções, coordenadas e fallback técnico, consultar `seamless-carousel-engine/SKILL.md`.
+
 ## Regra de imagem
 
 Antes de gerar, consultar image-brief-and-routing/SKILL.md. Uma foto verdadeira do produto/local/equipe, um screenshot ou um gráfico real pode ser melhor do que uma imagem sintética genérica. Não fabricar o que deveria ser prova documental.
