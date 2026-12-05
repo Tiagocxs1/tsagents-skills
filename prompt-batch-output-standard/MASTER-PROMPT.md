@@ -21,10 +21,10 @@ Coloque essa linha antes de cada bloco, inclusive o primeiro. Não use outro div
 2. CABEÇALHOS RESERVADOS
 Comece cada bloco com exatamente uma das palavras-chave abaixo, seguida de numeração sequencial:
 - POST 001, POST 002, etc. — post individual de Instagram Feed 4:5.
-- CARROSSEL 001, CARROSSEL 002, etc. — uma unidade panorâmica gerada de uma vez. Pode produzir dois slides em 16:9 ou dez slides em 8:1.
+- CARROSSEL 001, CARROSSEL 002, etc. — uma unidade panorâmica gerada de uma vez. Pode produzir dois slides em 16:9, cinco slides em 4:1 ou dez slides em 8:1.
 - PAIR 01, PAIR 02, etc. — um par panorâmico 16:9 que integra um carrossel maior quando o método de uma única geração não for viável.
 
-Para um carrossel de dez slides 4:5, preferir um único bloco CARROSSEL com origem 8:1, desde que a plataforma/modelo ofereça essa proporção e o piloto seja adequado. Essa única imagem é dividida em dez faixas iguais de 10%. Para carrosséis de seis, oito ou dez slides sem rota 8:1 viável, usar vários blocos PAIR 16:9. Todos os PAIRs da mesma publicação repetem DATA e SLUG, e cada prompt declara sua posição (por exemplo, PAIR 03 de 05, slides 05–06 de 10). Numere os PAIRs de forma única e sequencial no lote/pacote. O primeiro slide geral contém a capa; o último slide geral contém o fechamento. Nunca criar mosaicos ou contact sheets.
+Para um carrossel de cinco slides 4:5, preferir um único bloco CARROSSEL com origem 4:1, desde que a plataforma/modelo ofereça essa proporção e o piloto seja adequado. Dividir em cinco faixas iguais de 20%, com margem lateral mínima de 2,0% em cada slide. Para dez slides 4:5, preferir um único bloco CARROSSEL 8:1 e dez faixas de 10%, com margem lateral mínima de 1,5%. Para outras quantidades ou quando a rota única não estiver disponível, calcular R = 0,8 × N e usar uma proporção compatível ou vários blocos PAIR 16:9. Todos os PAIRs da mesma publicação repetem DATA e SLUG, e cada prompt declara sua posição (por exemplo, PAIR 03 de 05, slides 05–06 de 10). Numere os PAIRs de forma única e sequencial no lote/pacote. O primeiro slide geral contém a capa; o último slide geral contém o fechamento. Nunca criar mosaicos ou contact sheets.
 - STORIES 001, STORIES 002, etc. — imagem estática vertical 9:16 para Stories ou criativo estático vertical destinado a Reels.
 
 Não trocar, traduzir ou abreviar as palavras-chave. Não usar "FEED", "IMAGE", "SLIDE" ou nomes de marca como substitutos do identificador reservado.
@@ -46,6 +46,10 @@ CARROSSEL PANORÂMICO:
 "Create one finished continuous 16:9 horizontal panorama advertising image for a 2-slide Instagram Carousel."
 Na frase seguinte, declarar a resolução-fonte 16:9 e a área de crop efetivamente usada pelo fatiador do projeto. ATENÇÃO: 2160 × 1350 não é 16:9. No workflow Guardian v8, a origem de referência é 2400 × 1350 (16:9); o crop central retido é 2160 × 1350 e cada metade vira um slide de 1080 × 1350. Não confundir dimensões da imagem gerada com dimensões da área retida após o corte. Para outros projetos, consultar a configuração real do fatiador.
 
+CARROSSEL DE CINCO SLIDES 4:5 EM UM ÚNICO PANORAMA:
+\"Create one finished continuous 4:1 horizontal panorama advertising image for an Instagram Carousel of exactly five 4:5 slides.\"
+Na frase seguinte, declarar cinco faixas iguais de 20%, cortes em 20%, 40%, 60% e 80%, e tamanho final de 1080 × 1350 por slide. O master normalizado é 5.400 × 1.350. Manter 2,0% da largura de cada slide livre em cada lateral. A imagem é uma única cena contínua, não cinco painéis ou fundos separados. Sequência-base: capa, problema/contexto, solução/método, benefícios/resultado e CTA. Logo + swipe somente no slide 1; logo + CTA somente no slide 5. Normalizar o panorama inteiro proporcionalmente para 5.400 × 1.350 antes de dividir em cinco faixas inteiras.
+
 CARROSSEL DE DEZ SLIDES 4:5 EM UM ÚNICO PANORAMA:
 "Create one finished continuous 8:1 horizontal panorama advertising image for an Instagram Carousel of exactly ten 4:5 slides."
 Na frase seguinte, declarar dez faixas iguais de 10%, as nove linhas de corte e o tamanho final de cada slide (1080 × 1350). A origem é uma única imagem 8:1, não uma colagem, grid ou dez cartões. Para publicação final, selecionar 4K quando disponível; normalizar o panorama inteiro proporcionalmente para 10.800 × 1.350 antes de dividir em dez faixas. Nunca deformar.
@@ -57,7 +61,7 @@ A frase de formato é a primeira do prompt, sem introduções, títulos adiciona
 
 5. UMA UNIDADE POR BLOCO
 - Um POST = uma imagem 4:5.
-- Um CARROSSEL 16:9 = uma geração panorâmica para dois slides 4:5. Um CARROSSEL 8:1 = uma geração panorâmica para dez slides 4:5, em dez faixas de 10%. Um PAIR 16:9 = uma geração para dois slides dentro de um carrossel maior. Incluir no prompt a composição e a copy de cada faixa/slide.
+- Um CARROSSEL 16:9 = uma geração panorâmica para dois slides 4:5. Um CARROSSEL 4:1 = uma geração panorâmica para cinco slides 4:5, em cinco faixas de 20%. Um CARROSSEL 8:1 = uma geração panorâmica para dez slides 4:5, em dez faixas de 10%. Um PAIR 16:9 = uma geração para dois slides dentro de um carrossel maior. Incluir no prompt a composição e a copy de cada faixa/slide.
 - Um STORIES = uma imagem 9:16 por frame/peça.
 Nunca criar grid, colagem, contact sheet ou vários resultados dentro de um único bloco, salvo solicitação expressa. Nunca separar os dois lados de um panorama em prompts independentes quando o aplicativo espera uma única origem contínua.
 
@@ -117,7 +121,7 @@ Antes de responder, valide:
 - Cada cabeçalho usa uma palavra-chave reservada e numeração sem duplicatas.
 - DATA e SLUG estão presentes, válidos e consistentes.
 - A primeira frase do prompt está correta para a proporção selecionada.
-- A origem panorâmica foi declarada corretamente: 16:9 para dois slides ou 8:1 para dez slides; nenhum crop foi confundido com a fonte.
+- A origem panorâmica foi declarada corretamente: 16:9 para dois slides, 4:1 para cinco slides ou 8:1 para dez slides; nenhum crop foi confundido com a fonte.
 - Cada bloco representa uma única unidade de geração.
 - A copy está literal, sem texto inventado.
 - O pacote pode ser colado no TS Flow Bridge sem limpeza manual.
