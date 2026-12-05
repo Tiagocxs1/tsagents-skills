@@ -157,3 +157,8 @@ Planejar, redigir e preparar arquivos não concede autorização para publicar/a
 ## Transcriação regional PT-BR
 
 Quando o briefing pedir sotaque escrito, regionalismo, adaptação estadual ou versões por praça, consultar copy-transcreation-br/SKILL.md no repositório Tiagocxs1/tsagents-skills e carregar apenas a referência estadual necessária. Esta skill social continua responsável por estratégia, pauta, canal e formato; a camada regional só ajusta linguagem, cadência e referências culturais justificadas por evidência. Não reproduzir sotaque foneticamente nem duplicar o processo de hooks.
+
+
+## Biblioteca sazonal global TS Digitais
+
+Para Natal, Ano-Novo, feriados, datas comemorativas e momentos recorrentes, consultar `seasonal-campaign-library/SKILL.md` antes de pautar ou escrever prompts. Usar os catálogos `seasonal-campaign-library/collections/christmas/` e `seasonal-campaign-library/collections/new-year/` como primeiras coleções globais. Cada marca pode aproveitar o mesmo conceito com versões sazonal clássica, brand-led, híbrida, minimalista ou premium, desde que o Brand Profile autorize a paleta e o tom. Não compartilhar facts, produtos, claims, personagens, pessoas, assets ou restrições entre projetos. Feed e Stories são saídas independentes (4:5 e 9:16); reservar zonas para stickers nativos em Stories. Ativar Human Forge somente para pessoas humanas e usar MASTERs próprios para mascotes/animais.
