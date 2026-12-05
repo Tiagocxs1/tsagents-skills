@@ -54,7 +54,7 @@ Quando a pauta justificar um carrossel de dez slides 4:5 e a interface/modelo ac
 - Elementos de cenário, arquitetura e grafismos podem atravessar as emendas para criar continuidade, mas nunca desenhar linhas, divisores, gutters, molduras ou painéis para marcar cortes.
 - Preferir tipografia compacta e legível em celular; não usar microtexto nem headlines gigantes que encostem às bordas laterais.
 - Preservar a identidade Guardian: `#CB3033`, `#04344C`, `#506A76`, `#00FFFF` e `#FFFFFF`; não usar verde em grafismos. Usar o logo PNG oficial sem redesenhar. Produtos identificáveis devem ter referência Intelbras autorizada.
-- Confirmar a proporção real do arquivo antes do fatiamento, não deformar a imagem e revisar os dez recortes isoladamente e em sequência. Este formato é uma rota de geração a validar com um piloto; não substitui automaticamente os lotes v5 já preparados em pares 16:9.
+- Confirmar a proporção real e a resolução do arquivo antes do fatiamento, não deformar a imagem e revisar os dez recortes isoladamente e em sequência. Para export final 1080 × 1350, priorizar 4K nativo em 8:1 (aprox. 1.229 × 1.536 px por faixa); 2K/1K servem como prévias, salvo super-resolução validada. Este formato é uma rota de geração a validar com um piloto; não substitui automaticamente os lotes v5 já preparados em pares 16:9.
 
 Consultar `seamless-carousel-engine/SKILL.md` para geometria, processamento e fallback técnico.
 
