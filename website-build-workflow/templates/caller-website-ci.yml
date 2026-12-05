@@ -1,0 +1,56 @@
+# Exemplo para copiar para .github/workflows/website-ci.yml do repositório do site.
+# Ajuste commands e URLs para a stack real. Este caller não faz deploy.
+name: Website CI and scheduled audits
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "23 13 8 * *"
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    uses: Tiagocxs1/tsagents-skills/.github/workflows/website-quality-gate.yml@main
+    permissions:
+      contents: read
+    with:
+      working_directory: "."
+      node_version: "22"
+      # Ajuste para o gerenciador de pacotes/lockfile do projeto.
+      build_command: "npm run build"
+      # Habilite apenas se estes scripts existirem no package.json.
+      lint_command: "npm run lint"
+      typecheck_command: "npm run typecheck"
+      test_command: "npm test -- --runInBand"
+      # Playwright é opcional; ajuste a instalação e o comando ao projeto.
+      playwright_install_command: "npx playwright install --with-deps chromium"
+      playwright_command: "npx playwright test"
+      dependency_audit_command: "npm audit --omit=dev"
+      artifact_path: "playwright-report"
+
+  lighthouse:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' }}
+    needs: quality
+    uses: Tiagocxs1/tsagents-skills/.github/workflows/lighthouse-collect.yml@main
+    permissions:
+      contents: write
+    with:
+      config_path: .seo/lighthouse.json
+      report_branch: seo-reports
+      report_root: reports/seo/lighthouse
+
+  siteone:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' }}
+    needs: quality
+    uses: Tiagocxs1/tsagents-skills/.github/workflows/siteone-crawler-audit.yml@main
+    permissions:
+      contents: write
+    with:
+      config_path: .seo/siteone.json
+      report_branch: seo-reports
+      report_root: reports/seo/siteone

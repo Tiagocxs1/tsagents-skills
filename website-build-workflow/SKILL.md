@@ -1,0 +1,367 @@
+---
+name: website-build-workflow
+description: Orquestra a criação, reconstrução, migração e entrega de sites TS Digitais, do briefing à operação, integrando marca, pesquisa, UX, desenvolvimento, artigos, SEO, performance, acessibilidade, segurança, AI Readiness, testes e monitoramento. Ative sempre que o usuário pedir um site, landing page, portal, blog, e-commerce ou reconstrução de website.
+---
+
+# TS Digitais — Website Build Workflow
+
+## Objetivo
+
+Construir sites que sejam visualmente distintos, úteis para o público, comercialmente claros, rápidos, acessíveis, seguros, rastreáveis e tecnicamente preparados para mecanismos de busca e experiências com agentes de IA.
+
+Este workflow coordena skills, ferramentas e gates existentes. Não é um gerador automático de páginas nem uma promessa de pontuação, ranking ou citação. A execução deve produzir evidências verificáveis e declarar o que não foi possível testar.
+
+**Regra principal:** a qualidade visual, técnica, editorial, de segurança e de negócio é avaliada em dimensões separadas. Um bom Lighthouse não prova segurança; um bom score de AI Readiness não prova qualidade de conteúdo; HTML válido não prova UX; e nenhuma ferramenta garante posicionamento.
+
+## Quando ativar
+
+- Criar um site novo, landing page, site institucional, portal, blog, e-commerce ou aplicação web.
+- Reconstruir, redesenhar, migrar ou otimizar um site existente.
+- Criar um template ou sistema editorial de páginas de artigos.
+- Receber um briefing no formulário TS Digitais ou instruções diretamente no ChatGPT.
+- Preparar um site para SEO, GEO, AI Search, browser agents ou experiências agentic.
+
+Não usar o fluxo completo para uma alteração isolada de texto, uma correção simples de CSS ou uma tarefa restrita de conteúdo. Nesses casos, selecionar apenas os módulos e gates aplicáveis.
+
+## Fontes de entrada
+
+Existem duas portas oficiais:
+
+1. **Briefing do cliente:** respostas do formulário TS Digitais, recebidas pelo CRM. O formulário atual do site possui 63 perguntas em nove etapas. Tratar esse questionário como fonte de entrada, não como um roteiro que precisa ser repetido.
+2. **Briefing direto:** instruções enviadas pelo proprietário no ChatGPT, no painel ou em outro canal autorizado. O agente transforma as informações disponíveis no mesmo contrato estruturado do formulário.
+
+Ambas devem resultar em um único Project Brief normalizado. Consultar `references/intake-contract.md`. Não pedir novamente dados já fornecidos ou disponíveis em fontes autorizadas. Perguntar apenas quando uma lacuna muda materialmente a arquitetura, a proposta, o conteúdo, o risco ou a autorização de publicação.
+
+### Privacidade do briefing
+
+- Dados pessoais de contato, documentos, conversas privadas, credenciais e autorizações ficam em CRM/storage privado com controle de acesso.
+- GitHub recebe apenas requisitos técnicos e comerciais necessários à implementação, sem PII desnecessária.
+- Nunca copiar tokens, cookies, senhas, chaves, arquivos .env, service-role keys ou dados de clientes para prompts, issues, fixtures, screenshots ou commits.
+- Usar dados sintéticos em testes e demonstrações.
+- Uma resposta do briefing não substitui uma autorização específica para publicar conteúdo, usar fotografia de terceiros, alterar DNS, acessar analytics ou executar uma operação externa.
+
+## Seleção de perfil do site
+
+Escolher um perfil principal e registrar as exceções:
+
+| Perfil | Prioridades |
+|---|---|
+| Landing page / campanha | Proposta única, mensagem, prova verificável, CTA, velocidade e conversão |
+| Institucional / serviços | Arquitetura de páginas, confiança, serviços, área atendida, SEO local e contato |
+| Blog / editorial | Taxonomia, clusters, template de artigo, autoria, fontes, SSR/HTML inicial e manutenção |
+| E-commerce / catálogo | Produto real, busca/filtros, dados de produto, checkout seguro, estoque e performance |
+| Portal / aplicação web | JTBD, jornadas, estados, autenticação, autorização, privacidade, acessibilidade e testes E2E |
+| Site multi-idioma | Estratégia por mercado, tradução humana/revisada, hreflang, canonical, conteúdo localizado e moeda/localização quando aplicável |
+
+Um projeto pode combinar perfis. Não forçar CMS, framework, biblioteca visual ou recurso de IA que o cliente não precisa.
+
+## Sequência operacional
+
+### Etapa 0 — Intake, autorização e escopo
+
+1. Identificar a origem: formulário, briefing direto, repositório existente ou solicitação de manutenção.
+2. Normalizar os dados com `references/intake-contract.md`.
+3. Classificar o tipo de site, público, mercado, idiomas, objetivo principal, CTA e evento de sucesso.
+4. Registrar materiais recebidos, titularidade/licença, autorização de uso e informações que não podem ser publicadas.
+5. Separar fatos confirmados, hipóteses, sugestões e decisões pendentes.
+6. Identificar se existe conteúdo, domínio, hospedagem, analytics, Search Console, CMS, CRM ou integrações atuais.
+7. Definir o que está autorizado nesta execução: leitura, branch, implementação, criação de PR, deploy, DNS, integrações e publicação são permissões distintas.
+
+**Gate 0:** escopo mínimo e objetivo de negócio definidos; fontes e permissões identificadas; dados sensíveis protegidos. Sem autorização de publicação, o trabalho termina em branch/PR e preview, não em produção.
+
+### Etapa 1 — Reconhecimento técnico e linha de base
+
+Antes de escrever código:
+
+- Ler `AGENTS.md`, README, instruções do repositório, package manifests, lockfiles, árvore, rotas, componentes, assets, testes e workflows.
+- Identificar framework, versão, runtime, build, CMS, banco, autenticação, hospedagem, CDN, DNS e mecanismo de deploy. Não presumir Next.js, Astro, WordPress ou Cloudflare.
+- Para redesign/migração, navegar o site atual, mapear páginas, conteúdo, URLs, redirecionamentos, analytics e dependências.
+- Registrar branch/commit, ambiente, URLs públicas, páginas de amostra, estado de indexação, métricas disponíveis e limitações de acesso.
+- Fazer uma linha de base visual e técnica antes de modificar qualquer coisa.
+
+Skills: `frontend-patterns`, skill do framework realmente utilizado, `visual-reference-analysis` se houver referências e `technical-seo-audit` para auditoria técnica.
+
+**Gate 1:** inventário de stack, rotas, conteúdo, integrações, riscos e baseline documentados. Redesign não deve destruir URLs, dados ou SEO existente por acidente.
+
+### Etapa 2 — Pesquisa, mercado e posicionamento
+
+- Analisar público, necessidade, contexto de compra, objeções, alternativas e concorrentes relevantes.
+- Verificar fontes oficiais, sites concorrentes, documentos e dados fornecidos pelo cliente.
+- Identificar intenção de busca, tópicos, entidades, termos principais e perguntas reais.
+- Usar Google Trends como sinal de interesse relativo (índice), nunca como volume absoluto, CPC ou promessa de demanda.
+- Usar Search Console e GA4 somente quando a propriedade correta estiver autorizada e os dados forem acessíveis.
+- Registrar oportunidade, diferenciais comprováveis e lacunas de evidência.
+- Não inventar estatísticas, avaliações, certificações, clientes, prêmios, resultados, garantias ou experiência de primeira mão.
+
+Skills: `deep-research`, `seo-digital-audit`, `google-trends-research` e módulos de pesquisa/copy do arsenal upstream quando necessários.
+
+**Gate 2:** posicionamento, público, intenção, evidências, diferenciais e premissas aprovados ou marcados como hipóteses.
+
+### Etapa 3 — Estratégia, arquitetura de informação e conversão
+
+Definir:
+
+- proposta de valor e ação primária por tipo de página;
+- mapa do site, navegação, hierarquia, taxonomia e URLs;
+- jornadas prioritárias e caminhos alternativos;
+- arquitetura de serviços/produtos e páginas locais;
+- plano editorial e clusters quando houver conteúdo recorrente;
+- prova necessária em cada página;
+- formulários, CTA, integrações e eventos de conversão;
+- requisitos de idioma, localização, moeda, acessibilidade e privacidade.
+
+Evitar páginas redundantes criadas apenas para cobrir variações de palavras-chave. Cada página precisa resolver uma intenção e oferecer valor próprio.
+
+**Gate 3:** sitemap, jornada principal, objetivos por página, conteúdo necessário e plano de mensuração definidos.
+
+### Etapa 4 — Marca e direção visual
+
+Antes do desenvolvimento:
+
+1. Consultar `brand-profile/SKILL.md`, `brand-dna/SKILL.md` e os arquivos da marca, se existentes.
+2. Ler `visual-design/SKILL.md` e `design-taste-frontend/SKILL.md` quando se tratar de landing page, portfólio ou site de marketing.
+3. Ler `visual-reference-analysis/SKILL.md` para referências, capturas ou site existente.
+4. Selecionar no máximo duas skills externas do catálogo, após conferir licença, disponibilidade, dependências e telemetria.
+5. Definir direção visual, tokens, tipografia, composição, densidade, contraste, imagem, motion, sistema de componentes e comportamento em mobile.
+6. Distinguir identidade oficial de sugestões criativas. Nunca redesenhar um logo oficial disponível.
+7. Usar MagicPath/Figma/Canva/Adobe apenas quando o tipo de saída justificar; confirmar disponibilidade, permissões e eventuais créditos.
+
+`cinematic-websites` é uma especialidade opcional para experiências que realmente se beneficiam de narrativa e motion. Não adicionar GSAP/Three.js só por aparência. Preservar a experiência sob `prefers-reduced-motion` e em dispositivos de baixo desempenho.
+
+**Gate 4:** direção visual e tokens definidos; assets e licenças identificados; hierarquia de desktop e mobile compreendida antes da implementação completa.
+
+### Etapa 5 — UX, conteúdo da interface e protótipo
+
+- Traduzir Jobs-to-be-Done e jornadas em arquitetura de páginas e componentes.
+- Definir navegação, formulários, busca, filtros, estados vazios, carregamento, erro, sucesso, permissões e recuperação.
+- Priorizar texto claro, legibilidade, contraste, foco visível, teclado, leitores de tela e alvos de toque.
+- Planejar componentes reutilizáveis sem repetir a mesma composição visual em todas as seções.
+- Validar o protótipo em mobile, desktop e estados críticos.
+- Garantir que o conteúdo principal e a ação principal apareçam sem esforço desnecessário.
+
+Skills: `web-interface-guidelines`, `accessibility-compliance-wcag-audit-patterns`, `accessibility-compliance-screen-reader-testing`, `frontend-patterns` e, se apropriado, `ui-ux-pro-max`.
+
+**Gate 5:** jornadas críticas, wireframe/estrutura, responsividade, acessibilidade e estados de interface especificados.
+
+### Etapa 6 — Arquitetura técnica e plano de implementação
+
+Escolher a tecnologia com base em manutenção, conteúdo, integrações, experiência de edição, hospedagem, requisitos de renderização, custo e capacidade do time.
+
+- Não migrar stack apenas por tendência.
+- Preferir soluções gratuitas/open-source e a infraestrutura já disponível, sem assumir cotas ilimitadas.
+- Astro pode ser adequado para conteúdo e páginas públicas majoritariamente estáticas; Next.js quando funcionalidades dinâmicas/full-stack justificarem; WordPress quando o cliente precisa de autonomia editorial e ecossistema CMS; outras stacks somente com motivo documentado.
+- Decidir SSR/SSG/ISR, CMS, storage, formulários, APIs, autenticação, cache, imagens, logs, analytics e ambientes.
+- Definir limites de segurança: segredos server-side, autenticação/autorização, proteção de formulário, rate limiting, RLS quando aplicável, CORS, CSP, headers, dependências e backup.
+- Escrever um plano de arquivos/rotas, componentes, migrações e testes.
+
+**Gate 6:** arquitetura coerente com o problema, custo conhecido, riscos identificados, estratégia de implantação e rollback possível.
+
+### Etapa 7 — Conteúdo, copy e páginas de artigos
+
+Para copy e páginas de marketing, usar pesquisa, voz da marca, clareza, provas e CTA. Não escrever texto genérico para preencher seções.
+
+Para qualquer artigo, guia, post longo ou template editorial, é obrigatório:
+
+1. Ler `article-writing/SKILL.md`.
+2. Ler integralmente `article-writing/references/estrutura-de-artigo.md`.
+3. Respeitar prioridade Essencial / Recomendado / Opcional-experimental por artigo e por nicho.
+4. Fazer pesquisa de intenção, SERP, entidades, cluster, fontes e diferencial informacional quando aplicável.
+5. Planejar título, H1, lead, TL;DR, heading hierarchy, respostas, exemplos, imagens, citações, autoria, links e CTA.
+6. Exigir autor/revisor real e evidências; não inventar formação, certificação, teste, experiência ou opinião de primeira mão.
+7. Implementar Article/BlogPosting e os demais schemas que correspondam ao conteúdo real. Dados estruturados devem refletir conteúdo visível e fatos verdadeiros.
+8. Manter conteúdo principal no HTML inicial/SSR ou no HTML estático quando isso for adequado à stack.
+9. Validar atualização, referências, canonical, OG, breadcrumbs, imagem, alt, largura/altura, leitura mobile e cluster de links.
+
+Não tornar áudio, comentários, PDF, barra de progresso, FAQ rich result, `speakable` ou `llms.txt` recursos obrigatórios de todo artigo. `llms.txt` e outras recomendações emergentes só entram quando houver consumidor/caso real e manutenção justificada.
+
+**Gate 7:** conteúdo correto, útil, revisado, com fontes e autoria comprováveis; template editorial validado; opcionais justificados.
+
+### Etapa 8 — Desenvolvimento e integração
+
+- Trabalhar em branch própria e commits pequenos, com alterações rastreáveis.
+- Ler as instruções locais de cada repositório; preservar padrões e arquitetura existentes.
+- Criar design tokens, componentes, layouts e rotas; construir primeiro o percurso principal e depois estados secundários.
+- Implementar semântica HTML, acessibilidade, responsividade, metadata por rota, canonical/hreflang, sitemap, robots e schemas aplicáveis.
+- Integrar formulários com validação server-side, anti-spam, consentimento e proteção de dados.
+- Integrar analytics com eventos e UTMs acordados; não duplicar tags.
+- Otimizar imagens, fontes, scripts, cache e carregamento.
+- Registrar proveniência/licença dos assets. Não usar imagem de stock ou gerada como prova de produto, equipa, instalação, certificação ou cliente real.
+- Não colocar dados sensíveis em código, fixtures, screenshots ou Git.
+
+**Gate 8:** desenvolvimento funcional na branch; build/lint/typecheck/tests definidos; sem segredos; integrações e estados testáveis.
+
+### Etapa 9 — Performance e experiência real
+
+Avaliar em mobile e desktop, em rede/dispositivo representativo:
+
+- LCP, INP e CLS com prioridades claras; reservar espaço para mídia, evitar layout shift e otimizar o elemento LCP.
+- Imagens responsivas, formatos modernos, dimensões explícitas, hero prioritário e mídia abaixo da dobra lazy-loaded.
+- Fontes, CSS, JS, bundles, third-party scripts, cache e compressão.
+- Motion sob reduced-motion; nenhuma animação pode bloquear leitura, navegação ou input.
+- Core Web Vitals de laboratório versus dados de campo separados. Lighthouse não substitui CrUX/Search Console.
+- Não sacrificar acessibilidade, legibilidade, conteúdo ou segurança para aumentar uma nota sintética.
+
+Skills: `design-taste-frontend`, `frontend-patterns`, `technical-seo-audit` e `visual-quality-review`.
+
+**Gate 9:** regressões críticas de velocidade, layout shift, navegação e responsividade corrigidas; medições e limitações registradas.
+
+### Etapa 10 — Segurança, privacidade e infraestrutura
+
+Aplicar `privacy-by-design/SKILL.md` para dados pessoais, formulários, cookies, analytics, autenticação, mensagens, uploads e integrações.
+
+Aplicar `security-review/cloud-infrastructure-security.md` para Cloudflare, CDN, headers, WAF, rate limits, gestão de segredos, deploy, IAM, logging e backup.
+
+A skill externa oficial `cloudflare/security-audit-skill` é um auditor de código source-first. Usar como referência de auditoria de código, incluindo `AI-AND-LLM.md` quando houver LLM, RAG, memória, MCP ou tool calling. Não confundir com Cloudflare Is It Agent Ready nem com varredura de configuração da conta Cloudflare. O modo completo exige sandbox OS-enforced, sem rede externa, ambiente allowlisted e isolamento de escrita. Se o ambiente disponível não conseguir garantir esses controles, não executar código do alvo; registrar a necessidade de validação e fornecer um plano seguro. Não fazer pentest ou probing de produção sem autorização e escopo específico.
+
+Distinguir:
+- segurança do código-fonte;
+- segurança da aplicação em execução;
+- postura da conta/zone Cloudflare;
+- privacidade e governança de dados;
+- segurança da cadeia de dependências e do CI/CD.
+
+Cada camada precisa de evidência própria. Não declarar "seguro", "100% protegido" ou conformidade legal a partir de checklist ou score isolado.
+
+**Gate 10:** nenhum segredo exposto; fluxos de dados e permissões entendidos; controles e testes pertinentes executados; riscos não verificáveis explicitados.
+
+### Etapa 11 — SEO técnico, editorial, local e AI Readiness
+
+Basear a implementação nas orientações oficiais atuais de Search Central. SEO técnico tradicional continua sendo a base para as experiências generativas do Google. Não perseguir "hacks" AEO/GEO, keyword stuffing, conteúdo em massa, menções artificiais, chunking arbitrário ou arquivos `llms.txt` como se fossem requisito de ranking.
+
+Verificar:
+
+- status HTTP, indexabilidade, canonical, redirects, robots, sitemap, hreflang e duplicidade;
+- titles, descriptions, headings, links internos, imagens, alt, OG e conteúdo útil;
+- entidades, organização, autor, localização e informações empresariais consistentes;
+- JSON-LD apenas para tipos e fatos reais;
+- SEO local e NAP quando aplicável;
+- SSR/HTML inicial, crawlability e rendering;
+- rastreio de páginas e links quebrados;
+- AI Readiness com `ai-readiness-master/SKILL.md`, preservando resultado, escopo e limitações de cada fonte.
+
+Auditorias AI Readiness disponíveis no arsenal:
+- Cloudflare Is It Agent Ready — MCP/scan público, com nível e checks próprios;
+- Website AI Score — interface web; não presumir API/MCP nem recursos pagos;
+- Convertlyft Agent Readiness — apenas conexão read-only com `read_only=true`;
+- Geeks Accelerator — CLI read-only, versão e runtime conferidos antes de executar.
+
+Não somar ou converter as escalas entre provedores. Verificação ausente, paga, limitada ou não executada é "não verificada", não "aprovada". Não enfraquecer WAF, autenticação ou políticas de bots apenas para elevar pontuação.
+
+Google Developer Knowledge MCP é uma fonte oficial de documentação para implementar produtos Google (por exemplo, Gemini, Firebase, Chrome, Google Cloud e APIs). A skill oficial `retrieving-developer-knowledge` auxilia a recuperar a documentação; exige configurar autenticação no runtime. Não é crawler de site, não substitui Search Console e não comprova AI Readiness. O Google Analytics Data/Admin API Skills e o Google Analytics MCP ajudam em relatórios/configuração GA4; não instalam sozinhos tags no front-end.
+
+**Gate 11:** SEO técnico validado; dados estruturados coerentes; conteúdo verificado; AI Readiness reportado sem promessas e sem misturar escalas.
+
+### Etapa 12 — Testes automatizados, revisão visual e regressão
+
+Executar as ferramentas compatíveis com a stack:
+
+- instalação reproduzível e build de produção;
+- lint, typecheck, unit/integration e testes de rotas;
+- Playwright E2E para navegação, formulários, conversões e estados de erro;
+- teclado, foco, leitores de tela e verificação WCAG automatizada + manual;
+- mobile, tablet, desktop, zoom e modos de cor quando aplicável;
+- links internos/externos, assets, redirecionamentos, 404, sitemap e console;
+- revisão visual independente com screenshots reais: hierarquia, copy, alinhamento, imagem, recorte, consistência e contraste;
+- SiteOne para crawling e Lighthouse para amostra de URLs públicas, em jobs diferentes e com relatórios numa branch separada.
+
+`visual-quality-review/SKILL.md` é obrigatório para revisão visual. Não aprovar apenas pela leitura do código nem pelo sucesso do build.
+
+**Gate 12:** todos os testes obrigatórios passam; falhas não resolvidas ficam documentadas como blockers ou riscos aceitos, nunca ocultadas.
+
+### Etapa 13 — Revisão humana, aceite e checklist de lançamento
+
+Entregar um preview/PR com:
+- sitemap e páginas concluídas;
+- decisões de design e conteúdo;
+- funcionalidade dos formulários e integrações;
+- evidências de testes e auditorias;
+- dados que precisam de validação do cliente;
+- diferenças em relação ao escopo;
+- riscos ou funcionalidades não entregues.
+
+Obter aceite para informação comercial, imagens, depoimentos, preços, localização, políticas, CTA e integrações. Para páginas sensíveis/YMYL, exigir revisão do especialista real indicado pelo cliente.
+
+**Gate 13:** aceite explícito do conteúdo/escopo e autorização específica para o próximo ato externo.
+
+### Etapa 14 — Publicação controlada
+
+Deploy é uma etapa separada da conclusão de código.
+
+Antes de publicar:
+- verificar domínio, DNS, SSL, hospedagem, cache, backup e rollback;
+- confirmar redirects e preservar URLs com tráfego/links existentes;
+- configurar variáveis apenas no Secret Store do provedor;
+- confirmar ambiente e branch corretos;
+- aplicar alterações de DNS/WAF/Cloudflare somente com autorização específica;
+- não publicar relatórios de auditoria nem arquivos privados na branch de produção.
+
+Depois de publicar:
+- abrir as URLs reais;
+- testar formulário até o CRM/e-mail quando houver autorização;
+- verificar canonical, robots, sitemap, HTTP, redirects, assets, HTTPS e tags;
+- validar GA4/consentimento e Search Console se conectados;
+- capturar evidência de funcionamento e rollback disponível.
+
+**Gate 14:** só publicar quando autorizado e quando smoke tests essenciais passarem. Uma execução CI bem-sucedida não prova deploy real.
+
+### Etapa 15 — Monitoramento e melhoria contínua
+
+Acompanhar, conforme ferramentas conectadas e consentimento:
+- uptime, erros e regressões;
+- Core Web Vitals de campo quando houver dados suficientes;
+- Search Console: impressões, cliques, CTR, consultas, páginas, cobertura e relatórios de desempenho generativo quando disponíveis;
+- GA4: sessões, eventos, conversões e qualidade de tracking;
+- funis e conversão de formulários;
+- atualidade de artigos, referências, ofertas e dados de marca;
+- AI Readiness em revisões periódicas, sem buscar score por score.
+
+O Google anunciou em 1º de dezembro de 2026 novos recursos de reporting no Search Console para desempenho generativo e grupos de propriedades. Recursos/consultas podem ter rollout gradual. Não pressupor que todas as métricas novas estão disponíveis para todas as propriedades ou na API; conferir a UI e a documentação/API no momento da integração.
+
+Cadência sugerida:
+- após publicação: smoke test imediato;
+- primeiros 7 dias: monitorar formulários, erros e indexação;
+- 30 dias: revisar aquisição, conversões, UX e performance;
+- 90 dias: revisar conteúdo, arquitetura, oportunidades e roadmap.
+
+**Gate 15:** site transferido para rotina de manutenção com métricas, responsáveis, cadência e backlog documentados.
+
+## Papéis de especialistas
+
+Quando subagentes reais estiverem disponíveis, usar funções separadas para:
+- estratégia/pesquisa;
+- direção visual e marca;
+- UX e acessibilidade;
+- arquitetura e desenvolvimento;
+- editorial/SEO;
+- segurança/privacidade;
+- QA visual e técnico.
+
+Sem delegação real, executar essas funções em revisões sequenciais e independentes. Nunca afirmar paralelismo que não aconteceu.
+
+## Entregáveis mínimos
+
+1. Project Brief normalizado e decisões pendentes.
+2. Sitemap, jornadas e estratégia de conversão.
+3. Direção visual, tokens e inventário de assets.
+4. Especificação técnica e plano de implementação.
+5. Código em branch dedicada e PR para revisão.
+6. Plano editorial e páginas de conteúdo quando aplicável.
+7. Relatório de testes, segurança, acessibilidade, performance, SEO e AI Readiness, cada qual em sua escala.
+8. Checklist de lançamento, evidência de deploy somente se realizado e plano de monitoramento.
+
+## Limites de automação
+
+O GitHub Actions reutilizável `.github/workflows/website-quality-gate.yml` faz CI de projetos Node quando chamado pelo repositório do site. Ele executa comandos declarados pelo projeto e build; não cria a estratégia, não gera o site, não substitui auditoria de segurança, não faz crawler AI, não executa deploy e não conecta contas Google/Cloudflare automaticamente.
+
+Os workflows Lighthouse e SiteOne existentes são chamados separadamente para auditorias de URLs públicas. O repositório chamador precisa fornecer arquivos de configuração próprios e permissões adequadas. GitHub Actions usa minutos de cota e não é execução gratuita ilimitada.
+
+## Links de referência
+
+- [Estrutura de artigos](../article-writing/references/estrutura-de-artigo.md)
+- [AI Readiness Master](../ai-readiness-master/SKILL.md)
+- [Technical SEO Audit](../technical-seo-audit/SKILL.md)
+- [Visual Design](../visual-design/SKILL.md)
+- [Design Taste Frontend](../design-taste-frontend/SKILL.md)
+- [Visual Quality Review](../visual-quality-review/SKILL.md)
+- [Privacy by Design](../privacy-by-design/SKILL.md)
+- [Upstream Arsenal](../docs/UPSTREAM-ARSENAL.md)

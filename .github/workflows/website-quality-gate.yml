@@ -1,0 +1,197 @@
+name: Website Quality Gate — reusable Node CI
+
+on:
+  workflow_call:
+    inputs:
+      working_directory:
+        description: Project directory relative to repository root.
+        required: false
+        type: string
+        default: "."
+      node_version:
+        description: Node.js version supported by the project.
+        required: false
+        type: string
+        default: "22"
+      install_command:
+        description: Optional explicit dependency install command; otherwise detect the lockfile.
+        required: false
+        type: string
+        default: ""
+      lint_command:
+        description: Optional lint command.
+        required: false
+        type: string
+        default: ""
+      typecheck_command:
+        description: Optional typecheck command.
+        required: false
+        type: string
+        default: ""
+      test_command:
+        description: Optional unit/integration test command.
+        required: false
+        type: string
+        default: ""
+      build_command:
+        description: Required production build command.
+        required: true
+        type: string
+      playwright_install_command:
+        description: Optional browser installation command, e.g. pnpm exec playwright install --with-deps chromium.
+        required: false
+        type: string
+        default: ""
+      playwright_command:
+        description: Optional Playwright E2E command.
+        required: false
+        type: string
+        default: ""
+      dependency_audit_command:
+        description: Optional dependency audit command appropriate for the selected package manager.
+        required: false
+        type: string
+        default: ""
+      artifact_path:
+        description: Optional relative path to test reports, screenshots or build diagnostics.
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: website-quality-${{ github.repository }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - name: Check out project
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: ${{ inputs.node_version }}
+
+      - name: Install dependencies
+        working-directory: ${{ inputs.working_directory }}
+        env:
+          INSTALL_COMMAND: ${{ inputs.install_command }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -n "$INSTALL_COMMAND" ]; then
+            bash -euo pipefail -c "$INSTALL_COMMAND"
+          elif [ -f pnpm-lock.yaml ]; then
+            corepack enable
+            pnpm install --frozen-lockfile
+          elif [ -f package-lock.json ] || [ -f npm-shrinkwrap.json ]; then
+            npm ci
+          elif [ -f yarn.lock ]; then
+            corepack enable
+            yarn install --immutable
+          elif [ -f bun.lock ] || [ -f bun.lockb ]; then
+            echo "Bun lockfile detected. Supply install_command explicitly until the Bun runner is validated." >&2
+            exit 1
+          else
+            echo "No recognized lockfile. Add one or supply install_command." >&2
+            exit 1
+          fi
+
+      - name: Lint
+        if: ${{ inputs.lint_command != '' }}
+        working-directory: ${{ inputs.working_directory }}
+        env:
+          CHECK_COMMAND: ${{ inputs.lint_command }}
+        shell: bash
+        run: bash -euo pipefail -c "$CHECK_COMMAND"
+
+      - name: Type check
+        if: ${{ inputs.typecheck_command != '' }}
+        working-directory: ${{ inputs.working_directory }}
+        env:
+          CHECK_COMMAND: ${{ inputs.typecheck_command }}
+        shell: bash
+        run: bash -euo pipefail -c "$CHECK_COMMAND"
+
+      - name: Unit and integration tests
+        if: ${{ inputs.test_command != '' }}
+        working-directory: ${{ inputs.working_directory }}
+        env:
+          CHECK_COMMAND: ${{ inputs.test_command }}
+        shell: bash
+        run: bash -euo pipefail -c "$CHECK_COMMAND"
+
+      - name: Install Playwright browsers
+        if: ${{ inputs.playwright_install_command != '' }}
+        working-directory: ${{ inputs.working_directory }}
+        env:
+          CHECK_COMMAND: ${{ inputs.playwright_install_command }}
+        shell: bash
+        run: bash -euo pipefail -c "$CHECK_COMMAND"
+
+      - name: Playwright end-to-end tests
+        if: ${{ inputs.playwright_command != '' }}
+        working-directory: ${{ inputs.working_directory }}
+        env:
+          CHECK_COMMAND: ${{ inputs.playwright_command }}
+        shell: bash
+        run: bash -euo pipefail -c "$CHECK_COMMAND"
+
+      - name: Dependency audit
+        if: ${{ inputs.dependency_audit_command != '' }}
+        working-directory: ${{ inputs.working_directory }}
+        env:
+          CHECK_COMMAND: ${{ inputs.dependency_audit_command }}
+        shell: bash
+        run: bash -euo pipefail -c "$CHECK_COMMAND"
+
+      - name: Production build
+        working-directory: ${{ inputs.working_directory }}
+        env:
+          BUILD_COMMAND: ${{ inputs.build_command }}
+        shell: bash
+        run: bash -euo pipefail -c "$BUILD_COMMAND"
+
+      - name: Report skipped optional checks
+        if: always()
+        env:
+          LINT_COMMAND: ${{ inputs.lint_command }}
+          TYPECHECK_COMMAND: ${{ inputs.typecheck_command }}
+          TEST_COMMAND: ${{ inputs.test_command }}
+          PLAYWRIGHT_COMMAND: ${{ inputs.playwright_command }}
+          AUDIT_COMMAND: ${{ inputs.dependency_audit_command }}
+        run: |
+          {
+            echo "## Website Quality Gate"
+            for entry in \
+              "Lint:$LINT_COMMAND" \
+              "Typecheck:$TYPECHECK_COMMAND" \
+              "Unit/integration tests:$TEST_COMMAND" \
+              "Playwright:$PLAYWRIGHT_COMMAND" \
+              "Dependency audit:$AUDIT_COMMAND"; do
+              name="${entry%%:*}"
+              value="${entry#*:}"
+              if [ -n "$value" ]; then
+                echo "- $name: configured (see job step result)"
+              else
+                echo "- $name: NOT RUN — no command supplied"
+              fi
+            done
+            echo "- Production build: required"
+            echo "- Deployment: not performed by this workflow"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload optional reports
+        if: ${{ always() && inputs.artifact_path != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: website-quality-reports-${{ github.run_id }}
+          path: ${{ inputs.working_directory }}/${{ inputs.artifact_path }}
+          if-no-files-found: ignore
+          retention-days: 14
