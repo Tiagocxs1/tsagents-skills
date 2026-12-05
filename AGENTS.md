@@ -12,6 +12,8 @@ Manter a gramática criativa específica do destino dentro do envelope universal
 
 ## Consulta obrigatória antes de criar
 
+0. Para criar, reconstruir, migrar ou redesenhar qualquer website, ler primeiro `website-build-workflow/SKILL.md` e os contratos `website-build-workflow/references/intake-contract.md` e `website-build-workflow/references/quality-gates.md`. O briefing recebido pelo formulário TS Digitais e as instruções diretas do proprietário devem ser normalizados no mesmo Project Brief. Seguir os gates aplicáveis e não publicar, alterar DNS ou mudar configurações externas sem autorização específica.
+
 1. Ler visual-design/SKILL.md antes de iniciar qualquer trabalho visual. Para toda peça que contenha texto, consultar também typography-master/SKILL.md; em publicidade, aplicar o protocolo de display typography e integração tipográfica à imagem.
 2. Para posts, stories, reels, carrosséis, thumbnails e materiais sociais, ler também social-media-creative/SKILL.md e social-first-art-direction/SKILL.md.
 
