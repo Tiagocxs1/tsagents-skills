@@ -45,16 +45,19 @@ Ajustar à prioridade comercial da Guardian e ao desempenho do perfil. Não inve
 
 ## Carrossel panorâmico 8:1 — padrão de teste para dez slides
 
-Quando a pauta justificar um carrossel de dez slides 4:5 e a interface/modelo aceitar 8:1, testar uma única geração panorâmica contínua em vez de cinco gerações de pares. A imagem será dividida em dez faixas iguais de 10% da largura; cada faixa corresponde a um slide 4:5.
+Quando a pauta justificar um carrossel de dez slides 4:5 e a interface/modelo aceitar 8:1, usar uma única geração panorâmica em vez de cinco gerações de pares. A imagem será dividida em dez faixas iguais de 10% da largura; cada faixa corresponde a um slide 4:5. **O panorama é uma cena publicitária única e contínua — não uma apresentação de dez quadros.** As dez faixas são apenas coordenadas de crop e áreas seguras de copy. Não criar fundos, cenários, molduras, cards, painéis ou pontos focais independentes por faixa.
 
-- Slide 1: capa com gancho, logo original Guardian e botão “ARRASTE PARA O LADO →”.
-- Slides 2–9: desenvolvimento progressivo, uma ideia principal por slide, sem repetir logo, swipe ou CTA final.
+- Slide 1: capa com gancho, logo original Guardian e sinalização “ARRASTE PARA O LADO →”.
+- Slides 2–9: desenvolvimento progressivo, uma ideia principal por slide, sem repetir logo, swipe ou CTA final. A narrativa visual continua dentro do mesmo ambiente e da mesma composição panorâmica.
 - Slide 10: fechamento comercial com CTA aprovado e logo original Guardian.
-- Manter headline e frases centralizadas no miolo de cada faixa, com pelo menos 1,5% da largura de cada slide como respiro em cada lateral. Não posicionar rostos principais, palavras importantes, logo ou CTA sobre as nove linhas de corte.
-- Elementos de cenário, arquitetura e grafismos podem atravessar as emendas para criar continuidade, mas nunca desenhar linhas, divisores, gutters, molduras ou painéis para marcar cortes.
-- Preferir tipografia compacta e legível em celular; não usar microtexto nem headlines gigantes que encostem às bordas laterais.
+- Planejar uma cena com profundidade real: foreground, midground e background. Manter arquitetura, horizonte, perspectiva, iluminação, sombras e materialidade contínuos. A progressão deve surgir do deslocamento espacial e da revelação natural de detalhes, não da troca de uma cena por faixa.
+- Quando o conceito comportar, colocar um produto Intelbras verdadeiro em foreground, usando a referência visual exata do modelo. Integrar escala, perspectiva, foco, oclusão, luz e sombra. Não inventar carcaça, botões, lentes, acessórios, modelos ou recursos; não sugerir que o produto está instalado em cliente Guardian nem que a cena é um case real. Sem referência exata anexada, não usar equipamento identificável.
+- Variar a posição e o alinhamento dos blocos de copy dentro das zonas seguras, sem repetir dez vezes o mesmo título/subtítulo no mesmo lugar. Manter identidade tipográfica coerente, sem transformar a arte em cartões ou slides.
+- Manter headline e frases dentro de sua própria faixa, com pelo menos 1,5% da largura de cada slide como respiro em cada lateral. Não posicionar rostos principais, produto protagonista, palavras importantes, logo ou CTA sobre as nove linhas de corte.
+- Elementos de cenário, arquitetura, materiais e grafismos podem atravessar as emendas para criar continuidade, mas nunca desenhar linhas, divisores, gutters, molduras ou painéis para marcar cortes.
+- Preferir tipografia legível em celular; não usar microtexto nem headlines gigantes que encostem às bordas laterais. Evitar dez faixas tipográficas com aparência de template.
 - Preservar a identidade Guardian: `#CB3033`, `#04344C`, `#506A76`, `#00FFFF` e `#FFFFFF`; não usar verde em grafismos. Usar o logo PNG oficial sem redesenhar. Produtos identificáveis devem ter referência Intelbras autorizada.
-- Confirmar a proporção real e a resolução do arquivo antes do fatiamento, não deformar a imagem e revisar os dez recortes isoladamente e em sequência. Para export final 1080 × 1350, priorizar 4K nativo em 8:1 (aprox. 1.229 × 1.536 px por faixa); 2K/1K servem como prévias, salvo super-resolução validada. Este formato é uma rota de geração a validar com um piloto; não substitui automaticamente os lotes v5 já preparados em pares 16:9.
+- Confirmar a proporção real e a resolução do arquivo antes do fatiamento, não deformar a imagem e revisar os dez recortes isoladamente e em sequência. Para export final 1080 × 1350, priorizar 4K nativo em 8:1 (aprox. 1.229 × 1.536 px por faixa); 2K/1K servem como prévias, salvo super-resolução validada.
 
 Consultar `seamless-carousel-engine/SKILL.md` para geometria, processamento e fallback técnico.
 
