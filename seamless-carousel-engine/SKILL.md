@@ -154,14 +154,16 @@ Quando o carrossel tiver dez slides 4:5, e o modelo/interface aceitar 8:1, esta 
 
 **Resolução da geração — não confundir proporção com resolução:** a tabela oficial do Nano Banana 2.1 informa, para 8:1, aproximadamente 3.072 × 384 px em 1K, 6.144 × 768 px em 2K e 12.288 × 1.536 px em 4K. Assim, cada faixa nativa tem cerca de 307 × 384 px, 614 × 768 px ou 1.229 × 1.536 px, respectivamente. Para export final de 1080 × 1350, priorizar 4K: as faixas oferecem pixels suficientes para reduzir até o tamanho final. 2K e 1K servem para estudo de conceito/layout, não devem ser aprovados como masters finais 1080 × 1350 sem uma etapa de super-resolução validada.
 
-**Composição e narrativa:**
-- Uma única imagem contínua; a mesma cena, ambiente, direção de arte, luz, perspectiva, paleta e materialidade atravessam os dez recortes.
+**Composição e narrativa — panorama cinematográfico, não deck de slides:**
+- Tratar as dez faixas como coordenadas invisíveis de recorte e áreas seguras para copy, nunca como dez quadros, cartões ou cenas independentes. O resultado deve parecer uma única fotografia publicitária panorâmica ou uma única cena 3D/fotorrealista ampla, não uma apresentação, storyboard, mosaico ou sequência de layouts.
+- Construir um espaço contínuo com foreground, midground e background coerentes. Manter o mesmo ambiente, geometria arquitetônica, horizonte, perspectiva, direção de luz, sombras, paleta e materialidade através dos dez recortes.
+- Criar um fio visual dominante que atravesse várias faixas. A progressão acontece por deslocamento espacial, profundidade, revelação natural de detalhes e evolução da ação dentro do mesmo local — não por troca de fundo, mudança de cenário, repetição de cartões ou reinício de composição a cada 10%.
+- Não exigir um ponto focal isolado em cada faixa. Permitir que objetos, arquitetura, pessoas secundárias, luz e grafismos atravessem duas ou mais faixas. Cada crop herda a mesma cena e usa a copy local para comunicar sua ideia, sem receber um painel próprio.
+- Usar foreground real quando a ideia comportar: produto autêntico, objeto contextual ou detalhe arquitetônico próximo da câmera. Se houver produto identificável, anexar a referência exata do modelo; preservar forma, proporção, marca, botões, lentes, conectores e detalhes. Integrar escala, perspectiva, foco, oclusão, luz de contato e sombra ao ambiente. Nunca inventar outro modelo, kit ou recurso. Produto ilustrativo não pode sugerir instalação, cliente ou case real.
+- Variar a posição e o alinhamento dos blocos de copy dentro das zonas seguras, mantendo a mesma família e hierarquia tipográfica. Evitar dez headlines no mesmo lugar com a mesma caixa, dez fundos escuros idênticos, faixas de texto repetidas ou qualquer estrutura visual de slide.
 - Slide 1: capa com gancho forte, logo oficial e “Arraste para o lado →”. Slides 2–9: progressão narrativa, uma ideia por slide, sem logo repetido, swipe ou CTA final. Slide 10: conclusão, CTA comercial aprovado e logo oficial.
-- Elementos cênicos, arquitetônicos, superfícies e grafismos podem atravessar as linhas de corte para dar sensação de continuidade. Não colocar palavras, headlines, números, rostos principais, logos, CTA ou detalhes indispensáveis exatamente sobre as emendas nem permitir que sejam divididos.
-- Cada faixa precisa funcionar como slide independente e conter a copy completa destinada a ela. A imagem inteira também deve formar uma composição panorâmica coerente.
-- Centralizar frases e headlines no miolo de cada faixa. Usar tipografia compacta e legível em celular; evitar tanto microtexto quanto letras gigantes encostadas às bordas laterais.
-- Não desenhar linhas, guias, divisores, molduras, gutters, cartões, painéis, espaços vazios ou marcadores para indicar os cortes. A continuidade visual passa normalmente pelas emendas.
-- Manter copy dentro da faixa correspondente; o texto de um slide nunca deve invadir a faixa vizinha. Preservar o logo original como asset e, se a geração o alterar, aplicar o PNG original em pós-produção.
+- Elementos cênicos, arquitetura, superfícies e grafismos podem atravessar as linhas de corte. Não colocar palavras, headlines, números, rostos principais, logos, CTA ou o produto protagonista exatamente sobre as emendas nem permitir que sejam divididos.
+- Não desenhar linhas, guias, divisores, molduras, gutters, cartões, painéis, cenários em blocos, áreas vazias ou marcadores para indicar cortes. Manter copy integral dentro da faixa correspondente, com pelo menos 1,5% de margem livre em cada lateral. Preservar logo e produto originais como assets; se o modelo os alterar, compor os arquivos originais em pós-produção.
 
 **Fatiamento e validação:**
 1. Baixar a imagem original sem recompressão adicional, quando possível, e conferir as dimensões reais e a proporção `largura / altura`.
@@ -177,8 +179,10 @@ Quando o carrossel tiver dez slides 4:5, e o modelo/interface aceitar 8:1, esta 
 - Pedir uma única imagem na proporção selecionada; nunca solicitar uma imagem por slide quando a continuidade espacial for necessária.
 - Declarar quantidade de zonas de corte, dimensões finais e limites percentuais de cada região.
 - Colocar a copy completa de cada slide dentro de sua própria região, literal e em português brasileiro.
-- Descrever a imagem e a composição globais como uma única arte contínua, sem desenhar nem enfatizar a emenda; não exigir um objeto/traço de ligação artificial.
-- Cada recorte precisa funcionar isoladamente; a imagem inteira deve formar uma composição conectada.
+- Descrever uma única cena panorâmica com continuidade cinematográfica. As dez zonas são janelas de crop/copy, não painéis visuais: não criar dez cenas, cartões ou fundos separados.
+- Planejar foreground, midground e background como um espaço físico contínuo, com um fio visual principal atravessando várias zonas. Variar a posição da tipografia em cada zona sem repetir um template de slide.
+- Quando houver produto, usar a referência exata em foreground e descrever sua escala, posição, perspectiva, foco, oclusão e sombra; não inventar modelos nem sugerir instalação real.
+- Cada recorte precisa funcionar isoladamente por meio da copy e de um trecho coerente da mesma cena; a imagem inteira deve formar uma composição conectada.
 - Emendas são coordenadas invisíveis de corte, não separadores desenhados. O corredor central sem copy continua preenchido pela mesma imagem e pela composição global; não criar ali uma faixa vazia.
 - Proibir numeração, marcas de corte, pseudo-texto, colagens, storyboards, duplicação de objetos e copy cruzando emendas.
 
