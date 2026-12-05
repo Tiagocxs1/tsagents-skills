@@ -174,6 +174,44 @@ Quando o carrossel tiver dez slides 4:5, e o modelo/interface aceitar 8:1, esta 
 
 **Prompt e saída:** declarar explicitamente “one continuous 8:1 panorama for exactly ten 4:5 slides”, dez zonas de 10%, coordenadas das nove emendas, copy de cada slide separada e regras de margem. A unidade de geração no contrato de lote é um único bloco `CARROSSEL`, não dez blocos `POST` nem cinco blocos `PAIR`.
 
+### Rota B2 — panorama único 4:1 para cinco slides 4:5
+
+Quando o carrossel tiver exatamente cinco slides 4:5 e o modelo/interface aceitar 4:1, esta é a rota de geração única: **um prompt CARROSSEL, uma imagem panorâmica 4:1 e cinco recortes iguais**.
+
+**Geometria exata (exemplo final 1080 × 1350):**
+- Master normalizado: 5.400 × 1.350 px, proporção 4:1.
+- Cada slide final: 1.080 × 1.350 px, proporção 4:5.
+- Faixa `i` (índice de 0 a 4): `x = i × 20%` até `(i + 1) × 20%` da largura total, altura integral.
+- Linhas de corte: x = 20%, 40%, 60% e 80%.
+- Margem segura: manter no mínimo 2,0% da largura de cada slide livre em cada lateral. Isso corresponde a 0,4% da largura total do panorama por lado. Aumentar quando headline, produto, logo, CTA ou safe zone da plataforma exigirem.
+
+**Composição: uma cena contínua, não cinco layouts:**
+- As cinco faixas são somente coordenadas de recorte e áreas seguras para a copy. A imagem precisa parecer uma única tomada panorâmica, com o mesmo espaço físico, arquitetura, perspectiva, horizonte, câmera, iluminação, sombras, materiais e tratamento cromático.
+- Não criar cinco fundos, cenários, cards, molduras, quadrantes, painéis ou composições de apresentação. Não reiniciar o ponto de vista a cada 20%.
+- Construir foreground, midground e background contínuos. Permitir que arquitetura, superfícies, objetos contextuais e grafismos atravessem duas ou mais faixas.
+- A narrativa deve evoluir espacialmente na mesma cena. Não exigir um protagonista isolado por faixa nem um layout tipográfico idêntico em todos os recortes.
+- Variar apenas o alinhamento e as quebras de linha da copy dentro das zonas seguras. Quando a consistência de escala for importante, travar tamanho/cap-height de headline e apoio em toda a série; nunca ampliar slides com pouco texto nem encolher o slide com texto longo.
+- Quando houver produto identificável, usar referência exata do modelo e integrá-lo em foreground com escala, perspectiva, foco, oclusão, luz, sombra e contato físico plausíveis. Não inventar carcaças, acessórios, especificações, interfaces, capacidades ou instalações reais.
+- Manter headline, apoio, rostos principais, mãos essenciais, produto protagonista, logo e CTA inteiros dentro da faixa correspondente, fora das quatro emendas.
+- Não desenhar linhas, guias, divisores, gutters, bordas, molduras, áreas vazias ou marcadores de corte. O fundo e a cena continuam normalmente através das emendas.
+
+**Narrativa-base de cinco slides:**
+1. Slide 1 — capa/abertura: gancho e promessa específica; logo original + “ARRASTE PARA O LADO →”.
+2. Slide 2 — problema/contexto: necessidade, desafio ou contexto do público.
+3. Slide 3 — solução/método: processo, infraestrutura, método ou solução.
+4. Slide 4 — benefícios/resultado: valor entregue ou aplicação; sem claims não comprovados.
+5. Slide 5 — CTA/encerramento: síntese comercial, CTA aprovado e logo original.
+Slides 2–4 não recebem logo, swipe ou CTA final.
+
+**Resolução, fatiamento e QA:**
+1. Definir a resolução no Flow separadamente da proporção e conferir as dimensões reais da saída.
+2. Normalizar o panorama inteiro proporcionalmente para 5.400 × 1.350 px e só então cortar cinco arquivos de 1.080 × 1.350 px; nunca esticar nem redimensionar cada faixa separadamente.
+3. Executar `python vector-studio/slice_panorama.py --input panorama-4x1.png --slides 5 --slide-width 1080 --slide-height 1350 --fit strict --prefix campanha-4x1 --out-dir output/campanha-4x1`.
+4. O modo `strict` usa tolerância padrão de 1%. Se a proporção real divergir mais, não usar `cover` automaticamente: corrigir a origem ou regenerar em 4:1.
+5. Revisar primeiro a imagem inteira, depois as quatro emendas ampliadas e os cinco recortes isolados. Validar copy, margens, escala tipográfica, produto, logo de capa e logo/CTA final. O manifesto deve confirmar cinco faixas e reconstrução pixel a pixel.
+
+**Prompt e saída:** declarar literalmente “one finished continuous 4:1 horizontal panorama advertising image for an Instagram Carousel of exactly five 4:5 slides”, cinco zonas iguais de 20%, as quatro emendas e a dimensão final de 1.080 × 1.350 por slide. A unidade é um bloco `CARROSSEL`, não cinco blocos POST nem vários PAIR.
+
 ### Estrutura do prompt panorama
 
 - Pedir uma única imagem na proporção selecionada; nunca solicitar uma imagem por slide quando a continuidade espacial for necessária.
