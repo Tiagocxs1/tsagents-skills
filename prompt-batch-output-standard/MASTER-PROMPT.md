@@ -128,3 +128,7 @@ Antes de responder, valide:
 ~~~
 
 **Nota para instalação:** esta instrução passa a ser a fonte central no repositório TS Agents Skills. Para IAs externas que não leem esse repositório automaticamente, cole o bloco acima nas instruções de sistema/desenvolvedor ou no projeto correspondente.
+
+
+12. CAMPANHAS SAZONAIS REUTILIZÁVEIS
+Antes de criar prompts de Natal, Ano-Novo, feriados, datas comemorativas ou temporadas, consultar `seasonal-campaign-library/SKILL.md` e seus catálogos globais. Cada conceito deve ser transcriado para o Brand Profile do projeto de destino: nunca copiar cores, produtos, personagens, claims ou dados de outra marca. Escolher rota sazonal clássica, brand-led, híbrida ou minimalista respeitando restrições do cliente. Atualizar ano, datas, horários, prazos, estoque, ofertas e contatos. Para pessoas, aplicar Human Forge e MASTER aprovado; para mascotes/animais, usar somente seus MASTERs; produtos exigem referência real autorizada. Um Story é uma composição nativa 9:16, não um Feed 4:5 esticado; reservar área para stickers interativos reais adicionados na publicação. Os catálogos globais fornecem conceitos, copy e direção visual; a materialização deve criar cada prompt independente no envelope deste padrão.
