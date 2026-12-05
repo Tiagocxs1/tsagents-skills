@@ -42,21 +42,21 @@ class FlowPanoramaSlicerTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             source = root / "flow-8-1-ten-slide.png"
-            self.make_panorama(source, (1600, 200))
+            self.make_panorama(source, (808, 101))
             out = root / "out"
             manifest = process_panorama(
                 source,
                 out,
                 slides=10,
-                slide_width=160,
-                slide_height=200,
+                slide_width=80,
+                slide_height=100,
                 prefix="ten-slide-test",
                 fit="strict",
             )
             self.assertEqual(manifest["target_aspect_ratio"], 8.0)
-            self.assertEqual(manifest["source_dimensions"], [1600, 200])
-            self.assertEqual(manifest["crop_box_source_pixels"], [0, 0, 1600, 200])
-            self.assertEqual(manifest["normalized_master"]["dimensions"], [1600, 200])
+            self.assertEqual(manifest["source_dimensions"], [808, 101])
+            self.assertEqual(manifest["crop_box_source_pixels"], [0, 0, 808, 101])
+            self.assertEqual(manifest["normalized_master"]["dimensions"], [800, 100])
             self.assertTrue(manifest["reconstruction"]["pixel_exact"])
             self.assertEqual(
                 [slide["source_x_percent"] for slide in manifest["slides"]["files"]],
@@ -66,7 +66,7 @@ class FlowPanoramaSlicerTests(unittest.TestCase):
             self.assertEqual(len(slides), 10)
             for slide_path in slides:
                 with Image.open(slide_path) as slide:
-                    self.assertEqual(slide.size, (160, 200))
+                    self.assertEqual(slide.size, (80, 100))
             saved = json.loads((out / "ten-slide-test-manifest.json").read_text(encoding="utf-8"))
             self.assertTrue(saved["reconstruction"]["pixel_exact"])
 
