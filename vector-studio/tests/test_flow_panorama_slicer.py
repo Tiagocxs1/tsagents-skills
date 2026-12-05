@@ -38,6 +38,38 @@ class FlowPanoramaSlicerTests(unittest.TestCase):
             saved = json.loads((out / "flow-test-manifest.json").read_text(encoding="utf-8"))
             self.assertTrue(saved["reconstruction"]["pixel_exact"])
 
+    def test_ten_slides_8_to_1_panorama_rebuild_exactly(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source = root / "flow-8-1-ten-slide.png"
+            self.make_panorama(source, (1600, 200))
+            out = root / "out"
+            manifest = process_panorama(
+                source,
+                out,
+                slides=10,
+                slide_width=160,
+                slide_height=200,
+                prefix="ten-slide-test",
+                fit="strict",
+            )
+            self.assertEqual(manifest["target_aspect_ratio"], 8.0)
+            self.assertEqual(manifest["source_dimensions"], [1600, 200])
+            self.assertEqual(manifest["crop_box_source_pixels"], [0, 0, 1600, 200])
+            self.assertEqual(manifest["normalized_master"]["dimensions"], [1600, 200])
+            self.assertTrue(manifest["reconstruction"]["pixel_exact"])
+            self.assertEqual(
+                [slide["source_x_percent"] for slide in manifest["slides"]["files"]],
+                [[0, 10], [10, 20], [20, 30], [30, 40], [40, 50], [50, 60], [60, 70], [70, 80], [80, 90], [90, 100]],
+            )
+            slides = sorted(out.glob("ten-slide-test-slide-*.png"))
+            self.assertEqual(len(slides), 10)
+            for slide_path in slides:
+                with Image.open(slide_path) as slide:
+                    self.assertEqual(slide.size, (160, 200))
+            saved = json.loads((out / "ten-slide-test-manifest.json").read_text(encoding="utf-8"))
+            self.assertTrue(saved["reconstruction"]["pixel_exact"])
+
     def test_cover_crops_without_distortion_to_target_ratio(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
