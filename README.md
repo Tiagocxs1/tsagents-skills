@@ -11,6 +11,8 @@ O processo oficial de criação, reconstrução e migração de sites está em [
 | [Website Build Workflow](./website-build-workflow/SKILL.md) | Orquestração das etapas e seleção das skills por tipo de site |
 | [Intake Contract](./website-build-workflow/references/intake-contract.md) | Normalização do briefing do formulário ou do chat, privacidade e permissões |
 | [Quality Gates](./website-build-workflow/references/quality-gates.md) | Critérios PASS / PARTIAL / FAIL / NOT_VERIFIED / N/A e evidências por etapa |
+| [Independent Audit Matrix](./website-build-workflow/references/audit-tool-matrix.md) | Até três ferramentas externas por especialidade, APIs gratuitas, limites, relatórios e dossiê para o cliente |
+| [Audit Evidence Manifest](./website-build-workflow/templates/audit-evidence-manifest.example.yaml) | Registro reproduzível de ferramenta, URL, data, commit, resultado, achados e reteste |
 | [Website Quality Gate](./.github/workflows/website-quality-gate.yml) | GitHub Actions reutilizável para CI de projetos Node: lint, typecheck, testes, Playwright opcional, auditoria de dependências configurável e build |
 | [Caller example](./website-build-workflow/templates/caller-website-ci.yml) | Exemplo para chamar CI, Lighthouse e SiteOne no repositório de um site |
 | [Project profile](./website-build-workflow/templates/project-profile.example.yaml) | Exemplo de configuração sem segredos ou dados pessoais |
