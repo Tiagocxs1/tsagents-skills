@@ -96,3 +96,8 @@ Quando a equipe compartilhar dados do Instagram, analisar por formato e pilar: a
 ## Pacote de preparação para o calendário
 
 Antes de datar e escrever posts, confirmar apenas o que ainda não está na ficha: prioridade comercial do mês, número de publicações por semana, datas/ações internas, disponibilidade de fotos/vídeos reais e ofertas autorizadas. O restante deve ser reaproveitado do Brand Profile sem reentrevistar a equipe.
+
+
+## Datas sazonais e comemorativas — biblioteca global
+
+Para Natal, Ano-Novo e futuras datas recorrentes, partir da biblioteca global `seasonal-campaign-library/` do repositório TS Agents Skills. Selecionar conceitos neutros de marca e transcriá-los para Guardian; nunca importar outra paleta, copy comercial, personagem, produto ou claim de cliente diferente. Respeitar integralmente a paleta Guardian (`#CB3033`, `#04344C`, `#506A76`, `#00FFFF`, `#FFFFFF`) e a proibição de verde em grafismos. A versão natalina pode ser vermelho/navy/branco ou outra variação compatível, mas não usar automaticamente o código clássico vermelho/verde. Human Forge aplica-se apenas a pessoas humanas; personagens/animais Guardian seguem seus MASTERs. Produtos Intelbras só com referência visual oficial exata e direitos de uso confirmados. Avisos de recesso, funcionamento, datas, condições e CTAs exigem validação. A adaptação sazonal não deve interromper os pilares editoriais, repetir posts já previstos nem transformar toda data em oferta.
