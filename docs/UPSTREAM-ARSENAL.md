@@ -181,6 +181,37 @@ O experimento Cloudflare Python Worker permanece em `runtimes/cloudflare-mcp-bra
 - Após abrir o repositório no OpenCode, validar com `opencode mcp list`. Só registrar como conectado quando o cliente confirmar o status e a descoberta de ferramentas. Não guardar tokens, cookies ou relatórios com dados sensíveis no Git.
 - Essas integrações são dependências externas e podem ter rate limits/indisponibilidade. Preferir os caminhos gratuitos, interromper em 429 e não criar conta, comprar créditos ou ativar serviços pagos sem autorização.
 
+## 7.1 Google Developer Knowledge — documentação oficial para agentes
+
+- Skill oficial: [google/skills — retrieving-developer-knowledge](https://github.com/google/skills/tree/main/skills/developers/retrieving-developer-knowledge/SKILL.md).
+- MCP oficial: [Google Developer Knowledge](https://developers.google.com/knowledge/mcp), com `search_documents`, `get_documents` e `answer_query`; autenticação via API key ou OAuth/ADC conforme o cliente.
+- Escopo: recuperar documentação oficial do Google para desenvolvimento (Google Cloud, Gemini/AI, Firebase, Android, Chrome, Web, Flutter e outros produtos). É um recurso de referência técnica para implementar integrações e padrões Google; não rastreia o site do cliente, não audita SEO e não é um MCP do Search Console.
+- Estado TS Digitais: link/skill catalogado como fonte oficial a usar quando a ferramenta estiver conectada ou autenticada no runtime. Não afirmar MCP conectado apenas porque a skill ou URL existe. Nenhuma credencial deve ser guardada no Git.
+- As skills oficiais Google Analytics Data API e Admin API e o Google Analytics MCP continuam sendo recursos distintos: relatórios/configuração da propriedade GA4 não substituem instalação de tags, consentimento ou tracking no front-end.
+
+### Atualização Google Search Console — 01/12/2026
+
+O Google anunciou quatro capacidades de relatório ligadas a experiências generativas e propriedades:
+- grupos de consultas de IA e faixa de impression share;
+- cliques e CTR média nos relatórios de performance generativa de Search e Discover;
+- relatórios para propriedades de plataformas verificadas (YouTube, Instagram, TikTok e X);
+- visão consolidada por grupos de propriedades associadas.
+
+A disponibilização dos grupos de consultas/impression share e dos grupos de propriedades é gradual. Verificar cada propriedade na interface do Search Console antes de declarar que o recurso está disponível. Não presumir que todos os novos campos estão expostos pela Search Analytics API; confirmar a documentação e o schema da API no momento da integração. Fonte primária: https://developers.google.com/search/blog/2026/12/search-generative-ai-insights.
+
+### Orientação oficial de Search para recursos generativos
+
+Consultar o [guia oficial de otimização para recursos generativos do Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide). A orientação mantém SEO técnico e conteúdo people-first como base e desaconselha táticas artificiais, como chunking sem necessidade, menções inautênticas e tratar `llms.txt` como requisito. `llms.txt` pode ser mantido para consumidores específicos que realmente o leiam, mas não deve ser apresentado como fator de ranking do Google. Conteúdo e schema devem servir ao usuário e refletir fatos reais.
+
+## 7.2 Cloudflare Security Audit — auditoria source-first de código
+
+- Skill upstream oficial: [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill/tree/main/skills/security-audit).
+- Complemento para aplicações com IA/agentes: [AI-AND-LLM.md](https://github.com/cloudflare/security-audit-skill/blob/main/skills/security-audit/AI-AND-LLM.md).
+- Escopo: revisão defensiva de código, APIs, serviços e limites de confiança; distingue candidatos, findings confirmados e itens que precisam de validação. A skill tem modo de orientação por padrão e fluxo completo de seis fases somente quando uma auditoria abrangente for explicitamente solicitada.
+- **Não confundir:** Cloudflare Security Audit revisa código-fonte; `security-review/cloud-infrastructure-security.md` orienta segurança de infraestrutura/Cloudflare; `ai-readiness-master/SKILL.md` audita Agent Readiness e capacidade de descoberta/interação por IA. São camadas diferentes.
+- Restrição crítica: a execução de builds, testes e processos controlados pelo alvo exige sandbox com isolamento de sistema operacional, sem rede externa, ambiente allowlisted, fonte/toolchain somente leitura e escrita isolada. Se o ambiente não oferece essas garantias, não executar código do alvo; registrar `needs_validation` e planejar validação segura. Não usar a skill para probing da produção.
+- Estado TS Digitais: referência externa avaliada, não copiada para dentro do repositório como submódulo nem conectada como MCP. Consultar o original e a licença vigente antes de incorporar/redistribuir arquivos.
+
 ## Catálogos específicos de fornecedores de skills
 
 - [Corey Haines — inventário completo de repositórios e skills](./COREY-HAINES-REPOSITORY-CATALOG.md): 38 repositórios visíveis no perfil em 29/11/2026, distinção entre as duas coleções mantidas, catálogos de terceiros, fork e projetos independentes.
