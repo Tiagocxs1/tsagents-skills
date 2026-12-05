@@ -42,6 +42,22 @@ Ajustar à prioridade comercial da Guardian e ao desempenho do perfil. Não inve
 - Não criar vagas, “trabalhe conosco” ou material de recrutamento.
 - Não agendar nem publicar sem aprovação expressa.
 
+
+## Carrossel panorâmico 8:1 — padrão de teste para dez slides
+
+Quando a pauta justificar um carrossel de dez slides 4:5 e a interface/modelo aceitar 8:1, testar uma única geração panorâmica contínua em vez de cinco gerações de pares. A imagem será dividida em dez faixas iguais de 10% da largura; cada faixa corresponde a um slide 4:5.
+
+- Slide 1: capa com gancho, logo original Guardian e botão “ARRASTE PARA O LADO →”.
+- Slides 2–9: desenvolvimento progressivo, uma ideia principal por slide, sem repetir logo, swipe ou CTA final.
+- Slide 10: fechamento comercial com CTA aprovado e logo original Guardian.
+- Manter headline e frases centralizadas no miolo de cada faixa, com pelo menos 1,5% da largura de cada slide como respiro em cada lateral. Não posicionar rostos principais, palavras importantes, logo ou CTA sobre as nove linhas de corte.
+- Elementos de cenário, arquitetura e grafismos podem atravessar as emendas para criar continuidade, mas nunca desenhar linhas, divisores, gutters, molduras ou painéis para marcar cortes.
+- Preferir tipografia compacta e legível em celular; não usar microtexto nem headlines gigantes que encostem às bordas laterais.
+- Preservar a identidade Guardian: `#CB3033`, `#04344C`, `#506A76`, `#00FFFF` e `#FFFFFF`; não usar verde em grafismos. Usar o logo PNG oficial sem redesenhar. Produtos identificáveis devem ter referência Intelbras autorizada.
+- Confirmar a proporção real do arquivo antes do fatiamento, não deformar a imagem e revisar os dez recortes isoladamente e em sequência. Este formato é uma rota de geração a validar com um piloto; não substitui automaticamente os lotes v5 já preparados em pares 16:9.
+
+Consultar `seamless-carousel-engine/SKILL.md` para geometria, processamento e fallback técnico.
+
 ## Legendas, Social SEO e acessibilidade — padrão obrigatório
 
 Aplicar em toda legenda da Guardian, especialmente em posts e carrosséis do Instagram:
