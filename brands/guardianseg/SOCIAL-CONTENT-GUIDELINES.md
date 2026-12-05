@@ -43,6 +43,22 @@ Ajustar à prioridade comercial da Guardian e ao desempenho do perfil. Não inve
 - Não agendar nem publicar sem aprovação expressa.
 
 
+## Carrossel panorâmico 4:1 — cinco slides 4:5
+
+Quando a pauta comportar cinco slides 4:5 e a interface/modelo aceitar 4:1, criar uma única geração panorâmica e um único prompt CARROSSEL. Dividir a imagem em cinco faixas iguais de 20%; cortes em 20%, 40%, 60% e 80%; cada faixa gera um slide 1080 × 1350 depois da normalização do panorama inteiro para 5.400 × 1.350.
+
+- Tratar as cinco faixas apenas como coordenadas matemáticas de recorte e áreas seguras para copy. A cena deve ser única e contínua, com foreground, midground e background coerentes, arquitetura, perspectiva, iluminação e materiais conectados pelas quatro emendas. Não criar cinco fundos, quadros, cards ou layouts.
+- Narrativa-base: slide 1 capa/abertura; slide 2 problema/contexto; slide 3 solução/método; slide 4 benefícios/resultado; slide 5 CTA/fechamento. Ajustar à copy aprovada, sem forçar conteúdo.
+- Slide 1: logo PNG original Guardian e “ARRASTE PARA O LADO →”. Slides 2–4: progressão sem logo, swipe ou CTA final. Slide 5: CTA aprovado e logo original.
+- Reservar pelo menos 2,0% da largura de cada slide livre em cada lateral. Manter copy, rostos, mãos, produto, logo e CTA longe das quatro linhas de corte.
+- Variar a posição dos blocos de copy sem alterar arbitrariamente a escala. Quando necessário, manter o mesmo cap-height de headlines e apoios em todos os cinco slides.
+- Elementos de arquitetura, luz, superfícies e grafismos podem atravessar as emendas. Não desenhar linhas, divisores, gutters, molduras, painéis ou faixas vazias.
+- Produtos Intelbras identificáveis exigem referência visual oficial exata. Integrar em foreground com escala e sombra plausíveis, sem inventar equipamentos ou sugerir instalação de cliente.
+- Preservar a paleta Guardian `#CB3033`, `#04344C`, `#506A76`, `#00FFFF` e `#FFFFFF`; não usar verde em grafismos. Usar o logo PNG original, nunca redesenhar.
+- Confirmar a proporção real antes de fatiar. Normalizar a imagem inteira para 5.400 × 1.350 e só então exportar cinco arquivos 1080 × 1350; nunca esticar nem redimensionar as faixas separadamente. Revisar o panorama inteiro, as quatro emendas e os cinco slides isolados.
+
+Consultar `seamless-carousel-engine/SKILL.md` para geometria, composição contínua, processamento e QA.
+
 ## Carrossel panorâmico 8:1 — padrão de teste para dez slides
 
 Quando a pauta justificar um carrossel de dez slides 4:5 e a interface/modelo aceitar 8:1, usar uma única geração panorâmica em vez de cinco gerações de pares. A imagem será dividida em dez faixas iguais de 10% da largura; cada faixa corresponde a um slide 4:5. **O panorama é uma cena publicitária única e contínua — não uma apresentação de dez quadros.** As dez faixas são apenas coordenadas de crop e áreas seguras de copy. Não criar fundos, cenários, molduras, cards, painéis ou pontos focais independentes por faixa.
