@@ -34,11 +34,12 @@ Não acrescentar metadados entre DATA e SLUG. Não trocar a grafia das palavras-
 | Uso | Cabeçalho obrigatório |
 |---|---|
 | Post individual de Feed 4:5 | POST 001, POST 002, ... |
-| Carrossel panorâmico de dois slides | CARROSSEL 001, CARROSSEL 002, ... |
-| Parte/par de um carrossel maior | PAIR 01, PAIR 02, ... |
+| Carrossel panorâmico de dois slides (16:9) | CARROSSEL 001, CARROSSEL 002, ... |
+| Carrossel panorâmico de dez slides (8:1, uma única geração) | CARROSSEL 001, CARROSSEL 002, ... |
+| Parte/par de um carrossel maior (fallback em pares 16:9) | PAIR 01, PAIR 02, ... |
 | Stories e peças estáticas verticais 9:16 para Stories/Reels | STORIES 001, STORIES 002, ... |
 
-Usar CARROSSEL como padrão para uma peça panorâmica independente de dois slides. Usar PAIR somente quando o panorama é um par dentro de uma sequência maior, por exemplo, quatro pares que formam um carrossel de oito slides.
+Usar CARROSSEL para uma publicação panorâmica gerada em uma única operação: pode ser um panorama 16:9 de dois slides ou um panorama 8:1 de dez slides. No caso 8:1, um único bloco CARROSSEL gera uma única imagem contínua, posteriormente dividida em dez faixas de 10%. Usar PAIR somente quando uma sequência maior precisar ser produzida em múltiplas gerações panorâmicas independentes, como fallback.
 
 ### Frases de formato obrigatórias no início do prompt
 
@@ -51,6 +52,12 @@ Usar CARROSSEL como padrão para uma peça panorâmica independente de dois slid
 "Create one finished continuous 16:9 horizontal panorama advertising image for a 2-slide Instagram Carousel."
 
 Depois dessa frase, declarar a resolução-fonte 16:9 usada na interface/modelo e as dimensões reais do crop/fatiador do projeto. Atenção geométrica: 2160 × 1350 não é 16:9; é uma área 8:5. Para o workflow Guardian v8, a origem de referência é 2400 × 1350 (16:9), o crop retido é 2160 × 1350 e cada metade vira um slide 1080 × 1350. Não rotular o crop 2160 × 1350 como se fosse a origem 16:9. Quando outro projeto tiver um fatiador diferente, consultar sua configuração real em vez de copiar dimensões da Guardian.
+
+**Panorama de carrossel 10 slides:**
+
+"Create one finished continuous 8:1 horizontal panorama advertising image for an Instagram Carousel of exactly ten 4:5 slides."
+
+Declarar dez faixas de largura idêntica (10% cada), linhas de corte em 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80% e 90%, e a dimensão final 1080 × 1350 por slide. Os dez slides são derivados de uma única imagem-fonte contínua. Informar a resolução selecionada no Flow separadamente; em 8:1, preferir 4K para master final. Normalizar o panorama inteiro proporcionalmente para 10.800 × 1.350 antes de cortar em dez partes inteiras; não dividir diretamente uma largura 4K que não seja divisível por dez e nunca esticar.
 
 **Stories/Reels 9:16:**
 
@@ -67,7 +74,7 @@ A palavra-chave STORIES é o identificador de parsing para a entrega estática v
 
 ## Regras de composição dos lotes
 
-- Um bloco = uma unidade de geração. Um POST é uma imagem 4:5; um CARROSSEL/PAIR panorâmico é uma geração 16:9 que será fatiada em dois slides; um STORIES é uma imagem vertical 9:16.
+- Um bloco = uma unidade de geração. Um POST é uma imagem 4:5; um CARROSSEL pode ser uma geração 16:9 fatiada em dois slides ou uma única geração 8:1 fatiada em dez slides; um PAIR é uma geração 16:9 dentro de um carrossel maior; um STORIES é uma imagem vertical 9:16.
 - Para um carrossel panorâmico, incluir no mesmo prompt as instruções para a área esquerda e direita, suas copies e a continuidade visual. Não dividir o par em dois prompts independentes se o aplicativo espera uma única origem panorâmica.
 - Em um lote com formatos misturados, cada peça recebe o cabeçalho correspondente e a proporção correta. Não deduzir a proporção somente pelo título.
 - Separar cada bloco com o divisor exato de 60 sinais de igual. Colocar o divisor antes de cada bloco, inclusive o primeiro. Não inserir divisor dentro do prompt.
@@ -107,4 +114,4 @@ A palavra-chave STORIES é o identificador de parsing para a entrega estática v
 
 ## Carrosséis com mais de dois slides
 
-Um carrossel longo é uma publicação editorial única composta por várias gerações PAIR. Cada bloco PAIR produz uma origem panorâmica contínua 16:9 que, depois do crop configurado no projeto, resulta em dois slides 4:5 adjacentes. Para um carrossel de 6, 8 ou 10 slides, use respectivamente 3, 4 ou 5 blocos PAIR, em sequência. Repita a mesma DATA e o mesmo SLUG em todos os pares e identifique em cada prompt a posição do par e os números dos slides gerados. Cada par tem continuidade visual interna; a sequência completa mantém linguagem de campanha e progressão narrativa entre pares. O primeiro crop esquerdo é a capa; o último crop direito é o encerramento. Siga a regra de logo, swipe e CTA definida pelo briefing/brand profile. Não gere uma única imagem contendo todos os slides nem mosaico/contact sheet.
+Um carrossel de dez slides 4:5 deve preferir uma única geração 8:1 quando a plataforma/modelo oferecer essa proporção e o conteúdo beneficiar da continuidade global: um bloco CARROSSEL, uma imagem contínua e dez faixas iguais de 10%. Aplicar margens laterais internas, proteger copy/rostos/logos/CTA das nove linhas de corte, permitir que cenário e grafismos atravessem as emendas e validar cada slide isoladamente e em sequência. Para quantidade diferente de dez slides, ou quando 8:1 não estiver disponível/adequado, calcular o panorama pela proporção-alvo e usar origens compatíveis; o fallback de pares PAIR 16:9 permanece válido para carrosséis de 6, 8 ou 10 slides quando a geração única não for viável. Repetir DATA e SLUG em todos os pares de uma sequência; cada par declara posição e slides produzidos. O primeiro slide geral é a capa; o último slide geral é o encerramento. Siga as regras de logo, swipe e CTA do briefing/brand profile. Nunca criar mosaico ou contact sheet.
