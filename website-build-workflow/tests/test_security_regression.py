@@ -105,6 +105,14 @@ class SecurityRegressionTests(unittest.TestCase):
         with self.assertRaises(security.ConfigError):
             security.resolve_target(make_manifest(), env)
 
+    def test_refuses_production_host_even_if_allowlisted(self):
+        env = self.env()
+        env["SECURITY_TEST_BASE_URL"] = "https://example.com"
+        data = make_manifest()
+        data["target"]["allowed_hosts"] = ["example.com"]
+        with self.assertRaises(security.ConfigError):
+            security.resolve_target(data, env)
+
     def test_refuses_host_not_in_exact_allowlist(self):
         env = self.env()
         env["SECURITY_TEST_BASE_URL"] = "https://production.example.test"
