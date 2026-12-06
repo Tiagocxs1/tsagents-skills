@@ -93,6 +93,13 @@ Skills: `frontend-patterns`, skill do framework realmente utilizado, `visual-ref
 
 ### Etapa 2 — Pesquisa, mercado e posicionamento
 
+**Obrigatório:** seguir `references/creative-strategy-and-content.md`, etapas A–D, conforme o perfil do site. A pesquisa deve alimentar decisões de negócio e criação, não apenas uma lista de links.
+
+- Produzir Creative Brief com problema, público, oferta, CTA, métrica, restrições, fatos e hipóteses.
+- Pesquisar usuários por dados próprios autorizados, entrevistas/observação quando possível, reviews/comunidades e fontes secundárias; declarar quando não houve pesquisa primária.
+- Analisar de 3 a 7 concorrentes/alternativas relevantes, com URLs e data, sem inferir performance a partir da aparência.
+- Construir matriz de diferenciação com evidências e claims proibidos; evitar adjetivos vazios e copiar posicionamento de concorrentes.
+- Definir sistema verbal preliminar: promessa, mensagens de apoio, tom de voz, vocabulário e provas.
 - Analisar público, necessidade, contexto de compra, objeções, alternativas e concorrentes relevantes.
 - Verificar fontes oficiais, sites concorrentes, documentos e dados fornecidos pelo cliente.
 - Identificar intenção de busca, tópicos, entidades, termos principais e perguntas reais.
@@ -106,6 +113,8 @@ Skills: `deep-research`, `seo-digital-audit`, `google-trends-research` e módulo
 **Gate 2:** posicionamento, público, intenção, evidências, diferenciais e premissas aprovados ou marcados como hipóteses.
 
 ### Etapa 3 — Estratégia, arquitetura de informação e conversão
+
+**Obrigatório:** seguir `references/creative-strategy-and-content.md`, etapa E. A arquitetura deve refletir tarefas e intenções reais, não o organograma da empresa.
 
 Definir:
 
@@ -124,7 +133,7 @@ Evitar páginas redundantes criadas apenas para cobrir variações de palavras-c
 
 ### Etapa 4 — Marca, pesquisa visual e direção de arte
 
-**Obrigatório:** ler integralmente `references/visual-experience-motion.md` antes de definir a interface. Esta etapa não pode ser pulada em sites públicos de marketing, landing pages, portfólios ou redesigns visuais.
+**Obrigatório:** seguir `references/creative-strategy-and-content.md`, etapas D e G, além de ler integralmente `references/visual-experience-motion.md` antes de definir a interface. Esta etapa não pode ser pulada em sites públicos de marketing, landing pages, portfólios ou redesigns visuais.
 
 Antes do desenvolvimento:
 
@@ -145,6 +154,8 @@ Antes do desenvolvimento:
 
 ### Etapa 5 — UX, conteúdo da interface, composição e storyboard
 
+**Obrigatório:** seguir `references/creative-strategy-and-content.md`, etapas E, H e I, e `references/visual-experience-motion.md`.
+
 - Criar mapa de composição por página: hero, seções-chave, prova, CTA, transições e rodapé; evitar que todas as seções repitam o mesmo padrão de cards.
 - Quando a narrativa justificar, projetar cenas com planos background, midground e foreground, definindo o que se move, em qual velocidade, com qual gatilho e com qual propósito. Explorar parallax multicamadas, pinned chapters, scroll-scrubbed timelines, sticky product demos, transições espaciais e horizontal storytelling sem scroll-jacking.
 - Produzir storyboard de motion com estados inicial/final, gatilho, relação com scroll, camadas, easing/duração, fallback mobile e alternativa para reduced motion.
@@ -152,7 +163,9 @@ Antes do desenvolvimento:
 - Definir navegação, formulários, busca, filtros, estados vazios, carregamento, erro, sucesso, permissões e recuperação.
 - Priorizar texto claro, legibilidade, contraste, foco visível, teclado, leitores de tela e alvos de toque.
 - Planejar componentes reutilizáveis sem repetir a mesma composição visual em todas as seções.
-- Validar o protótipo em mobile, desktop e estados críticos.
+- Em projetos de nível Padrão/Avançado, comparar no mínimo duas direções criativas compactas antes de desenvolver o site inteiro; não são dois sites completos. Para nível Essencial, registrar uma direção e sua justificativa.
+- Prototipar as páginas/fluxos críticos conforme o perfil: hero + conversão em landing page; home/serviço/contato em institucional; navegação, busca/checkout/estados em e-commerce; fluxo principal e permissões em portal/SaaS.
+- Validar o protótipo em mobile, desktop e estados críticos. Testar com usuários quando viável; caso contrário, declarar walkthrough heurístico sem alegar validação externa.
 - Garantir que o conteúdo principal e a ação principal apareçam sem esforço desnecessário.
 
 Skills: `web-interface-guidelines`, `accessibility-compliance-wcag-audit-patterns`, `accessibility-compliance-screen-reader-testing`, `frontend-patterns` e, se apropriado, `ui-ux-pro-max`.
@@ -173,6 +186,10 @@ Escolher a tecnologia com base em manutenção, conteúdo, integrações, experi
 **Gate 6:** arquitetura coerente com o problema, custo conhecido, riscos identificados, estratégia de implantação e rollback possível.
 
 ### Etapa 7 — Conteúdo, copy e páginas de artigos
+
+**Obrigatório:** seguir `references/creative-strategy-and-content.md`, etapas F e G. Copy, conteúdo, imagem e layout são projetados juntos; não preencher seções com texto genérico.
+
+Para cada página de marketing, produzir content brief e copy deck com headline, subheadline, sequência de argumentos, benefícios, provas, objeções, CTA, microcopy e fontes dos claims. Validar comprimento real do texto no layout; não reduzir tipografia para acomodar copy excessiva. Planejar assets e alt text; alt final só após inspeção dos arquivos renderizados.
 
 Para copy e páginas de marketing, usar pesquisa, voz da marca, clareza, provas e CTA. Não escrever texto genérico para preencher seções.
 
@@ -271,6 +288,8 @@ Google Developer Knowledge MCP é uma fonte oficial de documentação para imple
 **Gate 11:** SEO técnico validado; dados estruturados coerentes; conteúdo verificado; AI Readiness reportado sem promessas e sem misturar escalas.
 
 ### Etapa 12 — Testes automatizados, revisão visual/motion e regressão
+
+Executar também a revisão de direção criativa da etapa I em `references/creative-strategy-and-content.md`: verificar todas as páginas, consistência, conteúdo real, estados, mobile e acabamento; homepage isolada não é evidência suficiente.
 
 Antes de executar, consultar `references/audit-tool-matrix.md` e selecionar o trio externo aplicável para cada especialidade. As categorias mínimas a avaliar são performance, SEO, segurança, acessibilidade, UX/usabilidade e AI Readiness; incluir estrutura de dados, privacidade, DNS/e-mail ou disponibilidade quando pertinentes. "Até três" é um limite por especialidade, não obrigação de executar todos em todo site.
 
@@ -398,6 +417,7 @@ Os workflows Lighthouse e SiteOne existentes são chamados separadamente para au
 - [Estrutura de artigos](../article-writing/references/estrutura-de-artigo.md)
 - [AI Readiness Master](../ai-readiness-master/SKILL.md)
 - [Technical SEO Audit](../technical-seo-audit/SKILL.md)
+- [Creative Strategy, Brand, UX and Content System](references/creative-strategy-and-content.md)
 - [Visual Experience & Motion Engineering](references/visual-experience-motion.md)
 - [Visual Design](../visual-design/SKILL.md)
 - [Design Taste Frontend](../design-taste-frontend/SKILL.md)
