@@ -8,8 +8,6 @@
   ],
   "target": {
     "base_url_env": "SECURITY_TEST_BASE_URL",
-    "environment_env": "SECURITY_TEST_ENVIRONMENT",
-    "approval_env": "SECURITY_TEST_APPROVED",
     "allowed_hosts": [
       "staging.example.com"
     ]
