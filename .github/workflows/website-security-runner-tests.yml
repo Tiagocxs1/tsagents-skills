@@ -1,0 +1,24 @@
+name: Website security runner tests
+
+on:
+  pull_request:
+    paths:
+      - "website-build-workflow/scripts/**"
+      - "website-build-workflow/tests/**"
+      - ".github/workflows/website-security-runner-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  regression-runner:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Validate Python syntax
+        run: python3 -m py_compile website-build-workflow/scripts/security-regression.py website-build-workflow/tests/test_security_regression.py
+      - name: Run unit tests (mocked HTTP; no external target)
+        run: python3 -m unittest discover -s website-build-workflow/tests -v
