@@ -230,9 +230,14 @@ def run_manifest(manifest: dict, env: dict[str, str] | None = None, opener=None)
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--manifest", required=True, help="Path to a project-specific JSON manifest.")
+    parser.add_argument("--validate-only", action="store_true", help="Validate manifest and required coverage without making HTTP requests.")
     args = parser.parse_args()
     try:
         manifest = json.loads(Path(args.manifest).read_text(encoding="utf-8"))
+        if args.validate_only:
+            validate_manifest(manifest)
+            print(f"Manifest valid: {manifest['profile']} ({manifest['risk_tier']}); no HTTP requests made.")
+            return 0
         return run_manifest(manifest)
     except (OSError, json.JSONDecodeError, ConfigError) as exc:
         print(f"CONFIG ERROR: {exc}", file=sys.stderr)
