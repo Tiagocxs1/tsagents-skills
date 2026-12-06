@@ -255,11 +255,11 @@ Ferramentas de terceiros não devem receber credenciais reais, dados de clientes
 
 ### 7.1 Runner reutilizável de regressão HTTP para APIs
 
-O repositório inclui um runner Python sem dependências externas em `scripts/security-regression.py`, três manifestos por perfil (`templates/security-regression-website.example.json`, `templates/security-regression-saas.example.json` e `templates/security-regression.example.json`, este último para AI-powered SaaS) e testes unitários com HTTP simulado em `tests/test_security_regression.py`.
+O repositório inclui um runner Python sem dependências externas em `../scripts/security-regression.py`, três manifestos por perfil (`../templates/security-regression-website.example.json`, `../templates/security-regression-saas.example.json` e `../templates/security-regression.example.json`, este último para AI-powered SaaS) e testes unitários com HTTP simulado em `../tests/test_security_regression.py`. Esses caminhos são relativos ao diretório `references/`.
 
 Para habilitar em um projeto chamador:
 
-1. Copiar o runner para `scripts/security-regression.py`, escolher o manifesto correspondente ao perfil (Website, SaaS ou AI-powered SaaS) e adaptá-lo para `security/security-regression.json`.
+1. A partir da raiz `website-build-workflow/`, copiar `scripts/security-regression.py` para `scripts/security-regression.py` no projeto chamador, escolher o manifesto correspondente ao perfil em `templates/` e adaptá-lo para `security/security-regression.json`.
 2. Trocar rotas, métodos, payloads, IDs e marcadores fictícios pelos endpoints reais do staging. Não presumir que as rotas do exemplo existam.
 3. Criar no GitHub Actions do projeto o secret `SECURITY_TEST_ENV_JSON` contendo um objeto JSON de strings, por exemplo:
    ```json
