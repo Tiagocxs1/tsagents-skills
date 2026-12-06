@@ -12,6 +12,23 @@ Os gates são verificações cumulativas. Um site só pode avançar quando os bl
 
 Nunca converter `NOT_VERIFIED` ou `PARTIAL` em `PASS`. Cada finding contém evidência, impacto, responsável, correção e reteste.
 
+## Ciclo de remediação obrigatório
+
+Toda auditoria executada deve resultar em trabalho de correção, não apenas em diagnóstico. A equipe/agente deve:
+1. validar os achados e descartar falsos positivos apenas com evidência;
+2. registrar cada finding com severidade, impacto, evidência, escopo e responsável;
+3. corrigir na branch/ambiente autorizado todos os defeitos confirmados e as não conformidades aplicáveis, inclusive as de severidade média/baixa;
+4. adicionar ou ajustar testes para evitar recorrência quando houver teste automatizável;
+5. executar testes direcionados e regressões após a correção;
+6. repetir a auditoria com condições equivalentes e registrar resultado, data e commit;
+7. manter aberto apenas o que estiver bloqueado, fora do escopo, exigir aprovação/acesso externo ou tiver risco formalmente aceito.
+
+Crítico/alto é bloqueador de lançamento até correção e reteste ou exceção formal aprovada pelo responsável competente. Achados médios/baixos também devem ser corrigidos quando confirmados, pertinentes ao escopo e seguros; não podem ser omitidos por serem de menor severidade. Uma recomendação deve ser avaliada e receber decisão fundamentada. Um falso positivo exige evidência. Uma limitação ou bloqueio exige motivo, impacto, mitigação, responsável e próximo passo.
+
+**Critério de fechamento:** nenhum finding pode desaparecer da trilha. Cada um termina como FIXED_RETESTED, FALSE_POSITIVE_EVIDENCED, NOT_APPLICABLE_JUSTIFIED ou OPEN_BLOCKED (com justificativa). OPEN_BLOCKED não é correção nem aprovação. Pendências não críticas só podem ser adiadas com aceite explícito do proprietário/responsável e plano/mitigação documentados. NOT_VERIFIED e PARTIAL nunca equivalem a aprovação.
+
+Não executar deploy, alteração de DNS ou teste ativo em produção como forma de corrigir ou verificar, sem autorização específica. Trabalhar em branch/PR e staging autorizado sempre que possível.
+
 ## Matriz de gates
 
 | Gate | Domínio | Evidência mínima | Bloqueio típico |
