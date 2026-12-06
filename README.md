@@ -15,6 +15,8 @@ O processo oficial de criação, reconstrução e migração de sites está em [
 | [Website Workflow Activation](./website-build-workflow/ACTIVATE.md) | Comando canônico `ATIVAR WEBSITE WORKFLOW` e regras de ativação automática |
 | [Security Regression Runner](./website-build-workflow/scripts/security-regression.py) | Runner HTTP sem dependências externas para regressões autorizadas em staging |
 | [Security Regression Manifest](./website-build-workflow/templates/security-regression.example.json) | Exemplo de cobertura multi-tenant, prompt injection, RAG ACL e tool authorization |
+| [Website Security Manifest](./website-build-workflow/templates/security-regression-website.example.json) | Casos de smoke test e validação de formulários para sites |
+| [SaaS Security Manifest](./website-build-workflow/templates/security-regression-saas.example.json) | Testes negativos de autorização e isolamento entre tenants A/B |
 | [Quality Gates](./website-build-workflow/references/quality-gates.md) | Critérios PASS / PARTIAL / FAIL / NOT_VERIFIED / N/A e evidências por etapa |
 | [Independent Audit Matrix](./website-build-workflow/references/audit-tool-matrix.md) | Até três ferramentas externas por especialidade, APIs gratuitas, limites, relatórios e dossiê para o cliente |
 | [Audit Evidence Manifest](./website-build-workflow/templates/audit-evidence-manifest.example.yaml) | Registro reproduzível de ferramenta, URL, data, commit, resultado, achados e reteste |
