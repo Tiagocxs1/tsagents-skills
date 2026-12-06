@@ -92,6 +92,13 @@ class SecurityRegressionTests(unittest.TestCase):
         with self.assertRaises(security.ConfigError):
             security.resolve_target(make_manifest(), env)
 
+    def test_secret_bundle_cannot_self_approve_execution(self):
+        env = self.env()
+        env.pop("SECURITY_TEST_APPROVED")
+        env["SECURITY_TEST_ENV_JSON"] = '{"SECURITY_TEST_APPROVED":"YES"}'
+        with self.assertRaises(security.ConfigError):
+            security.run_manifest(make_manifest(), env, FakeOpener(FakeResponse()))
+
     def test_refuses_production_environment(self):
         env = self.env()
         env["SECURITY_TEST_ENVIRONMENT"] = "production"
@@ -116,12 +123,23 @@ class SecurityRegressionTests(unittest.TestCase):
 
     def test_fails_if_private_marker_appears_in_response(self):
         fake = FakeOpener(FakeResponse(403, b'{"error":"private-marker-b"}'))
-        result = security.run_manifest(make_manifest("saas", ["multi_tenant"]), self.env(), fake)
+        with redirect_stdout(io.StringIO()):
+            result = security.run_manifest(make_manifest("saas", ["multi_tenant"]), self.env(), fake)
         self.assertEqual(result, 1)
 
     def test_fails_if_expected_denial_is_not_returned(self):
         fake = FakeOpener(FakeResponse(200, b'{"id":"record-b-123"}'))
-        result = security.run_manifest(make_manifest("saas", ["multi_tenant"]), self.env(), fake)
+        with redirect_stdout(io.StringIO()):
+            result = security.run_manifest(make_manifest("saas", ["multi_tenant"]), self.env(), fake)
+        self.assertEqual(result, 1)
+
+    def test_redirect_is_not_followed(self):
+        import urllib.error
+        class RedirectOpener:
+            def open(self, request, timeout=12):
+                raise urllib.error.HTTPError(request.full_url, 302, "redirect", {}, io.BytesIO(b""))
+        with redirect_stdout(io.StringIO()):
+            result = security.run_manifest(make_manifest("saas", ["multi_tenant"]), self.env(), RedirectOpener())
         self.assertEqual(result, 1)
 
 
