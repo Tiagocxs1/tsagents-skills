@@ -38,6 +38,13 @@ audits:
     max_requests_per_second: 2
     timeout_seconds: 10
 security:
+  profile: "website" # website | saas | ai-powered-saas
+  risk_tier: "standard" # essential | standard | advanced
+  capabilities: [] # multi_tenant, llm, rag, tools, payments, uploads, etc.
+  threat_model: "not_started"
+  regression_manifest: "security/security-regression.json"
+  regression_runner: "scripts/security-regression.py"
+  regression_target: "staging_only"
   cloudflare_zone_review: "not_configured"
   source_audit: "manual"
   secrets_store: "provider_secret_store"
