@@ -18,12 +18,12 @@ Nunca converter `NOT_VERIFIED` ou `PARTIAL` em `PASS`. Cada finding contém evid
 |---|---|---|---|
 | G0 | Briefing e autorização | Project Brief, origem, fatos, permissões e lacunas | Objetivo principal, conteúdo sensível ou autorização de uso desconhecidos |
 | G1 | Reconhecimento | Stack, branch/commit, páginas, deploy, integrações e baseline | Stack não entendida; URLs/dados existentes em risco |
-| G2 | Pesquisa | Fontes, intenção, público, concorrentes e diferenciais comprováveis | Claims sem fonte ou público não definido |
-| G3 | Estratégia | Sitemap, jornada, CTA e eventos de sucesso | Página sem propósito ou caminho de conversão |
-| G4 | Marca e direção | Brand Profile, tokens, conceito, assets/licenças e direção mobile | Logo/claims/cores incorretos ou assets sem autorização |
-| G5 | UX e acessibilidade | Jornadas, protótipo/estrutura, keyboard/focus/contrast/responsive states | Fluxo principal inacessível ou CTA/inputs inutilizáveis |
+| G2 | Pesquisa e posicionamento | Creative Brief, evidências do público, 3–7 concorrentes/alternativas, matriz de diferenciação e claims | Público/objetivo indefinidos; diferenciais sem prova; pesquisa alegada sem ter sido feita |
+| G3 | Estratégia e arquitetura | Sitemap, matriz página × público × intenção × CTA × prova, jornada e redirects | Página sem tarefa/intenção própria; jornada sem saída; páginas locais/editoriais sem valor distinto |
+| G4 | Marca e direção | Brand Strategy Snapshot, sistema verbal, Reference Log, tokens, conceito, assets/licenças e direção mobile | Identidade/claims incorretos; referências sem inspeção; assets sem autorização; solução genérica sem racional |
+| G5 | UX, prototipação e acessibilidade | Jornadas, duas direções comparadas em projetos Padrão/Avançado, protótipo dos fluxos críticos, teclado/foco/contraste/estados responsivos | Fluxo principal inacessível; conceito não comunica oferta; protótipo crítico não validado; CTA/inputs inutilizáveis |
 | G6 | Arquitetura | Stack, dados, runtime, segurança, custo, deploy e rollback | Segredo client-side, dependência paga não autorizada, sem rollback |
-| G7 | Conteúdo | Fontes, autoria, artigo/SEO checklist, imagens e prova | Fato inventado, autoria fictícia, conteúdo essencial ausente |
+| G7 | Conteúdo e direção de assets | Content brief/copy deck, claims rastreáveis, provas, microcopy, asset register/licenças e alt validado após render | Fato/depoimento inventado; copy genérica; claim sem prova; imagem sem origem; texto incompatível com layout |
 | G8 | Código | Build, lint/typecheck/testes aplicáveis, branch e revisão | Build quebrado, segredos em Git, fluxo crítico sem teste |
 | G9 | Performance | Lighthouse/CrUX disponíveis, imagem, fontes, scripts, CWV e mobile | Regressão grave, CLS persistente, carregamento que impede uso |
 | G10 | Segurança e privacidade | Threat/risk review, secrets, access control, logs, dados e testes | Falha de autenticação/autorização, exposição de dados ou segredo |
@@ -128,3 +128,43 @@ release:
 ```
 
 O relatório deve dizer exatamente o que foi testado, onde, em qual commit e quando. Não usar "site 100% otimizado", "100% seguro" ou "garantido para IA".
+
+
+## Gate criativo — evidências obrigatórias
+
+Os gates G2–G7 devem ser avaliados também pela qualidade da criação, não apenas pela presença de arquivos.
+
+### Pesquisa e estratégia
+- [ ] Creative Brief define problema, público, oferta, CTA, métrica e restrições.
+- [ ] Fatos, hipóteses e recomendações estão separados.
+- [ ] Pesquisa primária foi realizada ou sua ausência foi declarada.
+- [ ] Concorrentes/alternativas foram inspecionados em URLs reais; nenhuma métrica de performance foi inferida pela aparência.
+- [ ] Diferenciais e claims têm evidências rastreáveis.
+- [ ] Sistema verbal define promessa, mensagens, tom e vocabulário.
+
+### Arquitetura e UX
+- [ ] Cada página tem público, intenção, conteúdo próprio, prova e CTA.
+- [ ] Sitemap, jornada principal, rotas alternativas e links internos estão definidos.
+- [ ] Conteúdo não está organizado apenas pelo organograma interno.
+- [ ] Fluxos críticos incluem loading, vazio, erro, sucesso, permissão negada e recuperação quando aplicável.
+- [ ] Em projetos Padrão/Avançado, pelo menos duas direções criativas compactas foram comparadas; a decisão tem justificativa estratégica.
+- [ ] Protótipo cobre os fluxos críticos e os breakpoints necessários; testes com usuários são identificados como reais ou não realizados.
+
+### Direção visual, conteúdo e assets
+- [ ] Reference Log registra inspeção real, URL, data, seção, princípio adaptável e o que não copiar.
+- [ ] A linguagem visual é distinta da identidade de outros clientes e dos concorrentes.
+- [ ] A copy está integrada ao layout e foi revisada com conteúdo de comprimento realista.
+- [ ] Promessas, números, depoimentos, certificações e casos têm fonte/autorização.
+- [ ] Assets têm origem, licença, consentimento, crop e uso definidos.
+- [ ] Stock ou imagem gerada não é apresentada como evidência de pessoa, produto, equipe ou instalação real.
+- [ ] O alt text final descreve o asset efetivamente renderizado.
+
+### Acabamento
+- [ ] Revisão inclui todas as páginas, não apenas a homepage.
+- [ ] Composição, tipografia, grid, ritmo, imagens, transições e CTAs foram inspecionados.
+- [ ] Desktop, tablet, mobile, zoom, teclado, touch e reduced-motion foram considerados.
+- [ ] Estados funcionais reais foram testados; nenhum botão visual é inerte.
+- [ ] Não há seção repetitiva sem função, conteúdo placeholder ou efeito que prejudique clareza.
+- [ ] Limitações e itens não verificados estão declarados.
+
+Se um item não se aplica, registrar N/A com justificativa. Se a evidência não existe, usar NOT_VERIFIED/PARTIAL, nunca PASS por intenção.
