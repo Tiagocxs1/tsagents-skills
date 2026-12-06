@@ -122,7 +122,9 @@ Evitar páginas redundantes criadas apenas para cobrir variações de palavras-c
 
 **Gate 3:** sitemap, jornada principal, objetivos por página, conteúdo necessário e plano de mensuração definidos.
 
-### Etapa 4 — Marca e direção visual
+### Etapa 4 — Marca, pesquisa visual e direção de arte
+
+**Obrigatório:** ler integralmente `references/visual-experience-motion.md` antes de definir a interface. Esta etapa não pode ser pulada em sites públicos de marketing, landing pages, portfólios ou redesigns visuais.
 
 Antes do desenvolvimento:
 
@@ -130,16 +132,22 @@ Antes do desenvolvimento:
 2. Ler `visual-design/SKILL.md` e `design-taste-frontend/SKILL.md` quando se tratar de landing page, portfólio ou site de marketing.
 3. Ler `visual-reference-analysis/SKILL.md` para referências, capturas ou site existente.
 4. Selecionar no máximo duas skills externas do catálogo, após conferir licença, disponibilidade, dependências e telemetria.
-5. Definir direção visual, tokens, tipografia, composição, densidade, contraste, imagem, motion, sistema de componentes e comportamento em mobile.
-6. Distinguir identidade oficial de sugestões criativas. Nunca redesenhar um logo oficial disponível.
-7. Usar MagicPath/Figma/Canva/Adobe apenas quando o tipo de saída justificar; confirmar disponibilidade, permissões e eventuais créditos.
+5. Executar o protocolo de pesquisa visual: consultar pelo menos três categorias de fontes, inspecionar no mínimo oito referências distintas em sites substanciais (cinco em landing pages pequenas), incluindo sites completos e registries de componentes; ampliar a busca quando os resultados forem repetitivos ou fracos. Pesquisar seções e comportamentos específicos, não apenas templates genéricos.
+6. Criar um registro de referências com URLs, trechos analisados, princípios a adaptar, licença/termos, stack, dependências e data de consulta. Não copiar sites, identidade, assets ou código proprietário.
+7. Definir direção visual, tokens, tipografia, composição, densidade, contraste, imagem, motion, sistema de componentes e comportamento em mobile.
+8. Distinguir identidade oficial de sugestões criativas. Nunca redesenhar um logo oficial disponível.
+9. Pesquisar componentes por intenção em 21st.dev, v0 e registries adequados à stack (ver referência); inspecionar código, licença, dependências, acessibilidade, segurança e custo de runtime antes de incorporar. O componente deve ser adaptado ao design system do projeto, não o contrário.
+10. Usar MagicPath/Figma/Canva/Adobe apenas quando o tipo de saída justificar; confirmar disponibilidade, permissões e eventuais créditos.
 
 `cinematic-websites` é uma especialidade opcional para experiências que realmente se beneficiam de narrativa e motion. Não adicionar GSAP/Three.js só por aparência. Preservar a experiência sob `prefers-reduced-motion` e em dispositivos de baixo desempenho.
 
-**Gate 4:** direção visual e tokens definidos; assets e licenças identificados; hierarquia de desktop e mobile compreendida antes da implementação completa.
+**Gate 4:** direção visual fundamentada em pesquisa, referências registradas, componentes e licenças verificados, tokens e assets definidos; hierarquia de desktop/mobile e storyboard de motion compreendidos antes da implementação completa.
 
-### Etapa 5 — UX, conteúdo da interface e protótipo
+### Etapa 5 — UX, conteúdo da interface, composição e storyboard
 
+- Criar mapa de composição por página: hero, seções-chave, prova, CTA, transições e rodapé; evitar que todas as seções repitam o mesmo padrão de cards.
+- Quando a narrativa justificar, projetar cenas com planos background, midground e foreground, definindo o que se move, em qual velocidade, com qual gatilho e com qual propósito. Explorar parallax multicamadas, pinned chapters, scroll-scrubbed timelines, sticky product demos, transições espaciais e horizontal storytelling sem scroll-jacking.
+- Produzir storyboard de motion com estados inicial/final, gatilho, relação com scroll, camadas, easing/duração, fallback mobile e alternativa para reduced motion.
 - Traduzir Jobs-to-be-Done e jornadas em arquitetura de páginas e componentes.
 - Definir navegação, formulários, busca, filtros, estados vazios, carregamento, erro, sucesso, permissões e recuperação.
 - Priorizar texto claro, legibilidade, contraste, foco visível, teclado, leitores de tela e alvos de toque.
@@ -186,6 +194,8 @@ Não tornar áudio, comentários, PDF, barra de progresso, FAQ rich result, `spe
 
 ### Etapa 8 — Desenvolvimento e integração
 
+- Implementar a direção visual e o storyboard aprovados; não improvisar efeitos isolados durante a codificação.
+- Antes de copiar um componente de registry, verificar licença item-level, origem, dependências, compatibilidade de versão, fronteira server/client, hidratação, acessibilidade, requests externos e comportamento oculto. Preferir licença permissiva e implementação clean-room quando os termos forem incertos.
 - Trabalhar em branch própria e commits pequenos, com alterações rastreáveis.
 - Ler as instruções locais de cada repositório; preservar padrões e arquitetura existentes.
 - Criar design tokens, componentes, layouts e rotas; construir primeiro o percurso principal e depois estados secundários.
@@ -198,7 +208,7 @@ Não tornar áudio, comentários, PDF, barra de progresso, FAQ rich result, `spe
 
 **Gate 8:** desenvolvimento funcional na branch; build/lint/typecheck/tests definidos; sem segredos; integrações e estados testáveis.
 
-### Etapa 9 — Performance e experiência real
+### Etapa 9 — Performance, motion e experiência real
 
 Avaliar em mobile e desktop, em rede/dispositivo representativo:
 
@@ -206,6 +216,7 @@ Avaliar em mobile e desktop, em rede/dispositivo representativo:
 - Imagens responsivas, formatos modernos, dimensões explícitas, hero prioritário e mídia abaixo da dobra lazy-loaded.
 - Fontes, CSS, JS, bundles, third-party scripts, cache e compressão.
 - Motion sob reduced-motion; nenhuma animação pode bloquear leitura, navegação ou input.
+- Validar parallax e cenas multicamadas em scroll normal/rápido/inverso, redimensionamento, touch e dispositivos modestos; conferir que planos não cobrem CTA, foco ou conteúdo e que a versão sem motion continua completa.
 - Core Web Vitals de laboratório versus dados de campo separados. Lighthouse não substitui CrUX/Search Console.
 - Não sacrificar acessibilidade, legibilidade, conteúdo ou segurança para aumentar uma nota sintética.
 
@@ -259,7 +270,7 @@ Google Developer Knowledge MCP é uma fonte oficial de documentação para imple
 
 **Gate 11:** SEO técnico validado; dados estruturados coerentes; conteúdo verificado; AI Readiness reportado sem promessas e sem misturar escalas.
 
-### Etapa 12 — Testes automatizados, revisão visual e regressão
+### Etapa 12 — Testes automatizados, revisão visual/motion e regressão
 
 Antes de executar, consultar `references/audit-tool-matrix.md` e selecionar o trio externo aplicável para cada especialidade. As categorias mínimas a avaliar são performance, SEO, segurança, acessibilidade, UX/usabilidade e AI Readiness; incluir estrutura de dados, privacidade, DNS/e-mail ou disponibilidade quando pertinentes. "Até três" é um limite por especialidade, não obrigação de executar todos em todo site.
 
@@ -274,7 +285,9 @@ Executar as ferramentas compatíveis com a stack:
 - teclado, foco, leitores de tela e verificação WCAG automatizada + manual;
 - mobile, tablet, desktop, zoom e modos de cor quando aplicável;
 - links internos/externos, assets, redirecionamentos, 404, sitemap e console;
-- revisão visual independente com screenshots reais: hierarquia, copy, alinhamento, imagem, recorte, consistência e contraste;
+- revisão visual independente com screenshots reais: hierarquia, copy, alinhamento, imagem, recorte, consistência, contraste, identidade visual, composição e qualidade das transições;
+- revisar referências e protótipos lado a lado; capturar desktop/tablet/mobile e estados de animação (início/meio/fim), hover/focus, estados de formulário e reduced-motion;
+- observar a experiência em uso real: rolagem normal/rápida/inversa, teclado, touch, zoom, resize e navegação entre rotas;
 - SiteOne para crawling e Lighthouse para amostra de URLs públicas, em jobs diferentes e com relatórios numa branch separada.
 
 `visual-quality-review/SKILL.md` é obrigatório para revisão visual. Não aprovar apenas pela leitura do código nem pelo sucesso do build.
@@ -385,6 +398,7 @@ Os workflows Lighthouse e SiteOne existentes são chamados separadamente para au
 - [Estrutura de artigos](../article-writing/references/estrutura-de-artigo.md)
 - [AI Readiness Master](../ai-readiness-master/SKILL.md)
 - [Technical SEO Audit](../technical-seo-audit/SKILL.md)
+- [Visual Experience & Motion Engineering](references/visual-experience-motion.md)
 - [Visual Design](../visual-design/SKILL.md)
 - [Design Taste Frontend](../design-taste-frontend/SKILL.md)
 - [Visual Quality Review](../visual-quality-review/SKILL.md)
