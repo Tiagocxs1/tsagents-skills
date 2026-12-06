@@ -9,6 +9,17 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      run_security_regression:
+        description: "Executar testes autorizados no staging (requer secrets configurados)"
+        required: true
+        type: boolean
+        default: false
+      security_test_approval:
+        description: "Digite YES somente após confirmar que a URL allowlisted é um staging de teste"
+        required: true
+        type: string
+        default: "NO"
   schedule:
     - cron: "23 13 8 * *"
 
@@ -56,3 +67,17 @@ jobs:
       config_path: .seo/siteone.json
       report_branch: seo-reports
       report_root: reports/seo/siteone
+
+  # Security regression runs only on an explicit manual dispatch with both gates.
+  # Configure SECURITY_TEST_ENV_JSON as a GitHub Actions secret in the caller repository.
+  security-regression:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.run_security_regression && inputs.security_test_approval == 'YES' }}
+    uses: Tiagocxs1/tsagents-skills/.github/workflows/website-security-regression.yml@main
+    permissions:
+      contents: read
+    with:
+      manifest_path: security/security-regression.json
+      runner_path: scripts/security-regression.py
+      approval: ${{ inputs.security_test_approval }}
+    secrets:
+      security_test_env_json: ${{ secrets.SECURITY_TEST_ENV_JSON }}
