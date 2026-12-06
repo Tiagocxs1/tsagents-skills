@@ -256,6 +256,8 @@ Skills: `design-taste-frontend`, `frontend-patterns`, `technical-seo-audit` e `v
 
 **Obrigatório:** seguir integralmente `references/saas-and-ai-security.md` e executar apenas os módulos correspondentes ao perfil Website, SaaS ou AI-powered SaaS. Construir threat model e inventário de trust boundaries antes de fechar arquitetura. Para SaaS, os testes negativos cross-tenant são bloqueantes; para IA, testar prompt injection, retrieval/ACL, permissões de ferramentas, saída não confiável e limites operacionais em ambiente isolado. Registrar PASS/PARTIAL/FAIL/NOT_VERIFIED/N/A com evidências. Não executar testes ativos em produção sem autorização e escopo explícitos.
 
+Quando houver API/área autenticada, preparar a suíte de regressão HTTP: copiar `scripts/security-regression.py` e `templates/security-regression.example.json` para o projeto, adaptar o manifesto a rotas e dados sintéticos, configurar `SECURITY_TEST_ENV_JSON` como secret do GitHub Actions e executar somente por workflow manual com confirmação explícita. O caller de exemplo já contém o job manualmente gated. Executar também os testes unitários do runner; não tratar o runner como substituto de testes de integração de banco, RLS, storage, cache, filas ou ferramentas internas.
+
 Aplicar `privacy-by-design/SKILL.md` para dados pessoais, formulários, cookies, analytics, autenticação, mensagens, uploads e integrações.
 
 Aplicar `security-review/cloud-infrastructure-security.md` para Cloudflare, CDN, headers, WAF, rate limits, gestão de segredos, deploy, IAM, logging e backup.
