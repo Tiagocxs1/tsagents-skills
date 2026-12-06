@@ -93,3 +93,26 @@ Só após aprovação explícita:
 - Estado e versão registrados.
 - Notificação interna disparada e confirmada nos canais disponíveis; falhas explicitadas.
 - Aprovação/feedback aguardando decisão, sem avançar automaticamente para build completo.
+
+## Integração com a Central TS Digitais
+
+Depois de publicar o preview isolado e concluir o QA mínimo, o agente autenticado como superadministrador pode registrar o evento pela API da Central:
+
+`POST /api/website-previews/ready`
+
+Payload esperado:
+
+```json
+{
+  "clientId": "ID do projeto na Central",
+  "clientName": "Nome do cliente/projeto",
+  "previewUrl": "https://preview-do-projeto.workers.dev",
+  "branch": "feat/nome-do-esboco",
+  "commit": "SHA completo de 40 caracteres",
+  "qaPassed": true
+}
+```
+
+A API valida o papel superadministrador, o projeto, HTTPS, domínio de preview permitido, branch, SHA e a confirmação explícita do QA. O evento usa a chave idempotente `website.preview_ready:{clientId}:{commit}` e registra notificação no painel; também tenta Telegram quando o bot global está conectado e e-mail quando Resend e as preferências do usuário permitem. A resposta da API confirma o registro do evento, não garante entrega em todos os canais.
+
+**Não chamar este endpoint** se o preview não estiver acessível, se o QA não tiver sido executado ou se houver pendências bloqueadoras. O endpoint não cria preview, não aplica migration, não faz merge e não publica em produção.
