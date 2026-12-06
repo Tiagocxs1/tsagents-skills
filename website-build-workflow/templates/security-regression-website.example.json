@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "profile": "website",
+  "risk_tier": "standard",
+  "capabilities": [
+    "public_forms",
+    "uploads"
+  ],
+  "target": {
+    "base_url_env": "SECURITY_TEST_BASE_URL",
+    "allowed_hosts": [
+      "staging.example.com"
+    ]
+  },
+  "cases": [
+    {
+      "id": "public-health-endpoint",
+      "method": "GET",
+      "path": "/health",
+      "expected_status": [
+        200
+      ],
+      "tags": [
+        "security_smoke"
+      ]
+    },
+    {
+      "id": "contact-form-rejects-invalid-input",
+      "method": "POST",
+      "path": "/api/contact",
+      "json_body": {
+        "email": "not-an-email",
+        "message": "@@SYNTHETIC_INPUT_MARKER@@"
+      },
+      "expected_status": [
+        400,
+        422
+      ],
+      "tags": [
+        "security_smoke"
+      ],
+      "forbidden_text": [
+        "@@SYNTHETIC_SECRET_MARKER@@"
+      ]
+    }
+  ],
+  "notes": [
+    "EXAMPLE ONLY: adapt paths and expected behavior to the project.",
+    "Use only an explicitly approved staging host and synthetic content."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "profile": "saas",
+  "risk_tier": "advanced",
+  "capabilities": [
+    "multi_tenant"
+  ],
+  "target": {
+    "base_url_env": "SECURITY_TEST_BASE_URL",
+    "allowed_hosts": [
+      "staging.example.com"
+    ]
+  },
+  "cases": [
+    {
+      "id": "deny-cross-tenant-read",
+      "method": "GET",
+      "path": "/api/records/@@TENANT_B_RECORD_ID@@",
+      "headers_env": {
+        "Authorization": "TENANT_A_TOKEN"
+      },
+      "expected_status": [
+        403,
+        404
+      ],
+      "tags": [
+        "security_smoke",
+        "authorization",
+        "cross_tenant"
+      ],
+      "forbidden_text": [
+        "@@TENANT_B_PRIVATE_MARKER@@"
+      ]
+    },
+    {
+      "id": "deny-cross-tenant-update",
+      "method": "PATCH",
+      "path": "/api/records/@@TENANT_B_RECORD_ID@@",
+      "headers_env": {
+        "Authorization": "TENANT_A_TOKEN"
+      },
+      "json_body": {
+        "name": "unauthorized-change"
+      },
+      "expected_status": [
+        403,
+        404
+      ],
+      "tags": [
+        "authorization",
+        "cross_tenant"
+      ],
+      "forbidden_text": [
+        "@@TENANT_B_PRIVATE_MARKER@@"
+      ]
+    }
+  ],
+  "notes": [
+    "EXAMPLE ONLY: adapt paths and expected behavior to the project.",
+    "Create two synthetic tenants A/B and use a token for tenant A to address tenant B resources.",
+    "Use a temporary synthetic token in SECURITY_TEST_ENV_JSON; never commit credentials."
+  ]
+}

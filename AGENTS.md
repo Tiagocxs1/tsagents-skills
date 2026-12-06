@@ -12,6 +12,8 @@ Manter a gramática criativa específica do destino dentro do envelope universal
 
 ## Consulta obrigatória antes de criar
 
+0. **Ativação automática de websites:** sempre que o usuário pedir para criar, construir, reconstruir, migrar, redesenhar, reformular ou entregar um site, portal, landing page, blog, e-commerce ou aplicação web, ativar obrigatoriamente `website-build-workflow/SKILL.md`, mesmo que ele não escreva um comando especial. Antes de implementar, ler `website-build-workflow/ACTIVATE.md`, `website-build-workflow/references/intake-contract.md`, `website-build-workflow/references/quality-gates.md`, `website-build-workflow/references/creative-strategy-and-content.md`, `website-build-workflow/references/visual-experience-motion.md` e `website-build-workflow/references/saas-and-ai-security.md`, além das skills específicas indicadas por elas. O comando explícito `ATIVAR WEBSITE WORKFLOW` é um gatilho inequívoco para a mesma rotina, não uma condição para ativá-la. Normalizar briefing do formulário, CRM, repositório e instruções diretas no mesmo Project Brief; não repetir perguntas já respondidas. Trabalhar no GitHub, em branch própria, e seguir gates com evidências. Merge, deploy, publicação, DNS e mudanças externas exigem autorização específica.
+
 1. Ler visual-design/SKILL.md antes de iniciar qualquer trabalho visual. Para toda peça que contenha texto, consultar também typography-master/SKILL.md; em publicidade, aplicar o protocolo de display typography e integração tipográfica à imagem.
 2. Para posts, stories, reels, carrosséis, thumbnails e materiais sociais, ler também social-media-creative/SKILL.md e social-first-art-direction/SKILL.md.
 
@@ -255,3 +257,12 @@ Antes de criar ou revisar uma peça cuja direção de arte dependa de movimentos
 ## Biblioteca sazonal global — obrigatória para todas as marcas
 
 Antes de criar ou refazer conteúdo de Natal, Ano-Novo, feriados, datas comemorativas, temporadas e momentos recorrentes, consultar `seasonal-campaign-library/SKILL.md` e o catálogo correspondente em `seasonal-campaign-library/collections/`. A biblioteca é global e neutra de marca: selecionar conceitos, adaptar copy, paleta, protagonistas e CTA somente depois de ler o Brand Profile do projeto. Preservar cada cliente em `brands/<slug>/`; nunca transportar paleta, serviços, produtos, mascotes, pessoas, claims ou restrições de um cliente para outro. Aplicar Human Forge a pessoas humanas; animais e mascotes usam seus MASTERs; produtos exigem referências reais e direitos de uso. Adaptar Feed 4:5 e Stories 9:16 como composições próprias. Stories precisam reservar áreas para stickers nativos, que não podem ser falsificados dentro da imagem estática. Usar referências externas, como Designi, para estudar famílias de composição e variedade, nunca para copiar templates/arquivos/elementos. Datas, anos, horários, prazos e ofertas devem ser atualizados e verificados antes da produção.
+
+
+## Ativação canônica do Website Build Workflow
+
+O gatilho para qualquer tarefa de website é automático e obrigatório. Se o usuário escrever **ATIVAR WEBSITE WORKFLOW**, tratar como ordem explícita para carregar e executar o processo completo em `website-build-workflow/SKILL.md`, não como pedido de apenas explicar a skill.
+
+Comando copiável documentado em `website-build-workflow/ACTIVATE.md`. Não depender da memória da conversa: consultar o arquivo no repositório. Se a skill não estiver disponível no contexto atual, abrir o caminho/link da branch de trabalho ou pedir acesso ao repositório; nunca fingir que foi carregada.
+
+O workflow só pode ser considerado concluído após os gates aplicáveis terem evidências, pendências e limitações registradas. Não encerrar com “pronto” se ainda houver etapas críticas não verificadas. A conclusão não autoriza merge, deploy ou publicação automaticamente.
