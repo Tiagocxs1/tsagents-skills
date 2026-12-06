@@ -20,5 +20,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Validate Python syntax
         run: python3 -m py_compile website-build-workflow/scripts/security-regression.py website-build-workflow/tests/test_security_regression.py
+      - name: Validate example security manifest without network access
+        run: python3 website-build-workflow/scripts/security-regression.py --manifest website-build-workflow/templates/security-regression.example.json --validate-only
       - name: Run unit tests (mocked HTTP; no external target)
         run: python3 -m unittest discover -s website-build-workflow/tests -v
