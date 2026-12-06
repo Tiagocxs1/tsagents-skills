@@ -272,11 +272,11 @@ Para habilitar em um projeto chamador:
    }
    ```
    Usar credenciais temporárias e dados sintéticos; nunca incluir valores reais no manifesto ou no Git.
-4. Definir `target.allowed_hosts` com o hostname exato do staging, sem wildcard.
-5. Executar manualmente o workflow chamador, marcando `run_security_regression=true` e digitando `YES` na confirmação. O runner também exige ambiente `staging` ou `test`, hostname allowlisted e HTTPS (HTTP só para loopback local).
+4. Definir `target.allowed_hosts` com o hostname exato do staging, sem wildcard. O hostname precisa conter um rótulo visível de ambiente não produtivo (`staging`, `stage`, `test`, `qa`, `dev`, `preview` ou `sandbox`); domínios de produção são recusados mesmo se forem adicionados por engano à allowlist.
+5. Executar manualmente o workflow chamador, marcando `run_security_regression=true` e digitando `YES` na confirmação. O runner também exige `SECURITY_TEST_ENVIRONMENT=staging` ou `test`, hostname allowlisted e HTTPS (HTTP só para loopback local). O `YES` vem da confirmação manual do workflow e não pode ser fornecido pelo JSON de secrets.
 6. Executar testes unitários locais/CI com `python3 -m unittest discover -s tests -v` no repositório que contém a cópia do runner.
 
-O runner não segue redirects, limita respostas a 2 MB, não imprime tokens, não cria fixtures nem executa payloads de shell. O manifesto valida cobertura mínima por tags: `security_smoke`; para SaaS, `authorization`; para capacidade `multi_tenant`, `cross_tenant`; para AI-powered SaaS, `prompt_injection`, mais `rag_acl` e `tool_authorization` quando as capacidades `rag` e `tools` estiverem declaradas.
+O runner oferece `--validate-only` para validar manifesto/cobertura sem rede; não segue redirects, limita respostas a 2 MB, não imprime tokens, não cria fixtures nem executa payloads de shell. O manifesto valida cobertura mínima por tags: `security_smoke`; para SaaS, `authorization`; para capacidade `multi_tenant`, `cross_tenant`; para AI-powered SaaS, `prompt_injection`, mais `rag_acl` e `tool_authorization` quando as capacidades `rag` e `tools` estiverem declaradas.
 
 **Limite importante:** o runner valida respostas HTTP e marcadores de não divulgação; não consegue inferir sozinho a semântica de cada aplicação nem provar segurança de banco, storage, filas, cache, billing ou ferramentas internas. Esses componentes exigem testes de integração específicos da stack e revisão humana. O exemplo é um ponto de partida, não uma suíte universal nem um pentest.
 
