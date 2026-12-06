@@ -158,6 +158,24 @@ Monitorar homepage, páginas de conversão, endpoint de saúde, formulários cr�
 
 Nenhum desses testes certifica conformidade legal. A avaliação jurídica deve ser proporcional ao dado coletado e ao risco do cliente; não declarar "site em conformidade com a LGPD" por causa de uma pontuação de scanner.
 
+## 2.10 Segurança de SaaS e aplicações com IA
+
+A matriz externa de Website Security (TLS/headers/scanners) não valida autorização, isolamento multi-tenant, lógica de negócio, RAG ou permissões de agentes. Para esses casos, usar a referência operacional [SaaS and AI Security](./saas-and-ai-security.md) e as fontes abaixo:
+
+| Fonte | Aplicação | Limite |
+|---|---|---|
+| [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) | Catálogo de requisitos verificáveis para aplicações web; selecionar nível e requisitos por risco | Não é scanner automático nem certificação emitida pelo workflow |
+| [OWASP Multi-Tenant Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html) | Tenant context, isolamento, autorização, storage/cache e testes cross-tenant | Deve ser traduzido em testes reais para a stack e arquitetura |
+| [OWASP GenAI Security Project](https://genai.owasp.org/) | Riscos de LLM, RAG, prompt injection, dados, consumo e agentes | Taxonomia de riscos não substitui controles nem testes |
+| [OWASP AI Agent Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) | Identidade, ferramentas, privilégios e defesa em profundidade para agentes | Não concede segurança automática ao runtime |
+| [OWASP Secure Coding with AI Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html) | Desenvolvimento seguro assistido por IA | Revisão e testes independentes continuam necessários |
+| [NIST SSDF](https://csrc.nist.gov/Projects/ssdf) | Práticas seguras no ciclo de vida de software | Adaptar ao tamanho e risco do projeto |
+| [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) | Governança e gestão de riscos de IA | Framework de gestão, não teste técnico |
+
+Para SaaS, criar testes sintéticos com pelo menos dois tenants e verificar banco/RLS, APIs, storage, cache, jobs, exports e revogação. Para AI-powered SaaS, incluir prompt injection em documentos/imagens/OCR, RAG com ACL, tool allowlist, validação de saídas, human approval e limites de consumo. Executar somente em staging/ambiente isolado autorizado. Não inserir credenciais ou dados reais em scanners externos.
+
+Ferramentas comunitárias de terceiros devem ter o conteúdo efetivamente lido antes de incorporar recomendações. A página “Proteção de SaaS com IA: 15 regras de segurança” foi identificada, mas o conteúdo/PDF não estava acessível; não atribuir regras específicas a ela até análise do documento.
+
 ## 3. APIs, MCPs e serviços gratuitos para construir os sites
 
 O workflow deve preferir APIs já existentes, gratuitas ou com quotas gratuitas claramente documentadas. "Sem custo por chamada" não significa ilimitado; cotas, autenticação, privacidade e termos são parte da arquitetura.
