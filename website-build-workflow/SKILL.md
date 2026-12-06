@@ -210,6 +210,18 @@ Skills: `web-interface-guidelines`, `accessibility-compliance-wcag-audit-pattern
 
 **Gate 5:** jornadas críticas, wireframe/estrutura, responsividade, acessibilidade e estados de interface especificados.
 
+### Etapa 5.5 — Esboço navegável e apresentação comercial
+
+**Obrigatório para novos sites comerciais e redesigns que precisem de validação do cliente:** seguir integralmente [Preview & Commercial Presentation](references/preview-and-commercial-presentation.md).
+
+Este gate acontece depois da arquitetura inicial e da direção visual, mas antes da arquitetura detalhada e do desenvolvimento completo. Produzir um MVP navegável e responsivo em preview isolado, limitado à home e às rotas essenciais para demonstrar a proposta. O objetivo é validar direção, escopo e entendimento sem gastar antecipadamente com conteúdo em massa, integrações complexas, CMS final ou funcionalidades secundárias.
+
+A apresentação deve usar uma barra única com CTA primário e painel expansível. Preço e pagamento ficam ocultos por padrão e só aparecem com configuração e autorização explícitas. O preview nunca substitui produção nem autoriza DNS, cobrança ou publicação final.
+
+Executar QA mínimo desktop/mobile, guardar screenshots/evidências, registrar branch/commit/URL e notificar o proprietário interno pelo painel e pelos canais Telegram/e-mail que estiverem efetivamente conectados. O evento deve ser idempotente e reutilizar as integrações existentes. Se um canal falhar, informar a falha; não afirmar entrega.
+
+**Gate 5.5:** preview isolado funcional, evidências mínimas, barra de apresentação pronta, dados comerciais ocultos por padrão, evento de notificação registrado e projeto aguardando feedback/aprovação explícita. Não avançar automaticamente para Etapa 6.
+
 ### Etapa 6 — Arquitetura técnica e plano de implementação
 
 Escolher a tecnologia com base em manutenção, conteúdo, integrações, experiência de edição, hospedagem, requisitos de renderização, custo e capacidade do time.
