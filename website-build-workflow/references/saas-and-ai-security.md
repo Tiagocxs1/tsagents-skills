@@ -259,7 +259,7 @@ O repositório inclui um runner Python sem dependências externas em `../scripts
 
 Para habilitar em um projeto chamador:
 
-1. A partir da raiz `website-build-workflow/`, copiar `scripts/security-regression.py` para `scripts/security-regression.py` no projeto chamador, escolher o manifesto correspondente ao perfil em `templates/` e adaptá-lo para `security/security-regression.json`.
+1. No repositório do site, copiar `website-build-workflow/scripts/security-regression.py` para `scripts/security-regression.py`; copiar um manifesto de `website-build-workflow/templates/` para `security/security-regression.json` e adaptá-lo ao perfil/rotas reais.
 2. Trocar rotas, métodos, payloads, IDs e marcadores fictícios pelos endpoints reais do staging. Não presumir que as rotas do exemplo existam.
 3. Criar no GitHub Actions do projeto o secret `SECURITY_TEST_ENV_JSON` contendo um objeto JSON de strings, por exemplo:
    ```json
