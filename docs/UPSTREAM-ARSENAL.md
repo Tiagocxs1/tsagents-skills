@@ -285,3 +285,19 @@ A adaptação resumida de nove padrões em `copy-transcreation-br/references/hoo
 
 
 A transcreation do Tons of Skills foi examinada em conjunto com a PM Transcreation. A primeira oferece perfil-base/overrides por locale, glossário imutável, conversão de formatos locais, readequação de limite por canal e compliance por praça; a segunda explicita a intenção original, alternativas criativas e retrotradução para aprovação. Esses elementos estão consolidados em uma única skill brasileira, sem instalar duas skills com o mesmo gatilho.
+
+
+## 7.5 Chrome Modern Web Guidance e Chrome DevTools for agents
+
+**Referências oficiais adotadas no Website Build Workflow:**
+
+- [Modern Web Guidance](https://developer.chrome.com/docs/modern-web-guidance) — skills de orientação para agentes sobre plataforma web, boas práticas e compatibilidade; catálogo de mais de 200 guias conforme a documentação upstream consultada em 06/12/2026.
+- [Repositório Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) — CLI e conteúdo de skills; instalação recomendada: `npx modern-web-guidance@latest install`. Consultas sem instalação: `search` e `retrieve`.
+- [Modernization workflow](https://developer.chrome.com/docs/modern-web-guidance/modernization-workflow) — scanner `legacy-scan` para modernizações amplas. A cobertura é parcial (aproximadamente 20% do catálogo, segundo upstream), findings exigem revisão contextual e a integração oficial CI/CD ainda está em desenvolvimento na data da consulta.
+- [Chrome DevTools for agents](https://developer.chrome.com/docs/devtools/agents) e [repositório MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) — interação com Chrome real, emulação, inspeção, debugging, Lighthouse, performance e memória.
+
+**Roteamento TS Digitais:** Modern Web Guidance é consultado durante decisões de implementação e modernização; DevTools é usado durante QA de preview/staging quando MCP/CLI estiver disponível e for seguro. São recursos de engenharia, não notas de auditoria independentes nem substitutos de Playwright, Lighthouse/CrUX, axe/WCAG, auditorias externas ou revisão humana.
+
+**Segurança:** DevTools expõe conteúdo do navegador ao agente e permite interação com páginas. Usar perfil/browser isolado e dados sintéticos; nunca conectar o perfil Chrome cotidiano do usuário, cookies/senhas ou sessões comerciais/pessoais autenticadas. Restringir a domínios de preview/staging e às ações autorizadas. Não executar operações de escrita em produção sem autorização específica.
+
+**Limites de execução:** instalação, conexão MCP, handshake e inspeção real são fatos separados. Não declarar ferramenta conectada ou teste executado apenas porque o pacote ou a referência está listado. Sem ambiente seguro, registrar `NOT_VERIFIED` e recorrer a Playwright/Lighthouse ou alternativa adequada. Guia operacional e comandos: `website-build-workflow/references/chrome-modern-web-tooling.md`.
