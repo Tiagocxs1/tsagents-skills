@@ -147,7 +147,7 @@ Para ilustrações geradas, manter coerência de equipamento e não criar modelo
 - https://guardianseg.com.br/portaria-remota-24h/
 - https://portaria.guardianseg.com.br/
 
-As páginas públicas sustentam a descrição dos serviços e parte dos claims institucionais. A paleta, a proibição de verde e os números internos foram informados pela equipe em conversas anteriores. A ficha deve ser revista quando recebermos logo vetorial, fontes, Brand Kit, fotos aprovadas e atualização oficial dos indicadores.
+As páginas públicas sustentam a descrição dos serviços e parte dos claims institucionais. A paleta, a proibição de verde e os números internos foram informados pela equipe em conversas anteriores. **Logo oficial disponível:** o PNG raster original `guardian-logo-original.png` está cadastrado e aprovado na biblioteca privada de criativos do projeto Guardian; o Deep Agent deve usá-lo como arquivo-mestre de aplicação, sem reconstrução por IA. Isso não substitui o Brand Kit vetorial: o arquivo vetorial mestre, fontes oficiais, regras completas de área de proteção e fotos aprovadas ainda devem ser adicionados quando fornecidos. Não usar logos de parceiros como se fossem o logo Guardian.
 
 
 ## Pesquisa visual contextual — regra permanente (25/11/2026)
