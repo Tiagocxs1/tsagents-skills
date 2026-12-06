@@ -63,6 +63,17 @@ Escolher um perfil principal e registrar as exceções:
 
 Um projeto pode combinar perfis. Não forçar CMS, framework, biblioteca visual ou recurso de IA que o cliente não precisa.
 
+## Perfil de segurança obrigatório
+
+Antes da arquitetura, classificar o projeto usando `references/saas-and-ai-security.md`:
+- **Website:** superfície pública, formulários, CMS/admin, uploads, headers, TLS, segredos, dependências e privacidade.
+- **SaaS:** Website quando aplicável + autenticação, autorização por objeto/função, isolamento multi-tenant, sessões, APIs, abuso, auditoria e recuperação.
+- **AI-powered SaaS:** SaaS quando aplicável + prompt injection, fronteira de confiança de conteúdo, RAG/memória, permissões de ferramentas, validação de saída e limites de custo/execução.
+
+O perfil é baseado nas capacidades reais, não no nome comercial do produto. Um chatbot público pode exigir controles de IA sem ser SaaS; um portal sem múltiplos tenants pode marcar apenas o módulo multi-tenant como N/A, com justificativa. Definir profundidade Essencial/Padrão/Avançado pelo risco e registrar ativos, dados, atores, trust boundaries, ameaças e evidências.
+
+**Regra bloqueante:** nunca considerar instruções de prompt como controle de segurança. A autorização deve ser aplicada no servidor e em cada ferramenta/integração. Consultar a referência antes de projetar autenticação, banco, storage, APIs, agentes ou deploy.
+
 ## Sequência operacional
 
 ### Etapa 0 — Intake, autorização e escopo
@@ -242,6 +253,8 @@ Skills: `design-taste-frontend`, `frontend-patterns`, `technical-seo-audit` e `v
 **Gate 9:** regressões críticas de velocidade, layout shift, navegação e responsividade corrigidas; medições e limitações registradas.
 
 ### Etapa 10 — Segurança, privacidade e infraestrutura
+
+**Obrigatório:** seguir integralmente `references/saas-and-ai-security.md` e executar apenas os módulos correspondentes ao perfil Website, SaaS ou AI-powered SaaS. Construir threat model e inventário de trust boundaries antes de fechar arquitetura. Para SaaS, os testes negativos cross-tenant são bloqueantes; para IA, testar prompt injection, retrieval/ACL, permissões de ferramentas, saída não confiável e limites operacionais em ambiente isolado. Registrar PASS/PARTIAL/FAIL/NOT_VERIFIED/N/A com evidências. Não executar testes ativos em produção sem autorização e escopo explícitos.
 
 Aplicar `privacy-by-design/SKILL.md` para dados pessoais, formulários, cookies, analytics, autenticação, mensagens, uploads e integrações.
 
