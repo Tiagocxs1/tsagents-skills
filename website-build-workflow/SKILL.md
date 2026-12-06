@@ -48,6 +48,29 @@ Antes de fechar o escopo, ler integralmente `references/audit-tool-matrix.md`. S
 
 Não escolher três ferramentas redundantes para fabricar uma nota maior. Não somar notas de fornecedores diferentes. Não apresentar uma ferramenta como conectada ou executada sem confirmação. Toda auditoria que for comunicada ao cliente precisa ter um registro no manifesto `templates/audit-evidence-manifest.example.yaml`, com a URL, data, commit/versão, escopo, configuração, status, relatório original, achados, correções e reteste.
 
+### Ciclo obrigatório de correção após auditorias
+
+**Auditoria não é entrega final: é o início de um ciclo de melhoria.** Para cada auditoria executada, o agente deve analisar o relatório, validar os achados e corrigir os problemas confirmados dentro do escopo autorizado. Não encerrar a tarefa apenas listando erros, recomendações ou pontuações.
+
+Fluxo obrigatório para cada rodada:
+1. **Interpretar e validar:** abrir o relatório original, reproduzir ou inspecionar o achado quando possível e distinguir defeito real, falso positivo, recomendação e limitação da ferramenta.
+2. **Priorizar:** registrar severidade, impacto, páginas/rotas/recursos afetados, evidência, causa provável e correção proposta. Não minimizar falhas para melhorar a aparência do relatório.
+3. **Corrigir:** implementar diretamente na branch de trabalho todas as correções seguras, pertinentes e autorizadas. Isso inclui, conforme o achado, código, configuração, conteúdo, metadados, acessibilidade, UX, assets, dependências, políticas, infraestrutura declarativa e testes.
+4. **Testar a correção:** executar teste direcionado e os testes de regressão relevantes; verificar se a mudança não criou novos problemas.
+5. **Reauditar:** repetir a mesma ferramenta, na mesma URL/ambiente, com configuração e condições equivalentes, sempre que tecnicamente possível. Comparar o resultado antes/depois e registrar o commit da correção.
+6. **Repetir o ciclo:** tratar os novos achados e continuar até não restarem defeitos acionáveis no escopo ou até que exista um bloqueio/risco formalmente documentado e aceito pelo responsável autorizado.
+
+**Regra de severidade e encerramento**
+- Crítico/alto: corrigir e retestar antes de qualquer lançamento; bloqueia o avanço. Não contornar, ocultar ou aceitar informalmente.
+- Médio/baixo: corrigir também quando for um defeito confirmado, estiver no escopo e a correção for segura. Severidade menor não significa que o agente possa apenas reportar e abandonar o problema.
+- Recomendação/opção de melhoria: avaliar e implementar quando trouxer benefício claro e couber no escopo, custo e arquitetura; explicar quando não for adotada.
+- Falso positivo: não alterar o sistema às cegas. Registrar a evidência que demonstra o falso positivo e fechar como tal.
+- Bloqueio externo ou dependente de autorização: fazer tudo o que for possível sem ultrapassar permissões; registrar exatamente o que falta, por que impede a correção e qual ação/credencial/aprovação é necessária. Nunca declarar resolvido ou PASS sem reteste.
+
+Uma pendência só pode permanecer aberta por estar fora do escopo, depender de terceiro/credencial/acesso, exigir decisão do proprietário, implicar risco operacional ou ser tecnicamente inviável no ambiente disponível. A pendência deve conter motivo, impacto, alternativa/mitigação, responsável e próximo passo. Não descartar achados silenciosamente. Riscos e exceções precisam de aceite explícito do responsável competente; aceite não transforma um teste não executado em PASS.
+
+**Não publicar para corrigir:** as correções devem ser feitas na branch/PR ou em staging autorizado. Deploy, DNS, alteração irreversível e testes ativos de produção continuam sujeitos a autorização específica.
+
 O dossiê é uma entrega do projeto: preservar os relatórios originais e screenshots em armazenamento privado ou branch de relatórios separada, não na branch de deploy. Antes de usar scanners públicos, verificar se o resultado do domínio ficará público e obter autorização para staging/domínio não lançado.
 
 ## Seleção de perfil do site
@@ -311,6 +334,8 @@ Executar também a revisão de direção criativa da etapa I em `references/crea
 Antes de executar, consultar `references/audit-tool-matrix.md` e selecionar o trio externo aplicável para cada especialidade. As categorias mínimas a avaliar são performance, SEO, segurança, acessibilidade, UX/usabilidade e AI Readiness; incluir estrutura de dados, privacidade, DNS/e-mail ou disponibilidade quando pertinentes. "Até três" é um limite por especialidade, não obrigação de executar todos em todo site.
 
 Executar baseline e reteste com condições equivalentes. Guardar relatórios HTML/JSON/PDF ou URLs persistentes, screenshots e identificadores de execução. Separar laboratório de dados de campo, automação de avaliação manual e testes de staging de resultados de produção. O status de cada ferramenta deve ser PASS/PARTIAL/FAIL/NOT_VERIFIED/N/A; ausência de amostra CrUX, limite gratuito ou falha do provedor não vira PASS.
+
+Após cada rodada de auditoria desta etapa, aplicar o **Ciclo obrigatório de correção após auditorias** descrito acima. Consolidar os achados em um backlog de remediação, corrigir todos os defeitos confirmados que estiverem no escopo e forem seguros, executar regressões e repetir os verificadores. A auditoria só está concluída quando cada achado estiver com status verificável: corrigido e retestado, falso positivo comprovado, N/A justificado ou pendência formal com motivo e responsável. Uma lista de achados sem ações de correção não atende ao Gate 12.
 
 
 Executar as ferramentas compatíveis com a stack:
