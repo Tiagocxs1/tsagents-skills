@@ -253,6 +253,33 @@ Selecionar apenas ferramentas adequadas à stack e ao escopo. Confirmar versão,
 
 Ferramentas de terceiros não devem receber credenciais reais, dados de clientes ou acesso amplo sem avaliação e autorização. Scanner público pode tornar domínio/resultado visível; confirmar antes. Não executar scan ativo, brute force, stress test ou exploração em produção sem escopo formal e autorização explícita.
 
+### 7.1 Runner reutilizável de regressão HTTP para APIs
+
+O repositório inclui um runner Python sem dependências externas em `scripts/security-regression.py`, um manifesto de exemplo em `templates/security-regression.example.json` e testes unitários com HTTP simulado em `tests/test_security_regression.py`.
+
+Para habilitar em um projeto chamador:
+
+1. Copiar o runner para `scripts/security-regression.py` e adaptar uma cópia do manifesto para `security/security-regression.json`.
+2. Trocar rotas, métodos, payloads, IDs e marcadores fictícios pelos endpoints reais do staging. Não presumir que as rotas do exemplo existam.
+3. Criar no GitHub Actions do projeto o secret `SECURITY_TEST_ENV_JSON` contendo um objeto JSON de strings, por exemplo:
+   ```json
+   {
+     "SECURITY_TEST_BASE_URL": "https://staging.example.com",
+     "SECURITY_TEST_ENVIRONMENT": "staging",
+     "TENANT_A_TOKEN": "token-sintetico-do-tenant-a",
+     "TENANT_B_PROJECT_ID": "id-sintetico-do-tenant-b",
+     "TENANT_B_PRIVATE_MARKER": "marcador-privado-sintetico"
+   }
+   ```
+   Usar credenciais temporárias e dados sintéticos; nunca incluir valores reais no manifesto ou no Git.
+4. Definir `target.allowed_hosts` com o hostname exato do staging, sem wildcard.
+5. Executar manualmente o workflow chamador, marcando `run_security_regression=true` e digitando `YES` na confirmação. O runner também exige ambiente `staging` ou `test`, hostname allowlisted e HTTPS (HTTP só para loopback local).
+6. Executar testes unitários locais/CI com `python3 -m unittest discover -s tests -v` no repositório que contém a cópia do runner.
+
+O runner não segue redirects, limita respostas a 2 MB, não imprime tokens, não cria fixtures nem executa payloads de shell. O manifesto valida cobertura mínima por tags: `security_smoke`; para SaaS, `authorization`; para capacidade `multi_tenant`, `cross_tenant`; para AI-powered SaaS, `prompt_injection`, mais `rag_acl` e `tool_authorization` quando as capacidades `rag` e `tools` estiverem declaradas.
+
+**Limite importante:** o runner valida respostas HTTP e marcadores de não divulgação; não consegue inferir sozinho a semântica de cada aplicação nem provar segurança de banco, storage, filas, cache, billing ou ferramentas internas. Esses componentes exigem testes de integração específicos da stack e revisão humana. O exemplo é um ponto de partida, não uma suíte universal nem um pentest.
+
 ## 8. Gates e critérios de bloqueio
 
 | Gate | Evidência mínima | Bloqueio |
