@@ -101,7 +101,7 @@ def validate_manifest(manifest: dict) -> None:
         if not isinstance(headers_env, dict) or any(not isinstance(k, str) or not isinstance(v, str) for k, v in headers_env.items()):
             raise ConfigError(f"{case_id}: headers_env must map header names to environment variable names.")
         forbidden_headers = {"host", "content-length", "transfer-encoding", "connection"}
-        if any(k.casefold() in forbidden_headers or "\\r" in k or "\\n" in k for k in headers_env):
+        if any(k.casefold() in forbidden_headers or "\r" in k or "\n" in k for k in headers_env):
             raise ConfigError(f"{case_id}: headers_env contains a forbidden or malformed header name.")
         if case.get("json_body") is not None and not isinstance(case["json_body"], (dict, list)):
             raise ConfigError(f"{case_id}: json_body must be an object or array.")
