@@ -235,6 +235,12 @@ The direction must be coherent and recognizable without animation. Motion enhanc
 - Pinning must preserve document flow and avoid overlapping or inaccessible content.
 - Do not add smooth-scroll libraries unless the perceived benefit exceeds the cost and the integration is stable.
 
+## Modern Web platform and live-browser verification
+
+Before implementing browser-native UI or motion features, consult the relevant Modern Web Guidance entries for current APIs, Baseline compatibility, accessibility behavior and responsible fallbacks. Prefer native platform capabilities when they meet the requirement; do not replace a working library or compatibility layer solely because a newer API exists. Verify target-browser support and retain fallbacks required by the documented audience/browser matrix.
+
+For substantial interfaces and interactive/motion-heavy pages, use Chrome DevTools for agents on a dedicated preview/staging browser when safely available. Inspect responsive layouts, critical interactions, console/network behavior, layout shifts and performance traces. Do not use the user's normal authenticated Chrome profile. Full setup, safety and evidence requirements are in [`chrome-modern-web-tooling.md`](chrome-modern-web-tooling.md).
+
 ## Visual QA protocol
 
 Visual QA is not a single screenshot of the hero.
