@@ -69,6 +69,19 @@ Lighthouse é uma medição de laboratório, não substitui dados de campo. Não
 
 ### Segurança e privacidade
 
+### Segurança por perfil: Website / SaaS / AI-powered SaaS
+
+Consultar `saas-and-ai-security.md`; selecionar perfil e profundidade antes de implementar.
+
+- **Website:** segredo ausente do cliente/Git/logs; autenticação/admin protegidos; entradas validadas no servidor; uploads restritos; headers/TLS revisados; dependências e CI avaliados; privacidade e formulários revisados.
+- **SaaS:** além dos controles aplicáveis de Website, autorização server-side por função e objeto; tenant context derivado de identidade/membership verificada; RLS e escopo de banco/API/storage/cache/jobs/exports; testes negativos com tenants sintéticos A e B.
+- **AI-powered SaaS:** além dos controles SaaS aplicáveis, conteúdo recuperado tratado como não confiável; ACL aplicada antes do retrieval; ferramentas com allowlist e autorização independente; ações sensíveis com confirmação humana; saídas validadas; limites de chamadas/tokens/custo/tempo; testes adversariais em ambiente isolado.
+- Testar revogação de acesso, sessão, webhooks, filas e caminhos alternativos, não apenas a tela principal.
+- Guardar threat model, evidências, findings, correções e retestes em local privado.
+- Usar PASS/PARTIAL/FAIL/NOT_VERIFIED/N/A; ausência de teste não é PASS.
+
+**Bloqueios:** cross-tenant leakage, IDOR, bypass de autorização, segredo exposto, takeover, execução arbitrária, ação não autorizada de agente ou exfiltração bloqueiam lançamento. Achados críticos/altos exigem correção e reteste ou exceção formal aprovada por responsável humano.
+
 - nenhum segredo em Git/browser/log/fixture;
 - autenticação e autorização server-side, por recurso/tenant quando aplicável;
 - entradas validadas, saída escapada, CSRF/XSS/SSRF conforme arquitetura;
