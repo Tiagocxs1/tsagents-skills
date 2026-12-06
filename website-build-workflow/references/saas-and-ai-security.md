@@ -115,7 +115,7 @@ Não converter ferramenta indisponível, ausência de permissão ou teste não e
 
 ## 4. SaaS: isolamento multi-tenant e dados privados
 
-<badge>Nível crítico para SaaS multi-tenant</badge>
+**CRÍTICO — SaaS multi-tenant**
 
 ### 4.1 Tenant context confiável
 
@@ -164,7 +164,7 @@ Criar no mínimo dois tenants sintéticos A e B, dois usuários por tenant e pap
 
 ## 5. AI-powered SaaS: LLMs, RAG e agentes
 
-<badge>Nível crítico quando a IA pode acessar dados ou executar ações</badge>
+**CRÍTICO — aplicações de IA com acesso a dados ou ferramentas**
 
 ### 5.1 Prompt injection e conteúdo não confiável
 
@@ -290,7 +290,8 @@ Consultar a versão vigente no momento do projeto; registrar data e versão usad
 
 - [OWASP Application Security Verification Standard (ASVS)](https://owasp.org/www-project-application-security-verification-standard/) — requisitos verificáveis de segurança de aplicações.
 - [OWASP Multi-Tenant Application Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html) — isolamento, contexto de tenant, autorização, storage, cache e testes.
-- [OWASP Top 10 for LLM Applications 2025](https://genai.owasp.org/llm-top-10/) — riscos de aplicações com LLM; verificar atualizações do projeto.
+- [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) — riscos de aplicações com LLM; verificar a edição vigente.
+- [OWASP GenAI Top 10 — 2026](https://genai.owasp.org/top-10-for-llm-applications-2026/) — atualização de riscos para aplicações com LLM publicada para 2026.
 - [OWASP GenAI Security Project](https://genai.owasp.org/) — taxonomias e recursos de segurança generativa.
 - [OWASP AI Agent Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) — agentes, ferramentas, identidade, permissões e defesa em profundidade.
 - [OWASP Secure Coding with AI Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html) — práticas seguras para desenvolvimento assistido por IA.
