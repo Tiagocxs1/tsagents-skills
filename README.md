@@ -11,6 +11,7 @@ O processo oficial de criação, reconstrução e migração de sites está em [
 | [Website Build Workflow](./website-build-workflow/SKILL.md) | Orquestração das etapas e seleção das skills por tipo de site |
 | [Intake Contract](./website-build-workflow/references/intake-contract.md) | Normalização do briefing do formulário ou do chat, privacidade e permissões |
 | [Creative Strategy and Content](./website-build-workflow/references/creative-strategy-and-content.md) | Pesquisa de audiência/concorrentes, posicionamento, marca, arquitetura, copy, direção de assets, prototipação e revisão criativa, com referências específicas por etapa |
+| [SaaS and AI Security](./website-build-workflow/references/saas-and-ai-security.md) | Segurança por perfil Website/SaaS/AI-powered SaaS: threat model, isolamento multi-tenant, agentes, APIs, segredos, abuso, testes e gates verificáveis |
 | [Quality Gates](./website-build-workflow/references/quality-gates.md) | Critérios PASS / PARTIAL / FAIL / NOT_VERIFIED / N/A e evidências por etapa |
 | [Independent Audit Matrix](./website-build-workflow/references/audit-tool-matrix.md) | Até três ferramentas externas por especialidade, APIs gratuitas, limites, relatórios e dossiê para o cliente |
 | [Audit Evidence Manifest](./website-build-workflow/templates/audit-evidence-manifest.example.yaml) | Registro reproduzível de ferramenta, URL, data, commit, resultado, achados e reteste |
