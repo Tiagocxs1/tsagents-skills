@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   experimental-worker-check:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64, tsdigitais-local]
     timeout-minutes: 25
     steps:
       - name: Checkout runtime and pinned MCP Brasil source
