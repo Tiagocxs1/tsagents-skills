@@ -74,6 +74,24 @@ class SecurityRegressionTests(unittest.TestCase):
             "TENANT_B_SECRET_MARKER": "private-marker-b",
         }
 
+    def test_website_profile_accepts_smoke_coverage_without_auth(self):
+        data = make_manifest("website", [])
+        data["cases"][0]["tags"] = ["security_smoke"]
+        data["cases"][0].pop("headers_env")
+        security.validate_manifest(data)
+
+    def test_rejects_host_header_override(self):
+        data = make_manifest("saas", ["multi_tenant"])
+        data["cases"][0]["headers_env"]["Host"] = "HOST_HEADER"
+        with self.assertRaises(security.ConfigError):
+            security.validate_manifest(data)
+
+    def test_rejects_more_than_one_hundred_cases(self):
+        data = make_manifest("saas", ["multi_tenant"])
+        data["cases"] = data["cases"] * 101
+        with self.assertRaises(security.ConfigError):
+            security.validate_manifest(data)
+
     def test_saas_manifest_requires_cross_tenant_coverage(self):
         data = make_manifest("saas", ["multi_tenant"])
         data["cases"][0]["tags"].remove("cross_tenant")
