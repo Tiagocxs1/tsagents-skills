@@ -57,6 +57,9 @@ def validate_manifest(manifest: dict) -> None:
         raise ConfigError(f"profile must be one of: {', '.join(sorted(PROFILES))}.")
     if manifest.get("risk_tier") not in {"essential", "standard", "advanced"}:
         raise ConfigError("risk_tier must be essential, standard, or advanced.")
+    capabilities = manifest.get("capabilities", [])
+    if not isinstance(capabilities, list) or any(not isinstance(item, str) for item in capabilities):
+        raise ConfigError("capabilities must be a list of strings.")
     target = manifest.get("target")
     if not isinstance(target, dict):
         raise ConfigError("target object is required.")
@@ -97,10 +100,17 @@ def validate_manifest(manifest: dict) -> None:
         headers_env = case.get("headers_env", {})
         if not isinstance(headers_env, dict) or any(not isinstance(k, str) or not isinstance(v, str) for k, v in headers_env.items()):
             raise ConfigError(f"{case_id}: headers_env must map header names to environment variable names.")
+        forbidden_headers = {"host", "content-length", "transfer-encoding", "connection"}
+        if any(k.casefold() in forbidden_headers or "\\r" in k or "\\n" in k for k in headers_env):
+            raise ConfigError(f"{case_id}: headers_env contains a forbidden or malformed header name.")
         if case.get("json_body") is not None and not isinstance(case["json_body"], (dict, list)):
             raise ConfigError(f"{case_id}: json_body must be an object or array.")
-        if not isinstance(case.get("forbidden_text", []), list):
-            raise ConfigError(f"{case_id}: forbidden_text must be a list.")
+        forbidden_text = case.get("forbidden_text", [])
+        if not isinstance(forbidden_text, list) or any(not isinstance(item, str) for item in forbidden_text):
+            raise ConfigError(f"{case_id}: forbidden_text must be a list of strings.")
+        timeout = case.get("timeout_seconds", 12)
+        if type(timeout) is not int or timeout < 1 or timeout > 60:
+            raise ConfigError(f"{case_id}: timeout_seconds must be an integer from 1 to 60.")
     missing = required_tags(manifest) - covered
     if missing:
         raise ConfigError("Missing required case tags for this profile/capability: " + ", ".join(sorted(missing)))
@@ -123,14 +133,10 @@ def substitute(value, env: dict[str, str]):
 
 def resolve_target(manifest: dict, env: dict[str, str]) -> str:
     target = manifest["target"]
-    approval_env = target.get("approval_env", "SECURITY_TEST_APPROVED")
-    approval_value = target.get("approval_value", "YES")
-    if env.get(approval_env) != approval_value:
-        raise ConfigError(f"Execution blocked: set {approval_env}={approval_value} only after explicit staging authorization.")
-    environment_env = target.get("environment_env", "SECURITY_TEST_ENVIRONMENT")
-    allowed_envs = target.get("allowed_environments", ["staging", "test"])
-    if env.get(environment_env) not in allowed_envs:
-        raise ConfigError(f"Execution blocked: {environment_env} must identify an approved non-production environment.")
+    if env.get("SECURITY_TEST_APPROVED") != "YES":
+        raise ConfigError("Execution blocked: SECURITY_TEST_APPROVED=YES must be supplied by an explicit manual approval, never by the manifest.")
+    if env.get("SECURITY_TEST_ENVIRONMENT") not in {"staging", "test"}:
+        raise ConfigError("Execution blocked: SECURITY_TEST_ENVIRONMENT must be exactly staging or test.")
     base_env = target["base_url_env"]
     base = env.get(base_env, "")
     if not base:
@@ -141,8 +147,12 @@ def resolve_target(manifest: dict, env: dict[str, str]) -> str:
     local = parsed.hostname in {"localhost", "127.0.0.1", "::1"}
     if parsed.scheme != "https" and not local:
         raise ConfigError("HTTPS is required except for loopback-only local tests.")
-    if parsed.hostname.lower() not in target["allowed_hosts"]:
+    hostname = parsed.hostname.lower()
+    if hostname not in target["allowed_hosts"]:
         raise ConfigError("Target hostname is not in target.allowed_hosts (exact match required).")
+    nonproduction_labels = {"staging", "stage", "test", "qa", "dev", "development", "preview", "sandbox", "nonprod", "non-prod"}
+    if not local and not (set(hostname.split(".")) & nonproduction_labels):
+        raise ConfigError("Target hostname must visibly identify a non-production environment (staging/test/qa/dev/preview/sandbox).")
     return base.rstrip("/")
 
 
