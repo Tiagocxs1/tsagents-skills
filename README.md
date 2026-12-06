@@ -12,6 +12,7 @@ O processo oficial de criação, reconstrução e migração de sites está em [
 | [Intake Contract](./website-build-workflow/references/intake-contract.md) | Normalização do briefing do formulário ou do chat, privacidade e permissões |
 | [Creative Strategy and Content](./website-build-workflow/references/creative-strategy-and-content.md) | Pesquisa de audiência/concorrentes, posicionamento, marca, arquitetura, copy, direção de assets, prototipação e revisão criativa, com referências específicas por etapa |
 | [SaaS and AI Security](./website-build-workflow/references/saas-and-ai-security.md) | Segurança por perfil Website/SaaS/AI-powered SaaS: threat model, isolamento multi-tenant, agentes, APIs, segredos, abuso, testes e gates verificáveis |
+| [Chrome Modern Web Tooling](./website-build-workflow/references/chrome-modern-web-tooling.md) | Modern Web Guidance para implementação/modernização e Chrome DevTools para QA em navegador real, com limites e guardrails de segurança |
 | [Website Workflow Activation](./website-build-workflow/ACTIVATE.md) | Comando canônico `ATIVAR WEBSITE WORKFLOW` e regras de ativação automática |
 | [Security Regression Runner](./website-build-workflow/scripts/security-regression.py) | Runner HTTP sem dependências externas para regressões autorizadas em staging |
 | [Security Regression Manifest](./website-build-workflow/templates/security-regression.example.json) | Exemplo de cobertura multi-tenant, prompt injection, RAG ACL e tool authorization |
