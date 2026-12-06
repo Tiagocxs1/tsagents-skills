@@ -66,6 +66,8 @@ def validate_manifest(manifest: dict) -> None:
     for key in ("base_url_env", "allowed_hosts"):
         if key not in target:
             raise ConfigError(f"target.{key} is required.")
+    if not isinstance(target["base_url_env"], str) or not re.fullmatch(r"[A-Z][A-Z0-9_]*", target["base_url_env"]):
+        raise ConfigError("target.base_url_env must be an uppercase environment variable name.")
     if not isinstance(target["allowed_hosts"], list) or not target["allowed_hosts"]:
         raise ConfigError("target.allowed_hosts must contain exact hostnames.")
     for host in target["allowed_hosts"]:
@@ -74,6 +76,8 @@ def validate_manifest(manifest: dict) -> None:
     cases = manifest.get("cases")
     if not isinstance(cases, list) or not cases:
         raise ConfigError("At least one case is required.")
+    if len(cases) > 100:
+        raise ConfigError("A manifest may contain at most 100 HTTP cases per run.")
     ids = set()
     covered = set()
     for case in cases:
@@ -88,8 +92,8 @@ def validate_manifest(manifest: dict) -> None:
         if case.get("method") not in METHODS:
             raise ConfigError(f"{case_id}: unsupported HTTP method.")
         path = case.get("path")
-        if not isinstance(path, str) or not path.startswith("/") or path.startswith("//"):
-            raise ConfigError(f"{case_id}: path must be a relative absolute-path beginning with one slash.")
+        if not isinstance(path, str) or len(path) > 2048 or not path.startswith("/") or path.startswith("//"):
+            raise ConfigError(f"{case_id}: path must be a relative absolute-path (max 2048 chars) beginning with one slash.")
         statuses = case.get("expected_status")
         if not isinstance(statuses, list) or not statuses or any(type(s) is not int or s < 100 or s > 599 for s in statuses):
             raise ConfigError(f"{case_id}: expected_status must be a non-empty list of HTTP status codes.")
@@ -101,8 +105,10 @@ def validate_manifest(manifest: dict) -> None:
         if not isinstance(headers_env, dict) or any(not isinstance(k, str) or not isinstance(v, str) for k, v in headers_env.items()):
             raise ConfigError(f"{case_id}: headers_env must map header names to environment variable names.")
         forbidden_headers = {"host", "content-length", "transfer-encoding", "connection"}
-        if any(k.casefold() in forbidden_headers or "\r" in k or "\n" in k for k in headers_env):
+        if any(k.casefold() in forbidden_headers or "\r" in k or "\n" in k or not re.fullmatch(r"[A-Za-z0-9-]+", k) for k in headers_env):
             raise ConfigError(f"{case_id}: headers_env contains a forbidden or malformed header name.")
+        if any(not re.fullmatch(r"[A-Z][A-Z0-9_]*", v) for v in headers_env.values()):
+            raise ConfigError(f"{case_id}: header environment variable names must be uppercase identifiers.")
         if case.get("json_body") is not None and not isinstance(case["json_body"], (dict, list)):
             raise ConfigError(f"{case_id}: json_body must be an object or array.")
         forbidden_text = case.get("forbidden_text", [])
@@ -173,6 +179,8 @@ def run_case(case: dict, base_url: str, env: dict[str, str], opener) -> tuple[bo
         body = substitute(case["json_body"], env)
         data = json.dumps(body).encode("utf-8")
         headers["Content-Type"] = "application/json"
+    if data is not None and len(data) > 1_000_000:
+        return False, "blocked: request body exceeded the 1 MB safety limit"
     request = urllib.request.Request(url, data=data, headers=headers, method=case["method"])
     try:
         response = opener.open(request, timeout=int(case.get("timeout_seconds", 12)))
