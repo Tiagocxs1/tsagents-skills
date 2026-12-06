@@ -2,7 +2,7 @@
 
 ## Comando canônico
 
-Fonte atual do workflow (PR ainda em rascunho): https://github.com/Tiagocxs1/tsagents-skills/blob/feat/website-build-workflow-2026/website-build-workflow/SKILL.md
+Fonte oficial do workflow na branch principal: https://github.com/Tiagocxs1/tsagents-skills/blob/main/website-build-workflow/SKILL.md
 
 Copie esta linha no início de qualquer pedido de criação, reconstrução, migração ou reformulação de site:
 
