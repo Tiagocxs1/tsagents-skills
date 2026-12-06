@@ -1,5 +1,8 @@
 # Visual Experience & Motion Engineering
 
+> Para estratégia de negócio, pesquisa de audiência, posicionamento, arquitetura de informação, copywriting, direção de assets, comparação de conceitos e prototipação, consultar também [`creative-strategy-and-content.md`](./creative-strategy-and-content.md). Este documento concentra a engenharia visual, UI, motion e QA; o guia criativo define o que a experiência precisa comunicar e por quê.
+
+
 ## Purpose
 
 This reference is mandatory for every new marketing website, landing page, portfolio, institutional website, product launch page and any redesign where visual quality is part of the scope. For internal tools and dense applications, apply the relevant parts without sacrificing task efficiency.
