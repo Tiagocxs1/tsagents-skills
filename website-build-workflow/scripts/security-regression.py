@@ -188,6 +188,14 @@ def run_case(case: dict, base_url: str, env: dict[str, str], opener) -> tuple[bo
 
 def run_manifest(manifest: dict, env: dict[str, str] | None = None, opener=None) -> int:
     env = dict(os.environ if env is None else env)
+    if env.get("SECURITY_TEST_ENV_JSON"):
+        try:
+            injected = json.loads(env["SECURITY_TEST_ENV_JSON"])
+        except json.JSONDecodeError as exc:
+            raise ConfigError("SECURITY_TEST_ENV_JSON must be a valid JSON object.") from exc
+        if not isinstance(injected, dict) or any(not isinstance(k, str) or not isinstance(v, str) for k, v in injected.items()):
+            raise ConfigError("SECURITY_TEST_ENV_JSON must map environment variable names to string values.")
+        env.update(injected)
     validate_manifest(manifest)
     base_url = resolve_target(manifest, env)
     if opener is None:
