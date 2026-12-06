@@ -204,6 +204,12 @@ O workflow deve preferir APIs já existentes, gratuitas ou com quotas gratuitas 
 
 ## 4. Ferramentas gratuitas de apoio à construção
 
+Estas ferramentas apoiam engenharia e verificação em navegador; não devem ser apresentadas como auditorias independentes externas nem como serviços já conectados.
+
+| Etapa | Recurso | Uso |
+|---|---|---|
+| Web platform guidance | [Google Chrome Modern Web Guidance](https://developer.chrome.com/docs/modern-web-guidance) | Guias especializados para APIs web, CSS, HTML, JavaScript, acessibilidade, Core Web Vitals, segurança e Web AI; CLI para pesquisar/recuperar guias e verificar padrões legados em modernizações amplas |
+| QA em navegador real | [Chrome DevTools for agents](https://developer.chrome.com/docs/devtools/agents) | MCP/CLI para inspecionar e interagir com Chrome, emular viewports/experiências, depurar console/rede, executar Lighthouse e investigar performance/memória em preview ou staging autorizado |
 Não são "auditorias externas", mas devem compor a caixa de ferramentas do workflow:
 
 | Etapa | Recurso | Uso |
@@ -288,3 +294,7 @@ Planos, quotas, limites, endpoints e funcionalidades mudam. Revalidar cada forne
 - [Google — Search API pricing](https://developers.google.com/webmaster-tools/pricing)
 - [Google — CrUX API](https://developer.chrome.com/docs/crux/api)
 - [Cloudflare — Turnstile plans](https://developers.cloudflare.com/turnstile/plans/)
+- [Chrome for Developers — Modern Web Guidance](https://developer.chrome.com/docs/modern-web-guidance)
+- [GoogleChrome — Modern Web Guidance repository](https://github.com/GoogleChrome/modern-web-guidance)
+- [Chrome for Developers — DevTools for agents](https://developer.chrome.com/docs/devtools/agents)
+- [ChromeDevTools — DevTools MCP repository](https://github.com/ChromeDevTools/chrome-devtools-mcp)
