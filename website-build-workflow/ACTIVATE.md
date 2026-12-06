@@ -6,7 +6,7 @@ Fonte oficial do workflow na branch principal: https://github.com/Tiagocxs1/tsag
 
 Copie esta linha no início de qualquer pedido de criação, reconstrução, migração ou reformulação de site:
 
-> **ATIVAR WEBSITE WORKFLOW** — aplique integralmente o processo TS Digitais deste repositório ao projeto solicitado. Antes de implementar, leia `AGENTS.md`, `website-build-workflow/SKILL.md`, `references/intake-contract.md`, `references/quality-gates.md`, `references/creative-strategy-and-content.md`, `references/visual-experience-motion.md`, `references/saas-and-ai-security.md` e as skills específicas exigidas por eles. Faça o reconhecimento do projeto e normalize o briefing sem repetir perguntas já respondidas. Trabalhe diretamente no GitHub, em branch própria; apresente evidências e testes por gate. Não faça merge, deploy, publicação, DNS ou alterações externas sem autorização explícita.
+> **ATIVAR WEBSITE WORKFLOW** — aplique integralmente o processo TS Digitais deste repositório ao projeto solicitado. Antes de implementar, leia `AGENTS.md`, `website-build-workflow/SKILL.md`, `references/intake-contract.md`, `references/quality-gates.md`, `references/creative-strategy-and-content.md`, `references/visual-experience-motion.md`, `references/saas-and-ai-security.md`, `references/chrome-modern-web-tooling.md` e as skills específicas exigidas por eles. Faça o reconhecimento do projeto e normalize o briefing sem repetir perguntas já respondidas. Trabalhe diretamente no GitHub, em branch própria; apresente evidências e testes por gate. Não faça merge, deploy, publicação, DNS ou alterações externas sem autorização explícita.
 
 ## Versão curta
 
