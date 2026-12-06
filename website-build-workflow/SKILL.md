@@ -5,6 +5,8 @@ description: Orquestra a criação, reconstrução, migração e entrega de site
 
 # TS Digitais — Website Build Workflow
 
+> **Comando de ativação:** `ATIVAR WEBSITE WORKFLOW`. Instruções copiáveis e versão curta em [ACTIVATE.md](./ACTIVATE.md). O comando é explícito, mas a ativação também é automática sempre que o pedido envolver criação, reconstrução, migração ou reformulação de website e o agente tiver acesso a este repositório.
+
 ## Objetivo
 
 Construir sites que sejam visualmente distintos, úteis para o público, comercialmente claros, rápidos, acessíveis, seguros, rastreáveis e tecnicamente preparados para mecanismos de busca e experiências com agentes de IA.
