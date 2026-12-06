@@ -1,6 +1,14 @@
 name: Website security runner tests
 
 on:
+  push:
+    branches:
+      - "**"
+    paths:
+      - "website-build-workflow/scripts/**"
+      - "website-build-workflow/tests/**"
+      - "website-build-workflow/templates/security-regression.example.json"
+      - ".github/workflows/website-security-runner-tests.yml"
   pull_request:
     paths:
       - "website-build-workflow/scripts/**"
