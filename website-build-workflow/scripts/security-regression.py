@@ -188,6 +188,7 @@ def run_case(case: dict, base_url: str, env: dict[str, str], opener) -> tuple[bo
 
 def run_manifest(manifest: dict, env: dict[str, str] | None = None, opener=None) -> int:
     env = dict(os.environ if env is None else env)
+    explicit_approval = env.get("SECURITY_TEST_APPROVED")
     if env.get("SECURITY_TEST_ENV_JSON"):
         try:
             injected = json.loads(env["SECURITY_TEST_ENV_JSON"])
@@ -196,6 +197,11 @@ def run_manifest(manifest: dict, env: dict[str, str] | None = None, opener=None)
         if not isinstance(injected, dict) or any(not isinstance(k, str) or not isinstance(v, str) for k, v in injected.items()):
             raise ConfigError("SECURITY_TEST_ENV_JSON must map environment variable names to string values.")
         env.update(injected)
+    # Approval must come from the workflow/manual environment, never from the secret bundle.
+    if explicit_approval is None:
+        env.pop("SECURITY_TEST_APPROVED", None)
+    else:
+        env["SECURITY_TEST_APPROVED"] = explicit_approval
     validate_manifest(manifest)
     base_url = resolve_target(manifest, env)
     if opener is None:
