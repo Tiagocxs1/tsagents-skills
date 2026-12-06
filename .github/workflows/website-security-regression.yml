@@ -27,7 +27,7 @@ permissions:
 jobs:
   security-regression:
     if: ${{ inputs.approval == 'YES' }}
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, linux, x64, tsdigitais-local]
     timeout-minutes: 15
     steps:
       - name: Check out calling project

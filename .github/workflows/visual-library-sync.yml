@@ -22,7 +22,7 @@ concurrency:
 jobs:
   sync:
     name: Download, validate and publish CC0/MIT visual assets
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, linux, x64, tsdigitais-local]
     timeout-minutes: 120
     steps:
       - name: Checkout workflow sources

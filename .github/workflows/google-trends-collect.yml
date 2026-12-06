@@ -28,7 +28,7 @@ concurrency:
 
 jobs:
   collect:
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, linux, x64, tsdigitais-local]
     timeout-minutes: 12
     permissions:
       contents: write
