@@ -85,6 +85,9 @@ class SecurityRegressionTests(unittest.TestCase):
         tags = data["cases"][0]["tags"]
         for required in ("cross_tenant", "prompt_injection", "rag_acl", "tool_authorization"):
             self.assertIn(required, tags)
+        data["cases"][0]["tags"].remove("tool_authorization")
+        with self.assertRaises(security.ConfigError):
+            security.validate_manifest(data)
 
     def test_refuses_execution_without_explicit_approval(self):
         env = self.env()
