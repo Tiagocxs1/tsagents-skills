@@ -41,16 +41,24 @@ Não executar deploy, alteração de DNS ou teste ativo em produção como forma
 | G5 | UX, prototipação e acessibilidade | Jornadas, duas direções comparadas em projetos Padrão/Avançado, protótipo dos fluxos críticos, teclado/foco/contraste/estados responsivos | Fluxo principal inacessível; conceito não comunica oferta; protótipo crítico não validado; CTA/inputs inutilizáveis |
 | G6 | Arquitetura | Stack, dados, runtime, segurança, custo, deploy e rollback | Segredo client-side, dependência paga não autorizada, sem rollback |
 | G7 | Conteúdo e direção de assets | Content brief/copy deck, claims rastreáveis, provas, microcopy, asset register/licenças e alt validado após render | Fato/depoimento inventado; copy genérica; claim sem prova; imagem sem origem; texto incompatível com layout |
-| G8 | Código | Build, lint/typecheck/testes aplicáveis, branch e revisão | Build quebrado, segredos em Git, fluxo crítico sem teste |
-| G9 | Performance | Lighthouse/CrUX disponíveis, imagem, fontes, scripts, CWV e mobile | Regressão grave, CLS persistente, carregamento que impede uso |
+| G8 | Código | Build, lint/typecheck/testes aplicáveis, branch e revisão; guias Modern Web Guidance consultados para decisões relevantes de plataforma | Build quebrado, segredos em Git, fluxo crítico sem teste ou uso de API incompatível sem fallback |
+| G9 | Performance | Lighthouse/CrUX disponíveis, imagem, fontes, scripts, CWV, mobile e inspeção de runtime/trace quando disponível | Regressão grave, CLS persistente, carregamento que impede uso |
 | G10 | Segurança e privacidade | Threat/risk review, secrets, access control, logs, dados e testes | Falha de autenticação/autorização, exposição de dados ou segredo |
 | G11 | SEO e AI readiness | Indexabilidade, conteúdo, schema, links, crawl e evidências de cada auditor | Página bloqueada, canonical/robots incorretos, schema falso |
-| G12 | QA | Playwright, visual inspection, WCAG manual/automático, crawler, logs | Erro crítico ou resultado visual não inspecionado |
+| G12 | QA | Playwright, inspeção visual, Chrome DevTools em navegador real quando disponível, WCAG manual/automático, crawler e logs | Erro crítico, fluxo crítico não exercitado ou resultado visual não inspecionado |
 | G13 | Aceite | Aprovação de conteúdo, materiais, comportamento e pendências | Cliente/proprietário ainda não confirmou informação crítica |
 | G14 | Lançamento | Autorização, backup, deploy, smoke tests e rollback | Sem autorização ou sem validação da URL publicada |
 | G15 | Operação | Responsáveis, observabilidade, Search Console/GA4 e cadência | Sem responsável ou sem rotina para dados que o site coleta |
 
 ## Critérios técnicos orientativos
+
+### Modern Web platform e navegador real
+
+- Consultar os guias Modern Web Guidance relevantes para APIs, CSS, HTML, JavaScript e comportamentos que influenciem compatibilidade, acessibilidade ou performance.
+- Em modernizações amplas, usar `legacy-scan` somente com verificação contextual de cada finding; a cobertura parcial do scanner não permite aprovar a modernidade do projeto por si só.
+- Exercitar rotas e interações críticas em Chrome DevTools for agents quando a integração segura estiver disponível; registrar browser, viewport, ambiente e evidências.
+- Se DevTools não estiver instalado/conectado ou não puder ser usado com segurança, registrar `NOT_VERIFIED` para essa verificação e usar Playwright/Lighthouse ou outra alternativa adequada; não transformar ausência de execução em PASS.
+- Toda falha confirmada deve seguir o ciclo de remediação obrigatório: corrigir, testar e reauditar.
 
 ### Performance
 
