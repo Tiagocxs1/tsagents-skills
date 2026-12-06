@@ -78,6 +78,7 @@ Consultar `saas-and-ai-security.md`; selecionar perfil e profundidade antes de i
 - **AI-powered SaaS:** além dos controles SaaS aplicáveis, conteúdo recuperado tratado como não confiável; ACL aplicada antes do retrieval; ferramentas com allowlist e autorização independente; ações sensíveis com confirmação humana; saídas validadas; limites de chamadas/tokens/custo/tempo; testes adversariais em ambiente isolado.
 - Testar revogação de acesso, sessão, webhooks, filas e caminhos alternativos, não apenas a tela principal.
 - Guardar threat model, evidências, findings, correções e retestes em local privado.
+- Quando houver API/área autenticada, executar regressões HTTP em staging com o runner reutilizável, manifesto allowlisted, credenciais sintéticas em secret e aprovação manual explícita; anexar relatório sem tokens.
 - Usar PASS/PARTIAL/FAIL/NOT_VERIFIED/N/A; ausência de teste não é PASS.
 
 **Bloqueios:** cross-tenant leakage, IDOR, bypass de autorização, segredo exposto, takeover, execução arbitrária, ação não autorizada de agente ou exfiltração bloqueiam lançamento. Achados críticos/altos exigem correção e reteste ou exceção formal aprovada por responsável humano.
