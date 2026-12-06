@@ -46,6 +46,8 @@ Ambas devem resultar em um único Project Brief normalizado. Consultar `referenc
 
 Antes de fechar o escopo, ler integralmente `references/audit-tool-matrix.md`. Selecionar até três verificadores externos prioritários por especialidade, de acordo com o perfil, risco e disponibilidade gratuita. A matriz define o que cada ferramenta realmente mede, limites gratuitos, fontes complementares, APIs, restrições e evidências exigidas.
 
+Para implementação e QA de aplicações web, ler também `references/chrome-modern-web-tooling.md`. Consultar Modern Web Guidance para decisões relevantes de plataforma/API/compatibilidade e usar Chrome DevTools for agents para verificação em navegador real quando o runtime oferecer integração segura. A mera presença da referência ou instalação do pacote não prova que uma ferramenta foi executada.
+
 Não escolher três ferramentas redundantes para fabricar uma nota maior. Não somar notas de fornecedores diferentes. Não apresentar uma ferramenta como conectada ou executada sem confirmação. Toda auditoria que for comunicada ao cliente precisa ter um registro no manifesto `templates/audit-evidence-manifest.example.yaml`, com a URL, data, commit/versão, escopo, configuração, status, relatório original, achados, correções e reteste.
 
 ### Ciclo obrigatório de correção após auditorias
@@ -218,6 +220,7 @@ Escolher a tecnologia com base em manutenção, conteúdo, integrações, experi
 - Decidir SSR/SSG/ISR, CMS, storage, formulários, APIs, autenticação, cache, imagens, logs, analytics e ambientes.
 - Definir limites de segurança: segredos server-side, autenticação/autorização, proteção de formulário, rate limiting, RLS quando aplicável, CORS, CSP, headers, dependências e backup.
 - Escrever um plano de arquivos/rotas, componentes, migrações e testes.
+- Identificar APIs modernas de navegador, recursos CSS/HTML/JS e requisitos de compatibilidade; consultar os guias relevantes do Modern Web Guidance/Baseline antes de decidir por polyfills, bibliotecas ou código customizado.
 
 **Gate 6:** arquitetura coerente com o problema, custo conhecido, riscos identificados, estratégia de implantação e rollback possível.
 
@@ -251,6 +254,7 @@ Não tornar áudio, comentários, PDF, barra de progresso, FAQ rich result, `spe
 - Antes de copiar um componente de registry, verificar licença item-level, origem, dependências, compatibilidade de versão, fronteira server/client, hidratação, acessibilidade, requests externos e comportamento oculto. Preferir licença permissiva e implementação clean-room quando os termos forem incertos.
 - Trabalhar em branch própria e commits pequenos, com alterações rastreáveis.
 - Ler as instruções locais de cada repositório; preservar padrões e arquitetura existentes.
+- Para recursos relevantes da plataforma web, pesquisar no Modern Web Guidance (CLI `search` e `retrieve`) e registrar os guias que influenciaram a implementação; não adicionar a CLI como dependência de runtime do site.
 - Criar design tokens, componentes, layouts e rotas; construir primeiro o percurso principal e depois estados secundários.
 - Implementar semântica HTML, acessibilidade, responsividade, metadata por rota, canonical/hreflang, sitemap, robots e schemas aplicáveis.
 - Integrar formulários com validação server-side, anti-spam, consentimento e proteção de dados.
@@ -271,6 +275,7 @@ Avaliar em mobile e desktop, em rede/dispositivo representativo:
 - Motion sob reduced-motion; nenhuma animação pode bloquear leitura, navegação ou input.
 - Validar parallax e cenas multicamadas em scroll normal/rápido/inverso, redimensionamento, touch e dispositivos modestos; conferir que planos não cobrem CTA, foco ou conteúdo e que a versão sem motion continua completa.
 - Core Web Vitals de laboratório versus dados de campo separados. Lighthouse não substitui CrUX/Search Console.
+- Quando disponível e seguro, usar Chrome DevTools for agents em preview/staging para inspecionar renderização, console/rede, experiência responsiva e traces; comparar os resultados com Playwright/Lighthouse e corrigir regressões confirmadas.
 - Não sacrificar acessibilidade, legibilidade, conteúdo ou segurança para aumentar uma nota sintética.
 
 Skills: `design-taste-frontend`, `frontend-patterns`, `technical-seo-audit` e `visual-quality-review`.
@@ -349,6 +354,7 @@ Executar as ferramentas compatíveis com a stack:
 - revisão visual independente com screenshots reais: hierarquia, copy, alinhamento, imagem, recorte, consistência, contraste, identidade visual, composição e qualidade das transições;
 - revisar referências e protótipos lado a lado; capturar desktop/tablet/mobile e estados de animação (início/meio/fim), hover/focus, estados de formulário e reduced-motion;
 - observar a experiência em uso real: rolagem normal/rápida/inversa, teclado, touch, zoom, resize e navegação entre rotas;
+- quando houver integração disponível, executar também Chrome DevTools for agents no preview/staging para jornadas críticas, viewports, console, requests, acessibilidade e performance; registrar evidência e não conectar perfis Chrome pessoais/autenticados (seguir `references/chrome-modern-web-tooling.md`);
 - SiteOne para crawling e Lighthouse para amostra de URLs públicas, em jobs diferentes e com relatórios numa branch separada.
 
 `visual-quality-review/SKILL.md` é obrigatório para revisão visual. Não aprovar apenas pela leitura do código nem pelo sucesso do build.
@@ -461,6 +467,7 @@ Os workflows Lighthouse e SiteOne existentes são chamados separadamente para au
 - [Technical SEO Audit](../technical-seo-audit/SKILL.md)
 - [Creative Strategy, Brand, UX and Content System](references/creative-strategy-and-content.md)
 - [Visual Experience & Motion Engineering](references/visual-experience-motion.md)
+- [Chrome Modern Web Tooling — Modern Web Guidance and DevTools](references/chrome-modern-web-tooling.md)
 - [Visual Design](../visual-design/SKILL.md)
 - [Design Taste Frontend](../design-taste-frontend/SKILL.md)
 - [Visual Quality Review](../visual-quality-review/SKILL.md)
