@@ -28,7 +28,7 @@ Uma borda contínua é uma escolha narrativa, não uma obrigação de todo carro
 
 ## 1.1 Rota preferencial — Google Flow + Nano Banana 2.1
 
-Quando o usuário indicar Google Flow/Nano Banana 2.1, gerar a imagem no próprio Flow e tratar o corte como uma etapa matemática posterior. Escolher o formato pelo tipo de continuidade desejada: panorama longo para muitos slides conectados ou pares horizontais para carrosséis de oito slides com maior variedade de direção de arte.
+Quando o usuário indicar Google Flow/Nano Banana 2.1, gerar a imagem no próprio Flow e tratar o corte como etapa matemática posterior. **Padrão TS: usar pares horizontais 16:9, um prompt e uma origem contínua para cada dupla de slides 4:5.** Usar panorama longo 4:1/8:1 somente quando o usuário solicitar expressamente uma única origem contínua para todo o carrossel.
 
 ### Configuração da interface
 
@@ -40,9 +40,9 @@ Quando o usuário indicar Google Flow/Nano Banana 2.1, gerar a imagem no própri
 Nano Banana 2.1 documenta as proporções `1:1`, `3:2`, `2:3`, `3:4`, `1:4`, `4:1`, `4:3`, `4:5`, `5:4`, `1:8`, `8:1`, `9:16`, `16:9` e `21:9`, além de resoluções 1K, 2K e 4K. **8:5 não consta na lista documentada.** A lista visível no Flow prevalece; não presumir que aceita proporções arbitrárias.
 
 
-## 1.2 Rota por pares 16:9 — usar quando definida pelo projeto
+## 1.2 Rota padrão TS por pares 16:9
 
-Quando o usuário/projeto adotar pares panorâmicos, cada prompt gera exatamente dois slides 4:5 em uma imagem contínua 16:9. Essa preferência explícita prevalece sobre as rotas de panorama único 4:1/8:1. A rota por pares é útil quando se deseja continuidade forte dentro de cada dupla, mantendo liberdade de enquadramento e narrativa entre duplas.
+Como padrão, cada prompt gera exatamente dois slides 4:5 em uma imagem contínua 16:9. Essa preferência explícita prevalece sobre as rotas de panorama único 4:1/8:1. A rota por pares é útil quando se deseja continuidade forte dentro de cada dupla, mantendo liberdade de enquadramento e narrativa entre duplas.
 
 Para Guardian, usar o gabarito de três retângulos documentado para o fatiador:
 - Origem: 2400 × 1350 px (16:9).
@@ -162,9 +162,9 @@ Defina `N` = número de slides, `W` = largura de cada slide e `H` = altura de ca
 Escolha a proporção suportada que maximize a área retida sem deformar. Calcular e documentar o corte com base nas dimensões reais da imagem. Não deixar copy, rostos, produto ou logo na área descartável.
 
 
-### Rota B1 — panorama único 8:1 para dez slides 4:5
+### Rota B1 — alternativa de panorama único 8:1 para dez slides 4:5
 
-Quando o carrossel tiver dez slides 4:5, e o modelo/interface aceitar 8:1, esta é a rota de geração única: **um prompt, uma imagem panorâmica 8:1 e dez recortes iguais**. Não criar dez imagens independentes nem cinco pares separados.
+Usar somente quando o usuário solicitar expressamente uma única origem 8:1 para todo o carrossel: **um prompt, uma imagem panorâmica 8:1 e dez recortes iguais**. Não criar dez imagens independentes nem cinco pares separados.
 
 **Geometria exata (exemplo final 1080 × 1350):**
 - Master: 10.800 × 1.350 px, proporção 8:1.
@@ -195,9 +195,9 @@ Quando o carrossel tiver dez slides 4:5, e o modelo/interface aceitar 8:1, esta 
 
 **Prompt e saída:** declarar explicitamente “one continuous 8:1 panorama for exactly ten 4:5 slides”, dez zonas de 10%, coordenadas das nove emendas, copy de cada slide separada e regras de margem. A unidade de geração no contrato de lote é um único bloco `CARROSSEL`, não dez blocos `POST` nem cinco blocos `PAIR`.
 
-### Rota B2 — panorama único 4:1 para cinco slides 4:5
+### Rota B2 — alternativa de panorama único 4:1 para cinco slides 4:5
 
-Quando o carrossel tiver exatamente cinco slides 4:5 e o modelo/interface aceitar 4:1, esta é a rota de geração única: **um prompt CARROSSEL, uma imagem panorâmica 4:1 e cinco recortes iguais**.
+Usar somente quando o usuário solicitar expressamente uma única origem 4:1 para todo o carrossel: **um prompt CARROSSEL, uma imagem panorâmica 4:1 e cinco recortes iguais**.
 
 **Geometria exata (exemplo final 1080 × 1350):**
 - Master normalizado: 5.400 × 1.350 px, proporção 4:1.
