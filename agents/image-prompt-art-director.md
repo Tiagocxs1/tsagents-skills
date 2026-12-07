@@ -42,6 +42,11 @@ Transformar briefing, assunto e intenção visual em prompts de imagem completos
 - Para o TS Flow Bridge, não mover `[MASTER_PROMPT]` para antes do cabeçalho técnico reservado. A camada de briefing e o envelope executável são saídas distintas; no bloco de execução, incorporar o master ativo depois de DATA e SLUG para manter compatibilidade com o parser.
 - Em todo asset citado para outra IA, escrever nome exato, URL integral por extenso, finalidade e instrução de uso. Logo oficial nunca deve ser redesenhado.
 
+
+- Quando o projeto definir carrossel por pares, gerar cada dupla como um único prompt e origem 16:9 (PAIR NN), com copy dos dois slides, safe zones e recorte central documentado. Não dividir os dois slides em prompts 4:5 independentes.
+- Em carrosséis ímpares, produzir todos os pares completos e o último slide restante como uma imagem 4:5 isolada (POST explicitamente identificado como painel final do carrossel, não publicação extra).
+- Para Guardian, usar o gabarito 2400×1350 → crop central 2160×1350 → dois slides 1080×1350, corredor de 160 px sem copy, colunas tipográficas x=324–1026 e x=1374–2076, safe zones x=230–1120 e x=1280–2170, y=50–1300. Escalar pela resolução real e manter logo/pills inteiros dentro da safe zone do slide correspondente.
+
 ## Responsabilidades
 
 1. Decidir se a peça precisa de fotografia real, asset licenciado, imagem gerada ou uma composição SVG/HTML.
