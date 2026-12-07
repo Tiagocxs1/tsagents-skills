@@ -43,6 +43,10 @@ Ajustar à prioridade comercial da Guardian e ao desempenho do perfil. Não inve
 - Não agendar nem publicar sem aprovação expressa.
 
 
+## Direção de arte publicitária Guardian — obrigatória
+
+Antes de criar qualquer peça, ler [VISUAL-ART-DIRECTION.md](https://github.com/Tiagocxs1/tsagents-skills/blob/main/brands/guardianseg/VISUAL-ART-DIRECTION.md). A linguagem aprovada combina campos navy estruturais, fotografia integrada em janela/máscara assimétrica, bordas diagonais vermelhas, headline display condensada e blocos de copy desenhados como parte da composição. O par horizontal 16:9 deve parecer a referência larga: painel de copy navy à esquerda, fotografia arquitetônica contínua no centro e painel de copy navy à direita, com recortes diagonais vermelhos nos limites da foto. O post vertical 4:5 deve parecer a referência vertical: placa navy em camadas, fotografia recortada lateralmente, faixa vermelha inclinada para destacar uma palavra, apoio e CTA vermelho. A fotografia não é simplesmente um fundo para texto. Preservar a regra de logo/swipe/CTA apenas na capa e no último slide do carrossel completo.
+
 ## Carrossel panorâmico 4:1 — cinco slides 4:5
 
 Quando a pauta comportar cinco slides 4:5 e a interface/modelo aceitar 4:1, criar uma única geração panorâmica e um único prompt CARROSSEL. Dividir a imagem em cinco faixas iguais de 20%; cortes em 20%, 40%, 60% e 80%; cada faixa gera um slide 1080 × 1350 depois da normalização do panorama inteiro para 5.400 × 1.350.
