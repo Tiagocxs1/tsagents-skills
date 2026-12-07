@@ -126,28 +126,6 @@ Attach and use this exact original PNG as a discreet signature. Do not redraw, r
 TYPOGRAPHY AND RESTRICTIONS
 Use the same condensed grotesk display and clean sans-serif support families as the 16:9 pairs. Keep mobile readability. No fake screens, model labels, unapproved claims, watermarks, green, alarm theatrics or hacker clichés.
 
-[MASTER_PROMPT: Direção de campanha publicitária premium sobre segurança de dispositivos conectados; fotografia cinematográfica realista de arquitetura condominial contemporânea da Grande Florianópolis, protagonista tecnológico integrado ao ambiente (roteador sem marca e câmera IP genérica), perspectiva contínua, foreground/midground/background bem definidos, materiais reais como vidro, metal escovado e superfícies minerais, luz ambiente azul-marinho profunda com key light arquitetural quente e reflexos ciano mínimos; vermelho Guardian somente como acento preciso, sem estética de alarme ou hacker. Paleta Guardian #04344C, #CB3033, #506A76, #00FFFF em pequenos acentos e #FFFFFF; nunca usar verde. Tipografia display grotesca condensada forte e apoio sans-serif limpo, alto contraste, sem microtexto. Manter a cena contínua entre os cinco cortes do panorama, sem painéis ou divisores. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar como asset e aplicar o PNG original em pós-produção apenas na capa e no último slide; nunca redesenhar. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-CARROSSEL 001 — Segurança de roteadores e câmeras IoT
-FEED 4:5 | panorama contínuo 4:1 (cinco slides)
-DATA: 2026-12-09
-SLUG: guardian-seguranca-iot-roteador-camera-93-6
-SLIDE 01: "SEU ROTEADOR PODE SER A PORTA DE ENTRADA."
-Apoio: "Roteadores e câmeras concentraram 93,6% dos ataques direcionados a dispositivos IoT observados pela Zscaler."
-Descrição visual: Roteador Wi-Fi realista e sem marca em primeiro plano, câmera IP genérica integrada à arquitetura condominial ao fundo; plano de abertura com profundidade, luz azul-marinho e foco visual no dispositivo conectado.
-SLIDE 02: "ROTEADORES: 69,7%. CÂMERAS: 23,9%."
-Apoio: "Participação nos ataques direcionados a dispositivos IoT analisados pela ThreatLabz."
-Descrição visual: Aproximação visual dos dois dispositivos no mesmo ambiente; mostrar a relação entre roteador e câmera sem telas, interfaces, marcas ou números inventados.
-SLIDE 03: "CONFIGURAÇÕES FRACAS ABREM CAMINHO."
-Apoio: "Senhas padrão, firmware desatualizado e interfaces expostas ampliam o risco."
-Descrição visual: Detalhe de superfície técnica, roteador e cabos organizados, com metáfora visual de configuração e atualização; não exibir senha, painel, interface ou dados.
-SLIDE 04: "UMA CÂMERA CONECTADA TAMBÉM FAZ PARTE DA REDE."
-Apoio: "Um dispositivo comprometido pode afetar a privacidade e a continuidade do monitoramento."
-Descrição visual: Câmera IP genérica integrada discretamente à arquitetura e ao vidro, com foco em privacidade e continuidade visual do mesmo corredor; sem simular instalação real.
-SLIDE 05: "SEGURANÇA COMEÇA NA CONFIGURAÇÃO CERTA."
-Apoio: "Revise credenciais, mantenha atualizações em dia e peça avaliação técnica. Fale com a Guardian."
-Descrição visual: Plano amplo do ambiente condominial contemporâneo, arquitetura conduzindo o olhar para uma área negativa limpa; fechamento com espaço reservado para CTA e logo original.
-============================================================
-
 [MASTER_PROMPT: Família editorial de conscientização em saúde pública, com fotografia conceitual/still life premium, protagonista simbólico único por peça, superfícies foscas azul-marinho, branco e cinza-azulado, fita vermelha como motivo recorrente discreto, luz suave controlada e atmosfera calma, inclusiva e informativa. Evitar estética hospitalar alarmista, imagens de diagnóstico, estigma, julgamentos ou simulação de serviço de saúde da Guardian. Paleta Guardian #04344C, #CB3033, #506A76, branco e ciano quase imperceptível; nunca usar verde. Tipografia display clara com apoio sans-serif confortável, copy central em safe area de Story 9:16. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar discretamente em pós-produção, sem sugerir que a Guardian presta serviços médicos; nunca redesenhar. Referência visual de marca: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
 STORIES 001 — Prevenção ao HIV e ISTs — Informação e prevenção
 STORY 9:16
