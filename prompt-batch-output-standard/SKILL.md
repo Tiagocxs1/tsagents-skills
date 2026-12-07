@@ -16,6 +16,49 @@ O padrão tem duas camadas que não devem ser confundidas:
 
 Antes de entregar qualquer lote de dois ou mais prompts de imagem, ler este arquivo e aplicar também o prompt copiável em [MASTER-PROMPT.md](./MASTER-PROMPT.md). Para um único prompt, usar a mesma estrutura, salvo quando o usuário pedir outro formato.
 
+
+## Direção de arte com múltiplos MASTER_PROMPTs
+
+A direção visual de um lote não deve ser forçada a caber em um único master genérico. Antes de escrever os prompts, classifique as peças por **famílias visuais reais**: conceito, linguagem fotográfica/render, iluminação, paleta, atmosfera, materialidade, tratamento, tipografia e elementos fixos. Formatos iguais não significam necessariamente a mesma família visual; temas diferentes também podem compartilhar um master quando a linguagem de arte é realmente a mesma.
+
+### Como decidir quantos masters usar
+
+- Use **um MASTER_PROMPT por família visual coerente**, não automaticamente um por campanha inteira e nem obrigatoriamente um por peça.
+- Um master pode orientar vários posts/carrosséis quando eles compartilham a mesma linguagem visual. Repita o bloco completo imediatamente acima de cada peça independente, para que cada trecho continue compreensível quando copiado sozinho.
+- Crie outro master quando houver mudança real de linguagem: por exemplo, de fotografia arquitetônica editorial para still life de estúdio, de campanha tecnológica para conteúdo de saúde, ou de Natal acolhedor para retrospectiva institucional.
+- Dentro de uma família, varie protagonista, cena, plano, enquadramento, ângulo, escala, composição e metáfora. O master trava a identidade visual; não transforma todas as peças em cópias do mesmo layout.
+- Não crie masters redundantes só para trocar o assunto, o headline ou a cor de um objeto. Também não reutilize o mesmo master quando luz, fotografia/render, materialidade ou atmosfera forem incompatíveis.
+- A ficha de marca continua soberana. O master não pode inventar serviços, produtos, pessoas, personagens, equipamentos, claims, números ou instalações.
+
+### Conteúdo mínimo de cada MASTER_PROMPT
+
+O campo deve ser autossuficiente e conciso, mas específico: estilo visual/fotográfico ou de render, conceito da família, atmosfera, esquema e qualidade da luz, paleta, materialidade/texturas, tratamento de cor, hierarquia tipográfica, elementos gráficos recorrentes, ritmo/composição e restrições importantes da marca. Descreva o que deve permanecer fixo e o que pode variar entre as peças. Não coloque nele a copy específica de um slide; a copy pertence ao item correspondente.
+
+Quando citar assets ou referências para outra IA, escrever sempre o **nome exato** e a **URL completa por extenso**, além da finalidade e de como o arquivo deve ser usado. Não esconder a URL em hiperlink. Exemplo: `guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — inserir o PNG original em pós-produção; não redesenhar.`
+
+### Estrutura criativa solicitada pelo Flow
+
+Quando a saída for um briefing/ideação estruturada para uma IA geradora de conteúdo, usar o formato abaixo para **cada post ou carrossel**, com o MASTER_PROMPT imediatamente acima da respectiva peça:
+
+```text
+[MASTER_PROMPT: <direção visual completa e específica para esta família visual>]
+
+CARROSSEL 001 — <NOME DO POST / TÍTULO DA CAMPANHA>
+FEED 4:5
+
+SLIDE 01: "<TEXTO EXATO>"
+Descrição visual: <composição, protagonista, ambiente, luz, materiais e enquadramento específicos do slide>
+
+SLIDE 02: "<TEXTO EXATO>"
+Descrição visual: <composição e cena específicas do slide>
+
+============================================================
+```
+
+Para post estático, usar `POST 001 — <TÍTULO>`, `FEED 4:5` e um único `SLIDE 01`. Para Stories, usar `STORIES 001 — <TÍTULO>`, `STORY 9:16` e um único `FRAME 01` com sua copy e descrição visual. Se o carrossel for gerado como panorama, declarar no campo de formato a proporção de publicação (por exemplo, FEED 4:5) e a origem contínua (por exemplo, panorama 4:1), sem confundir o canvas de geração com o formato de cada slide.
+
+**Importante — briefing versus parser:** essa estrutura é a camada criativa legível pelo Flow e por agentes de conteúdo. Ela não substitui nem altera o envelope técnico do TS Flow Bridge definido abaixo. Quando a automação/parser for o destino, entregar também os blocos executáveis no contrato de parsing existente; inserir o texto `[MASTER_PROMPT: ...]` antes do cabeçalho técnico pode quebrar leitores que esperam POST/CARROSSEL/PAIR/STORIES imediatamente após o divisor. No prompt executável, incorporar a direção ativa como seção de direção visual depois de DATA e SLUG, mantendo a primeira frase em inglês como declaração de formato.
+
 ## Contrato de parsing
 
 Cada bloco tem esta ordem exata:
