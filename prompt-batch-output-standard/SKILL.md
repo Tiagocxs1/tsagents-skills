@@ -115,9 +115,9 @@ Declarar dez faixas de largura idêntica (10% cada), linhas de corte em 10%, 20%
 
 A palavra-chave STORIES é o identificador de parsing para a entrega estática vertical 9:16 de Stories e criativos verticais destinados a Reels. Não confundir capa estática com vídeo completo; adaptar o conteúdo ao tipo de mídia realmente solicitado.
 
-## Fluxo de carrossel por pares 16:9
+## Fluxo padrão TS de carrossel por pares 16:9
 
-Quando o projeto ou usuário definir geração por pares, cada prompt 16:9 deve conter exatamente dois slides 4:5, lado a lado em uma única imagem contínua. A unidade de geração é PAIR 01, PAIR 02 etc., não dois prompts individuais de slide. Não transformar um carrossel panorâmico em uma lista de imagens 4:5 independentes.
+Como padrão, cada prompt 16:9 deve conter exatamente dois slides 4:5, lado a lado em uma única imagem contínua. A unidade de geração é PAIR 01, PAIR 02 etc., não dois prompts individuais de slide. Não transformar um carrossel panorâmico em uma lista de imagens 4:5 independentes.
 
 - Um par gera uma única origem 16:9; o fatiador faz crop central para proporção 8:5 e divide em duas metades 4:5. Para Guardian, usar a geometria validada abaixo, escalada pelas dimensões reais do arquivo.
 - Guardian, origem de referência: 2400 × 1350 px. Crop central retido: 2160 × 1350 px (descartar 120 px de cada lado). Dividir o crop em duas imagens 1080 × 1350 px; seam em x=1200 na origem.
@@ -126,7 +126,7 @@ Quando o projeto ou usuário definir geração por pares, cada prompt 16:9 deve 
 - A imagem precisa continuar naturalmente através do centro; não desenhar divisores, gutters, molduras, guias ou áreas vazias. Cada lado precisa funcionar como slide independente, mas pertence à mesma cena.
 - Aplicar navegação pela posição global: somente slide 1 do carrossel recebe logo + “ARRASTE PARA O LADO →”; somente o último slide global recebe logo + CTA comercial; slides intermediários, inclusive os primeiros de um novo par, não recebem elementos de capa ou encerramento.
 - Quantidade ímpar: gerar pares completos até o penúltimo slide e gerar o último slide restante como uma imagem Feed 4:5 única, identificada como painel final do mesmo carrossel. Não inventar ou duplicar um slide para completar o par. Exemplo: carrossel de cinco slides = PAIR 01 (slides 1–2), PAIR 02 (slides 3–4), POST 001 (slide 5 final 4:5). O bloco POST deve indicar explicitamente que não é uma publicação adicional.
-- Usar panoramas únicos 4:1 ou 8:1 somente quando o usuário/projeto pedir uma única imagem contínua de cinco/dez slides, em vez da rota por pares.
+- Usar panoramas únicos 4:1 ou 8:1 somente quando o usuário pedir expressamente uma única imagem contínua de cinco/dez slides, em vez da rota por pares.
 
 Para execução, declarar a origem 16:9 separadamente do crop 8:5 retido e aplicar o fatiador do projeto com duas saídas 1080 × 1350. Não fixar coordenadas absolutas quando a resolução real for diferente; calcular pelo raster efetivo. A geometria Guardian acima é específica desse projeto e não deve ser copiada para outra marca sem verificar o fatiador e suas safe zones.
 
@@ -179,7 +179,7 @@ Para execução, declarar a origem 16:9 separadamente do crop 8:5 retido e aplic
 
 ## Carrosséis com mais de dois slides
 
-Quando o usuário/projeto escolher a rota por pares, usar PAIR 16:9 mesmo para cinco ou dez slides; a preferência por origem 4:1/8:1 só se aplica quando for solicitada uma única imagem panorâmica contínua. Em ambas as rotas, proteger copy, rostos, produtos, logos e CTA das linhas de corte; permitir que cenário e grafismos atravessem as emendas e validar cada slide isoladamente e em sequência. Para outras quantidades de slides, calcular a proporção-alvo e usar origem compatível ou pares PAIR 16:9. Repetir DATA e SLUG em todos os pares; cada par declara posição e slides produzidos. O primeiro slide geral é a capa; o último é o encerramento. Nunca criar mosaico ou contact sheet.
+Por padrão, usar PAIR 16:9 para carrosséis com mais de dois slides: cada par cobre dois slides consecutivos. A rota de origem única 4:1/8:1 é exceção e só pode ser usada quando o usuário solicitar expressamente uma única imagem panorâmica contínua. Em ambas as rotas, proteger copy, rostos, produtos, logos e CTA das linhas de corte; permitir que cenário e grafismos atravessem as emendas e validar cada slide isoladamente e em sequência. Para outras quantidades de slides, calcular a proporção-alvo e usar origem compatível ou pares PAIR 16:9. Repetir DATA e SLUG em todos os pares; cada par declara posição e slides produzidos. O primeiro slide geral é a capa; o último é o encerramento. Nunca criar mosaico ou contact sheet.
 
 
 ## Campanhas sazonais e coleções globais
