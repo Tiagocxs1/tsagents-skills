@@ -31,9 +31,9 @@
 ### Como executar no Google Flow
 
 1. Abrir a caixa de prompt padrão, selecionar manualmente **Imagem** e **Nano Banana 2.1**. Não deixar o Agent escolher outro modelo.
-2. Usar 4:1 para o único panorama do carrossel, 4:5 para os posts e 9:16 para cada Story.
+2. Para o carrossel IoT, gerar duas origens 16:9 (slides 1–2 e 3–4) e uma imagem 4:5 isolada para o slide final 5. Usar 4:5 para posts estáticos e 9:16 para cada Story.
 3. Gerar uma imagem por bloco. Não pedir mosaicos, contact sheets ou várias peças dentro da mesma imagem.
-4. Para o carrossel, gerar o panorama 4:1 como uma cena contínua. Normalizar o master inteiro para 5.400 × 1.350 e só então dividir em cinco faixas de 20%, exportando cada slide em 1080 × 1350. Não deformar nem redimensionar cada faixa isoladamente.
+4. Para cada par do carrossel, gerar uma imagem contínua 16:9 (2400 × 1350 como referência), fazer crop central 2160 × 1350 e dividir em dois slides 1080 × 1350. Respeitar as safe zones e o corredor central descritos nos prompts. O slide 5 final é gerado isoladamente em 4:5. Não deformar nem esticar.
 5. Aplicar o PNG original do logo em pós-produção e revisar a arte renderizada em tamanho real, no celular e na sequência completa.
 6. Corrigir qualquer erro de texto, corte, margem, logo, anatomia, perspectiva, material, luz ou contraste antes da aprovação.
 
@@ -66,56 +66,119 @@
 4. Câmera de segurança em um ambiente condominial conectado. Texto explica que o comprometimento de um dispositivo pode afetar a privacidade e a continuidade do monitoramento.
 5. Ambiente de segurança eletrônica com mensagem sobre configuração e atualização. Texto orienta revisar credenciais e buscar avaliação técnica, com assinatura Guardian e CTA.
 
-### Prompt único — panorama 4:1
+### Prompts em pares 16:9 — slides 1–4 em duas origens; slide 5 final 4:5
 
+O carrossel tem cinco slides. Para obedecer ao fluxo de geração por duplas, serão usadas duas imagens 16:9, cada uma gerando exatamente dois slides 4:5, mais uma imagem 4:5 isolada para o slide final. Não gerar cada slide separadamente e não criar um sexto slide para fechar a dupla.
+
+[MASTER_PROMPT: Premium connected-device security campaign for Guardian Seg, using cinematic commercial photography in a believable contemporary condominium environment in Florianópolis / Greater Florianópolis. Build coherent architectural depth with a realistic unbranded Wi-Fi router and a discreet generic IP camera integrated into the environment; no fake brand/model, screen, dashboard, user interface or invented technical feature. Deep navy #04344C ambient fill, Guardian red #CB3033 as a precise accent only, blue-grey #506A76, white #FFFFFF and tiny cyan #00FFFF reflections; never green. Tactile brushed metal, glass, mineral surfaces, realistic cable routing, natural scale and controlled warm architectural key light. Premium condensed grotesk display typography with clean sans-serif supporting copy, manually controlled line breaks and generous mobile readability. Visual tone: credible, sophisticated and calm, never hacker-movie or fear-based. Vary scene and framing between pairs while preserving the same campaign image language. Logo asset: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — attach exact original PNG; insert only on slide 1 and slide 5, preferably as a post-production layer, never redraw. Visual reference: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
 ============================================================
-CARROSSEL 001
+PAIR 01 — Segurança de roteadores e câmeras IoT | slides 01–02
 DATA: 2026-12-09
 SLUG: guardian-seguranca-iot-roteador-camera-93-6
 
-Create one finished continuous 4:1 horizontal panorama advertising image for an Instagram Carousel of exactly five 4:5 slides.
-The single source image must be normalized to 5,400 × 1,350 pixels and divided into five equal vertical bands of 20% each, with final slides of 1080 × 1350 pixels. The cut coordinates are 20%, 40%, 60%, and 80%. Preserve at least 2.0% of each final slide's width as clear lateral breathing room on both sides. Do not stretch or separately resize the bands.
+Create one finished continuous 16:9 horizontal panorama advertising image for a 2-slide Instagram Carousel.
+SOURCE AND SLICING GEOMETRY
+Generate one continuous horizontal 16:9 source image, reference canvas 2400 × 1350 px. The slicer must retain the central 2160 × 1350 crop (source x=120–2280; discard the outer 120 px on each side) and split it at x=1200 into two final 1080 × 1350 px slides. The source is 16:9; the retained crop is 8:5. Do not confuse them.
 
-CAMPAIGN CONCEPT
-Create a premium, high-impact photographic advertising campaign about connected-device security for Guardian Seg. The complete 4:1 canvas is ONE uninterrupted cinematic environment, not five panels, cards, frames, posters or separate scenes. Use a single believable contemporary condominium environment in Florianópolis / Greater Florianópolis: a refined service corridor that opens visually toward a residential interior, with a realistic unbranded Wi-Fi router in the foreground and a discreet generic IP security camera integrated into the architecture farther back. Neither device may show a fake brand, model number, user interface or invented technical feature. The devices are illustrative, not a real Guardian installation or client case.
+GUARDIAN SAFE AREAS — INVISIBLE ONLY
+- Left slide safe zone: source x=230–1120, y=50–1300.
+- Right slide safe zone: source x=1280–2170, y=50–1300.
+- Maximum text column: left x=324–1026; right x=1374–2076 (702 px maximum width).
+- Central no-copy corridor: x=1120–1280, exactly 80 px on each side of the x=1200 seam.
+- Keep all headlines, supporting lines, logo, navigation pills and essential graphic elements away from the seam and discarded outer bleed.
+- For other output sizes, scale coordinates proportionally: crop x=5%–95%; left copy x=13.5%–42.75%; right copy x=57.25%–86.5%; seam exclusion x=46.6667%–53.3333%; safe vertical range y=3.7037%–96.2963%.
+- The architecture, light, materials and background continue through the seam. Never draw a divider, frame, gutter, guide, crop mark, blank strip or two separate cards.
+- Fatiador: --slides 2 --slide-width 1080 --slide-height 1350 --fit cover. Validate actual raster dimensions; never stretch.
 
-The same camera viewpoint, architectural perspective, surfaces, light direction, color grade, depth and photographic world must continue naturally through all five crop zones. The composition may reveal more details as the eye moves from left to right, but it must never look like five different backgrounds. Keep the environment and visual texture continuous through every cut line. Do not draw separators, gutters, borders, frames, crop marks, blank corridors or panel edges. No duplicated or mirrored objects.
+CAMPAIGN SCENE
+Use a refined condominium service corridor opening toward a residential interior. Router in foreground, camera deeper in the architecture, realistic cable routing, brushed metal and glass, cool navy ambient light with a warm architectural key light and very small cyan reflections.
+Use one shared camera viewpoint and one continuous architectural environment across both crop halves. The result must be one panoramic commercial photograph, never two cards, separate posters, a split screen or a collage.
 
-VISUAL DIRECTION
-Create commercial photography with a clear foreground / midground / background hierarchy, tactile wall and brushed-metal surfaces, realistic cable routing, restrained reflections and precise natural scale. Use a deliberate cinematic practical-light setup: cool deep-navy ambient fill, a controlled warm architectural key light and a few very small cyan reflections to guide the eye. Use red only as a precise Guardian accent, never as an alarm or emergency effect. The scene must feel sophisticated, credible and relevant to a condominium manager or property owner, not like a hacker movie.
+LEFT CROP — SLIDE 01 OF 05
+Headline (exact Brazilian Portuguese): “SEU ROTEADOR PODE SER A PORTA DE ENTRADA.”
+Supporting copy (exact): “Roteadores e câmeras concentraram 93,6% dos ataques direcionados a dispositivos IoT observados pela Zscaler.”
+Visual direction: Feature the realistic unbranded Wi-Fi router as the foreground hero, with the generic IP camera visible farther back in the same condominium environment. Strong opening composition, clear hierarchy and a clean place for the original logo.
+This is the first slide of the full carousel. Include the original Guardian logo and one clear navigation pill reading “ARRASTE PARA O LADO →”, fully inside the left safe zone.
 
-BRAND LOCK
-Use only Guardian colors: deep navy #04344C, Guardian red #CB3033, blue-grey #506A76, small cyan accents #00FFFF, and white #FFFFFF. Absolutely no green. Use one consistent display type family: a premium condensed grotesk with strong weight and compact but readable leading; pair it with a clean sans-serif for supporting copy. Build the typography into the composition as designed advertising, not as generic floating labels. Maintain readable contrast and manually controlled line breaks.
+RIGHT CROP — SLIDE 02 OF 05
+Headline (exact Brazilian Portuguese): “ROTEADORES: 69,7%. CÂMERAS: 23,9%.”
+Supporting copy (exact): “Participação nos ataques direcionados a dispositivos IoT analisados pela ThreatLabz.”
+Visual direction: Continue the same corridor and perspective, shifting visual attention toward the generic IP camera and its place in the connected environment.
+This is an intermediate slide. No logo, swipe button, CTA pill or closing signature.
 
-FIVE CROP ZONES — EXACT PORTUGUESE COPY
-Zone 1 is the overall cover. Include the Guardian logo only here, plus one legible swipe pill reading “ARRASTE PARA O LADO →”. Render exactly:
-Headline: “SEU ROTEADOR PODE SER A PORTA DE ENTRADA.”
-Supporting copy: “Roteadores e câmeras concentraram 93,6% dos ataques direcionados a dispositivos IoT observados pela Zscaler.”
-Keep every character, logo and pill fully inside zone 1, away from its crop edges.
+BRAND AND TYPOGRAPHY
+Use only #04344C, #CB3033, #506A76, #FFFFFF and tiny #00FFFF accents. No green. Use the same premium condensed grotesk display and clean sans-serif across the campaign, with fixed hierarchy and readable line breaks. Render each copy line exactly once. Do not invent labels, model names, statistics, security alerts, software screens or technical features. No fearmongering.
 
-Zone 2 is an intermediate slide. No logo, no swipe cue, no closing CTA. Render exactly:
-Headline: “ROTEADORES: 69,7%. CÂMERAS: 23,9%.”
-Supporting copy: “Participação nos ataques direcionados a dispositivos IoT analisados pela ThreatLabz.”
-Make the percentages and their meaning visually clear without inventing any additional statistic.
+LOGO ASSET
+guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png
+Attach this exact PNG. Do not redraw, retype, recolor, stylize, distort or approximate it. If exact rendering is unreliable, reserve the correct area and place the original PNG in post-production.
 
-Zone 3 is an intermediate slide. No logo, no swipe cue, no closing CTA. Render exactly:
-Headline: “CONFIGURAÇÕES FRACAS ABREM CAMINHO.”
-Supporting copy: “Senhas padrão, firmware desatualizado e interfaces expostas ampliam o risco.”
+[MASTER_PROMPT: Premium connected-device security campaign for Guardian Seg, using cinematic commercial photography in a believable contemporary condominium environment in Florianópolis / Greater Florianópolis. Build coherent architectural depth with a realistic unbranded Wi-Fi router and a discreet generic IP camera integrated into the environment; no fake brand/model, screen, dashboard, user interface or invented technical feature. Deep navy #04344C ambient fill, Guardian red #CB3033 as a precise accent only, blue-grey #506A76, white #FFFFFF and tiny cyan #00FFFF reflections; never green. Tactile brushed metal, glass, mineral surfaces, realistic cable routing, natural scale and controlled warm architectural key light. Premium condensed grotesk display typography with clean sans-serif supporting copy, manually controlled line breaks and generous mobile readability. Visual tone: credible, sophisticated and calm, never hacker-movie or fear-based. Vary scene and framing between pairs while preserving the same campaign image language. Logo asset: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — attach exact original PNG; insert only on slide 1 and slide 5, preferably as a post-production layer, never redraw. Visual reference: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
+============================================================
+PAIR 02 — Segurança de roteadores e câmeras IoT | slides 03–04
+DATA: 2026-12-09
+SLUG: guardian-seguranca-iot-roteador-camera-93-6
 
-Zone 4 is an intermediate slide. No logo, no swipe cue, no closing CTA. Render exactly:
-Headline: “UMA CÂMERA CONECTADA TAMBÉM FAZ PARTE DA REDE.”
-Supporting copy: “Um dispositivo comprometido pode afetar a privacidade e a continuidade do monitoramento.”
+Create one finished continuous 16:9 horizontal panorama advertising image for a 2-slide Instagram Carousel.
+SOURCE AND SLICING GEOMETRY
+Generate one continuous horizontal 16:9 source image, reference canvas 2400 × 1350 px. The slicer must retain the central 2160 × 1350 crop (source x=120–2280; discard the outer 120 px on each side) and split it at x=1200 into two final 1080 × 1350 px slides. The source is 16:9; the retained crop is 8:5. Do not confuse them.
 
-Zone 5 is the overall closing slide. Include the Guardian logo only here and a clear commercial CTA pill reading “FALE COM A GUARDIAN”. Render exactly:
+GUARDIAN SAFE AREAS — INVISIBLE ONLY
+- Left slide safe zone: source x=230–1120, y=50–1300.
+- Right slide safe zone: source x=1280–2170, y=50–1300.
+- Maximum text column: left x=324–1026; right x=1374–2076 (702 px maximum width).
+- Central no-copy corridor: x=1120–1280, exactly 80 px on each side of the x=1200 seam.
+- Keep all headlines, supporting lines, logo, navigation pills and essential graphic elements away from the seam and discarded outer bleed.
+- For other output sizes, scale coordinates proportionally: crop x=5%–95%; left copy x=13.5%–42.75%; right copy x=57.25%–86.5%; seam exclusion x=46.6667%–53.3333%; safe vertical range y=3.7037%–96.2963%.
+- The architecture, light, materials and background continue through the seam. Never draw a divider, frame, gutter, guide, crop mark, blank strip or two separate cards.
+- Fatiador: --slides 2 --slide-width 1080 --slide-height 1350 --fit cover. Validate actual raster dimensions; never stretch.
+
+CAMPAIGN SCENE
+Use a continuous close architectural composition that links a carefully configured unbranded router and a generic IP camera in the same condominium environment. Keep realistic surfaces and cable details, controlled reflections and a subtle progression from device settings to camera privacy. No actual interface, no legible settings, no invented brand or model.
+Use one shared camera viewpoint and one continuous architectural environment across both crop halves. The result must be one panoramic commercial photograph, never two cards, separate posters, a split screen or a collage.
+
+LEFT CROP — SLIDE 03 OF 05
+Headline (exact Brazilian Portuguese): “CONFIGURAÇÕES FRACAS ABREM CAMINHO.”
+Supporting copy (exact): “Senhas padrão, firmware desatualizado e interfaces expostas ampliam o risco.”
+Visual direction: Show the router and camera within the same network environment, emphasizing the relationship between devices without adding screens, interfaces or unsupported statistics.
+This is an intermediate slide. No logo, swipe button, CTA pill or closing signature.
+
+RIGHT CROP — SLIDE 04 OF 05
+Headline (exact Brazilian Portuguese): “UMA CÂMERA CONECTADA TAMBÉM FAZ PARTE DA REDE.”
+Supporting copy (exact): “Um dispositivo comprometido pode afetar a privacidade e a continuidade do monitoramento.”
+Visual direction: Continue the same local environment while emphasizing the camera as a connected device and the privacy/monitoring implications.
+This is an intermediate slide. No logo, swipe button, CTA pill or closing signature.
+
+BRAND AND TYPOGRAPHY
+Use only #04344C, #CB3033, #506A76, #FFFFFF and tiny #00FFFF accents. No green. Use the same premium condensed grotesk display and clean sans-serif across the campaign, with fixed hierarchy and readable line breaks. Render each copy line exactly once. Do not invent labels, model names, statistics, security alerts, software screens or technical features. No fearmongering.
+
+LOGO ASSET
+guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png
+Attach this exact PNG. Do not redraw, retype, recolor, stylize, distort or approximate it. If exact rendering is unreliable, reserve the correct area and place the original PNG in post-production.
+
+[MASTER_PROMPT: Premium connected-device security campaign for Guardian Seg, using cinematic commercial photography in a believable contemporary condominium environment in Florianópolis / Greater Florianópolis. Build coherent architectural depth with a realistic unbranded Wi-Fi router and a discreet generic IP camera integrated into the environment; no fake brand/model, screen, dashboard, user interface or invented technical feature. Deep navy #04344C ambient fill, Guardian red #CB3033 as a precise accent only, blue-grey #506A76, white #FFFFFF and tiny cyan #00FFFF reflections; never green. Tactile brushed metal, glass, mineral surfaces, realistic cable routing, natural scale and controlled warm architectural key light. Premium condensed grotesk display typography with clean sans-serif supporting copy, manually controlled line breaks and generous mobile readability. Visual tone: credible, sophisticated and calm, never hacker-movie or fear-based. Vary scene and framing between pairs while preserving the same campaign image language. Logo asset: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — attach exact original PNG; insert only on slide 1 and slide 5, preferably as a post-production layer, never redraw. Visual reference: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
+============================================================
+POST 001 — Segurança de roteadores e câmeras IoT | slide 05 final do carrossel (não é post adicional)
+DATA: 2026-12-09
+SLUG: guardian-seguranca-iot-roteador-camera-93-6
+
+Create one finished premium advertising image as a single vertical 4:5 Instagram Feed slide. Canvas: 1080 × 1350 pixels.
+This image is SLIDE 05 OF 05 — the final panel of the existing carousel, not an additional independent publication.
+
+VISUAL SCENE
+Show a refined contemporary condominium environment in Florianópolis / Greater Florianópolis, with an unbranded router and generic IP security camera integrated naturally into the architecture. Use one strong protagonist, realistic materials, controlled warm architectural key light, deep navy shadow and restrained red accent. Leave generous space for the final message.
+
+EXACT PORTUGUESE COPY
 Headline: “SEGURANÇA COMEÇA NA CONFIGURAÇÃO CERTA.”
 Supporting copy: “Revise credenciais, mantenha atualizações em dia e peça avaliação técnica. Fale com a Guardian.”
-The closing CTA must remain distinct from the supporting sentence.
+Add a separate, clearly legible commercial CTA pill reading “FALE COM A GUARDIAN”. Keep headline, supporting line, logo and CTA within 8% lateral and vertical safe margins. Keep CTA distinct from supporting copy.
 
-LOGO HANDLING
-Use the attached original Guardian PNG only as a reference for brand identity. Do not redraw, typeset, stylize, recolor, distort or approximate the logo. Leave a clean, correctly proportioned signature area on zones 1 and 5; apply the exact original PNG as a separate post-production layer if the model cannot preserve it perfectly. No Guardian logo on zones 2–4.
+LOGO ASSET
+guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png
+Attach the exact original PNG and place it as a discreet signature. Never redraw, retype, recolor, stylize, distort or approximate it; use post-production if necessary.
 
-TEXT AND SAFETY
-Every Portuguese copy line above must appear exactly once, with its accents and punctuation. Do not add any other readable text, fake numbers, fake software UI, watermarks, fake security alerts, padlocks, hooded attackers, exaggerated danger effects or equipment labels. No fearmongering and no promise of total security. Keep all essential text, the router, camera, logo and CTA away from the four crop boundaries. The artwork must read clearly as a polished Instagram advertising carousel on a phone.
+TYPOGRAPHY AND RESTRICTIONS
+Use the same condensed grotesk display and clean sans-serif support as the two panorama pairs. Keep text readable on mobile. Do not add other statistics, brand/model numbers, interfaces, watermarks or claims. No green, no fearmongering, no hacker clichés.
 
 ## 2. Série de 10 Stories — prevenção ao HIV, AIDS e ISTs
 
