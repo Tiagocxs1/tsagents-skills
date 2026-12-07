@@ -39,6 +39,27 @@ Quando o usuário indicar Google Flow/Nano Banana 2.1, gerar a imagem no própri
 
 Nano Banana 2.1 documenta as proporções `1:1`, `3:2`, `2:3`, `3:4`, `1:4`, `4:1`, `4:3`, `4:5`, `5:4`, `1:8`, `8:1`, `9:16`, `16:9` e `21:9`, além de resoluções 1K, 2K e 4K. **8:5 não consta na lista documentada.** A lista visível no Flow prevalece; não presumir que aceita proporções arbitrárias.
 
+
+## 1.2 Rota por pares 16:9 — usar quando definida pelo projeto
+
+Quando o usuário/projeto adotar pares panorâmicos, cada prompt gera exatamente dois slides 4:5 em uma imagem contínua 16:9. Essa preferência explícita prevalece sobre as rotas de panorama único 4:1/8:1. A rota por pares é útil quando se deseja continuidade forte dentro de cada dupla, mantendo liberdade de enquadramento e narrativa entre duplas.
+
+Para Guardian, usar o gabarito de três retângulos documentado para o fatiador:
+- Origem: 2400 × 1350 px (16:9).
+- Crop final central: 2160 × 1350 px, x=120–2280 e y=0–1350; os 120 px externos de cada lado são sangria descartável.
+- Slide esquerdo: x=120–1200; slide direito: x=1200–2280; cada um resulta em 1080 × 1350 px.
+- Safe zone esquerda: x=230–1120, y=50–1300; direita: x=1280–2170, y=50–1300.
+- Coluna máxima de texto: x=324–1026 (esquerda) e x=1374–2076 (direita), no máximo 702 px de largura.
+- Corredor central sem copy: x=1120–1280, 80 px para cada lado da emenda x=1200. Não criar vazio visual; a cena continua normalmente.
+- Logo e pills de navegação/CTA ficam inteiros dentro da safe zone do slide a que pertencem; headlines, apoios e CTA respeitam a coluna tipográfica máxima.
+- Em outra resolução, escalar os limites proporcionalmente ou usar os percentuais: crop x=5%–95%; safe zones x=9,5833%–46,6667% e x=53,3333%–90,4167%; colunas de copy x=13,5%–42,75% e x=57,25%–86,5%; corredor sem copy x=46,6667%–53,3333%; y=3,7037%–96,2963%.
+
+Quantidade ímpar: para cinco slides, gerar Pair 1 (1–2), Pair 2 (3–4) e o slide 5 em uma imagem individual 4:5. Para sete slides, gerar três pares e um último 4:5. Não acrescentar, duplicar nem eliminar slide para fechar pares.
+
+Navegação e identidade: somente slide 1 geral recebe logo + “Arraste para o lado →”; somente último slide global recebe logo + CTA aprovado. Não reiniciar logo, swipe ou CTA no início de novos pares.
+
+Fatiamento: usar o script/workflow do projeto em modo --slides 2 --slide-width 1080 --slide-height 1350 --fit cover. Validar dimensões raster e manifesto após o crop central; não esticar. Revisar primeiro um par piloto, incluindo ambos os recortes isoladamente, a emenda e safe zones, antes de processar o lote. Esta geometria Guardian não deve ser transferida a outras marcas sem verificar seu fatiador.
+
 ### Rota A — quatro panoramas em pares para um carrossel de oito slides
 
 Esta é a rota recomendada quando o briefing pede oito slides com variedade visual e continuidade espacial apenas entre cada par.
