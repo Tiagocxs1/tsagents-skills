@@ -11,8 +11,8 @@ Além dos dez lotes semanais, foi preparado um pacote sazonal e educativo separa
 - 1 carrossel de cinco slides sobre segurança de roteadores e câmeras IoT.
 - 15 alternativas de posts de Feed: cinco para Natal, cinco para retrospectiva e cinco para Ano Novo.
 - 25 Stories individuais: dez sobre prevenção ao HIV/ISTs, cinco de Natal, cinco de retrospectiva e cinco de Ano Novo.
-- 41 prompts em inglês, cada um em bloco independente no padrão TS Flow, com copy visível em PT-BR.
-- 41 briefings estruturados no formato solicitado pelo Google Flow, com 5 famílias de MASTER_PROMPT e descrição visual individual por slide/frame: https://github.com/Tiagocxs1/tsagents-skills/blob/main/brands/guardianseg/content/producao/campanha-especial-2026-12-briefs-flow.md
+- 43 unidades de geração para Google Flow: 2 pares 16:9 + 1 painel final 4:5 do carrossel IoT, além de 15 posts sazonais e 25 Stories.
+- 43 briefings estruturados no formato solicitado pelo Google Flow, com 5 famílias de MASTER_PROMPT e descrição visual individual por slide/frame: https://github.com/Tiagocxs1/tsagents-skills/blob/main/brands/guardianseg/content/producao/campanha-especial-2026-12-briefs-flow.md
 - Legendas, termos de Social SEO, interações sugeridas e alt texts provisórios.
 
 As cinco alternativas por data e formato são opções de seleção, não publicações cumulativas. As imagens ainda precisam ser geradas, revisadas e aprovadas. Este pacote não foi agendado nem publicado.
@@ -23,7 +23,7 @@ As cinco alternativas por data e formato são opções de seleção, não public
 - **350 slides** com headline, apoio e direção de imagem.
 - **70 legendas** completas.
 - **70 Stories** de um frame, com copy e interação sugerida.
-- **700 prompts de carrossel em blocos copiáveis:** 350 blocos para ChatGPT Images e 350 para Google Flow / Nano Banana Pro. Cada carrossel tem exatamente dois campos de prompt: um único bloco contendo os cinco slides para ChatGPT e outro único bloco contendo os mesmos cinco slides para Flow. Os prompts dos 70 Stories permanecem em campos separados por modelo (140 blocos). São rotas alternativas; escolha apenas um gerador por peça.
+- **Observação sobre o acervo anterior:** os 700 prompts já existentes nos dez lotes foram escritos no formato antigo (blocos por slide agrupados por modelo). Para qualquer pacote migrado para a rota por pares, não os use como instrução de geração: use os briefings estruturados 16:9 correspondentes. A semana 30/11–06/12 e a campanha especial IoT já foram convertidas. A regra nova para futuros carrosséis é: duas telas 4:5 por origem 16:9; se a quantidade de slides for ímpar, o último slide é uma imagem 4:5 isolada.
 - Arquivos divididos em **10 lotes semanais**, para facilitar a execução, revisão e substituição de peças.
 
 ## Arquivos por semana
