@@ -4,6 +4,8 @@
 
 **Briefings estruturados para o Flow (múltiplos MASTER_PROMPTs por família visual):** https://github.com/Tiagocxs1/tsagents-skills/blob/main/brands/guardianseg/content/producao/campanha-especial-2026-12-briefs-flow.md
 
+**Direção visual corrigida em 07/12/2026:** usar o sistema de composição publicitária Guardian em https://github.com/Tiagocxs1/tsagents-skills/blob/main/brands/guardianseg/VISUAL-ART-DIRECTION.md. Os briefings executáveis já receberam a correção nos 43 MASTER_PROMPTs: navy estrutural, janela fotográfica assimétrica, máscaras diagonais vermelhas, headlines condensadas de alto impacto e CTA contextual. Não executar como fotografia full bleed com texto sobreposto.
+
 ## Escopo
 
 | Entrega | Quantidade | Data sugerida |
@@ -23,7 +25,7 @@
 - **Proibição:** não usar verde.
 - **Tom:** profissional, claro, próximo e tecnicamente confiável. Evitar alarmismo, medo, promessas absolutas e imagens clichês de segurança.
 - **Logo oficial:** [guardian-logo-original.png — arquivo original no repositório Guardian](https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png). Anexar esse PNG como referência de marca no Flow. Para máxima fidelidade, inserir o arquivo original numa camada separada depois da geração; nunca aceitar logo redesenhado, reescrito, recolorido ou deformado.
-- **Estilo de referência:** [Guardian Carousel v8 — guia, prompts e revisão](https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8). Manter fotografia publicitária com protagonista claro, textura realista, luz controlada, headlines display de alto impacto, apoio legível e variedade deliberada de composição.
+- **Estilo de referência:** [Sistema de Direção de Arte Publicitária Guardian](https://github.com/Tiagocxs1/tsagents-skills/blob/main/brands/guardianseg/VISUAL-ART-DIRECTION.md) e [Guardian Carousel v8 — guia, prompts e revisão](https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8). Usar campos navy, fotografia em janela recortada, diagonais/blocos vermelhos, headline condensada e hierarquia editorial publicitária; não aceitar foto full bleed com texto simples por cima.
 - **Regra do carrossel:** logo + “ARRASTE PARA O LADO →” somente na capa; logo + CTA somente no último slide; nenhum logo, swipe ou CTA final nos slides intermediários.
 - **Peças estáticas individuais:** aplicar o logo oficial pequeno e subordinado à mensagem, sempre dentro da safe area.
 - **Stories:** gerar apenas a arte-base. Enquetes, quizzes, caixas e stickers de link devem ser adicionados nativamente no Instagram; não pedir ao gerador que desenhe controles falsos.
