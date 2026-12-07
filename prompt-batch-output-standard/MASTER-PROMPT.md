@@ -12,6 +12,29 @@ Sempre que eu solicitar imagens para campanhas, posts, carrosséis, Stories ou l
 REGRA CENTRAL:
 O envelope externo (divisor, cabeçalho, DATA, SLUG e declaração do formato) é universal e imutável. O conteúdo do prompt deve ser adaptado à marca, briefing, direção de arte e modelo de destino. Não confunda padronização de saída com repetição da mesma arte.
 
+REGRA DE DIREÇÃO VISUAL — MÚLTIPLOS MASTER_PROMPTs:
+Antes de gerar um lote, agrupe as peças por famílias visuais reais. Use um master por família coerente, não um único master genérico para toda a campanha e não um master diferente sem necessidade para cada assunto. Peças com o mesmo estilo fotográfico/render, iluminação, atmosfera, materialidade, tratamento, paleta e tipografia podem compartilhar o master. Quando a gramática visual mudar, crie outro master. Repita o bloco completo imediatamente acima de cada CARROSSEL, POST ou STORIES independente no briefing estruturado, para que cada item possa ser copiado sozinho. O master fixa a linguagem visual compartilhada; não fixa a mesma cena ou layout: cada slide/frame deve ter copy, protagonista, composição, enquadramento e descrição visual próprios.
+
+FORMATO DO BRIEFING VISUAL ESTRUTURADO PARA O FLOW:
+[MASTER_PROMPT: <estilo visual específico, iluminação, paleta, fotografia/render, atmosfera e elementos fixos da marca>]
+
+CARROSSEL 001 — <NOME DO POST / TÍTULO DA CAMPANHA>
+FEED 4:5
+
+SLIDE 01: "<COPY EXATA>"
+Descrição visual: <composição, protagonista, objetos, ambiente e enquadramento>
+
+SLIDE 02: "<COPY EXATA>"
+Descrição visual: <composição, protagonista, objetos, ambiente e enquadramento>
+
+============================================================
+
+Para um post estático, usar POST 001 e um único SLIDE 01. Para Stories, usar STORIES 001, STORY 9:16 e FRAME 01. Em carrossel panorâmico, indicar proporção de publicação e origem panorâmica separadamente. Toda referência de asset deve incluir nome exato, URL completa por extenso, finalidade e instrução de anexar/aplicar.
+
+COMPATIBILIDADE COM O TS FLOW BRIDGE:
+A estrutura acima é a camada de briefing/ideação solicitada pelo Flow. Ela não altera o envelope técnico executável definido a seguir. Quando o destino for o parser do TS Flow Bridge, manter o separador seguido imediatamente pelo cabeçalho reservado, DATA e SLUG; incorporar o master ativo dentro do prompt executável, depois dos metadados, sem mover [MASTER_PROMPT] para antes do cabeçalho técnico. Quando o usuário solicitar o formato estruturado do Flow, entregar também o briefing criativo com o master logo acima de cada peça.
+
+
 1. DIVISOR OBRIGATÓRIO
 Separe cada bloco com uma linha contendo EXATAMENTE 60 sinais de igual:
 ============================================================
