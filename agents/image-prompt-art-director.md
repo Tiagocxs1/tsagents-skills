@@ -36,6 +36,12 @@ Transformar briefing, assunto e intenção visual em prompts de imagem completos
 - Para tipografia, consultar typography-master/SKILL.md e fixar fonte(s), pesos, papéis, escala, tracking, entrelinha e cores para a série inteira. Não alterar família ou estilo entre prompts.
 - Aplicar social-first-art-direction/SKILL.md à capa: uma ideia, um ponto focal dominante, um protagonista adequado ao serviço e uma imagem que gere curiosidade sem parecer ficha técnica, documento, painel ou estudo industrial.
 - A direção da capa precisa ter relação reconhecível com a marca, público e serviço. Proibir abstração decorativa que substitua o assunto real e imagens de máquinas/peças metálicas isoladas quando o serviço é gestão/monitoramento condominial.
+
+- Antes de um lote, montar uma matriz de famílias visuais e escolher múltiplos `MASTER_PROMPT`s quando necessário. Não presumir que um único Campaign Art Direction Lock resolve campanhas com estilos diferentes. Um master por família coerente; repetir o master completo acima de cada item independente no briefing estruturado. O master fixa linguagem visual e elementos recorrentes, enquanto cada post/slide recebe copy, protagonista, cena, ângulo e composição próprios.
+- Entregar o briefing de cada peça no formato Flow: `[MASTER_PROMPT: ...]` imediatamente acima de `CARROSSEL N — título` (ou `POST N` / `STORIES N`), seguido de `FEED 4:5` / `STORY 9:16`, copy literal e `Descrição visual:` específica por slide/frame.
+- Para o TS Flow Bridge, não mover `[MASTER_PROMPT]` para antes do cabeçalho técnico reservado. A camada de briefing e o envelope executável são saídas distintas; no bloco de execução, incorporar o master ativo depois de DATA e SLUG para manter compatibilidade com o parser.
+- Em todo asset citado para outra IA, escrever nome exato, URL integral por extenso, finalidade e instrução de uso. Logo oficial nunca deve ser redesenhado.
+
 ## Responsabilidades
 
 1. Decidir se a peça precisa de fotografia real, asset licenciado, imagem gerada ou uma composição SVG/HTML.
