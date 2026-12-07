@@ -63,6 +63,7 @@ A comunicação local pode mencionar Florianópolis e Grande Florianópolis. O s
 - Não redesenhar o logo a partir de memória ou screenshot quando o arquivo original estiver disponível.
 - Fontes oficiais ainda não foram identificadas nesta ficha. Não declarar uma tipografia como oficial sem obter o Brand Kit ou confirmar com a equipe.
 - Evitar estética genérica de segurança: excesso de escudos, cadeados, gradientes, sirenes e imagens de criminosos encapuzados.
+- Para direção de arte de posts, anúncios, Stories e carrosséis, seguir obrigatoriamente [VISUAL-ART-DIRECTION.md](https://github.com/Tiagocxs1/tsagents-skills/blob/main/brands/guardianseg/VISUAL-ART-DIRECTION.md). O padrão é composição publicitária gráfica em camadas, não fotografia full bleed com texto simples sobreposto.
 
 ## 6. Voz e mensagem
 
