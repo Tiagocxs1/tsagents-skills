@@ -29,7 +29,7 @@ As cinco alternativas por data e formato são opções de seleção, não public
 ## Arquivos por semana
 
 - **23–29/11/2026** — [abrir pacote](./semana-01-2026-11-23-a-11-29.md)
-- **30/11–06/12/2026** — [abrir pacote](./semana-02-2026-11-30-a-12-06.md)
+- **30/11–06/12/2026** — [abrir pacote](./semana-02-2026-11-30-a-12-06.md) · Brief Flow (7 carrosséis + 7 Stories, 7 famílias visuais): https://github.com/Tiagocxs1/tsagents-skills/blob/main/brands/guardianseg/content/producao/semana-02-2026-11-30-a-12-06-briefs-flow.md
 - **07–13/12/2026** — [abrir pacote](./semana-03-2026-12-07-a-12-13.md)
 - **14–20/12/2026** — [abrir pacote](./semana-04-2026-12-14-a-12-20.md)
 - **21–27/12/2026** — [abrir pacote](./semana-05-2026-12-21-a-12-27.md)
