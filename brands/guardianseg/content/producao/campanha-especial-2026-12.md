@@ -2,6 +2,8 @@
 
 **Status:** copies, conceitos, legendas, prompts em inglês e alt texts provisórios preparados. **As imagens ainda precisam ser geradas, inspecionadas e aprovadas; nada foi agendado ou publicado.**
 
+**Briefings estruturados para o Flow (múltiplos MASTER_PROMPTs por família visual):** https://github.com/Tiagocxs1/tsagents-skills/blob/main/brands/guardianseg/content/producao/campanha-especial-2026-12-briefs-flow.md
+
 ## Escopo
 
 | Entrega | Quantidade | Data sugerida |
