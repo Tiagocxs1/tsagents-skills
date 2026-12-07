@@ -3,6 +3,8 @@
 **Período:** 23/11/2026 a 31/01/2027  
 **Status:** copies, legendas, roteiros de Stories, direções visuais e prompts concluídos e salvos. **As imagens finais ainda não foram geradas, revisadas visualmente ou publicadas.**
 
+**Direção de arte Guardian atualizada em 07/12/2026:** os briefings executáveis da semana 30/11–06/12 e da campanha especial de dezembro foram refeitos com o sistema de composição publicitária em camadas (campos navy, fotografia recortada, diagonais vermelhas e display tipográfico). Guia obrigatório para futuras produções: https://github.com/Tiagocxs1/tsagents-skills/blob/main/brands/guardianseg/VISUAL-ART-DIRECTION.md
+
 ## Campanha especial de dezembro — pacote adicional
 
 Além dos dez lotes semanais, foi preparado um pacote sazonal e educativo separado:
