@@ -3,6 +3,19 @@
 **Período:** 23/11/2026 a 31/01/2027  
 **Status:** copies, legendas, roteiros de Stories, direções visuais e prompts concluídos e salvos. **As imagens finais ainda não foram geradas, revisadas visualmente ou publicadas.**
 
+## Campanha especial de dezembro — pacote adicional
+
+Além dos dez lotes semanais, foi preparado um pacote sazonal e educativo separado:
+
+- [Campanha especial de dezembro/2026 — carrossel IoT, 10 Stories HIV/ISTs, Natal, retrospectiva e Ano Novo](./campanha-especial-2026-12.md)
+- 1 carrossel de cinco slides sobre segurança de roteadores e câmeras IoT.
+- 15 alternativas de posts de Feed: cinco para Natal, cinco para retrospectiva e cinco para Ano Novo.
+- 25 Stories individuais: dez sobre prevenção ao HIV/ISTs, cinco de Natal, cinco de retrospectiva e cinco de Ano Novo.
+- 41 prompts em inglês, cada um em bloco independente no padrão TS Flow, com copy visível em PT-BR.
+- Legendas, termos de Social SEO, interações sugeridas e alt texts provisórios.
+
+As cinco alternativas por data e formato são opções de seleção, não publicações cumulativas. As imagens ainda precisam ser geradas, revisadas e aprovadas. Este pacote não foi agendado nem publicado.
+
 ## Escopo entregue
 
 - **70 carrosséis**, com 5 slides cada.
