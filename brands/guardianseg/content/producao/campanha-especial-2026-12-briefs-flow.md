@@ -2,12 +2,12 @@
 
 **Pacote associado:** campanha especial de dezembro/2026.
 
-**Como usar:** cada item abaixo segue a estrutura recebida do Flow. Copie o bloco completo do asset desejado; o `[MASTER_PROMPT: ...]` fica imediatamente acima da peça e é repetido mesmo quando várias peças compartilham a mesma família visual. O master fixa a linguagem artística; headline, cena e enquadramento variam por slide/frame.
+**Como usar:** cada item abaixo segue a estrutura recebida do Flow. Copie o bloco completo do asset desejado. O `[MASTER_PROMPT: ...]` fica imediatamente acima da peça e é repetido mesmo quando várias peças compartilham a mesma família visual. O master fixa a linguagem artística; headline, cena e enquadramento variam por slide/frame.
 
 **Assets da marca referenciados nos masters:**
 
 - Logo oficial: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar como asset e aplicar em pós-produção; não redesenhar.
-- Referência visual: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8 — usar apenas para linguagem de imagem, fotografia e tratamento; respeitar os masters específicos de cada família.
+- Referência visual: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8 — usar para linguagem fotográfica e tratamento, respeitando as direções específicas de cada família.
 
 ## Blocos copiáveis
 
@@ -17,16 +17,25 @@ CARROSSEL 001 — Segurança de roteadores e câmeras IoT
 FEED 4:5 | panorama contínuo 4:1 (cinco slides)
 DATA: 2026-12-09
 SLUG: guardian-seguranca-iot-roteador-camera-93-6
-SLIDE 01: "ROTEADORES: 69,7%. CÂMERAS: 23,9%."
-Apoio: "Participação nos ataques direcionados a dispositivos IoT analisados pela ThreatLabz."
+SLIDE 01: "SEU ROTEADOR PODE SER A PORTA DE ENTRADA."
+Apoio: "Roteadores e câmeras concentraram 93,6% dos ataques direcionados a dispositivos IoT observados pela Zscaler."
 Descrição visual: Roteador Wi-Fi realista e sem marca em primeiro plano, câmera IP genérica integrada à arquitetura condominial ao fundo; plano de abertura com profundidade, luz azul-marinho e foco visual no dispositivo conectado.
-SLIDE 03: "UMA CÂMERA CONECTADA TAMBÉM FAZ PARTE DA REDE."
-Apoio: "Um dispositivo comprometido pode afetar a privacidade e a continuidade do monitoramento."
+SLIDE 02: "ROTEADORES: 69,7%. CÂMERAS: 23,9%."
+Apoio: "Participação nos ataques direcionados a dispositivos IoT analisados pela ThreatLabz."
+Descrição visual: Aproximação visual dos dois dispositivos no mesmo ambiente; mostrar a relação entre roteador e câmera sem telas, interfaces, marcas ou números inventados.
+SLIDE 03: "CONFIGURAÇÕES FRACAS ABREM CAMINHO."
+Apoio: "Senhas padrão, firmware desatualizado e interfaces expostas ampliam o risco."
 Descrição visual: Detalhe de superfície técnica, roteador e cabos organizados, com metáfora visual de configuração e atualização; não exibir senha, painel, interface ou dados.
+SLIDE 04: "UMA CÂMERA CONECTADA TAMBÉM FAZ PARTE DA REDE."
+Apoio: "Um dispositivo comprometido pode afetar a privacidade e a continuidade do monitoramento."
+Descrição visual: Câmera IP genérica integrada discretamente à arquitetura e ao vidro, com foco em privacidade e continuidade visual do mesmo corredor; sem simular instalação real.
+SLIDE 05: "SEGURANÇA COMEÇA NA CONFIGURAÇÃO CERTA."
+Apoio: "Revise credenciais, mantenha atualizações em dia e peça avaliação técnica. Fale com a Guardian."
+Descrição visual: Plano amplo do ambiente condominial contemporâneo, arquitetura conduzindo o olhar para uma área negativa limpa; fechamento com espaço reservado para CTA e logo original.
 ============================================================
 
 [MASTER_PROMPT: Família editorial de conscientização em saúde pública, com fotografia conceitual/still life premium, protagonista simbólico único por peça, superfícies foscas azul-marinho, branco e cinza-azulado, fita vermelha como motivo recorrente discreto, luz suave controlada e atmosfera calma, inclusiva e informativa. Evitar estética hospitalar alarmista, imagens de diagnóstico, estigma, julgamentos ou simulação de serviço de saúde da Guardian. Paleta Guardian #04344C, #CB3033, #506A76, branco e ciano quase imperceptível; nunca usar verde. Tipografia display clara com apoio sans-serif confortável, copy central em safe area de Story 9:16. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar discretamente em pós-produção, sem sugerir que a Guardian presta serviços médicos; nunca redesenhar. Referência visual de marca: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-STORIES 001 — Prevenção ao HIV e ISTs — Informacao Prevencao
+STORIES 001 — Prevenção ao HIV e ISTs — Informação e prevenção
 STORY 9:16
 DATA: 2026-12-08
 SLUG: guardian-hiv-ist-story-01-informacao-prevencao
@@ -36,7 +45,7 @@ Descrição visual: A powerful vertical editorial composition of a single sculpt
 ============================================================
 
 [MASTER_PROMPT: Família editorial de conscientização em saúde pública, com fotografia conceitual/still life premium, protagonista simbólico único por peça, superfícies foscas azul-marinho, branco e cinza-azulado, fita vermelha como motivo recorrente discreto, luz suave controlada e atmosfera calma, inclusiva e informativa. Evitar estética hospitalar alarmista, imagens de diagnóstico, estigma, julgamentos ou simulação de serviço de saúde da Guardian. Paleta Guardian #04344C, #CB3033, #506A76, branco e ciano quase imperceptível; nunca usar verde. Tipografia display clara com apoio sans-serif confortável, copy central em safe area de Story 9:16. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar discretamente em pós-produção, sem sugerir que a Guardian presta serviços médicos; nunca redesenhar. Referência visual de marca: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-STORIES 002 — Prevenção ao HIV e ISTs — Hiv Nao E Aids
+STORIES 002 — Prevenção ao HIV e ISTs — HIV não é AIDS
 STORY 9:16
 DATA: 2026-12-09
 SLUG: guardian-hiv-ist-story-02-hiv-nao-e-aids
@@ -46,7 +55,7 @@ Descrição visual: A vertical conceptual still life using two distinct but conn
 ============================================================
 
 [MASTER_PROMPT: Família editorial de conscientização em saúde pública, com fotografia conceitual/still life premium, protagonista simbólico único por peça, superfícies foscas azul-marinho, branco e cinza-azulado, fita vermelha como motivo recorrente discreto, luz suave controlada e atmosfera calma, inclusiva e informativa. Evitar estética hospitalar alarmista, imagens de diagnóstico, estigma, julgamentos ou simulação de serviço de saúde da Guardian. Paleta Guardian #04344C, #CB3033, #506A76, branco e ciano quase imperceptível; nunca usar verde. Tipografia display clara com apoio sans-serif confortável, copy central em safe area de Story 9:16. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar discretamente em pós-produção, sem sugerir que a Guardian presta serviços médicos; nunca redesenhar. Referência visual de marca: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-STORIES 003 — Prevenção ao HIV e ISTs — Mitos Transmissao
+STORIES 003 — Prevenção ao HIV e ISTs — Mitos sobre transmissão
 STORY 9:16
 DATA: 2026-12-10
 SLUG: guardian-hiv-ist-story-03-mitos-transmissao
@@ -56,7 +65,7 @@ Descrição visual: A vertical close-up of two clear drinking glasses side by si
 ============================================================
 
 [MASTER_PROMPT: Família editorial de conscientização em saúde pública, com fotografia conceitual/still life premium, protagonista simbólico único por peça, superfícies foscas azul-marinho, branco e cinza-azulado, fita vermelha como motivo recorrente discreto, luz suave controlada e atmosfera calma, inclusiva e informativa. Evitar estética hospitalar alarmista, imagens de diagnóstico, estigma, julgamentos ou simulação de serviço de saúde da Guardian. Paleta Guardian #04344C, #CB3033, #506A76, branco e ciano quase imperceptível; nunca usar verde. Tipografia display clara com apoio sans-serif confortável, copy central em safe area de Story 9:16. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar discretamente em pós-produção, sem sugerir que a Guardian presta serviços médicos; nunca redesenhar. Referência visual de marca: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-STORIES 004 — Prevenção ao HIV e ISTs — Preservativo
+STORIES 004 — Prevenção ao HIV e ISTs — Preservativo e prevenção
 STORY 9:16
 DATA: 2026-12-11
 SLUG: guardian-hiv-ist-story-04-preservativo
@@ -66,7 +75,7 @@ Descrição visual: A vertical, respectful health-awareness still life with an u
 ============================================================
 
 [MASTER_PROMPT: Família editorial de conscientização em saúde pública, com fotografia conceitual/still life premium, protagonista simbólico único por peça, superfícies foscas azul-marinho, branco e cinza-azulado, fita vermelha como motivo recorrente discreto, luz suave controlada e atmosfera calma, inclusiva e informativa. Evitar estética hospitalar alarmista, imagens de diagnóstico, estigma, julgamentos ou simulação de serviço de saúde da Guardian. Paleta Guardian #04344C, #CB3033, #506A76, branco e ciano quase imperceptível; nunca usar verde. Tipografia display clara com apoio sans-serif confortável, copy central em safe area de Story 9:16. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar discretamente em pós-produção, sem sugerir que a Guardian presta serviços médicos; nunca redesenhar. Referência visual de marca: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-STORIES 005 — Prevenção ao HIV e ISTs — Testagem
+STORIES 005 — Prevenção ao HIV e ISTs — Testagem e cuidado
 STORY 9:16
 DATA: 2026-12-12
 SLUG: guardian-hiv-ist-story-05-testagem
@@ -76,7 +85,7 @@ Descrição visual: A vertical editorial image of a clean, unbranded appointment
 ============================================================
 
 [MASTER_PROMPT: Família editorial de conscientização em saúde pública, com fotografia conceitual/still life premium, protagonista simbólico único por peça, superfícies foscas azul-marinho, branco e cinza-azulado, fita vermelha como motivo recorrente discreto, luz suave controlada e atmosfera calma, inclusiva e informativa. Evitar estética hospitalar alarmista, imagens de diagnóstico, estigma, julgamentos ou simulação de serviço de saúde da Guardian. Paleta Guardian #04344C, #CB3033, #506A76, branco e ciano quase imperceptível; nunca usar verde. Tipografia display clara com apoio sans-serif confortável, copy central em safe area de Story 9:16. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar discretamente em pós-produção, sem sugerir que a Guardian presta serviços médicos; nunca redesenhar. Referência visual de marca: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-STORIES 006 — Prevenção ao HIV e ISTs — Prep
+STORIES 006 — Prevenção ao HIV e ISTs — PrEP
 STORY 9:16
 DATA: 2026-12-13
 SLUG: guardian-hiv-ist-story-06-prep
@@ -86,7 +95,7 @@ Descrição visual: A vertical conceptual image of a protective translucent glas
 ============================================================
 
 [MASTER_PROMPT: Família editorial de conscientização em saúde pública, com fotografia conceitual/still life premium, protagonista simbólico único por peça, superfícies foscas azul-marinho, branco e cinza-azulado, fita vermelha como motivo recorrente discreto, luz suave controlada e atmosfera calma, inclusiva e informativa. Evitar estética hospitalar alarmista, imagens de diagnóstico, estigma, julgamentos ou simulação de serviço de saúde da Guardian. Paleta Guardian #04344C, #CB3033, #506A76, branco e ciano quase imperceptível; nunca usar verde. Tipografia display clara com apoio sans-serif confortável, copy central em safe area de Story 9:16. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar discretamente em pós-produção, sem sugerir que a Guardian presta serviços médicos; nunca redesenhar. Referência visual de marca: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-STORIES 007 — Prevenção ao HIV e ISTs — Pep 72 Horas
+STORIES 007 — Prevenção ao HIV e ISTs — PEP: janela de 72 horas
 STORY 9:16
 DATA: 2026-12-14
 SLUG: guardian-hiv-ist-story-07-pep-72-horas
@@ -96,7 +105,7 @@ Descrição visual: A vertical close-up of a simple analog clock casting a soft 
 ============================================================
 
 [MASTER_PROMPT: Família editorial de conscientização em saúde pública, com fotografia conceitual/still life premium, protagonista simbólico único por peça, superfícies foscas azul-marinho, branco e cinza-azulado, fita vermelha como motivo recorrente discreto, luz suave controlada e atmosfera calma, inclusiva e informativa. Evitar estética hospitalar alarmista, imagens de diagnóstico, estigma, julgamentos ou simulação de serviço de saúde da Guardian. Paleta Guardian #04344C, #CB3033, #506A76, branco e ciano quase imperceptível; nunca usar verde. Tipografia display clara com apoio sans-serif confortável, copy central em safe area de Story 9:16. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar discretamente em pós-produção, sem sugerir que a Guardian presta serviços médicos; nunca redesenhar. Referência visual de marca: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-STORIES 008 — Prevenção ao HIV e ISTs — Vacinacao
+STORIES 008 — Prevenção ao HIV e ISTs — Vacinação
 STORY 9:16
 DATA: 2026-12-15
 SLUG: guardian-hiv-ist-story-08-vacinacao
@@ -106,7 +115,7 @@ Descrição visual: A vertical premium health still life of two unlabelled vacci
 ============================================================
 
 [MASTER_PROMPT: Família editorial de conscientização em saúde pública, com fotografia conceitual/still life premium, protagonista simbólico único por peça, superfícies foscas azul-marinho, branco e cinza-azulado, fita vermelha como motivo recorrente discreto, luz suave controlada e atmosfera calma, inclusiva e informativa. Evitar estética hospitalar alarmista, imagens de diagnóstico, estigma, julgamentos ou simulação de serviço de saúde da Guardian. Paleta Guardian #04344C, #CB3033, #506A76, branco e ciano quase imperceptível; nunca usar verde. Tipografia display clara com apoio sans-serif confortável, copy central em safe area de Story 9:16. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar discretamente em pós-produção, sem sugerir que a Guardian presta serviços médicos; nunca redesenhar. Referência visual de marca: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-STORIES 009 — Prevenção ao HIV e ISTs — Indetectavel
+STORIES 009 — Prevenção ao HIV e ISTs — Indetectável = intransmissível
 STORY 9:16
 DATA: 2026-12-16
 SLUG: guardian-hiv-ist-story-09-indetectavel
@@ -116,7 +125,7 @@ Descrição visual: A vertical visual metaphor of a continuous red ribbon passin
 ============================================================
 
 [MASTER_PROMPT: Família editorial de conscientização em saúde pública, com fotografia conceitual/still life premium, protagonista simbólico único por peça, superfícies foscas azul-marinho, branco e cinza-azulado, fita vermelha como motivo recorrente discreto, luz suave controlada e atmosfera calma, inclusiva e informativa. Evitar estética hospitalar alarmista, imagens de diagnóstico, estigma, julgamentos ou simulação de serviço de saúde da Guardian. Paleta Guardian #04344C, #CB3033, #506A76, branco e ciano quase imperceptível; nunca usar verde. Tipografia display clara com apoio sans-serif confortável, copy central em safe area de Story 9:16. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar discretamente em pós-produção, sem sugerir que a Guardian presta serviços médicos; nunca redesenhar. Referência visual de marca: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-STORIES 010 — Prevenção ao HIV e ISTs — Cuidado Sem Estigma
+STORIES 010 — Prevenção ao HIV e ISTs — Cuidado sem estigma
 STORY 9:16
 DATA: 2026-12-17
 SLUG: guardian-hiv-ist-story-10-cuidado-sem-estigma
@@ -126,7 +135,7 @@ Descrição visual: A vertical, optimistic composition of several translucent ci
 ============================================================
 
 [MASTER_PROMPT: Família visual de Natal com fotografia editorial publicitária premium, calor humano sem pessoas identificáveis, objetos reais e táteis, interiores acolhedores, mesa posta, arquitetura residencial, vidro, linho, papel fosco e detalhes em prata; luz quente de velas/abajures contrastando com sombras azul-marinho, acentos vermelhos Guardian e reflexos brancos/prateados. Atmosfera serena, elegante e sincera, sem cara de template ou anúncio de produto. Paleta Guardian #04344C, #CB3033, #506A76, #FFFFFF e prata; nunca usar verde ou folhagem verde. Variar protagonista, plano e enquadramento entre as peças, mantendo o mesmo tratamento fotográfico. Tipografia display elegante e apoio sans-serif legível. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar manualmente em camada própria, sem redesenhar, distorcer ou recolorir. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-POST 001 — Natal — Mesa Afeto
+POST 001 — Natal — Mesa de afeto
 FEED 4:5
 DATA: 2026-12-25
 SLUG: guardian-natal-post-01-mesa-afeto
@@ -136,7 +145,7 @@ Descrição visual: A cinematic, intimate still life of a beautifully set Christ
 ============================================================
 
 [MASTER_PROMPT: Família visual de Natal com fotografia editorial publicitária premium, calor humano sem pessoas identificáveis, objetos reais e táteis, interiores acolhedores, mesa posta, arquitetura residencial, vidro, linho, papel fosco e detalhes em prata; luz quente de velas/abajures contrastando com sombras azul-marinho, acentos vermelhos Guardian e reflexos brancos/prateados. Atmosfera serena, elegante e sincera, sem cara de template ou anúncio de produto. Paleta Guardian #04344C, #CB3033, #506A76, #FFFFFF e prata; nunca usar verde ou folhagem verde. Variar protagonista, plano e enquadramento entre as peças, mantendo o mesmo tratamento fotográfico. Tipografia display elegante e apoio sans-serif legível. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar manualmente em camada própria, sem redesenhar, distorcer ou recolorir. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-POST 002 — Natal — Luzes No Lar
+POST 002 — Natal — Luzes no lar
 FEED 4:5
 DATA: 2026-12-25
 SLUG: guardian-natal-post-02-luzes-no-lar
@@ -146,7 +155,7 @@ Descrição visual: An elegant exterior view of a contemporary residential condo
 ============================================================
 
 [MASTER_PROMPT: Família visual de Natal com fotografia editorial publicitária premium, calor humano sem pessoas identificáveis, objetos reais e táteis, interiores acolhedores, mesa posta, arquitetura residencial, vidro, linho, papel fosco e detalhes em prata; luz quente de velas/abajures contrastando com sombras azul-marinho, acentos vermelhos Guardian e reflexos brancos/prateados. Atmosfera serena, elegante e sincera, sem cara de template ou anúncio de produto. Paleta Guardian #04344C, #CB3033, #506A76, #FFFFFF e prata; nunca usar verde ou folhagem verde. Variar protagonista, plano e enquadramento entre as peças, mantendo o mesmo tratamento fotográfico. Tipografia display elegante e apoio sans-serif legível. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar manualmente em camada própria, sem redesenhar, distorcer ou recolorir. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-POST 003 — Natal — Memorias Compartilhadas
+POST 003 — Natal — Memórias compartilhadas
 FEED 4:5
 DATA: 2026-12-25
 SLUG: guardian-natal-post-03-memorias-compartilhadas
@@ -166,7 +175,7 @@ Descrição visual: A close, cinematic view of a contemporary front door slightl
 ============================================================
 
 [MASTER_PROMPT: Família visual de Natal com fotografia editorial publicitária premium, calor humano sem pessoas identificáveis, objetos reais e táteis, interiores acolhedores, mesa posta, arquitetura residencial, vidro, linho, papel fosco e detalhes em prata; luz quente de velas/abajures contrastando com sombras azul-marinho, acentos vermelhos Guardian e reflexos brancos/prateados. Atmosfera serena, elegante e sincera, sem cara de template ou anúncio de produto. Paleta Guardian #04344C, #CB3033, #506A76, #FFFFFF e prata; nunca usar verde ou folhagem verde. Variar protagonista, plano e enquadramento entre as peças, mantendo o mesmo tratamento fotográfico. Tipografia display elegante e apoio sans-serif legível. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar manualmente em camada própria, sem redesenhar, distorcer ou recolorir. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-POST 005 — Natal — Presente De Estar Junto
+POST 005 — Natal — Presente de estar junto
 FEED 4:5
 DATA: 2026-12-25
 SLUG: guardian-natal-post-05-presente-de-estar-junto
@@ -196,7 +205,7 @@ Descrição visual: A vertical composition of a contemporary home entrance glowi
 ============================================================
 
 [MASTER_PROMPT: Família visual de Natal com fotografia editorial publicitária premium, calor humano sem pessoas identificáveis, objetos reais e táteis, interiores acolhedores, mesa posta, arquitetura residencial, vidro, linho, papel fosco e detalhes em prata; luz quente de velas/abajures contrastando com sombras azul-marinho, acentos vermelhos Guardian e reflexos brancos/prateados. Atmosfera serena, elegante e sincera, sem cara de template ou anúncio de produto. Paleta Guardian #04344C, #CB3033, #506A76, #FFFFFF e prata; nunca usar verde ou folhagem verde. Variar protagonista, plano e enquadramento entre as peças, mantendo o mesmo tratamento fotográfico. Tipografia display elegante e apoio sans-serif legível. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar manualmente em camada própria, sem redesenhar, distorcer ou recolorir. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-STORIES 013 — Natal — Boas Memorias
+STORIES 013 — Natal — Boas memórias
 STORY 9:16
 DATA: 2026-12-25
 SLUG: guardian-natal-story-03-boas-memorias
@@ -206,7 +215,7 @@ Descrição visual: A vertical editorial still life of two elegant place setting
 ============================================================
 
 [MASTER_PROMPT: Família visual de Natal com fotografia editorial publicitária premium, calor humano sem pessoas identificáveis, objetos reais e táteis, interiores acolhedores, mesa posta, arquitetura residencial, vidro, linho, papel fosco e detalhes em prata; luz quente de velas/abajures contrastando com sombras azul-marinho, acentos vermelhos Guardian e reflexos brancos/prateados. Atmosfera serena, elegante e sincera, sem cara de template ou anúncio de produto. Paleta Guardian #04344C, #CB3033, #506A76, #FFFFFF e prata; nunca usar verde ou folhagem verde. Variar protagonista, plano e enquadramento entre as peças, mantendo o mesmo tratamento fotográfico. Tipografia display elegante e apoio sans-serif legível. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar manualmente em camada própria, sem redesenhar, distorcer ou recolorir. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-STORIES 014 — Natal — Nosso Carinho
+STORIES 014 — Natal — Nosso carinho
 STORY 9:16
 DATA: 2026-12-25
 SLUG: guardian-natal-story-04-nosso-carinho
@@ -216,7 +225,7 @@ Descrição visual: A vertical premium gift composition: a matte-white parcel wi
 ============================================================
 
 [MASTER_PROMPT: Família visual de Natal com fotografia editorial publicitária premium, calor humano sem pessoas identificáveis, objetos reais e táteis, interiores acolhedores, mesa posta, arquitetura residencial, vidro, linho, papel fosco e detalhes em prata; luz quente de velas/abajures contrastando com sombras azul-marinho, acentos vermelhos Guardian e reflexos brancos/prateados. Atmosfera serena, elegante e sincera, sem cara de template ou anúncio de produto. Paleta Guardian #04344C, #CB3033, #506A76, #FFFFFF e prata; nunca usar verde ou folhagem verde. Variar protagonista, plano e enquadramento entre as peças, mantendo o mesmo tratamento fotográfico. Tipografia display elegante e apoio sans-serif legível. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar manualmente em camada própria, sem redesenhar, distorcer ou recolorir. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-STORIES 015 — Natal — Esperanca
+STORIES 015 — Natal — Esperança
 STORY 9:16
 DATA: 2026-12-25
 SLUG: guardian-natal-story-05-esperanca
@@ -226,7 +235,7 @@ Descrição visual: A vertical view through a softly lit glass doorway toward a 
 ============================================================
 
 [MASTER_PROMPT: Família visual de retrospectiva institucional em fotografia arquitetônica/editorial premium: lobbies, planos de vidro, salas de reunião vazias, corredores e materiais nobres como pedra, metal escovado e vidro; luz natural de fim de tarde e pontos de luz quente, sombras azul-marinho, cinza-azulado e um acento vermelho preciso. Atmosfera de confiança, parceria, continuidade e gratidão, sem fabricar clientes, reuniões reais, depoimentos, pessoas ou instalações da Guardian. Paleta Guardian #04344C, #CB3033, #506A76, branco e ciano mínimo; nunca verde. Composição com linhas de perspectiva, reflexos realistas, profundidade e espaço tipográfico generoso; variar as cenas sem repetir o layout. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar como arquivo original em pós-produção; nunca redesenhar. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-POST 006 — Retrospectiva — Confianca
+POST 006 — Retrospectiva — Confiança
 FEED 4:5
 DATA: 2026-12-31
 SLUG: guardian-retrospectiva-post-01-confianca
@@ -256,7 +265,7 @@ Descrição visual: A carefully art-directed, empty meeting table in a refined c
 ============================================================
 
 [MASTER_PROMPT: Família visual de retrospectiva institucional em fotografia arquitetônica/editorial premium: lobbies, planos de vidro, salas de reunião vazias, corredores e materiais nobres como pedra, metal escovado e vidro; luz natural de fim de tarde e pontos de luz quente, sombras azul-marinho, cinza-azulado e um acento vermelho preciso. Atmosfera de confiança, parceria, continuidade e gratidão, sem fabricar clientes, reuniões reais, depoimentos, pessoas ou instalações da Guardian. Paleta Guardian #04344C, #CB3033, #506A76, branco e ciano mínimo; nunca verde. Composição com linhas de perspectiva, reflexos realistas, profundidade e espaço tipográfico generoso; variar as cenas sem repetir o layout. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar como arquivo original em pós-produção; nunca redesenhar. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-POST 009 — Retrospectiva — O Que Fica
+POST 009 — Retrospectiva — O que fica
 FEED 4:5
 DATA: 2026-12-31
 SLUG: guardian-retrospectiva-post-04-o-que-fica
@@ -266,7 +275,7 @@ Descrição visual: A cinematic close-up of a strong architectural foundation de
 ============================================================
 
 [MASTER_PROMPT: Família visual de retrospectiva institucional em fotografia arquitetônica/editorial premium: lobbies, planos de vidro, salas de reunião vazias, corredores e materiais nobres como pedra, metal escovado e vidro; luz natural de fim de tarde e pontos de luz quente, sombras azul-marinho, cinza-azulado e um acento vermelho preciso. Atmosfera de confiança, parceria, continuidade e gratidão, sem fabricar clientes, reuniões reais, depoimentos, pessoas ou instalações da Guardian. Paleta Guardian #04344C, #CB3033, #506A76, branco e ciano mínimo; nunca verde. Composição com linhas de perspectiva, reflexos realistas, profundidade e espaço tipográfico generoso; variar as cenas sem repetir o layout. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar como arquivo original em pós-produção; nunca redesenhar. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-POST 010 — Retrospectiva — Nossa Historia
+POST 010 — Retrospectiva — Nossa história
 FEED 4:5
 DATA: 2026-12-31
 SLUG: guardian-retrospectiva-post-05-nossa-historia
@@ -276,7 +285,7 @@ Descrição visual: A premium wide-angle view through a modern glass entrance to
 ============================================================
 
 [MASTER_PROMPT: Família visual de retrospectiva institucional em fotografia arquitetônica/editorial premium: lobbies, planos de vidro, salas de reunião vazias, corredores e materiais nobres como pedra, metal escovado e vidro; luz natural de fim de tarde e pontos de luz quente, sombras azul-marinho, cinza-azulado e um acento vermelho preciso. Atmosfera de confiança, parceria, continuidade e gratidão, sem fabricar clientes, reuniões reais, depoimentos, pessoas ou instalações da Guardian. Paleta Guardian #04344C, #CB3033, #506A76, branco e ciano mínimo; nunca verde. Composição com linhas de perspectiva, reflexos realistas, profundidade e espaço tipográfico generoso; variar as cenas sem repetir o layout. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar como arquivo original em pós-produção; nunca redesenhar. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-STORIES 016 — Retrospectiva — Conexoes
+STORIES 016 — Retrospectiva — Conexões
 STORY 9:16
 DATA: 2026-12-31
 SLUG: guardian-retrospectiva-story-01-conexoes
@@ -306,7 +315,7 @@ Descrição visual: A vertical view of a welcoming, empty meeting space with two
 ============================================================
 
 [MASTER_PROMPT: Família visual de retrospectiva institucional em fotografia arquitetônica/editorial premium: lobbies, planos de vidro, salas de reunião vazias, corredores e materiais nobres como pedra, metal escovado e vidro; luz natural de fim de tarde e pontos de luz quente, sombras azul-marinho, cinza-azulado e um acento vermelho preciso. Atmosfera de confiança, parceria, continuidade e gratidão, sem fabricar clientes, reuniões reais, depoimentos, pessoas ou instalações da Guardian. Paleta Guardian #04344C, #CB3033, #506A76, branco e ciano mínimo; nunca verde. Composição com linhas de perspectiva, reflexos realistas, profundidade e espaço tipográfico generoso; variar as cenas sem repetir o layout. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar como arquivo original em pós-produção; nunca redesenhar. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-STORIES 019 — Retrospectiva — Gratidao
+STORIES 019 — Retrospectiva — Gratidão
 STORY 9:16
 DATA: 2026-12-31
 SLUG: guardian-retrospectiva-story-04-gratidao
@@ -326,7 +335,7 @@ Descrição visual: A vertical architectural corridor opening toward a softly il
 ============================================================
 
 [MASTER_PROMPT: Família visual de Ano Novo com fotografia publicitária premium, linguagem contemporânea, otimista e serena; arquitetura residencial moderna ao amanhecer/blue hour, caminhos, escadarias, interiores iluminados e still lifes escultóricos em branco/prata, com um único acento vermelho Guardian. Luz natural suave de horizonte, reflexos controlados, materiais táteis e perspectiva que sugira começo e continuidade; evitar fogos exagerados, bebida, contagem regressiva e clichês genéricos. Paleta Guardian #04344C, #CB3033, #506A76, #FFFFFF e prata; nunca usar verde. Tipografia display elegante e sans-serif legível, áreas negativas bem resolvidas e composição vertical nativa. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar manualmente sem redesenhar, distorcer ou recolorir. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-POST 011 — Ano Novo — Bem Vindo 2027
+POST 011 — Ano Novo — Bem-vindo, 2027
 FEED 4:5
 DATA: 2026-12-31
 SLUG: guardian-ano-novo-post-01-bem-vindo-2027
@@ -346,7 +355,7 @@ Descrição visual: A refined New Year's still life with a sculptural white sphe
 ============================================================
 
 [MASTER_PROMPT: Família visual de Ano Novo com fotografia publicitária premium, linguagem contemporânea, otimista e serena; arquitetura residencial moderna ao amanhecer/blue hour, caminhos, escadarias, interiores iluminados e still lifes escultóricos em branco/prata, com um único acento vermelho Guardian. Luz natural suave de horizonte, reflexos controlados, materiais táteis e perspectiva que sugira começo e continuidade; evitar fogos exagerados, bebida, contagem regressiva e clichês genéricos. Paleta Guardian #04344C, #CB3033, #506A76, #FFFFFF e prata; nunca usar verde. Tipografia display elegante e sans-serif legível, áreas negativas bem resolvidas e composição vertical nativa. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar manualmente sem redesenhar, distorcer ou recolorir. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-POST 013 — Ano Novo — Novos Comecos
+POST 013 — Ano Novo — Novos começos
 FEED 4:5
 DATA: 2026-12-31
 SLUG: guardian-ano-novo-post-03-novos-comecos
@@ -356,7 +365,7 @@ Descrição visual: An architectural staircase rising toward a naturally illumin
 ============================================================
 
 [MASTER_PROMPT: Família visual de Ano Novo com fotografia publicitária premium, linguagem contemporânea, otimista e serena; arquitetura residencial moderna ao amanhecer/blue hour, caminhos, escadarias, interiores iluminados e still lifes escultóricos em branco/prata, com um único acento vermelho Guardian. Luz natural suave de horizonte, reflexos controlados, materiais táteis e perspectiva que sugira começo e continuidade; evitar fogos exagerados, bebida, contagem regressiva e clichês genéricos. Paleta Guardian #04344C, #CB3033, #506A76, #FFFFFF e prata; nunca usar verde. Tipografia display elegante e sans-serif legível, áreas negativas bem resolvidas e composição vertical nativa. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar manualmente sem redesenhar, distorcer ou recolorir. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-POST 014 — Ano Novo — O Que Importa
+POST 014 — Ano Novo — O que importa
 FEED 4:5
 DATA: 2026-12-31
 SLUG: guardian-ano-novo-post-04-o-que-importa
@@ -366,7 +375,7 @@ Descrição visual: A calm, premium home interior with a large window at dawn, s
 ============================================================
 
 [MASTER_PROMPT: Família visual de Ano Novo com fotografia publicitária premium, linguagem contemporânea, otimista e serena; arquitetura residencial moderna ao amanhecer/blue hour, caminhos, escadarias, interiores iluminados e still lifes escultóricos em branco/prata, com um único acento vermelho Guardian. Luz natural suave de horizonte, reflexos controlados, materiais táteis e perspectiva que sugira começo e continuidade; evitar fogos exagerados, bebida, contagem regressiva e clichês genéricos. Paleta Guardian #04344C, #CB3033, #506A76, #FFFFFF e prata; nunca usar verde. Tipografia display elegante e sans-serif legível, áreas negativas bem resolvidas e composição vertical nativa. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar manualmente sem redesenhar, distorcer ou recolorir. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-POST 015 — Ano Novo — Juntos Em 2027
+POST 015 — Ano Novo — Seguir juntos em 2027
 FEED 4:5
 DATA: 2026-12-31
 SLUG: guardian-ano-novo-post-05-juntos-em-2027
@@ -386,7 +395,7 @@ Descrição visual: A vertical premium still life of silver and white sculptural
 ============================================================
 
 [MASTER_PROMPT: Família visual de Ano Novo com fotografia publicitária premium, linguagem contemporânea, otimista e serena; arquitetura residencial moderna ao amanhecer/blue hour, caminhos, escadarias, interiores iluminados e still lifes escultóricos em branco/prata, com um único acento vermelho Guardian. Luz natural suave de horizonte, reflexos controlados, materiais táteis e perspectiva que sugira começo e continuidade; evitar fogos exagerados, bebida, contagem regressiva e clichês genéricos. Paleta Guardian #04344C, #CB3033, #506A76, #FFFFFF e prata; nunca usar verde. Tipografia display elegante e sans-serif legível, áreas negativas bem resolvidas e composição vertical nativa. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar manualmente sem redesenhar, distorcer ou recolorir. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-STORIES 022 — Ano Novo — Saude Paz
+STORIES 022 — Ano Novo — Saúde, paz e esperança
 STORY 9:16
 DATA: 2026-12-31
 SLUG: guardian-ano-novo-story-02-saude-paz
@@ -396,7 +405,7 @@ Descrição visual: A vertical dawn-lit home interior with a bright window, soft
 ============================================================
 
 [MASTER_PROMPT: Família visual de Ano Novo com fotografia publicitária premium, linguagem contemporânea, otimista e serena; arquitetura residencial moderna ao amanhecer/blue hour, caminhos, escadarias, interiores iluminados e still lifes escultóricos em branco/prata, com um único acento vermelho Guardian. Luz natural suave de horizonte, reflexos controlados, materiais táteis e perspectiva que sugira começo e continuidade; evitar fogos exagerados, bebida, contagem regressiva e clichês genéricos. Paleta Guardian #04344C, #CB3033, #506A76, #FFFFFF e prata; nunca usar verde. Tipografia display elegante e sans-serif legível, áreas negativas bem resolvidas e composição vertical nativa. Logo: guardian-logo-original.png — https://github.com/guardianmonitoramento24h/guardianseg/blob/main/docs/revisao-criativos/guardian-carousel-v8/referencias/guardian-logo-original.png — anexar e aplicar manualmente sem redesenhar, distorcer ou recolorir. Referência: Guardian Carousel v8 — https://github.com/guardianmonitoramento24h/guardianseg/tree/main/docs/revisao-criativos/guardian-carousel-v8.]
-STORIES 023 — Ano Novo — Bons Caminhos
+STORIES 023 — Ano Novo — Bons caminhos
 STORY 9:16
 DATA: 2026-12-31
 SLUG: guardian-ano-novo-story-03-bons-caminhos
