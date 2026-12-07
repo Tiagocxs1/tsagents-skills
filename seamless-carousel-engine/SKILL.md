@@ -16,6 +16,10 @@ Em qualquer carrossel, as regras de navegação e identidade são aplicadas uma 
 - Quando um carrossel de oito slides for gerado em quatro panoramas, Pair 1 = slides 1–2, Pair 2 = 3–4, Pair 3 = 5–6 e Pair 4 = 7–8. Portanto, só o slide 1 do Pair 1 recebe swipe/logo; somente o slide 8 do Pair 4 recebe logo/CTA final. Os slides 3, 5 e 7 não são capas.
 - O prompt de cada par deve declarar explicitamente quais elementos pertencem ao slide daquele par e proibir os elementos de capa/encerramento nos demais slides.
 
+## Direção de arte específica — Guardian Seg
+
+Quando a marca for Guardian, aplicar também `brands/guardianseg/VISUAL-ART-DIRECTION.md`. A continuidade matemática não deve reduzir a direção de arte a uma fotografia panorâmica com copy sobreposta. Para pares 16:9, construir uma única janela fotográfica arquitetônica central, contínua através da emenda, ladeada por dois campos gráficos navy onde ficam as copies independentes. Usar máscaras/bordas diagonais vermelhas para recortar as laterais da fotografia; jamais usar a faixa vermelha como divisor na emenda central. No slide esquerdo, copy no campo navy externo esquerdo e foto no lado interno direito; no slide direito, foto no lado interno esquerdo e copy no campo navy externo direito. As colunas devem continuar dentro das safe zones e manter o corredor central de 160 px sem texto. O resultado de cada crop deve ser uma peça publicitária vertical completa, com campo gráfico e foto integrada. Para painel 4:5 isolado, usar placa navy em camadas, foto assimétrica recortada, borda/forma vermelha, headline condensada branca e palavra destacada em faixa vermelha; CTA/logo obedecem à posição do slide no carrossel inteiro.
+
 ## 1. Classificar antes de produzir
 
 - Continuidade de sistema: slides independentes com identidade comum. Não exige panorama.
