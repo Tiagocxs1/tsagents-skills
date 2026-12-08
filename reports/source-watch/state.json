@@ -42,17 +42,17 @@
       "repo": "tabler/tabler-icons",
       "branch": "main",
       "release": {
-        "tag": "v3.55.0",
-        "published_at": "2026-12-01T12:40:38Z",
-        "html_url": "https://github.com/tabler/tabler-icons/releases/tag/v3.55.0",
-        "name": "Release 3.55.0"
+        "tag": "v3.56.0",
+        "published_at": "2026-12-07T21:21:31Z",
+        "html_url": "https://github.com/tabler/tabler-icons/releases/tag/v3.56.0",
+        "name": "Release 3.56.0"
       },
       "commit": {
-        "sha": "61253b1946364dd4bb187b423eb43ff5b52ed8fd",
-        "short_sha": "61253b194636",
-        "date": "2026-12-01T12:33:17Z",
-        "message": "Release (#1798)",
-        "html_url": "https://github.com/tabler/tabler-icons/commit/61253b1946364dd4bb187b423eb43ff5b52ed8fd"
+        "sha": "bad6a483b1a7293061f2c9990fb4d5feb95025f2",
+        "short_sha": "bad6a483b1a7",
+        "date": "2026-12-07T21:11:26Z",
+        "message": "Release (#1827)",
+        "html_url": "https://github.com/tabler/tabler-icons/commit/bad6a483b1a7293061f2c9990fb4d5feb95025f2"
       }
     },
     "iconoir-icons/iconoir": {
@@ -99,7 +99,7 @@
     }
   },
   "polyhaven": {
-    "texture_count": 874,
+    "texture_count": 875,
     "texture_ids": [
       "aerial_asphalt_01",
       "aerial_beach_01",
@@ -685,6 +685,7 @@
       "recycled_brick_floor",
       "red_brick",
       "red_brick_03",
+      "red_brick_floor",
       "red_brick_pavers",
       "red_brick_plaster_patch_02",
       "red_bricks_02",
