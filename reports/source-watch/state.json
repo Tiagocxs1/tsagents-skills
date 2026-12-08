@@ -48,11 +48,11 @@
         "name": "Release 3.56.0"
       },
       "commit": {
-        "sha": "bad6a483b1a7293061f2c9990fb4d5feb95025f2",
-        "short_sha": "bad6a483b1a7",
-        "date": "2026-12-07T21:11:26Z",
-        "message": "Release (#1827)",
-        "html_url": "https://github.com/tabler/tabler-icons/commit/bad6a483b1a7293061f2c9990fb4d5feb95025f2"
+        "sha": "ee6275cfcf4b3b656d5615ec1f0916053fe626a5",
+        "short_sha": "ee6275cfcf4b",
+        "date": "2026-12-08T22:15:08Z",
+        "message": "Add a skill and template for PR descriptions (#1844)",
+        "html_url": "https://github.com/tabler/tabler-icons/commit/ee6275cfcf4b3b656d5615ec1f0916053fe626a5"
       }
     },
     "iconoir-icons/iconoir": {
