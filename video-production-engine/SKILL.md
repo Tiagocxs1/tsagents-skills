@@ -43,10 +43,10 @@ Use esta Skill para planejar e orquestrar produção audiovisual de forma modula
 Não copiar código, instalar dependências ou executar os seguintes projetos no produto comercial até encerrar a auditoria:
 
 - Anything2Explainer — https://github.com/Vincentwei1021/anything2explainer — PolyForm Noncommercial; não usar comercialmente sem permissão específica.
-- OpenMontage — https://github.com/OpenMontageInc/OpenMontage — licença/dependências devem ser verificadas no commit exato antes de qualquer incorporação.
-- Herk Edit Kit — https://github.com/nateherkai/herk-edit-kit — licença/dependências devem ser verificadas.
-- Video Talkcraft — https://github.com/Vincentwei1021/video-talkcraft — licença/dependências devem ser verificadas.
-- FFmpeg Skill — https://github.com/kajisho5/ffmpeg-skill — tratar como referência de procedimentos até verificar a licença do repositório e dos comandos/builds utilizados.
+- OpenMontage — https://github.com/OpenMontageInc/OpenMontage — AGPL-3.0; manter isolado até decisão de compliance copyleft.
+- Herk Edit Kit — https://github.com/nateherkai/herk-edit-kit — MIT; usar apenas o workflow, nunca reutilizar os assets AIS nem os exemplos de marca.
+- Video Talkcraft — https://github.com/Vincentwei1021/video-talkcraft — PolyForm Noncommercial-1.0.0; uso comercial exige autorização prévia.
+- FFmpeg Skill — https://github.com/kajisho5/ffmpeg-skill — MIT; usar como referência de procedimentos, não como prova de que existe binário/runner instalado.
 - Remotion Skills — https://github.com/remotion-dev/skills — usar como referência oficial de procedimento; não confundir skills com infraestrutura de renderização.
 
 ## Regras de infraestrutura
