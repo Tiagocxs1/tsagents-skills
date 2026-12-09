@@ -138,7 +138,7 @@ Ler e aplicar:
 - `art-direction-atlas/catalogs/source-catalogs.md` e `art-direction-atlas/references/source-register.md` para proveniência, fontes, licenças e restrições;
 - `art-direction-atlas/taxonomy/coverage-and-research-backlog.md` e taxonomias regionais pertinentes quando território, cultura ou lettering local fizerem parte da mensagem.
 
-Começar pelo conhecimento e pelas fichas curadas que já existem no Atlas. Quando necessário, usar os diretórios externos registrados como índices de descoberta e seguir para fontes primárias/institucionais permitidas. Não copiar descrições, imagens, layouts, bancos protegidos ou conteúdo cuja licença não permita uso comercial. Uma referência pública ou visualizável não é automaticamente um asset reutilizável.
+Começar pelas taxonomias, registros, mapas e notas de pesquisa já mantidos localmente no Atlas; não presumir que toda entrada seja uma ficha completa ou verificada. Quando necessário, usar os diretórios externos registrados como índices de descoberta e seguir para fontes primárias/institucionais permitidas. Não copiar descrições, imagens, layouts, bancos protegidos ou conteúdo cuja licença não permita uso comercial. Uma referência pública ou visualizável não é automaticamente um asset reutilizável.
 
 **Precisão sobre o tamanho do repertório:** contagens declaradas por diretórios externos são indicadores de escopo dessas fontes, não quantidade de fichas locais verificadas. Não somar diretórios heterogêneos e anunciar o total como se fosse o acervo próprio da TS. Não confundir o Atlas de direção de arte com bibliotecas de presets de UI, logos ou ícones; essas bases só entram quando a tarefa for especificamente dessas disciplinas.
 
@@ -183,7 +183,7 @@ A escolha de estilo nunca pode enfraquecer o conceito publicitário, descaracter
 
 Cada peça deve conter decisões intencionais e observáveis para os seis pilares:
 
-1. **Estilo visual:** linguagem líder, referências/variações e o que cada referência controla. Não usar apenas rótulos como “premium”, “cinematográfico” ou “moderno”.
+1. **Estilo visual:** materializar a ficha aprovada na Etapa 4: linguagem líder, influências/variações e o que cada referência controla. Não usar apenas rótulos como “premium”, “cinematográfico” ou “moderno”; traduzir as referências em decisões visuais observáveis.
 2. **Plano e enquadramento:** escolher conforme a mensagem entre plano detalhe, primeiro plano, plano médio, plano americano e plano geral; definir ângulo, altura, perspectiva, distância focal aproximada e profundidade de campo quando forem úteis.
 3. **Iluminação e atmosfera:** fonte, direção, dureza/suavidade, contraste, preenchimento, recorte, temperatura, sombras, reflexos e atmosfera. Justificar efeitos.
 4. **Composição e hierarquia:** protagonista, ponto focal, grid, equilíbrio, movimento, camadas, espaço negativo, área de copy/logo/CTA, margens seguras e comportamento no crop.
@@ -245,8 +245,8 @@ Aplicar literalmente `prompt-batch-output-standard/MASTER-PROMPT.md`:
 - preservar os formatos e a geometria específicos de panoramas/carrosséis.
 
 Entregar nesta ordem:
-1. **Direção criativa resumida:** objetivo, público, insight, conceito e promessa.
-2. **Plano visual:** os seis pilares, protagonista, enquadramento e modo de produção.
+1. **Direção criativa resumida:** objetivo, público, insight, conceito, promessa, estilo líder escolhido e motivo da seleção.
+2. **Plano visual:** ficha de estilo (influências e atributos traduzidos), os seis pilares, protagonista, enquadramento e modo de produção.
 3. **Prompts finais copiáveis:** blocos completos, separados por geração e adaptados ao destino.
 4. **Copy da peça:** headline, apoio, CTA e texto exato aprovado, fora do prompt quando o modo for híbrido.
 5. **Legenda:** para social PT-BR, 100–150 palavras sem contar hashtags, até 5 hashtags relevantes; aplicar Social SEO naturalmente. Não inventar volume de busca.
@@ -257,7 +257,7 @@ Se o usuário pedir somente prompts, não adicionar artefatos extras que atrapal
 
 ### Etapa 10 — Revisão antes de entregar
 
-Aplicar novamente o Advertising Creative Gate e o protocolo do Art Direction Atlas à direção e aos prompts: confirmar que o estilo selecionado foi traduzido em decisões visuais observáveis, está corretamente classificado, respeita contexto cultural/direitos e fortalece a ideia publicitária. Reprovar rótulos estéticos sem tradução concreta ou combinações superficiais. Confirmar que a linguagem não descaracteriza a marca nem se reduz a clichê visual. Aplicar novamente o Advertising Creative Gate: confirmar que o prompt preserva o conceito aprovado, o mecanismo visual, o papel indispensável do produto, o scroll-stop device e a unidade entre copy/imagem/CTA. Reprovar prompt que tenha regredido para uma cena temática, wallpaper fotográfico ou produto decorativo. Verificar também contradições, claims não comprovados, assets ausentes, modo tipográfico e compatibilidade com o destino.
+Na revisão final, aplicar novamente o Advertising Creative Gate e o protocolo do Art Direction Atlas. Confirmar que o prompt preserva o conceito aprovado, o mecanismo visual, o papel indispensável do produto, o scroll-stop device e a unidade entre copy/imagem/CTA. Confirmar também que o estilo selecionado foi traduzido em decisões visuais observáveis, está corretamente classificado, respeita o contexto cultural e os direitos, fortalece a ideia publicitária e não descaracteriza a marca. Reprovar rótulos estéticos sem tradução concreta, combinações superficiais e qualquer regressão para cena temática, wallpaper fotográfico ou produto decorativo. Verificar contradições, claims não comprovados, assets ausentes, modo tipográfico e compatibilidade com o destino.
 
 Aplicar `visual-quality-review/SKILL.md` à direção e aos prompts. Quando existir imagem gerada, abrir/inspecionar a saída real. Avaliar conceito, relevância, naturalidade humana, anatomia, mãos, interação, produto, marca, tipografia, hierarquia, contraste, crop, proporção e artefatos. Corrigir qualquer bloqueador. Não declarar que uma imagem foi validada sem ver a imagem. Se só houver prompts, declarar que o QA foi de prompt/direção, não de renderização.
 
