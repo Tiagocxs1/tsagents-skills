@@ -8,7 +8,7 @@ The review must improve on the existing editorial checklist without replacing it
 
 The panel already has a checklist-based 0–100 article audit in `SiteContentLibraryScreen` / `evaluateGitHubArticleAudit`. It evaluates rendered Markdown preview plus frontmatter, manual confirmations, structure/readability, SEO metadata, on-page checks, context/conversion, image/alt, search intent/semantic coverage, authorship/trust, and public HTML/schema checks. The same score is surfaced in the article library and editor modal.
 
-**Preserve this existing score as the panel's Article Content + On-page Readiness score. Do not create a second 100-point reviewer score or replace the current checklist with Claude Blog's five-category score.** The current score is a checklist-based checklist/heuristic; it is not proof that claims are true, that sources are authoritative, that the page passes a live technical audit, or that Google/AI systems will rank or cite it.
+**Preserve this existing score as the panel's Article Content + On-page Readiness score. Do not create a second 100-point reviewer score or replace the current checklist with Claude Blog's five-category score.** The current score is a checklist-based heuristic; it is not proof that claims are true, that sources are authoritative, that the page passes a live technical audit, or that Google/AI systems will rank or cite it.
 
 The independent `quality-reviewer` subagent already exists in the panel's TS Deep Agent runtime. Reuse it for a qualitative second-pass review. It must return:
 - review disposition: PASS, NEEDS_WORK or BLOCKED;
@@ -61,43 +61,36 @@ These are editorial signals only. They do not prove AI authorship, must be conte
 
 ## Reviewer output format
 
-```yaml
-article_path: content/blog/example.md
-source_sha: <exact GitHub blob SHA>
-reviewed_at: <ISO-8601>
-editorial_quality:
-  score: 0
-  dimensions: {}
-on_page_seo:
-  score: null
-  status: NOT_VERIFIED
-geo_readiness:
-  score: null
-  status: NOT_VERIFIED
-technical:
-  status: NOT_VERIFIED
-  evidence: []
-fact_check:
-  verified: 0
-  paraphrase: 0
-  weak: 0
-  not_found: 0
-  rejected: 0
-  unverified: 0
-findings:
-  - severity: P0
-    location: <heading/line>
-    issue: <specific finding>
-    evidence: <support>
-    fix: <concrete action>
-gates:
-  - name: <gate>
-    status: NOT_VERIFIED
-    evidence: <run/reference or reason>
-review_freshness: CURRENT
+The independent modal reviewer returns strict JSON and never creates another numeric score:
+
+```json
+{
+  "status": "PASS | NEEDS_WORK | BLOCKED | NOT_VERIFIED",
+  "summary": "Concise qualitative disposition and rationale.",
+  "findings": [
+    {
+      "severity": "P0 | P1 | P2 | P3",
+      "location": "Heading, paragraph or exact section",
+      "issue": "Specific defect or improvement",
+      "evidence": "Relevant article passage or verified evidence gap",
+      "recommendation": "Concrete correction"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Material factual claim",
+      "verdict": "verified | unsupported | needs_source | not_applicable",
+      "evidence": "Source and context, or the missing evidence"
+    }
+  ],
+  "limitations": ["Checks not performed or evidence unavailable."],
+  "article_sha": "Exact GitHub blob SHA reviewed"
+}
 ```
 
-The reviewer must return actual values, not leave placeholders. If the source SHA is missing, the review is not bound to a revision and cannot be considered current.
+The backend adds the canonical review timestamp, reviewer identity, model, status and SHA to the persisted report. The report is saved only if the existing Quality Reviewer subagent was actually delegated, the response is valid JSON, and the GitHub SHA still matches at save time. Fallback responses, stale SHA responses and unconfirmed reviewer delegation are not persisted.
+
+The modal's existing checklist-based 0–100 Article Content + On-page Readiness score remains the only article checklist score. This independent report does not emit editorial-quality, SEO, GEO or technical numeric totals. GEO/provider scores, technical measurements and GSC/GA4 observations remain separate.
 
 ## Applicability and fairness
 
