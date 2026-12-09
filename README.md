@@ -275,3 +275,14 @@ A skill descreve o padrão e aponta para a implementação canônica em `Tiagocx
 | [Publicidade — workflow unificado](./publicidade/SKILL.md) | Comando único `/publicidade` para estratégia, direção de arte, shot plan, Human-Forge, engenharia e entrega de prompts para Google Flow/Nano Banana 2.1 ou outro destino, copy, legenda, alt text e QA. |
 
 Use `/publicidade` seguido do briefing. O workflow reutiliza as skills especializadas já existentes e não substitui os módulos de marca, tipografia, prompt engineering ou revisão visual. O resultado obrigatório inclui prompts completos e independentes, não apenas ideias ou recomendações. Se o ambiente não reconhecer slash commands, invoque a skill `publicidade` ou use `publicidade:` como prefixo.
+
+
+## Workflow editorial integrado e publicação de artigos
+
+| Recurso | Uso |
+|---|---|
+| [Article Publishing Workflow](./article-publishing-workflow/SKILL.md) | Orquestra pesquisa, redação, fact-check, revisão independente, SEO, GEO, QA técnico, GitHub e painel |
+| [Review Contract](./article-publishing-workflow/references/review-contract.md) | Rubrica editorial e scorecards separados para editorial, SEO, GEO, técnica e performance |
+| [Quality Gates](./article-publishing-workflow/references/quality-gates.md) | Cinco gates com evidências, status PASS/PARTIAL/FAIL/NOT_VERIFIED/N/A e revisão vinculada ao SHA |
+
+O workflow reutiliza `article-writing`, a estrutura canônica de artigos, pesquisa de tendências, auditoria SEO, auditoria técnica, AI Readiness e Analytics. Não duplica essas especialidades. A biblioteca de artigos do painel mantém o Markdown no GitHub como fonte de verdade; o modal existente continua sendo o editor. Scores e auditorias não devem ser somados numa nota opaca nem misturados com métricas de tráfego. Consulte o workflow antes de criar ou revisar artigos.
