@@ -23,7 +23,7 @@ NOT_VERIFIED is never PASS. N/A cannot be used to bypass an independent render, 
 ## Repair loop and revision freshness
 
 1. Capture the current source SHA before review.
-2. Run the panel's existing deterministic Article Content + On-page Readiness checklist and the independent `quality-reviewer` qualitative review. Preserve their distinct purposes; do not create a second 100-point score. Run the other gates in order and record evidence.
+2. Run the panel's existing checklist-based Article Content + On-page Readiness checklist and the independent `quality-reviewer` qualitative review. Preserve their distinct purposes; do not create a second 100-point score. Run the other gates in order and record evidence.
 3. Fix the source or implementation when a gate fails.
 4. Any source edit invalidates the prior reviewer report and any report bound to the previous SHA.
 5. Re-run the affected checks, then the independent review against the new SHA.
@@ -42,6 +42,6 @@ The panel's GitHub API returns the Markdown file SHA on read/save. Bind the revi
 
 ## Existing panel checklist
 
-The current panel article modal already computes a 0–100 score from its deterministic rendered-Markdown/frontmatter checklist and shows the checklist items with manual confirmations. Preserve it as the Article Content + On-page Readiness score. It is not the independent review and does not verify sources, live technical conditions, GEO, or search performance. The independent `quality-reviewer` subagent returns P0–P3 findings and PASS/NEEDS_WORK/BLOCKED without a duplicate numeric score.
+The current panel article modal already computes a 0–100 score from its checklist-based rendered-Markdown/frontmatter checklist and shows the checklist items with manual confirmations. Preserve it as the Article Content + On-page Readiness score. It is not the independent review and does not verify sources, live technical conditions, GEO, or search performance. The independent `quality-reviewer` subagent returns P0–P3 findings and PASS/NEEDS_WORK/BLOCKED without a duplicate numeric score.
 
 The score's manual confirmations must be based on actual inspection. Do not mark first-hand experience, claim/source validation, author/reviewer credentials, SERP intent, semantic coverage, or public HTML/schema as passed merely because a checkbox exists. The reviewer should flag any confirmation that lacks evidence.
