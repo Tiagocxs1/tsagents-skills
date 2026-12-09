@@ -66,7 +66,7 @@ Validate URLs before fetching: allow HTTP(S) only; reject local/private/reserved
 
 ### D. Independent review
 
-The reviewer must be separate from the drafting pass. The existing panel article editor remains the user's editing surface; this workflow must not create a second visual editor or duplicate the panel's existing review UI.
+The reviewer must be separate from the drafting pass. The panel already has a deterministic 0–100 Article Content + On-page Readiness score in its existing article library/editor modal, calculated by `evaluateGitHubArticleAudit`. Preserve that score and its existing checklist; do not create a second 100-point reviewer score or replace it with Claude Blog's 5-category score. The existing panel `quality-reviewer` subagent is the independent qualitative reviewer to reuse. The existing article editor/modal remains the only editing surface; this workflow must not create a second visual editor or duplicate the panel's review UI.
 
 The reviewer returns a structured report with:
 - separate editorial-quality score (0–100);
@@ -80,7 +80,7 @@ The reviewer returns a structured report with:
 
 **Do not calculate one opaque combined score.** Do not mix editorial quality with Lighthouse, SiteOne, AI-readiness provider scales, Search Console clicks/impressions/CTR/position, GA4 sessions or conversions. Each dimension keeps its own method, scale, source, timestamp and evidence.
 
-The detailed rubric is in `references/review-contract.md`.
+The detailed rubric and existing panel-score integration are in `references/review-contract.md`.
 
 ### E. Quality gates
 
@@ -103,7 +103,7 @@ For the existing Astro panel integration:
 - Use that returned SHA as the revision identifier for editing and review freshness. A review is valid only for the exact source SHA it evaluated. If the source SHA changes, mark the previous review stale and rerun it.
 - Keep the panel's editor as the only editing interface. Show review findings in the existing article editor/modal or its existing review area; do not introduce a competing article editor or a parallel content database.
 - Do not assume a reviewer/score is already wired merely because a modal exists. Inspect the current modal implementation and its current API/data flow before changing it. The panel's previous score UI/logic must be recovered and compared before replacing anything.
-- Route the panel agent through its existing skill-discovery tools (`search_agent_skills` and `read_agent_skill`) to this workflow and the selected specialist skills. Do not hardcode a copied skill body into a second prompt registry.
+- Route the panel agent through its existing skill-discovery tools (`search_agent_skills` and `read_agent_skill`) to this workflow and the selected specialist skills. Reuse its existing `quality-reviewer` subagent for the qualitative second pass; do not create another reviewer agent or hardcode a copied skill body into a second prompt registry.
 - Preserve project-level authorization, role restrictions, GitHub App installation permissions, audit logs, and the source repository's branch policy.
 - Do not publish/deploy from an article-review action unless the existing project workflow explicitly authorizes it and all approval requirements are satisfied.
 
