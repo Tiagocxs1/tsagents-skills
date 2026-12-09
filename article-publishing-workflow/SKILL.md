@@ -66,7 +66,7 @@ Validate URLs before fetching: allow HTTP(S) only; reject local/private/reserved
 
 ### D. Independent review
 
-The reviewer must be separate from the drafting pass. The panel already has a deterministic 0–100 Article Content + On-page Readiness score in its existing article library/editor modal, calculated by `evaluateGitHubArticleAudit`. Preserve that score and its existing checklist; do not create a second 100-point reviewer score or replace it with Claude Blog's 5-category score. The existing panel `quality-reviewer` subagent is the independent qualitative reviewer to reuse. The existing article editor/modal remains the only editing surface; this workflow must not create a second visual editor or duplicate the panel's review UI.
+The reviewer must be separate from the drafting pass. The panel already has a checklist-based 0–100 Article Content + On-page Readiness score in its existing article library/editor modal, calculated by `evaluateGitHubArticleAudit`. Preserve that score and its existing checklist; do not create a second 100-point reviewer score or replace it with Claude Blog's 5-category score. The existing panel `quality-reviewer` subagent is the independent qualitative reviewer to reuse. The existing article editor/modal remains the only editing surface; this workflow must not create a second visual editor or duplicate the panel's review UI.
 
 The reviewer returns a structured report with:
 - separate editorial-quality score (0–100);
