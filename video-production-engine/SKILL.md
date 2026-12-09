@@ -97,3 +97,6 @@ O inventário não é uma conexão ao vivo. Só considerar um executor disponív
 - Não iniciar Hugging Face Jobs, Comfy Cloud ou API paga sem estimativa e confirmação humana.
 - Persistir workflows e resultados em armazenamento autorizado antes de uma sessão notebook expirar.
 - Distinguir notebook iniciado, endpoint acessível, workflow executado e MP4 validado; são quatro estados diferentes.
+
+
+ComfyUI remoto no painel TS: o Agent pode consultar video_comfyui_status para verificar endpoint HTTPS autenticado e VRAM reportada. Esse health check é somente leitura; não submete workflows. A submissão exige templates allowlisted, verificação de input/output, autenticação e confirmação humana.
