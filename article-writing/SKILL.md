@@ -116,7 +116,7 @@ Route tasks to the smallest relevant specialist:
 - Claim-level verification: `article-fact-check/SKILL.md`.
 - Portfolio audits, cannibalization and content decay: `article-library-audit/SKILL.md`.
 - Demand and seasonality signals: `google-trends-research/SKILL.md`.
-- Technical page/site validation: `technical-seo-audit/SKILL.md`, `siteone-crawler/SKILL.md`.
+- Technical page/site validation: `technical-seo-audit/SKILL.md` and any available site crawler.
 - GEO/AI access: `ai-readiness-master/SKILL.md`.
 - Brand voice: `brand-profile/SKILL.md`.
 
