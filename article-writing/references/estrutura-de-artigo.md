@@ -160,3 +160,81 @@
 | 🟢 **Essencial** | Intenção de busca, slug limpo, H1, breadcrumbs, TL;DR, metadados E-E-A-T, estrutura de headings, respostas rápidas, formatação, imagens otimizadas, links internos e externos, bio do autor, CTA final, schemas `Article` / `Person` / `BreadcrumbList`, canonical, Core Web Vitals, mobile-first, HTML semântico, SSR, segurança |
 | 🟡 **Recomendado** | Mapa de entidades, cluster, TOC, Information Gain, quotable snippets, mid-roll CTA, compartilhamento, FAQ, fontes, leitura recomendada, Open Graph, prova social, exemplos por seção, plano de medição, rotina de revisão, robots.txt para IA, acessibilidade |
 | 🔵 **Opcional / experimental** | Áudio, vídeo, elementos interativos, comentários, `llms.txt`, `speakable`, glossário embutido, PDF baixável, teste A/B de opcionais |
+
+---
+
+## 9. Harmonização editorial v2.0 — interpretação obrigatória (09/12/2026)
+
+Esta seção é uma atualização versionada e prevalece sobre qualquer item anterior que possa ser interpretado como quota rígida, requisito universal ou promessa de resultado de busca. Os itens originais acima foram preservados para histórico e referência; a aplicação prática deve seguir estas regras atualizadas.
+
+### 9.1 Princípio central
+
+A qualidade é determinada pela capacidade de atender à intenção do leitor com precisão, evidência, utilidade e clareza. O artigo deve ter a extensão e a estrutura necessárias para cumprir a tarefa, sem padding. Não existe uma fórmula universal de tamanho, número de headings, quantidade de links, imagens, perguntas ou citações.
+
+### 9.2 Regras que deixam de ser requisitos universais
+
+| Item antigo / heurística | Regra v2.0 |
+|---|---|
+| Mínimo ou faixa fixa de palavras | Não existe mínimo universal. Use profundidade proporcional à intenção e ao risco do tema. |
+| Resposta rápida de exatamente 40–60 palavras | Responda diretamente quando houver uma pergunta ou dúvida real. Não imponha contagem de palavras. |
+| TL;DR obrigatório em todo artigo | Opcional. Incluir quando melhorar orientação, síntese ou decisão do leitor. |
+| FAQ de 3–5 perguntas | Opcional. Só usar dúvidas reais e úteis; não criar FAQ para preencher espaço. |
+| TOC por número fixo de palavras | Opcional. Usar quando a navegação realmente beneficiar um conteúdo longo/complexo. |
+| Número mínimo de imagens, gráficos, vídeos ou citações | Nenhuma quota. Usar mídia quando explicar, demonstrar ou provar melhor que texto. |
+| Quantidade fixa de links internos/externos | Sem quota. Linkar quando o destino acrescentar contexto, prova ou navegação. |
+| Densidade de palavra-chave ou repetição exata em todos os elementos | Não usar densidade. Priorizar terminologia natural, intenção e clareza. |
+| Palavra-chave obrigatória no ALT | ALT descreve a imagem com precisão. Nunca inserir keyword que não descreva a imagem. |
+| Tamanho exato de title/meta description | Não tratar limites de caracteres como critério de aprovação. Escrever títulos e descrições claros, específicos, fiéis ao conteúdo e resilientes à truncagem. |
+| Número fixo de frases por parágrafo ou limite de caracteres | Avaliar legibilidade no contexto e na página renderizada. |
+| Percentual obrigatório de conectivos ou teto de voz passiva | Não usar percentuais universais. São observações editoriais, não sinais de autoria ou ranking. |
+| 8–12 spokes por cluster ou 3–4 cliques como regra absoluta | Arquitetura depende do tema, inventário real, navegação e capacidade de manutenção. |
+| Data de atualização por rotina | Alterar `dateModified` somente após mudança substantiva. |
+| CTA comercial obrigatório | CTA deve ser contextual ao objetivo e à intenção. Conteúdo informativo pode terminar com uma próxima leitura ou nenhum CTA comercial. |
+
+### 9.3 Conteúdo, estrutura e legibilidade
+
+- A introdução deve orientar o leitor e responder cedo à intenção; não há número fixo de palavras ou parágrafos.
+- Use H2/H3/H4 para separar assuntos reais, sem quota de headings ou obrigação de formular perguntas.
+- A seção deve cumprir o que o heading promete. A resposta principal pode vir primeiro, mas sem formato ou tamanho fixo.
+- Listas, tabelas, callouts, citações e glossários são recursos de apresentação, não itens obrigatórios.
+- Avaliações de ritmo, repetição, voz passiva, conectivos e comprimento de frases são diagnósticos qualitativos. Não determinam autoria humana/IA e não bloqueiam isoladamente.
+- A extensão é decidida pela tarefa, complexidade, evidência e risco. Faixas de planejamento podem orientar estimativas, nunca gates de publicação.
+
+### 9.4 Evidência, fontes e experiência
+
+- Verificar afirmações materiais na fonte original sempre que possível. A fonte precisa sustentar a afirmação exata, no contexto, data, população, geografia e metodologia corretos.
+- Fontes secundárias são aceitáveis quando apropriadas, mas devem ser identificadas e rastreadas até a origem quando possível.
+- Não contar republicações do mesmo estudo como confirmações independentes.
+- Estatísticas, citações, estudos de caso, credenciais, testes, experiência de primeira mão, depoimentos e resultados precisam ser reais e autorizados.
+- A quantidade de fontes depende da natureza e do risco da afirmação; não impor duas fontes para toda frase quando uma fonte primária oficial é suficiente.
+- Conteúdo YMYL, legal, médico, financeiro ou de segurança pode exigir revisão humana qualificada. Não inventar revisor ou credenciais.
+
+### 9.5 SEO, GEO e dados estruturados
+
+- SEO on-page deve priorizar precisão do title, description, canonical, headings, slug estável, links relevantes e conteúdo que atende à intenção. Não prometer ranking.
+- GEO/AI Readiness é uma avaliação separada de acesso, renderização, clareza de entidades, evidência e legibilidade. Não existe garantia de citação por IA nem um formato especial obrigatório.
+- O schema deve representar o conteúdo visível e os dados reais do site. Use Article/BlogPosting, Person, Organization e BreadcrumbList quando aplicáveis e corretos.
+- FAQPage e HowTo podem descrever conteúdo visível quando apropriado, mas não prometer rich results do Google. `speakable` e `llms.txt` são opcionais/experimentais, não requisitos universais.
+- `hreflang` só se aplica quando existem versões linguísticas/regionais reais e equivalentes. Canonical deve refletir a URL preferida verdadeira, não ser usado para esconder conteúdo concorrente sem análise.
+- Core Web Vitals, acessibilidade, performance, segurança, crawlability e SSR são verificações técnicas da página/site. Medir com ferramentas próprias e manter seus resultados fora do score editorial do texto.
+- Diferenciar dados de laboratório e dados de campo. Quando houver CrUX/Search Console, usar a janela e o percentil informados pela fonte.
+
+### 9.6 Imagens e acessibilidade
+
+- O ALT descreve o conteúdo/função da imagem, não a palavra-chave. Imagens decorativas podem usar ALT vazio quando semanticamente correto.
+- Não criar imagem apenas para preencher uma quota. Priorizar ativos reais, autorizados e relevantes.
+- Definir dimensões e otimização conforme o framework; lazy-load abaixo da dobra quando apropriado. Não aplicar fetchpriority alto a todas as imagens.
+- Contraste, teclado, foco, semântica e responsividade devem ser verificados no HTML renderizado, não inferidos apenas do Markdown.
+
+### 9.7 Mensuração e pontuação
+
+- O score existente do modal do painel é um checklist de conteúdo + SEO on-page. Não é nota de autoria, probabilidade de ranking, nota técnica do site ou previsão de citação.
+- A revisão independente deve identificar problemas P0–P3 e verificar evidências; não criar uma segunda nota total.
+- GEO/AI Readiness, Lighthouse, SiteOne, PageSpeed/CrUX e outros provedores mantêm suas próprias escalas.
+- GSC/GA4 registram desempenho (cliques, impressões, CTR, posição, sessões e conversões), não qualidade intrínseca do artigo.
+- Um P0 bloqueia aprovação mesmo quando o score do modal é alto.
+
+### 9.8 Política de publicação
+
+PASS significa que o teste aplicável foi executado e passou. NOT_VERIFIED nunca significa PASS. Itens opcionais ausentes são N/A, não falhas. Depois de qualquer edição do Markdown, invalidar a revisão vinculada ao SHA anterior e executar novamente as verificações afetadas.
+
