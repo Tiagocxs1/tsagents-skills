@@ -108,8 +108,18 @@ Keep the supplied checklist intact as the canonical reference. Improve or extend
 
 ## TS Digitais Publishing Orchestration
 
-For any article creation, revision, review, SEO/GEO audit, or publication workflow in a TS Digitais project, also activate `article-publishing-workflow/SKILL.md`. It coordinates existing skills and the GitHub-backed article editor; it does not replace this writer or create a second editor.
+For any article creation, revision, review, SEO/GEO audit, or publication workflow in a TS Digitais project, also activate `article-publishing-workflow/SKILL.md`. It coordinates the existing article editor and specialist skills; it does not replace this writer or create a second editor.
+
+Route tasks to the smallest relevant specialist:
+- Briefs, outlines, clusters and editorial calendars: `article-content-strategy/SKILL.md`.
+- Source research and evidence synthesis: `article-research-synthesis/SKILL.md`.
+- Claim-level verification: `article-fact-check/SKILL.md`.
+- Portfolio audits, cannibalization and content decay: `article-library-audit/SKILL.md`.
+- Demand and seasonality signals: `google-trends-research/SKILL.md`.
+- Technical page/site validation: `technical-seo-audit/SKILL.md`, `siteone-crawler/SKILL.md`.
+- GEO/AI access: `ai-readiness-master/SKILL.md`.
+- Brand voice: `brand-profile/SKILL.md`.
 
 The existing panel already has one deterministic 0–100 Article Content + On-page Readiness score. Preserve it; do not create a second reviewer score or replace the modal checklist with another scoring system. The independent quality reviewer returns PASS / NEEDS_WORK / BLOCKED and P0–P3 findings, not another numeric total. Keep GEO/AI-readiness provider scores, technical validation, and Search Console/GA4 performance separate in their original scales. A P0 issue blocks approval regardless of the panel score. AI-style diagnostics are advisory and do not establish authorship.
 
-For panel-backed articles, retain the existing Markdown source in the project's `content/blog/` GitHub path, capture its exact GitHub SHA, and mark review results stale after any source change. The existing panel modal remains the editing surface; inspect its current review implementation and recover existing score behavior before adding or replacing UI.
+For panel-backed articles, retain the existing Markdown source in the project's `content/blog/` GitHub path, capture its exact GitHub SHA, and mark review results stale after any source change. The existing panel modal remains the editing surface.
