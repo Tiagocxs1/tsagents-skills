@@ -285,4 +285,14 @@ Use `/publicidade` seguido do briefing. O workflow reutiliza as skills especiali
 | [Review Contract](./article-publishing-workflow/references/review-contract.md) | Rubrica editorial e scorecards separados para editorial, SEO, GEO, técnica e performance |
 | [Quality Gates](./article-publishing-workflow/references/quality-gates.md) | Cinco gates com evidências, status PASS/PARTIAL/FAIL/NOT_VERIFIED/N/A e revisão vinculada ao SHA |
 
-O workflow reutiliza `article-writing`, a estrutura canônica de artigos, pesquisa de tendências, auditoria SEO, auditoria técnica, AI Readiness e Analytics. Não duplica essas especialidades. A biblioteca de artigos do painel mantém o Markdown no GitHub como fonte de verdade; o modal existente continua sendo o editor. Scores e auditorias não devem ser somados numa nota opaca nem misturados com métricas de tráfego. Consulte o workflow antes de criar ou revisar artigos.
+O workflow reutiliza `article-writing`, `article-content-strategy`, `article-research-synthesis`, `article-fact-check`, `article-library-audit`, a estrutura canônica de artigos, pesquisa de tendências, auditoria técnica, AI Readiness, Analytics, Brand Profile e o sistema social/visual existente. Não duplica essas especialidades. A biblioteca de artigos do painel mantém o Markdown no GitHub como fonte de verdade; o modal existente continua sendo o editor. O score determinístico de conteúdo + SEO on-page do modal é preservado; a revisão independente acrescenta veredito e P0–P3, sem outro score numérico. GEO, auditoria técnica e métricas de tráfego permanecem separados. Consulte o workflow antes de criar ou revisar artigos.
+
+
+### Skills editoriais adicionadas após auditoria do Claude Blog
+
+| Skill TS Digitais | Responsabilidade |
+|---|---|
+| [article-content-strategy](./article-content-strategy/SKILL.md) | Briefs, outlines, clusters, calendário e refresh queue |
+| [article-research-synthesis](./article-research-synthesis/SKILL.md) | Pesquisa, fontes primárias, diversidade e síntese com evidências |
+| [article-fact-check](./article-fact-check/SKILL.md) | Verificação de claims e URLs, sem reescrever ou publicar |
+| [article-library-audit](./article-library-audit/SKILL.md) | Cannibalização, páginas órfãs, links internos e content decay |
