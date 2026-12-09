@@ -105,3 +105,11 @@ Before drafting, revising, auditing, or implementing an article or a reusable ar
 
 Keep the supplied checklist intact as the canonical reference. Improve or extend it only through an explicit, versioned update; do not silently rewrite its priorities or notes.
 
+
+## TS Digitais Publishing Orchestration
+
+For any article creation, revision, review, SEO/GEO audit, or publication workflow in a TS Digitais project, also activate `article-publishing-workflow/SKILL.md`. It coordinates existing skills and the GitHub-backed article editor; it does not replace this writer or create a second editor.
+
+The canonical scorecards are separate: editorial quality, on-page SEO, GEO readiness, technical validation, and Search Console/GA4 performance. Never collapse them into one opaque score. Use the reviewer rubric and quality gates in the workflow references. A P0 issue blocks approval regardless of score. AI-style diagnostics are advisory and do not establish authorship.
+
+For panel-backed articles, retain the existing Markdown source in the project's `content/blog/` GitHub path, capture its exact GitHub SHA, and mark review results stale after any source change. The existing panel modal remains the editing surface; inspect its current review implementation and recover existing score behavior before adding or replacing UI.
