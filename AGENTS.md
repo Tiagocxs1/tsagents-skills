@@ -282,7 +282,7 @@ Quando o usuário solicitar criação de anúncio, peça social, campanha, dire�
 
 ## Workflow obrigatório para artigos e blogs TS Digitais
 
-Antes de criar, revisar, auditar, aprovar ou publicar artigos, ativar `article-publishing-workflow/SKILL.md` e seguir as referências de revisão e quality gates. Ler também `article-writing/SKILL.md` e a referência integral `article-writing/references/estrutura-de-artigo.md`.
+Antes de criar, revisar, auditar, aprovar ou publicar artigos, ativar `article-publishing-workflow/SKILL.md` e `article-writing/SKILL.md`. Acionar `article-content-strategy` para planejamento, `article-research-synthesis` para pesquisa, `article-fact-check` para verificação de claims e `article-library-audit` para auditorias de portfólio. Consultar a referência integral `article-writing/references/estrutura-de-artigo.md` quando o runtime permitir leitura de referências.
 
 Harmonizar as skills existentes; não criar um segundo editor nem substituir a biblioteca Markdown do painel. Para artigos geridos pelo painel, manter `content/blog/` no repositório GitHub do projeto como fonte canônica, usar o SHA do arquivo como identidade da revisão e invalidar scores/revisões após qualquer alteração no conteúdo. O modal atual continua como interface de edição; antes de alterar a experiência, inspecionar a implementação e recuperar o comportamento de pontuação existente.
 
