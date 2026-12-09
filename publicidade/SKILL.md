@@ -30,7 +30,7 @@ Ler integralmente, nesta ordem, antes de fechar a direção ou os prompts:
 3. `advertising-creative/SKILL.md` — estratégia, conceito, copy e criativos.
 4. `brand-profile/SKILL.md` e arquivos `brands/<slug>/` pertinentes — identidade, claims, assets e restrições. Se for necessário construir/revisar DNA, usar `brand-dna/SKILL.md`.
 5. `social-content-system/SKILL.md`, `social-media-creative/SKILL.md` e `social-first-art-direction/SKILL.md` para qualquer conteúdo social.
-6. `art-direction-atlas/SKILL.md` quando estilo, linguagem visual, território ou referências culturais forem relevantes.
+6. `art-direction-atlas/README.md`, `art-direction-atlas/SKILL.md`, `art-direction-atlas/taxonomy/global-style-families.md`, `art-direction-atlas/catalogs/source-catalogs.md` e `art-direction-atlas/references/source-register.md` — consulta obrigatória para toda peça visual publicitária. Consultar também as taxonomias regionais e `taxonomy/coverage-and-research-backlog.md` quando o território, a cultura ou a linguagem regional forem relevantes.
 7. `image-brief-and-routing/SKILL.md` e `layered-image-prompting/SKILL.md` para todos os prompts de imagem.
 8. `human-forge/SKILL.md` sempre que uma pessoa humana aparecer, inclusive em fotografia lifestyle, retrato, UGC ou multidão. Não basta mencionar Human-Forge: traduzir as decisões de casting, biologia, comportamento e óptica no prompt final.
 9. `typography-master/SKILL.md` para qualquer peça com texto ou lettering.
@@ -115,7 +115,7 @@ Antes de avançar, escrever internamente uma ficha de conceito com estes campos:
 - Uma peça não se torna publicitária por incluir logo, headline, CTA, cores da marca ou acabamento profissional. Esses elementos precisam estar a serviço de um conceito.
 - Uma peça simples pode passar se a ideia for forte. Uma composição complexa deve reprovar se não houver ideia.
 
-O gate é executado antes da Etapa 3 e seu resultado deve orientar as Etapas 3–7. Registrar a ficha aprovada no raciocínio de produção e incluir seus elementos centrais na direção criativa resumida entregue ao usuário.
+O gate é executado antes da Etapa 3 e seu resultado deve orientar as Etapas 3–8, inclusive a pesquisa de estilo. Registrar a ficha aprovada no raciocínio de produção e incluir seus elementos centrais na direção criativa resumida entregue ao usuário.
 
 ### Etapa 3 — Decisão de protagonista e Human-Forge
 
@@ -125,11 +125,65 @@ Executar um gate explícito:
 
 Human-Forge não significa adicionar defeitos artificiais ou hiper-retouch. Priorizar anatomia individual plausível, assimetria natural, expressão neuromuscular coerente, olhos vivos/úmidos, pele com microtextura real, cabelo natural, mãos corretas, postura e gestos funcionais, física corporal e interação convincente. O casting deve ser coerente com a situação e com o contexto pesquisado, sem estereótipos étnicos ou culturais. Evitar pessoas com aparência de catálogo, rostos clonados, pele plástica, sorriso artificial, olhos vazios, mãos deformadas e poses sem função.
 
-### Etapa 4 — Direção de arte em seis pilares
+### Etapa 4 — Pesquisa e seleção obrigatória de estilo (Art Direction Atlas)
+
+**Esta etapa é obrigatória para toda peça visual do workflow.** Não escolher linguagem visual apenas por intuição, por um adjetivo do briefing ou por repetição do último trabalho. Consultar o Art Direction Atlas antes de fechar a direção de arte.
+
+#### Consulta do catálogo
+
+Ler e aplicar:
+- `art-direction-atlas/README.md` para entender a estrutura, o escopo e os limites do catálogo;
+- `art-direction-atlas/SKILL.md` para método de pesquisa, classificação, combinação, tradução e QA;
+- `art-direction-atlas/taxonomy/global-style-families.md` para descobrir famílias e caminhos globais;
+- `art-direction-atlas/catalogs/source-catalogs.md` e `art-direction-atlas/references/source-register.md` para proveniência, fontes, licenças e restrições;
+- `art-direction-atlas/taxonomy/coverage-and-research-backlog.md` e taxonomias regionais pertinentes quando território, cultura ou lettering local fizerem parte da mensagem.
+
+Começar pelas taxonomias, registros, mapas e notas de pesquisa já mantidos localmente no Atlas; não presumir que toda entrada seja uma ficha completa ou verificada. Quando necessário, usar os diretórios externos registrados como índices de descoberta e seguir para fontes primárias/institucionais permitidas. Não copiar descrições, imagens, layouts, bancos protegidos ou conteúdo cuja licença não permita uso comercial. Uma referência pública ou visualizável não é automaticamente um asset reutilizável.
+
+**Precisão sobre o tamanho do repertório:** contagens declaradas por diretórios externos são indicadores de escopo dessas fontes, não quantidade de fichas locais verificadas. Não somar diretórios heterogêneos e anunciar o total como se fosse o acervo próprio da TS. Não confundir o Atlas de direção de arte com bibliotecas de presets de UI, logos ou ícones; essas bases só entram quando a tarefa for especificamente dessas disciplinas.
+
+#### Exploração e decisão
+
+Pesquisar e comparar internamente, no mínimo:
+1. Uma linguagem visual coerente com o conceito aprovado, a marca, o público e o canal.
+2. Uma alternativa visualmente contrastante, que explore outra lógica de composição, imagem, tipografia ou materialidade.
+3. Uma tradição/escola regional documentada, quando o território ou a pauta cultural puderem enriquecer a ideia sem artificialidade.
+
+A terceira rota é contextual, não uma obrigação de inserir folclore ou símbolos regionais em toda campanha. Se não houver pertinência cultural/territorial, registrar internamente que não se aplica. Se o usuário já tiver indicado um estilo, respeitar essa intenção e refiná-la; a alternativa serve para verificar se há uma solução melhor, não para ignorar a direção solicitada.
+
+Comparar as rotas por:
+- força da ideia e compatibilidade com o Advertising Creative Gate;
+- adequação à identidade real da marca e ao público;
+- capacidade de dar protagonismo ao produto e tornar o mecanismo visual mais claro;
+- diferenciação em relação a templates e campanhas genéricas;
+- adequação ao placement, ao modelo de geração e à qualidade de reprodução;
+- coerência histórica/cultural e possibilidade de uso comercial dos assets de referência.
+
+Selecionar a rota mais forte sem exigir que o usuário escolha entre listas extensas. Só apresentar opções para escolha quando ele pedir exploração, moodboard ou alternativas explicitamente.
+
+#### Ficha de estilo aprovada
+
+Registrar antes de passar à direção de arte:
+- **Estilo líder:** nome preferencial e classificação correta (movimento, escola, tradição, linguagem fotográfica/ilustrativa/tipográfica, técnica ou descritor contemporâneo).
+- **Origem e contexto:** período, lugar, disciplina e contexto histórico/cultural, quando confirmados.
+- **Influências complementares:** no máximo duas dominantes, salvo necessidade justificada; indicar a relação real entre elas e não sugerir filiação histórica sem evidência.
+- **Papel de cada referência:** o que controla — composição, geometria, escala, tipografia, cor, fotografia, luz, material ou ritmo.
+- **Atributos que serão traduzidos:** decisões concretas que devem aparecer na peça.
+- **Atributos descartados:** clichês, características incompatíveis com a marca, elementos culturais sensíveis ou detalhes que desviariam a ideia.
+- **Adequação publicitária:** por que a linguagem escolhida fortalece o conceito, o produto e a leitura no canal.
+- **Fontes, direitos e confiança:** links completos, proveniência e limitações; distinguir referência de pesquisa de asset que será anexado/gerado.
+
+Não usar apenas rótulos como “premium”, “cinematográfico”, “moderno”, “3D” ou “brasileiro”. Traduzir cada escolha em forma, composição, hierarquia, ritmo, cor, materialidade, tipografia, linguagem de imagem e comportamento de luz observáveis. Não misturar mais de 2–3 influências dominantes sem razão criativa clara. Não classificar técnica, gênero ou descritor contemporâneo como movimento histórico sem evidência.
+
+A escolha de estilo nunca pode enfraquecer o conceito publicitário, descaracterizar a marca ou transformar cultura regional em decoração. Se nenhuma rota pesquisada servir, registrar essa lacuna e construir uma linguagem própria, identificada como direção autoral — não inventar um estilo ou atribuir-lhe falsa origem.
+
+**Saída desta etapa:** uma ficha curta com estilo líder, alternativa considerada, eventuais influências regionais, atributos visuais escolhidos e motivo da seleção. Ela deve orientar todos os prompts da peça/campanha.
+
+### Etapa 5 — Direção de arte em seis pilares
 
 Cada peça deve conter decisões intencionais e observáveis para os seis pilares:
 
-1. **Estilo visual:** linguagem líder, referências/variações e o que cada referência controla. Não usar apenas rótulos como “premium”, “cinematográfico” ou “moderno”.
+1. **Estilo visual:** materializar a ficha aprovada na Etapa 4: linguagem líder, influências/variações e o que cada referência controla. Não usar apenas rótulos como “premium”, “cinematográfico” ou “moderno”; traduzir as referências em decisões visuais observáveis.
 2. **Plano e enquadramento:** escolher conforme a mensagem entre plano detalhe, primeiro plano, plano médio, plano americano e plano geral; definir ângulo, altura, perspectiva, distância focal aproximada e profundidade de campo quando forem úteis.
 3. **Iluminação e atmosfera:** fonte, direção, dureza/suavidade, contraste, preenchimento, recorte, temperatura, sombras, reflexos e atmosfera. Justificar efeitos.
 4. **Composição e hierarquia:** protagonista, ponto focal, grid, equilíbrio, movimento, camadas, espaço negativo, área de copy/logo/CTA, margens seguras e comportamento no crop.
@@ -138,7 +192,7 @@ Cada peça deve conter decisões intencionais e observáveis para os seis pilare
 
 Os seis pilares devem se reforçar. Não são seis campos preenchidos mecanicamente: omitir escolhas técnicas que não alterem o resultado, mas nunca deixar a direção genérica.
 
-### Etapa 5 — Shot plan / plano de produção
+### Etapa 6 — Shot plan / plano de produção
 
 Antes do prompt final, criar internamente uma ficha curta por asset:
 - papel narrativo;
@@ -155,7 +209,7 @@ Antes do prompt final, criar internamente uma ficha curta por asset:
 
 Em campanhas, estabelecer um **Campaign Art Direction Lock** com linguagem visual, paleta, luz, textura, materialidade, família tipográfica, logo e regras de continuidade. Variar cenas e enquadramentos sem perder a unidade.
 
-### Etapa 6 — Estratégia de texto e modo de produção
+### Etapa 7 — Estratégia de texto e modo de produção
 
 Escolher e declarar:
 - `image-only`: imagem-base sem copy final;
@@ -164,7 +218,7 @@ Escolher e declarar:
 
 Não forçar texto longo dentro de geradores de imagem. Se a renderização tipográfica for incerta, escrever o texto exato fora do prompt visual e instruir reserva de espaço para composição posterior. Não redesenhar logos: usar asset original. Se o asset não estiver disponível, reservar área e declarar o que precisa ser anexado.
 
-### Etapa 7 — Engenharia de prompt por destino
+### Etapa 8 — Engenharia de prompt por destino
 
 Para cada prompt:
 - identificar plataforma/interface + modelo/versão + modo;
@@ -179,7 +233,7 @@ Para cada prompt:
 
 Para Google Flow/Nano Banana 2.1, escrever prompts completos e autocontidos em inglês, salvo pedido contrário; manter copy exata em seu idioma de publicação e indicar claramente o texto que deve aparecer. Nunca confundir Google Flow (interface) com Nano Banana 2.1 (modelo selecionado na interface).
 
-### Etapa 8 — Contrato de saída
+### Etapa 9 — Contrato de saída
 
 Aplicar literalmente `prompt-batch-output-standard/MASTER-PROMPT.md`:
 - divisor com exatamente 60 sinais de igual;
@@ -191,8 +245,8 @@ Aplicar literalmente `prompt-batch-output-standard/MASTER-PROMPT.md`:
 - preservar os formatos e a geometria específicos de panoramas/carrosséis.
 
 Entregar nesta ordem:
-1. **Direção criativa resumida:** objetivo, público, insight, conceito e promessa.
-2. **Plano visual:** os seis pilares, protagonista, enquadramento e modo de produção.
+1. **Direção criativa resumida:** objetivo, público, insight, conceito, promessa, estilo líder escolhido e motivo da seleção.
+2. **Plano visual:** ficha de estilo (influências e atributos traduzidos), os seis pilares, protagonista, enquadramento e modo de produção.
 3. **Prompts finais copiáveis:** blocos completos, separados por geração e adaptados ao destino.
 4. **Copy da peça:** headline, apoio, CTA e texto exato aprovado, fora do prompt quando o modo for híbrido.
 5. **Legenda:** para social PT-BR, 100–150 palavras sem contar hashtags, até 5 hashtags relevantes; aplicar Social SEO naturalmente. Não inventar volume de busca.
@@ -201,9 +255,9 @@ Entregar nesta ordem:
 
 Se o usuário pedir somente prompts, não adicionar artefatos extras que atrapalhem copiar; ainda assim manter a separação prompt/copy/alt.
 
-### Etapa 9 — Revisão antes de entregar
+### Etapa 10 — Revisão antes de entregar
 
-Aplicar novamente o Advertising Creative Gate à direção e aos prompts: confirmar que o prompt preserva o conceito aprovado, o mecanismo visual, o papel indispensável do produto, o scroll-stop device e a unidade entre copy/imagem/CTA. Reprovar prompt que tenha regredido para uma cena temática, wallpaper fotográfico ou produto decorativo. Verificar também contradições, claims não comprovados, assets ausentes, modo tipográfico e compatibilidade com o destino.
+Na revisão final, aplicar novamente o Advertising Creative Gate e o protocolo do Art Direction Atlas. Confirmar que o prompt preserva o conceito aprovado, o mecanismo visual, o papel indispensável do produto, o scroll-stop device e a unidade entre copy/imagem/CTA. Confirmar também que o estilo selecionado foi traduzido em decisões visuais observáveis, está corretamente classificado, respeita o contexto cultural e os direitos, fortalece a ideia publicitária e não descaracteriza a marca. Reprovar rótulos estéticos sem tradução concreta, combinações superficiais e qualquer regressão para cena temática, wallpaper fotográfico ou produto decorativo. Verificar contradições, claims não comprovados, assets ausentes, modo tipográfico e compatibilidade com o destino.
 
 Aplicar `visual-quality-review/SKILL.md` à direção e aos prompts. Quando existir imagem gerada, abrir/inspecionar a saída real. Avaliar conceito, relevância, naturalidade humana, anatomia, mãos, interação, produto, marca, tipografia, hierarquia, contraste, crop, proporção e artefatos. Corrigir qualquer bloqueador. Não declarar que uma imagem foi validada sem ver a imagem. Se só houver prompts, declarar que o QA foi de prompt/direção, não de renderização.
 
