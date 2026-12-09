@@ -275,3 +275,25 @@ A skill descreve o padrão e aponta para a implementação canônica em `Tiagocx
 | [Publicidade — workflow unificado](./publicidade/SKILL.md) | Comando único `/publicidade` para estratégia, direção de arte, shot plan, Human-Forge, engenharia e entrega de prompts para Google Flow/Nano Banana 2.1 ou outro destino, copy, legenda, alt text e QA. |
 
 Use `/publicidade` seguido do briefing. O workflow reutiliza as skills especializadas já existentes e não substitui os módulos de marca, tipografia, prompt engineering ou revisão visual. O resultado obrigatório inclui prompts completos e independentes, não apenas ideias ou recomendações. Se o ambiente não reconhecer slash commands, invoque a skill `publicidade` ou use `publicidade:` como prefixo.
+
+
+## Workflow editorial integrado e publicação de artigos
+
+| Recurso | Uso |
+|---|---|
+| [Article Publishing Workflow](./article-publishing-workflow/SKILL.md) | Orquestra pesquisa, redação, fact-check, revisão independente, SEO, GEO, QA técnico, GitHub e painel |
+| [Review Contract](./article-publishing-workflow/references/review-contract.md) | Integração com o score existente do painel e contrato do revisor independente qualitativo |
+| [Quality Gates](./article-publishing-workflow/references/quality-gates.md) | Cinco gates com evidências, status PASS/PARTIAL/FAIL/NOT_VERIFIED/N/A e revisão vinculada ao SHA |
+| [Matriz Claude Blog → TS](./article-publishing-workflow/references/claude-blog-adaptation-matrix.md) | Auditoria de skills/agentes externos, itens mesclados, não importados e justificativas |
+
+O workflow reutiliza `article-writing`, `article-content-strategy`, `article-research-synthesis`, `article-fact-check`, `article-library-audit`, a estrutura canônica de artigos, pesquisa de tendências, auditoria técnica, AI Readiness, Analytics, Brand Profile e o sistema social/visual existente. Não duplica essas especialidades. A biblioteca de artigos do painel mantém o Markdown no GitHub como fonte de verdade; o modal existente continua sendo o editor. O score checklist de conteúdo + SEO on-page do modal é preservado; a revisão independente acrescenta veredito e P0–P3, sem outro score numérico. GEO, auditoria técnica e métricas de tráfego permanecem separados. Consulte o workflow antes de criar ou revisar artigos.
+
+
+### Skills editoriais adicionadas após auditoria do Claude Blog
+
+| Skill TS Digitais | Responsabilidade |
+|---|---|
+| [article-content-strategy](./article-content-strategy/SKILL.md) | Briefs, outlines, clusters, calendário e refresh queue |
+| [article-research-synthesis](./article-research-synthesis/SKILL.md) | Pesquisa, fontes primárias, diversidade e síntese com evidências |
+| [article-fact-check](./article-fact-check/SKILL.md) | Verificação de claims e URLs, sem reescrever ou publicar |
+| [article-library-audit](./article-library-audit/SKILL.md) | Cannibalização, páginas órfãs, links internos e content decay |

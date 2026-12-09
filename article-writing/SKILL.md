@@ -103,5 +103,23 @@ Before drafting, revising, auditing, or implementing an article or a reusable ar
 5. Use only verified sources, real author credentials, actual first-hand experience, and authorized proof. Never invent an author, reviewer, test, metric, testimonial, certification, result, or citation.
 6. Validate copy, links, semantic HTML, metadata, structured data, mobile readability, accessibility, SSR/initial HTML, and technical performance against the reference before delivery. Do not promise rankings, rich results, or AI citations.
 
-Keep the supplied checklist intact as the canonical reference. Improve or extend it only through an explicit, versioned update; do not silently rewrite its priorities or notes.
+Keep the supplied checklist intact as the canonical reference. Its versioned section 9 (Harmonização editorial v2.0) is the current interpretation and overrides older fixed quotas or universal requirements. Improve or extend the checklist only through an explicit, versioned update; do not silently rewrite its historical priorities or notes.
 
+
+## TS Digitais Publishing Orchestration
+
+For any article creation, revision, review, SEO/GEO audit, or publication workflow in a TS Digitais project, also activate `article-publishing-workflow/SKILL.md`. It coordinates the existing article editor and specialist skills; it does not replace this writer or create a second editor.
+
+Route tasks to the smallest relevant specialist:
+- Briefs, outlines, clusters and editorial calendars: `article-content-strategy/SKILL.md`.
+- Source research and evidence synthesis: `article-research-synthesis/SKILL.md`.
+- Claim-level verification: `article-fact-check/SKILL.md`.
+- Portfolio audits, cannibalization and content decay: `article-library-audit/SKILL.md`.
+- Demand and seasonality signals: `google-trends-research/SKILL.md`.
+- Technical page/site validation: `technical-seo-audit/SKILL.md` and any available site crawler.
+- GEO/AI access: `ai-readiness-master/SKILL.md`.
+- Brand voice: `brand-profile/SKILL.md`.
+
+The existing panel already has one deterministic 0–100 Article Content + On-page Readiness score. Preserve it; do not create a second reviewer score or replace the modal checklist with another scoring system. The independent quality reviewer returns PASS / NEEDS_WORK / BLOCKED and P0–P3 findings, not another numeric total. Keep GEO/AI-readiness provider scores, technical validation, and Search Console/GA4 performance separate in their original scales. A P0 issue blocks approval regardless of the panel score. AI-style diagnostics are advisory and do not establish authorship.
+
+For panel-backed articles, retain the existing Markdown source in the project's `content/blog/` GitHub path, capture its exact GitHub SHA, and mark review results stale after any source change. The existing panel modal remains the editing surface.
