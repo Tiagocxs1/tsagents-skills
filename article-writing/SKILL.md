@@ -120,6 +120,6 @@ Route tasks to the smallest relevant specialist:
 - GEO/AI access: `ai-readiness-master/SKILL.md`.
 - Brand voice: `brand-profile/SKILL.md`.
 
-The existing panel already has one deterministic 0–100 Article Content + On-page Readiness score. Preserve it; do not create a second reviewer score or replace the modal checklist with another scoring system. The independent quality reviewer returns PASS / NEEDS_WORK / BLOCKED and P0–P3 findings, not another numeric total. Keep GEO/AI-readiness provider scores, technical validation, and Search Console/GA4 performance separate in their original scales. A P0 issue blocks approval regardless of the panel score. AI-style diagnostics are advisory and do not establish authorship.
+The existing panel already has one checklist-based 0–100 Article Content + On-page Readiness score. Preserve it; do not create a second reviewer score or replace the modal checklist with another scoring system. The independent quality reviewer returns PASS / NEEDS_WORK / BLOCKED and P0–P3 findings, not another numeric total. Keep GEO/AI-readiness provider scores, technical validation, and Search Console/GA4 performance separate in their original scales. A P0 issue blocks approval regardless of the panel score. AI-style diagnostics are advisory and do not establish authorship.
 
 For panel-backed articles, retain the existing Markdown source in the project's `content/blog/` GitHub path, capture its exact GitHub SHA, and mark review results stale after any source change. The existing panel modal remains the editing surface.
