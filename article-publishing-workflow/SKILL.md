@@ -68,19 +68,17 @@ Validate URLs before fetching: allow HTTP(S) only; reject local/private/reserved
 
 The reviewer must be separate from the drafting pass. The panel already has a checklist-based 0–100 Article Content + On-page Readiness score in its existing article library/editor modal, calculated by `evaluateGitHubArticleAudit`. Preserve that score and its existing checklist; do not create a second 100-point reviewer score or replace it with Claude Blog's 5-category score. The existing panel `quality-reviewer` subagent is the independent qualitative reviewer to reuse. The existing article editor/modal remains the only editing surface; this workflow must not create a second visual editor or duplicate the panel's review UI.
 
-The reviewer returns a structured report with:
-- separate editorial-quality score (0–100);
-- separate on-page SEO score (0–100);
-- separate GEO/AI-citation-readiness score (0–100);
-- technical validation status based on actual test evidence, not editorial opinion;
-- claim-verification summary;
-- P0/P1/P2/P3 findings with exact locations and actionable fixes;
-- Essential/Recommended/Optional applicability;
-- limitations and NOT_VERIFIED items.
+The reviewer returns a qualitative structured report only:
+- disposition: PASS, NEEDS_WORK, BLOCKED or NOT_VERIFIED;
+- concise summary;
+- P0/P1/P2/P3 findings with exact locations, evidence and actionable recommendations;
+- claim-verification items with VERIFIED / PARAPHRASE / WEAK / NOT FOUND / REJECTED SOURCE / UNVERIFIED evidence states;
+- limitations and checks not executed;
+- exact GitHub `article_sha` reviewed.
 
-**Do not calculate one opaque combined score.** Do not mix editorial quality with Lighthouse, SiteOne, AI-readiness provider scales, Search Console clicks/impressions/CTR/position, GA4 sessions or conversions. Each dimension keeps its own method, scale, source, timestamp and evidence.
+The independent reviewer does not calculate editorial, on-page SEO, GEO or technical numeric scores. Preserve the panel's existing 0–100 Article Content + On-page Readiness checklist unchanged. Keep GEO/AI provider scores, technical measurements and Search Console/GA4 observations in their original systems and scales; never combine unlike metrics.
 
-The detailed rubric and existing panel-score integration are in `references/review-contract.md`.
+The existing modal integration persists the report in the server-only `tsd_article_reviews` history, bound to project, repository, article path and exact SHA. The reviewer reads the saved Markdown from GitHub through the authenticated backend; it does not create or edit a second article copy. The detailed rubric and persistence contract are in `references/review-contract.md`.
 
 ### E. Quality gates
 
@@ -102,7 +100,8 @@ For the existing Astro panel integration:
 - The current backend contract has list/get/save/image-upload operations for Markdown articles and article assets. It restricts article Markdown to `content/blog/*.md`, checks project access and GitHub App repository permissions, and returns the file SHA on reads/saves.
 - Use that returned SHA as the revision identifier for editing and review freshness. A review is valid only for the exact source SHA it evaluated. If the source SHA changes, mark the previous review stale and rerun it.
 - Keep the panel's editor as the only editing interface. Show review findings in the existing article editor/modal or its existing review area; do not introduce a competing article editor or a parallel content database.
-- Do not assume a reviewer/score is already wired merely because a modal exists. Inspect the current modal implementation and its current API/data flow before changing it. The panel's previous score UI/logic must be recovered and compared before replacing anything.
+- The independent reviewer is already connected to the existing superadmin article modal. Run it only for an existing saved article with no unsaved local changes. The backend fetches the Markdown from the authorized GitHub repository and verifies the exact SHA before model execution; the save endpoint checks the SHA again before persisting. Articles over the current 65,000-character full-context limit must be split into section reviews rather than silently truncated.
+- The review history is append-only and server-only. A report is current only when its SHA equals the currently opened GitHub blob SHA; prior reports remain historical/stale after edits. Never delete or rewrite old review records to simulate invalidation.
 - Route the panel agent through its existing skill-discovery tools (`search_agent_skills` and `read_agent_skill`) to this workflow and the selected specialist skills. Reuse its existing `quality-reviewer` subagent for the qualitative second pass; do not create another reviewer agent or hardcode a copied skill body into a second prompt registry.
 - Preserve project-level authorization, role restrictions, GitHub App installation permissions, audit logs, and the source repository's branch policy.
 - Do not publish/deploy from an article-review action unless the existing project workflow explicitly authorizes it and all approval requirements are satisfied.
