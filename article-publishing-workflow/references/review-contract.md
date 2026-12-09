@@ -6,9 +6,9 @@ The review must improve on the existing editorial checklist without replacing it
 
 ## Existing panel score and independent review
 
-The panel already has a deterministic 0–100 article audit in `SiteContentLibraryScreen` / `evaluateGitHubArticleAudit`. It evaluates rendered Markdown preview plus frontmatter, manual confirmations, structure/readability, SEO metadata, on-page checks, context/conversion, image/alt, search intent/semantic coverage, authorship/trust, and public HTML/schema checks. The same score is surfaced in the article library and editor modal.
+The panel already has a checklist-based 0–100 article audit in `SiteContentLibraryScreen` / `evaluateGitHubArticleAudit`. It evaluates rendered Markdown preview plus frontmatter, manual confirmations, structure/readability, SEO metadata, on-page checks, context/conversion, image/alt, search intent/semantic coverage, authorship/trust, and public HTML/schema checks. The same score is surfaced in the article library and editor modal.
 
-**Preserve this existing score as the panel's Article Content + On-page Readiness score. Do not create a second 100-point reviewer score or replace the current checklist with Claude Blog's five-category score.** The current score is a deterministic checklist/heuristic; it is not proof that claims are true, that sources are authoritative, that the page passes a live technical audit, or that Google/AI systems will rank or cite it.
+**Preserve this existing score as the panel's Article Content + On-page Readiness score. Do not create a second 100-point reviewer score or replace the current checklist with Claude Blog's five-category score.** The current score is a checklist-based checklist/heuristic; it is not proof that claims are true, that sources are authoritative, that the page passes a live technical audit, or that Google/AI systems will rank or cite it.
 
 The independent `quality-reviewer` subagent already exists in the panel's TS Deep Agent runtime. Reuse it for a qualitative second-pass review. It must return:
 - review disposition: PASS, NEEDS_WORK or BLOCKED;
@@ -18,7 +18,7 @@ The independent `quality-reviewer` subagent already exists in the panel's TS Dee
 - limitations and tests not executed;
 - exact GitHub source SHA reviewed.
 
-The independent reviewer does **not** emit another overall numeric score. It checks the article beyond what the deterministic panel checklist can establish.
+The independent reviewer does **not** emit another overall numeric score. It checks the article beyond what the checklist-based panel checklist can establish.
 
 ### Keep external measurements separate
 
@@ -27,7 +27,7 @@ The independent reviewer does **not** emit another overall numeric score. It che
 - Search Console / GA4: clicks, impressions, CTR, queries, position, sessions and conversions remain performance observations, never quality-score inputs.
 - Fact-check: claim-level evidence statuses are not converted into an arbitrary composite score.
 
-No score may cancel a P0. A high deterministic score never overrides a critical factual, legal, safety, privacy or permission failure.
+No score may cancel a P0. A high checklist-based score never overrides a critical factual, legal, safety, privacy or permission failure.
 
 ## Severity
 
