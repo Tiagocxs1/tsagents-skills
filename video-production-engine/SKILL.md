@@ -33,6 +33,7 @@ Use esta Skill para planejar e orquestrar produção audiovisual de forma modula
 | Mediabunny — https://github.com/Vanilagy/mediabunny | Edição no navegador | Não é editor profissional multi-track |
 | Remotion — https://www.remotion.dev/ | Composições programáticas e motion graphics | Verificar licença comercial e existência de renderer real |
 | HyperFrames — https://github.com/heygen-com/hyperframes | HTML/CSS/GSAP determinístico para vídeo | Exige Node, Chromium e FFmpeg em runner compatível; Apache-2.0 |
+| FFmpeg Skill — https://github.com/kajisho5/ffmpeg-skill | Procedimentos para corte, concatenação, crop, áudio, legendas, loudness e QA | MIT; skill não é binário nem executor instalado |
 | FFmpeg — https://ffmpeg.org/ | Cortes, concatenação, transcodificação, áudio e QA | Build pode ser LGPL ou GPL; runner precisa acessar os arquivos |
 | Video Shotcraft — https://github.com/Vincentwei1021/video-shotcraft | Receitas de planos, previews de movimento e ideias de beat sync | Biblioteca de referência, não substitui editor; Apache-2.0 |
 | Bang Motion — https://github.com/bangtutorial/bang-motion | Referência para openers, promos, demos e kinetic typography | Autorizar render MP4 somente com runner; MIT |
@@ -42,12 +43,11 @@ Use esta Skill para planejar e orquestrar produção audiovisual de forma modula
 
 Não copiar código, instalar dependências ou executar os seguintes projetos no produto comercial até encerrar a auditoria:
 
-- Anything2Explainer — https://github.com/Vincentwei1021/anything2explainer — PolyForm Noncommercial; não usar comercialmente sem permissão específica.
-- OpenMontage — https://github.com/OpenMontageInc/OpenMontage — AGPL-3.0; manter isolado até decisão de compliance copyleft.
-- Herk Edit Kit — https://github.com/nateherkai/herk-edit-kit — MIT; usar apenas o workflow, nunca reutilizar os assets AIS nem os exemplos de marca.
-- Video Talkcraft — https://github.com/Vincentwei1021/video-talkcraft — PolyForm Noncommercial-1.0.0; uso comercial exige autorização prévia.
-- FFmpeg Skill — https://github.com/kajisho5/ffmpeg-skill — MIT; usar como referência de procedimentos, não como prova de que existe binário/runner instalado.
-- Remotion Skills — https://github.com/remotion-dev/skills — usar como referência oficial de procedimento; não confundir skills com infraestrutura de renderização.
+- Anything2Explainer — https://github.com/Vincentwei1021/anything2explainer — PolyForm Noncommercial-1.0.0; uso comercial exige autorização escrita.
+- OpenMontage — https://github.com/OpenMontageInc/OpenMontage — AGPL-3.0; manter isolado até revisão de copyleft, especialmente para serviço hospedado.
+- Video Talkcraft — https://github.com/Vincentwei1021/video-talkcraft — PolyForm Noncommercial-1.0.0; uso comercial exige autorização escrita.
+- Herk Edit Kit — https://github.com/nateherkai/herk-edit-kit — código MIT; usar somente procedimentos/workflow. Não reutilizar logos, brand guidelines, tokens, assets AIS ou exemplos de marca.
+- Remotion Skills — https://github.com/remotion-dev/skills — verificar acesso/licença no commit exato antes de copiar conteúdo; a skill não é infraestrutura de renderização.
 
 ## Regras de infraestrutura
 
