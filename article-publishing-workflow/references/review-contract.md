@@ -79,7 +79,7 @@ The independent modal reviewer returns strict JSON and never creates another num
   "claims": [
     {
       "claim": "Material factual claim",
-      "verdict": "verified | unsupported | needs_source | not_applicable",
+      "verdict": "VERIFIED | PARAPHRASE | WEAK | NOT_FOUND | REJECTED_SOURCE | UNVERIFIED",
       "evidence": "Source and context, or the missing evidence"
     }
   ],
