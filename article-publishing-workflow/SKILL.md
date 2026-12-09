@@ -119,12 +119,12 @@ For the existing Astro panel integration:
 
 Return a concise article dossier:
 1. source repository/path/branch and source SHA;
-2. editorial score and its rubric;
-3. SEO score and its evidence;
-4. GEO score and its evidence;
-5. fact-check results and unresolved claims;
+2. the existing panel's Article Content + On-page Readiness score and checklist status, when available (do not invent a replacement score);
+3. independent reviewer disposition (PASS / NEEDS_WORK / BLOCKED) and P0–P3 findings;
+4. fact-check results and unresolved claims;
+5. GEO/AI-readiness results in their original scale;
 6. technical gate statuses with tool/run references;
-7. P0–P3 findings and prioritized fixes;
+7. Search Console/GA4 observations separately, when available;
 8. review freshness (current SHA or stale);
 9. publication status, only if deployment was actually verified.
 
