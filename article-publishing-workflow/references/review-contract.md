@@ -4,36 +4,30 @@
 
 The review must improve on the existing editorial checklist without replacing it, and must not collapse unlike measurements into a single score. This contract is adapted conceptually from the independent-review, severity and evidence-provenance patterns in AgriciDaniel/claude-blog. It is an original TS Digitais rubric.
 
-## Separate scorecards
+## Existing panel score and independent review
 
-### 1. Editorial quality (0–100)
+The panel already has a deterministic 0–100 article audit in `SiteContentLibraryScreen` / `evaluateGitHubArticleAudit`. It evaluates rendered Markdown preview plus frontmatter, manual confirmations, structure/readability, SEO metadata, on-page checks, context/conversion, image/alt, search intent/semantic coverage, authorship/trust, and public HTML/schema checks. The same score is surfaced in the article library and editor modal.
 
-| Dimension | Weight | What is evaluated |
-|---|---:|---|
-| Reader-task coverage | 25 | Answers the actual search/reader intent with relevant depth and no padding |
-| Factual integrity and evidence | 25 | Material claims are supported, contextualized and not overstated |
-| Original value and usefulness | 15 | Real examples, useful synthesis, methodology or authorized first-hand evidence |
-| Clarity and readability | 15 | Natural language, coherent progression and audience-appropriate terminology |
-| Structure and navigation | 10 | Clear title/lead, logical headings and useful scanability |
-| Voice and editorial consistency | 10 | Matches the approved author/brand voice without generic filler |
+**Preserve this existing score as the panel's Article Content + On-page Readiness score. Do not create a second 100-point reviewer score or replace the current checklist with Claude Blog's five-category score.** The current score is a deterministic checklist/heuristic; it is not proof that claims are true, that sources are authoritative, that the page passes a live technical audit, or that Google/AI systems will rank or cite it.
 
-This score describes the article as writing. It is not a search ranking prediction or an authorship detector.
+The independent `quality-reviewer` subagent already exists in the panel's TS Deep Agent runtime. Reuse it for a qualitative second-pass review. It must return:
+- review disposition: PASS, NEEDS_WORK or BLOCKED;
+- P0/P1/P2/P3 findings with exact article locations and concrete fixes;
+- factual-claim/source verification gaps;
+- brand/voice and reader-task observations;
+- limitations and tests not executed;
+- exact GitHub source SHA reviewed.
 
-### 2. On-page SEO (0–100)
+The independent reviewer does **not** emit another overall numeric score. It checks the article beyond what the deterministic panel checklist can establish.
 
-Use the existing SEO audit method and report its own score/checklist. Evaluate title, description, URL/slug, heading hierarchy, canonical, internal links, external references, image metadata, indexability and structured data where applicable. Do not infer technical pass from Markdown alone.
+### Keep external measurements separate
 
-### 3. GEO / AI citation readiness (0–100)
+- GEO / AI Readiness: use the existing GEO skill and preserve each provider's original score/scale and date.
+- Technical SEO / Core Web Vitals: use Lighthouse, SiteOne, PSI/CrUX and actual rendered page evidence; do not mix into the panel's article score.
+- Search Console / GA4: clicks, impressions, CTR, queries, position, sessions and conversions remain performance observations, never quality-score inputs.
+- Fact-check: claim-level evidence statuses are not converted into an arbitrary composite score.
 
-Use the existing GEO/AI-readiness method and preserve its limitations. Evaluate entity clarity, self-contained explanations, claim provenance, rendered/indexable content and schema consistency where evidence exists. This is a heuristic, not a probability of being cited.
-
-### 4. Technical validation
-
-Do not fabricate a score from editorial inspection. Use Lighthouse, SiteOne, browser rendering, schema validation, link checks or the project's own test runners. Report the tool, URL, date, environment, commit and raw result. Keep each provider's scale independent.
-
-### 5. Search/traffic performance
-
-Search Console and GA4 values are observations, not article-quality score inputs: clicks, impressions, CTR, average position, sessions, engagement and conversions retain their original definitions, date ranges and dimensions.
+No score may cancel a P0. A high deterministic score never overrides a critical factual, legal, safety, privacy or permission failure.
 
 ## Severity
 
