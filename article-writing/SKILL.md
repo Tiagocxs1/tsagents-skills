@@ -103,7 +103,7 @@ Before drafting, revising, auditing, or implementing an article or a reusable ar
 5. Use only verified sources, real author credentials, actual first-hand experience, and authorized proof. Never invent an author, reviewer, test, metric, testimonial, certification, result, or citation.
 6. Validate copy, links, semantic HTML, metadata, structured data, mobile readability, accessibility, SSR/initial HTML, and technical performance against the reference before delivery. Do not promise rankings, rich results, or AI citations.
 
-Keep the supplied checklist intact as the canonical reference. Improve or extend it only through an explicit, versioned update; do not silently rewrite its priorities or notes.
+Keep the supplied checklist intact as the canonical reference. Its versioned section 9 (Harmonização editorial v2.0) is the current interpretation and overrides older fixed quotas or universal requirements. Improve or extend the checklist only through an explicit, versioned update; do not silently rewrite its historical priorities or notes.
 
 
 ## TS Digitais Publishing Orchestration
