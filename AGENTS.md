@@ -273,3 +273,8 @@ O gatilho para qualquer tarefa de website é automático e obrigatório. Se o us
 Comando copiável documentado em `website-build-workflow/ACTIVATE.md`. Não depender da memória da conversa: consultar o arquivo no repositório. Se a skill não estiver disponível no contexto atual, abrir o caminho/link da branch de trabalho ou pedir acesso ao repositório; nunca fingir que foi carregada.
 
 O workflow só pode ser considerado concluído após os gates aplicáveis terem evidências, pendências e limitações registradas. Não encerrar com “pronto” se ainda houver etapas críticas não verificadas. A conclusão não autoriza merge, deploy ou publicação automaticamente.
+
+
+## Comando único de criação publicitária — `/publicidade`
+
+Quando o usuário solicitar criação de anúncio, peça social, campanha, direção de arte ou prompts publicitários, ativar `publicidade/SKILL.md`. Esse workflow coordena as skills existentes, produz obrigatoriamente prompts finais copiáveis por destino e separa direção criativa, copy, legenda e alt text. Ele incorpora os seis pilares (estilo visual; plano/enquadramento; iluminação/atmosfera; composição/hierarquia; paleta; tipografia), shot plan, decisão de protagonista e Human-Forge obrigatório quando houver pessoas. Ler e aplicar o roteamento integral definido na skill; não alegar execução de agentes autônomos quando os perfis forem apenas instruções. O comando canônico é `/publicidade`; se o runtime não suportar slash command, invocar a skill `publicidade` ou usar `publicidade:` como prefixo.

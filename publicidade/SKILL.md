@@ -1,0 +1,194 @@
+---
+name: publicidade
+description: >
+  Comando único para planejar campanhas, criar direção de arte e gerar prompts
+  publicitários prontos para Google Flow/Nano Banana 2.1 ou outro destino
+  explicitamente indicado. Aciona as skills existentes, aplica Human-Forge
+  quando houver pessoas e entrega prompts copiáveis, copy e alt text separado.
+---
+
+# /publicidade — Orquestrador de criação publicitária e prompts
+
+## Ativação
+
+Ativar quando o usuário escrever `/publicidade`, `publicidade:`, `criar peça publicitária`, `criar anúncio`, `gerar prompt publicitário` ou pedir campanha/post/story/carrossel/anúncio que precise de direção de arte e prompt.
+
+**O resultado obrigatório deste workflow é um pacote de criação e prompts executáveis.** Não encerrar em ideias, recomendações abstratas, briefing ou checklist. Se o usuário pediu somente prompts, entregar os prompts sem tentar gerar imagens. Se pediu a peça final, seguir também o fluxo de produção/edição disponível e só afirmar que a imagem foi produzida após inspecionar o resultado real.
+
+## Regra de execução
+
+Você é o orquestrador. Skills e perfis de agentes são instruções especializadas, não agentes autônomos. Não alegar que um agente separado executou algo quando apenas aplicou suas instruções. Ler os arquivos listados e aplicar seu conteúdo diretamente; se o runtime realmente disponibilizar subagentes, delegar as funções indicadas e integrar as respostas.
+
+Não criar uma nova skill para cada etapa. Este arquivo coordena os recursos existentes e só deve ser ampliado quando uma lacuna real for comprovada.
+
+## Roteamento obrigatório de skills e agentes
+
+Ler integralmente, nesta ordem, antes de fechar a direção ou os prompts:
+
+1. `AGENTS.md` — regras globais e contratos de saída.
+2. `visual-design/SKILL.md` — fundamentos de design.
+3. `advertising-creative/SKILL.md` — estratégia, conceito, copy e criativos.
+4. `brand-profile/SKILL.md` e arquivos `brands/<slug>/` pertinentes — identidade, claims, assets e restrições. Se for necessário construir/revisar DNA, usar `brand-dna/SKILL.md`.
+5. `social-content-system/SKILL.md`, `social-media-creative/SKILL.md` e `social-first-art-direction/SKILL.md` para qualquer conteúdo social.
+6. `art-direction-atlas/SKILL.md` quando estilo, linguagem visual, território ou referências culturais forem relevantes.
+7. `image-brief-and-routing/SKILL.md` e `layered-image-prompting/SKILL.md` para todos os prompts de imagem.
+8. `human-forge/SKILL.md` sempre que uma pessoa humana aparecer, inclusive em fotografia lifestyle, retrato, UGC ou multidão. Não basta mencionar Human-Forge: traduzir as decisões de casting, biologia, comportamento e óptica no prompt final.
+9. `typography-master/SKILL.md` para qualquer peça com texto ou lettering.
+10. `prompt-batch-output-standard/SKILL.md` e `prompt-batch-output-standard/MASTER-PROMPT.md` para formatar todos os lotes.
+11. `visual-quality-review/SKILL.md` antes da entrega.
+12. `seamless-carousel-engine/SKILL.md` quando houver panorama, fatiamento ou continuidade entre slides.
+13. `creative-reference-intelligence/SKILL.md` somente quando o briefing pedir pesquisa de anúncios, concorrentes, referências ou tendências.
+14. Perfis de função, conforme necessários: `agents/ad-creative-strategist.md`, `agents/creative-director.md`, `agents/image-prompt-art-director.md`, `agents/brand-guardian.md` e `agents/visual-critic.md`.
+
+Não ler módulos não pertinentes por rotina. Se uma skill referenciada não existir ou não estiver acessível, registrar a lacuna e continuar sem fingir que foi consultada.
+
+## Pipeline obrigatório
+
+### Etapa 1 — Normalizar o briefing
+
+Extrair do pedido e do contexto já disponível:
+- marca/projeto e território;
+- objetivo comercial/editorial e etapa do funil;
+- público, necessidade, desejo, objeção e contexto de uso;
+- produto/serviço real, benefício, diferencial e provas confirmadas;
+- canal, placement, formato, proporção e quantidade de peças;
+- oferta, preço, prazo, condições e CTA aprovados;
+- idioma, tom, restrições legais e de marca;
+- destino de geração: interface + modelo/versão + modo.
+
+Não perguntar novamente dados já conhecidos nos arquivos de marca ou na conversa. Se faltar detalhe não essencial, escolher uma hipótese conservadora e identificá-la. Fazer no máximo uma pergunta direta quando a ausência impedir a produção correta, especialmente quando a escolha de plataforma/modelo mudar substancialmente a gramática do prompt. Por padrão, quando o contexto TS já estabeleceu Google Flow/Nano Banana 2.1, usar esse destino, mas deixar explícito que o modelo é selecionado dentro da interface Flow.
+
+### Etapa 2 — Estratégia publicitária
+
+Definir antes do layout:
+- objetivo e ação esperada;
+- insight humano/necessidade;
+- promessa principal, mecanismo/diferencial e prova disponível;
+- mensagem central e ângulo criativo;
+- hook, headline, apoio e CTA;
+- papel de cada asset na campanha (hook, proof, context, conversion ou retention).
+
+Não inventar números, avaliações, depoimentos, clientes, certificações, resultados, produtos, interfaces ou condições comerciais. Separar fatos, hipóteses e sugestões. Conceitos alternativos precisam ser visualmente distintos, não apenas trocar cor ou headline.
+
+### Etapa 3 — Decisão de protagonista e Human-Forge
+
+Executar um gate explícito:
+- **Sem pessoas:** justificar brevemente por que produto, ambiente, arquitetura, tipografia, objeto ou metáfora comunicam melhor. Não inserir pessoas como decoração.
+- **Com pessoas:** declarar função narrativa/comercial, número de pessoas, papéis, faixa etária funcional, ação, relação entre participantes, emoção visível/latente e interação com o produto/ambiente. Acionar Human-Forge e traduzir os requisitos relevantes no prompt final.
+
+Human-Forge não significa adicionar defeitos artificiais ou hiper-retouch. Priorizar anatomia individual plausível, assimetria natural, expressão neuromuscular coerente, olhos vivos/úmidos, pele com microtextura real, cabelo natural, mãos corretas, postura e gestos funcionais, física corporal e interação convincente. O casting deve ser coerente com a situação e com o contexto pesquisado, sem estereótipos étnicos ou culturais. Evitar pessoas com aparência de catálogo, rostos clonados, pele plástica, sorriso artificial, olhos vazios, mãos deformadas e poses sem função.
+
+### Etapa 4 — Direção de arte em seis pilares
+
+Cada peça deve conter decisões intencionais e observáveis para os seis pilares:
+
+1. **Estilo visual:** linguagem líder, referências/variações e o que cada referência controla. Não usar apenas rótulos como “premium”, “cinematográfico” ou “moderno”.
+2. **Plano e enquadramento:** escolher conforme a mensagem entre plano detalhe, primeiro plano, plano médio, plano americano e plano geral; definir ângulo, altura, perspectiva, distância focal aproximada e profundidade de campo quando forem úteis.
+3. **Iluminação e atmosfera:** fonte, direção, dureza/suavidade, contraste, preenchimento, recorte, temperatura, sombras, reflexos e atmosfera. Justificar efeitos.
+4. **Composição e hierarquia:** protagonista, ponto focal, grid, equilíbrio, movimento, camadas, espaço negativo, área de copy/logo/CTA, margens seguras e comportamento no crop.
+5. **Paleta cromática:** começar pela identidade real da marca e pelo contexto fotográfico; definir relações de cor, dominância, contraste e tratamento tonal. 60/30/10 é heurística, não regra fixa.
+6. **Tipografia:** consultar fontes e pesos reais da marca; definir display, apoio, escala, peso, caixa, tracking, entrelinha, alinhamento, quebras e silhueta do bloco. Em geral, limitar famílias sem contrariar o Brand Kit. Não usar fonte genérica de documento como display.
+
+Os seis pilares devem se reforçar. Não são seis campos preenchidos mecanicamente: omitir escolhas técnicas que não alterem o resultado, mas nunca deixar a direção genérica.
+
+### Etapa 5 — Shot plan / plano de produção
+
+Antes do prompt final, criar internamente uma ficha curta por asset:
+- papel narrativo;
+- protagonista e ação;
+- plano, ângulo e ponto de vista;
+- cenário/território;
+- câmera/lente/foco quando relevantes;
+- iluminação;
+- composição e áreas seguras;
+- paleta e acabamento;
+- texto dentro da imagem ou composição híbrida;
+- formato/proporção e destino;
+- assets reais que precisam ser anexados.
+
+Em campanhas, estabelecer um **Campaign Art Direction Lock** com linguagem visual, paleta, luz, textura, materialidade, família tipográfica, logo e regras de continuidade. Variar cenas e enquadramentos sem perder a unidade.
+
+### Etapa 6 — Estratégia de texto e modo de produção
+
+Escolher e declarar:
+- `image-only`: imagem-base sem copy final;
+- `native-ad`: texto/grafismos nativos somente quando o destino for capaz e a peça exigir isso;
+- `hybrid/editable`: imagem-base + tipografia, logo e grafismos compostos em camadas editáveis; padrão para peças de marca quando a precisão textual não estiver comprovada.
+
+Não forçar texto longo dentro de geradores de imagem. Se a renderização tipográfica for incerta, escrever o texto exato fora do prompt visual e instruir reserva de espaço para composição posterior. Não redesenhar logos: usar asset original. Se o asset não estiver disponível, reservar área e declarar o que precisa ser anexado.
+
+### Etapa 7 — Engenharia de prompt por destino
+
+Para cada prompt:
+- identificar plataforma/interface + modelo/versão + modo;
+- adaptar sintaxe, idioma, estrutura, extensão e parâmetros ao destino;
+- descrever sujeito, ação, cenário, conceito, plano, composição, luz, materialidade, cor, acabamento e restrições;
+- inserir decisões Human-Forge quando houver pessoas;
+- declarar proporção e canvas na primeira frase em inglês, conforme o contrato de saída;
+- indicar assets de referência necessários com nome e URL completo quando houver URL verificável;
+- não inventar controles, negative prompt, seed, resolução ou capacidades;
+- separar controles de interface/API do texto do prompt;
+- produzir prompt independente para cada geração. Não depender de contexto implícito entre blocos.
+
+Para Google Flow/Nano Banana 2.1, escrever prompts completos e autocontidos em inglês, salvo pedido contrário; manter copy exata em seu idioma de publicação e indicar claramente o texto que deve aparecer. Nunca confundir Google Flow (interface) com Nano Banana 2.1 (modelo selecionado na interface).
+
+### Etapa 8 — Contrato de saída
+
+Aplicar literalmente `prompt-batch-output-standard/MASTER-PROMPT.md`:
+- divisor com exatamente 60 sinais de igual;
+- cabeçalho reservado POST, CARROSSEL, PAIR ou STORIES com numeração;
+- DATA em YYYY-MM-DD quando houver data; SLUG em kebab-case;
+- primeira frase do prompt em inglês declarando proporção e canvas;
+- um bloco por unidade de geração;
+- não misturar legenda nem alt text dentro do prompt;
+- preservar os formatos e a geometria específicos de panoramas/carrosséis.
+
+Entregar nesta ordem:
+1. **Direção criativa resumida:** objetivo, público, insight, conceito e promessa.
+2. **Plano visual:** os seis pilares, protagonista, enquadramento e modo de produção.
+3. **Prompts finais copiáveis:** blocos completos, separados por geração e adaptados ao destino.
+4. **Copy da peça:** headline, apoio, CTA e texto exato aprovado, fora do prompt quando o modo for híbrido.
+5. **Legenda:** para social PT-BR, 100–150 palavras sem contar hashtags, até 5 hashtags relevantes; aplicar Social SEO naturalmente. Não inventar volume de busca.
+6. **Alt text:** separado por peça/slide; marcar como provisório até inspecionar o arquivo renderizado.
+7. **Assets necessários:** nome + URL integral por extenso para cada imagem/arquivo externo verificável; distinguir assets anexados, disponíveis e pendentes.
+
+Se o usuário pedir somente prompts, não adicionar artefatos extras que atrapalhem copiar; ainda assim manter a separação prompt/copy/alt.
+
+### Etapa 9 — Revisão antes de entregar
+
+Aplicar `visual-quality-review/SKILL.md` à direção e aos prompts. Quando existir imagem gerada, abrir/inspecionar a saída real. Avaliar conceito, relevância, naturalidade humana, anatomia, mãos, interação, produto, marca, tipografia, hierarquia, contraste, crop, proporção e artefatos. Corrigir qualquer bloqueador. Não declarar que uma imagem foi validada sem ver a imagem. Se só houver prompts, declarar que o QA foi de prompt/direção, não de renderização.
+
+## Critérios anti-genérico / anti-IA
+
+Reprovar prompts que:
+- só empilham adjetivos ou tokens de qualidade;
+- pedem “pessoa bonita”, “família feliz”, “profissional sorrindo” sem função e contexto;
+- não especificam o que o protagonista faz e como interage com o ambiente;
+- usam câmera/lente/iluminação sem função narrativa;
+- aplicam paleta da marca sem integrar os elementos;
+- deixam tipografia como detalhe posterior sem planejamento;
+- pedem fotografia genérica quando o briefing exige peça publicitária;
+- inventam logo, uniforme, produto, interface, instalação, landmark ou prova.
+
+O prompt final deve ser específico o suficiente para que outro diretor de arte consiga reconstruir a intenção sem precisar perguntar o que o autor quis dizer.
+
+## Regras específicas TS Digitais
+
+- Preferir soluções gratuitas e não consumir créditos pagos sem verificar disponibilidade/preço e sem necessidade.
+- Para referências externas, preservar nome e URL completa por extenso, licença e papel da referência.
+- Não usar fotos de stock como substituto automático de uma peça publicitária.
+- Aplicar as regras de marca e de carrossel do AGENTS.md e do arquivo de marca pertinente, sem generalizar exceções de um cliente para outro.
+- Para Guardian, usar a grafia e identidade oficiais registradas nos arquivos da marca; não inventar paleta, pessoas, uniformes ou ativos.
+- Não publicar anúncios, alterar orçamento, comprar mídia ou realizar ações pagas.
+
+## Invocação
+
+Comando canônico: `/publicidade`
+
+Exemplos:
+- `/publicidade Guardian — criar um post 4:5 sobre o App Guardian, gerar prompt para Flow/Nano Banana 2.1.`
+- `/publicidade Machsi — campanha de conversão com 3 conceitos e prompts independentes.`
+- `/publicidade — transformar este briefing em um carrossel de 5 slides, com copy e prompts prontos.`
+- `/publicidade — gerar somente os prompts, sem criar imagens.`
+
+Se o runtime não reconhecer slash commands, invocar a skill pelo nome `publicidade` ou colar o briefing precedido de `publicidade:`.
