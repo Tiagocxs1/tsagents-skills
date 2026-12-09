@@ -76,5 +76,5 @@ Any remediation that changes live URLs, visibility or content requires a separat
 
 - `article-content-strategy/SKILL.md` for content planning and cluster architecture.
 - `article-research-synthesis/SKILL.md` for source checks and competitive research.
-- `technical-seo-audit/SKILL.md` and `siteone-crawler/SKILL.md` for technical crawl evidence.
+- `technical-seo-audit/SKILL.md` and any available site crawler for technical crawl evidence.
 - `google-analytics-implementation/SKILL.md` and connected GSC/GA4 sources for performance data.
