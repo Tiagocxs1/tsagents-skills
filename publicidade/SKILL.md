@@ -66,9 +66,56 @@ Definir antes do layout:
 - promessa principal, mecanismo/diferencial e prova disponível;
 - mensagem central e ângulo criativo;
 - hook, headline, apoio e CTA;
+- hipótese inicial de conceito e mecanismo visual (ainda sujeito ao Gate 2A);
 - papel de cada asset na campanha (hook, proof, context, conversion ou retention).
 
 Não inventar números, avaliações, depoimentos, clientes, certificações, resultados, produtos, interfaces ou condições comerciais. Separar fatos, hipóteses e sugestões. Conceitos alternativos precisam ser visualmente distintos, não apenas trocar cor ou headline.
+
+### Gate 2A — Validação obrigatória do conceito publicitário (Advertising Creative Gate)
+
+**Este gate é uma barreira de passagem, não uma lista decorativa.** Nenhum layout, shot plan ou prompt final pode ser fechado enquanto o conceito não passar. O objetivo é impedir que uma frase temática seja apenas ilustrada por uma imagem bonita e apresentada como anúncio.
+
+Antes de avançar, escrever internamente uma ficha de conceito com estes campos:
+
+- **Ad concept one-liner:** a ideia publicitária em uma frase curta, específica e memorável.
+- **Insight / tensão:** a verdade humana, desejo, objeção, contradição ou situação que torna a ideia relevante para aquele público.
+- **Promessa / benefício:** o que o produto ou serviço entrega, limitado aos fatos confirmados.
+- **Mecanismo visual:** a ação, transformação, contraste, metáfora, demonstração ou construção tipográfica que torna a ideia visível. Descrever o que acontece na imagem, não apenas o que aparece nela.
+- **Papel indispensável do produto:** como o produto participa da ideia e por que sua presença é necessária. Se puder ser removido ou substituído por qualquer objeto sem alterar a mensagem, o conceito ainda não está resolvido.
+- **Scroll-stop device:** o elemento específico que interrompe a rolagem — escala inesperada, gesto, composição, contraste, demonstração, humor, tensão ou headline — e por que será percebido em thumbnail.
+- **Creative read:** o que o público entende nos primeiros dois segundos, antes de ler a legenda.
+- **Copy architecture:** headline, apoio e CTA; cada linha deve cumprir uma função diferente e trabalhar com a imagem, não apenas descrevê-la.
+- **Why this is an ad:** explicar em uma frase como a peça torna o produto/benefício desejável, relevante ou acionável, em vez de somente representar uma data, tema ou atmosfera.
+
+#### Teste de passagem — responder SIM a todos os itens essenciais
+
+1. Existe uma ideia publicitária específica, além do tema ou da frase do briefing?
+2. Existe um mecanismo visual concreto que materializa a ideia?
+3. O produto/serviço tem papel ativo e indispensável, sem ser mero objeto decorativo ou logo aplicado?
+4. O benefício, desejo ou diferencial é perceptível sem depender da legenda?
+5. Há um dispositivo de interrupção de scroll reconhecível em thumbnail?
+6. Headline, imagem, produto e CTA contam a mesma história, sem competir nem repetir a mesma informação?
+7. A ideia é relevante para o público e para o objetivo comercial/editorial definido?
+8. A execução tem assinatura própria e adequação à marca, em vez de recorrer a clichês visuais ou a uma estética genérica de IA?
+
+**Regra de reprovação:** qualquer resposta NÃO nos itens 1–7 reprova o conceito. Um NÃO no item 8 exige nova rota ou refinamento substancial. Não compensar conceito fraco com mais efeitos, adjetivos, lente, shaders, cenário, hiper-realismo ou complexidade gráfica.
+
+#### Procedimento quando reprovar
+
+- Voltar à estratégia e gerar internamente pelo menos duas rotas conceituais realmente diferentes quando o briefing permitir; comparar pelo vínculo com o público, força do mecanismo visual, papel do produto e clareza comercial.
+- Selecionar a rota mais forte e refazer a ficha. Não apresentar ao usuário uma lista de ideias imaturas como se fossem conceitos aprovados.
+- Não avançar para direção de arte/prompt até todas as respostas essenciais serem SIM.
+- Fazer uma pergunta ao usuário somente se faltar uma informação factual ou uma decisão que realmente bloqueie o conceito; não transferir a ele o trabalho de resolver a direção criativa.
+- Se o briefing for deliberadamente institucional, editorial ou puramente comemorativo, adaptar o critério ao objetivo declarado sem fingir que se trata de anúncio de conversão. Ainda assim, exigir ideia visual específica e relevância para o público.
+
+#### Distinção operacional: tema ilustrado versus conceito publicitário
+
+- **Tema ilustrado:** mostra um chinelo, fogos e o número do ano porque o briefing fala de Ano-Novo.
+- **Conceito publicitário:** transforma o benefício, personalidade ou papel do produto em uma ação visual que só faz sentido com aquele produto e que comunica uma ideia de campanha.
+- Uma peça não se torna publicitária por incluir logo, headline, CTA, cores da marca ou acabamento profissional. Esses elementos precisam estar a serviço de um conceito.
+- Uma peça simples pode passar se a ideia for forte. Uma composição complexa deve reprovar se não houver ideia.
+
+O gate é executado antes da Etapa 3 e seu resultado deve orientar as Etapas 3–7. Registrar a ficha aprovada no raciocínio de produção e incluir seus elementos centrais na direção criativa resumida entregue ao usuário.
 
 ### Etapa 3 — Decisão de protagonista e Human-Forge
 
@@ -155,6 +202,8 @@ Entregar nesta ordem:
 Se o usuário pedir somente prompts, não adicionar artefatos extras que atrapalhem copiar; ainda assim manter a separação prompt/copy/alt.
 
 ### Etapa 9 — Revisão antes de entregar
+
+Aplicar novamente o Advertising Creative Gate à direção e aos prompts: confirmar que o prompt preserva o conceito aprovado, o mecanismo visual, o papel indispensável do produto, o scroll-stop device e a unidade entre copy/imagem/CTA. Reprovar prompt que tenha regredido para uma cena temática, wallpaper fotográfico ou produto decorativo. Verificar também contradições, claims não comprovados, assets ausentes, modo tipográfico e compatibilidade com o destino.
 
 Aplicar `visual-quality-review/SKILL.md` à direção e aos prompts. Quando existir imagem gerada, abrir/inspecionar a saída real. Avaliar conceito, relevância, naturalidade humana, anatomia, mãos, interação, produto, marca, tipografia, hierarquia, contraste, crop, proporção e artefatos. Corrigir qualquer bloqueador. Não declarar que uma imagem foi validada sem ver a imagem. Se só houver prompts, declarar que o QA foi de prompt/direção, não de renderização.
 
