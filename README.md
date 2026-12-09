@@ -266,3 +266,12 @@ npx skills add https://github.com/Tiagocxs1/tsagents-skills --skill floating-pro
 ```
 
 A skill descreve o padrão e aponta para a implementação canônica em `Tiagocxs1/socialceo`. Cada projeto deve adaptar identidade, conteúdo, links, tokens visuais e comportamento ao próprio contexto.
+
+
+## Criação publicitária e geração de prompts
+
+| Recurso | Uso |
+|---|---|
+| [Publicidade — workflow unificado](./publicidade/SKILL.md) | Comando único `/publicidade` para estratégia, direção de arte, shot plan, Human-Forge, engenharia e entrega de prompts para Google Flow/Nano Banana 2.1 ou outro destino, copy, legenda, alt text e QA. |
+
+Use `/publicidade` seguido do briefing. O workflow reutiliza as skills especializadas já existentes e não substitui os módulos de marca, tipografia, prompt engineering ou revisão visual. O resultado obrigatório inclui prompts completos e independentes, não apenas ideias ou recomendações. Se o ambiente não reconhecer slash commands, invoque a skill `publicidade` ou use `publicidade:` como prefixo.
