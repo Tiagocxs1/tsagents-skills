@@ -278,3 +278,12 @@ O workflow só pode ser considerado concluído após os gates aplicáveis terem 
 ## Comando único de criação publicitária — `/publicidade`
 
 Quando o usuário solicitar criação de anúncio, peça social, campanha, direção de arte ou prompts publicitários, ativar `publicidade/SKILL.md`. Esse workflow coordena as skills existentes, produz obrigatoriamente prompts finais copiáveis por destino e separa direção criativa, copy, legenda e alt text. Ele incorpora os seis pilares (estilo visual; plano/enquadramento; iluminação/atmosfera; composição/hierarquia; paleta; tipografia), shot plan, decisão de protagonista e Human-Forge obrigatório quando houver pessoas. Ler e aplicar o roteamento integral definido na skill; não alegar execução de agentes autônomos quando os perfis forem apenas instruções. O comando canônico é `/publicidade`; se o runtime não suportar slash command, invocar a skill `publicidade` ou usar `publicidade:` como prefixo.
+
+
+## Workflow obrigatório para artigos e blogs TS Digitais
+
+Antes de criar, revisar, auditar, aprovar ou publicar artigos, ativar `article-publishing-workflow/SKILL.md` e seguir as referências de revisão e quality gates. Ler também `article-writing/SKILL.md` e a referência integral `article-writing/references/estrutura-de-artigo.md`.
+
+Harmonizar as skills existentes; não criar um segundo editor nem substituir a biblioteca Markdown do painel. Para artigos geridos pelo painel, manter `content/blog/` no repositório GitHub do projeto como fonte canônica, usar o SHA do arquivo como identidade da revisão e invalidar scores/revisões após qualquer alteração no conteúdo. O modal atual continua como interface de edição; antes de alterar a experiência, inspecionar a implementação e recuperar o comportamento de pontuação existente.
+
+Manter scorecards editoriais, SEO on-page, GEO, auditoria técnica e métricas GSC/GA4 separados. Nunca converter métricas ou escalas de provedores distintos numa nota combinada. P0 bloqueia aprovação; P1/P2/P3 devem ser explicados com evidências e ações. Diagnósticos de estilo de IA são apenas observações editoriais e nunca prova de autoria.
