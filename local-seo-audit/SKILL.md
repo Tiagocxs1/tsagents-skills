@@ -77,6 +77,11 @@ Antes de qualquer consulta, calcule o custo com o preço atual, o modo de execu�
 - Local Competitor Map — https://github.com/AgriciDaniel/local-competitor-map: visualização 3D de concorrentes via Places API e Gemini. Exige credenciais e faturamento do Google Maps Platform; o próprio repositório descreve sua camada DataForSEO como não implementada/arquivada no roadmap consultado. Não apresentar como rank tracker Maps gratuito.
 - Local SEO Skills — https://github.com/garrettjsmith/localseoskills: biblioteca aberta de instruções especializadas e referência de mercado por país; verificar dependências de provedores e planos antes de executar qualquer skill.
 - Hermes SEO — https://github.com/devbyahsan/hermes-seo: pacote de skills gerais de SEO, com módulos Local e Maps. Útil como repertório de auditoria, não substitui fonte de dados local.
+- GMB Everywhere — https://www.gmbeverywhere.com/: extensão para observar categorias principal/secundárias e comparar listagens; a função de categorias é anunciada como gratuita, enquanto alguns recursos têm limites/planos.
+- PlePer — https://pleper.com/: categoria, CID, links de reviews, duplicidade e extensões; ferramentas pontuais gratuitas, monitoramento recorrente e volume de análise podem exigir plano.
+- GBP Rank Tracker / Google-Maps-SERP — https://github.com/danishfareed/Google-Maps-SERP: aplicativo local MIT com grids até 13×13 e análise de concorrentes/reviews. O aplicativo de desktop é anunciado para Windows/macOS; Linux exige build a partir do código e instalação do Playwright/Chromium. Faz consultas headless ao Google Maps, portanto não presumir imunidade a bloqueios, nem executar scans em massa automaticamente.
+- VDESIGNU Local SERP Checker — https://vdesignu.com/tools/local-seo/serp-checker/: pesquisa pontual localizada para Google Search e Maps. Trate como consulta de amostra, não histórico próprio/geo-grid auditável.
+- GS Location Changer — https://chromewebstore.google.com/detail/gs-location-changer/clgaahgffldbjhlbjdphnecifgellidj: muda parâmetros de país, idioma, coordenadas e localização UULE na Pesquisa Google. Isso ajuda em testes manuais, mas não equivale a uma varredura geo-grid de Google Maps nem comprova GPS real do usuário.
 
 Não copiar código ou conteúdo de repositórios externos para a skill pública. Reutilize conceitos e documente a origem. Respeite licença e atribuição antes de incorporar implementação.
 
@@ -269,6 +274,11 @@ Não transformar ausência de dado em problema confirmado. Não inferir endereç
 - Local Competitor Map: https://github.com/AgriciDaniel/local-competitor-map
 - OpenSEO TS Digitais: https://github.com/Tiagocxs1/open-seo
 - SerpBear: https://github.com/towfiqi/serpbear
+- GMB Everywhere: https://www.gmbeverywhere.com/
+- PlePer Local SEO Tools: https://pleper.com/
+- GBP Rank Tracker source: https://github.com/danishfareed/Google-Maps-SERP
+- VDESIGNU Local SERP Checker: https://vdesignu.com/tools/local-seo/serp-checker/
+- GS Location Changer: https://chromewebstore.google.com/detail/gs-location-changer/clgaahgffldbjhlbjdphnecifgellidj
 - Google local ranking: https://support.google.com/business/answer/7091?hl=en
 - Google Business Profile API access: https://developers.google.com/my-business/content/prereqs
 - Google Business Profile Performance API: https://developers.google.com/my-business/reference/performance/rest
