@@ -42,17 +42,17 @@
       "repo": "tabler/tabler-icons",
       "branch": "main",
       "release": {
-        "tag": "v3.57.0",
-        "published_at": "2026-12-10T13:20:06Z",
-        "html_url": "https://github.com/tabler/tabler-icons/releases/tag/v3.57.0",
-        "name": "Release 3.57.0"
+        "tag": "v3.58.0",
+        "published_at": "2026-12-12T22:16:58Z",
+        "html_url": "https://github.com/tabler/tabler-icons/releases/tag/v3.58.0",
+        "name": "Release 3.58.0"
       },
       "commit": {
-        "sha": "39628b9e7bed71aa7a75afb565faeadc6ce9c272",
-        "short_sha": "39628b9e7bed",
-        "date": "2026-12-10T13:12:20Z",
-        "message": "Release (#1839)",
-        "html_url": "https://github.com/tabler/tabler-icons/commit/39628b9e7bed71aa7a75afb565faeadc6ce9c272"
+        "sha": "652b8a72d96705a6f975cef1ba1552953af001aa",
+        "short_sha": "652b8a72d967",
+        "date": "2026-12-12T22:09:52Z",
+        "message": "Release (#1847)",
+        "html_url": "https://github.com/tabler/tabler-icons/commit/652b8a72d96705a6f975cef1ba1552953af001aa"
       }
     },
     "iconoir-icons/iconoir": {
