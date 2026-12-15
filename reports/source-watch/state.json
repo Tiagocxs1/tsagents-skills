@@ -42,17 +42,17 @@
       "repo": "tabler/tabler-icons",
       "branch": "main",
       "release": {
-        "tag": "v3.58.0",
-        "published_at": "2026-12-12T22:16:58Z",
-        "html_url": "https://github.com/tabler/tabler-icons/releases/tag/v3.58.0",
-        "name": "Release 3.58.0"
+        "tag": "v3.59.0",
+        "published_at": "2026-12-14T20:28:01Z",
+        "html_url": "https://github.com/tabler/tabler-icons/releases/tag/v3.59.0",
+        "name": "Release 3.59.0"
       },
       "commit": {
-        "sha": "652b8a72d96705a6f975cef1ba1552953af001aa",
-        "short_sha": "652b8a72d967",
-        "date": "2026-12-12T22:09:52Z",
-        "message": "Release (#1847)",
-        "html_url": "https://github.com/tabler/tabler-icons/commit/652b8a72d96705a6f975cef1ba1552953af001aa"
+        "sha": "e38c1c2c9bce814509e68e0da4c02e1438d9231c",
+        "short_sha": "e38c1c2c9bce",
+        "date": "2026-12-14T21:19:39Z",
+        "message": "Add a Code of Conduct (#1889)",
+        "html_url": "https://github.com/tabler/tabler-icons/commit/e38c1c2c9bce814509e68e0da4c02e1438d9231c"
       }
     },
     "iconoir-icons/iconoir": {
@@ -99,7 +99,7 @@
     }
   },
   "polyhaven": {
-    "texture_count": 875,
+    "texture_count": 876,
     "texture_ids": [
       "aerial_asphalt_01",
       "aerial_beach_01",
@@ -858,6 +858,7 @@
       "square_tiles_03",
       "stacked_brick_wall",
       "stacked_stone_wall",
+      "stadium_limestone_gravel_floor",
       "stained_pine",
       "stair_planks",
       "stenciled_brick_floor",
