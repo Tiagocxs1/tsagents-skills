@@ -1,0 +1,61 @@
+# Exemplo sem dados reais. Copiar para o repositório do site e preencher.
+# Não colocar PII, tokens, cookies, passwords ou URLs privadas neste arquivo.
+schema_version: "1.0"
+project:
+  slug: "example-site"
+  type: "institutional"
+  public_url: "https://example.com"
+  repository: "owner/site-repository"
+  production_branch: "main"
+  languages: ["pt-BR"]
+  primary_market: "BR"
+  primary_goal: "generate_qualified_leads"
+  primary_cta: "request_quote"
+stack:
+  framework: "detect"
+  package_manager: "detect"
+  node_version: "22"
+  build_command: "pnpm build"
+  lint_command: "pnpm lint"
+  typecheck_command: "pnpm typecheck"
+  test_command: "pnpm test"
+  playwright_install_command: "pnpm exec playwright install --with-deps chromium"
+  playwright_command: "pnpm exec playwright test"
+  dependency_audit_command: "pnpm audit --prod"
+audits:
+  lighthouse:
+    enabled: true
+    preset: "mobile"
+    urls:
+      - "https://example.com/"
+      - "https://example.com/contact"
+  siteone:
+    enabled: true
+    start_url: "https://example.com/"
+    max_visited_urls: 300
+    max_depth: 4
+    workers: 2
+    max_requests_per_second: 2
+    timeout_seconds: 10
+security:
+  profile: "website" # website | saas | ai-powered-saas
+  risk_tier: "standard" # essential | standard | advanced
+  capabilities: [] # multi_tenant, llm, rag, tools, payments, uploads, etc.
+  threat_model: "not_started"
+  regression_manifest: "security/security-regression.json"
+  regression_runner: "scripts/security-regression.py"
+  regression_target: "staging_only"
+  cloudflare_zone_review: "not_configured"
+  source_audit: "manual"
+  secrets_store: "provider_secret_store"
+  deployment_requires_approval: true
+analytics:
+  ga4_property_ref: ""
+  search_console_property_ref: ""
+  events:
+    - "generate_lead"
+    - "contact_click"
+governance:
+  deploy_authorized: false
+  dns_changes_authorized: false
+  content_publication_authorized: false
