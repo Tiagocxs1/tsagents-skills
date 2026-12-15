@@ -20,7 +20,7 @@ Nunca gravar neste repositório:
 - requests de produção, resultados de execução, screenshots, exports, logs ou relatórios específicos de projeto;
 - endpoints privados, identificadores de conta, IDs de recursos ou configuração interna de integrações.
 
-Todo material específico deve permanecer no repositório privado do cliente/projeto ou em armazenamento privado autorizado. É permitido consultar esse contexto durante a execução, mas não copiá-lo para a biblioteca pública.
+Todo material específico deve permanecer no repositório privado do cliente/projeto ou em armazenamento privado autorizado. É permitido consultar esse contexto durante a execução, mas não copiá-lo para a biblioteca pública. Não publicar entregáveis como GitHub Actions artifacts, releases, Pages, caches ou anexos de issues/PRs deste repositório.
 
 ## 3. Exemplos e referências
 
