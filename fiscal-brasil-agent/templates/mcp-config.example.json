@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mcp-fiscal-brasil": {
+      "command": "uvx",
+      "args": ["mcp-fiscal-brasil"]
+    },
+    "mcp-brasil": {
+      "command": "uvx",
+      "args": ["--from", "mcp-brasil", "python", "-m", "mcp_brasil.server"]
+    }
+  }
+}

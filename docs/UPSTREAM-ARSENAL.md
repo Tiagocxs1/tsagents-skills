@@ -301,3 +301,29 @@ A transcreation do Tons of Skills foi examinada em conjunto com a PM Transcreati
 **Segurança:** DevTools expõe conteúdo do navegador ao agente e permite interação com páginas. Usar perfil/browser isolado e dados sintéticos; nunca conectar o perfil Chrome cotidiano do usuário, cookies/senhas ou sessões comerciais/pessoais autenticadas. Restringir a domínios de preview/staging e às ações autorizadas. Não executar operações de escrita em produção sem autorização específica.
 
 **Limites de execução:** instalação, conexão MCP, handshake e inspeção real são fatos separados. Não declarar ferramenta conectada ou teste executado apenas porque o pacote ou a referência está listado. Sem ambiente seguro, registrar `NOT_VERIFIED` e recorrer a Playwright/Lighthouse ou alternativa adequada. Guia operacional e comandos: `website-build-workflow/references/chrome-modern-web-tooling.md`.
+
+
+## Fiscal e contabilidade brasileira — curadoria de 15/12/2026
+
+A skill independente da TS Digitais está em `fiscal-brasil-agent/SKILL.md`; a análise de licenças, ferramentas comerciais e limites de cada conector está em `fiscal-brasil-agent/references/arsenal-e-licencas.md`. O checklist específico para MEI/NFS-e/Asaas está em `fiscal-brasil-agent/references/nfse-mei-asaas.md`.
+
+### Projetos open-source registrados
+
+| Projeto | Licença | Uso validado e limitações |
+|---|---|---|
+| [Finance AI Lab — skills-financas-br](https://github.com/financeailab/skills-financas-br) | Apache-2.0 | Submodule `upstream/financeailab-skills-financas-br`. Leitor de NFS-e/NF-e recebidas e consulta de tabelas da Reforma. Não transmite NFS-e. Manter LICENSE e NOTICE. |
+| [MCP Fiscal Brasil](https://github.com/DeHor-Labs/mcp-fiscal-brasil) | MIT | Submodule `upstream/mcp-fiscal-brasil`. Consultas fiscais, parser/validador, MEI/Simples, SPED e consulta de NFS-e. Cliente ADN usa consulta GET e exige certificado ICP-Brasil/mTLS; não há tool de emissão. |
+| [Awesome IA Contabilidade](https://github.com/ciro-maciel/awesome-ia-contabilidade) | CC0-1.0 | Submodule `upstream/awesome-ia-contabilidade`. Curadoria de assistentes, privacidade, CFC, LGPD e fontes oficiais; não é agente executável. |
+| [Awesome MCP Brasil](https://github.com/ciro-maciel/awesome-mcp-brasil) | CC0-1.0 | Submodule `upstream/awesome-mcp-brasil-ciro`. Catálogo de MCPs comunitários; validar projeto, licença e manutenção de cada entrada. |
+| [MCP Brasil](https://github.com/Mcp-Brasil/mcp-brasil) | MIT | Submodule existente `upstream/mcp-brasil`. Fontes públicas gerais; respeitar `SOURCES.md` e `ACCEPTABLE_USE.md`. |
+| [Asaas MCP](https://github.com/theYahia/asaas-mcp) | MIT | Submodule existente `upstream/asaas-mcp`. Nove ferramentas listadas para pagamentos, Pix, clientes e assinaturas; não emite nota fiscal. |
+
+### Fontes não redistribuídas
+
+- [ASV Digital — skills-contadores](https://github.com/asv-digital/skills-contadores): catálogo de 57 skills. O README restringe o uso a clientes ASV Digital/Bravy e proíbe redistribuição sem autorização. Não adicionar como submodule nem copiar arquivos.
+- [VVerner — nove skills grátis](https://vverner.com/conteudo/melhores-skills-claude-contadores/): artigo de 09/12/2026 apresenta nove skills gratuitas para download individual. O repositório TS Digitais só mantém a referência, sem espelhar ZIPs. A skill de retenções NFS-e é https://vverner.com/skills/nfse-retencoes/ e a página descreve emissão opcional pelo conector NFE.io após aprovação explícita — não usa o Asaas MCP.
+- Produtos comerciais [e-Auditoria](https://www.e-auditoria.com.br/), [SIEG](https://www.sieg.com/precos/), [IA Cont](https://iacont.com.br/) e [Ottimizza](https://docs.ottimizza.com.br/docs/ia-ottimizza/funcionalidades-mar-ia/) permanecem na matriz comparativa; nenhuma conta, licença ou serviço foi contratado. SIEG publica emissão de NFS-e e integração API em seus planos; e-Auditoria foca auditoria fiscal/SPED; Ottimizza documenta conciliação MAR.IA/LUZ.IA; IA Cont comercializa packs de skills/agentes.
+
+### Divergência relevante para emissão NFS-e via Asaas
+
+A documentação do Asaas sobre a migração de 01/11/2026 associa autenticação usuário/senha à série 80000–89999 e diz para conferir o próximo DPS. O FAQ oficial do Portal Nacional v1.5 (23/11/2026) informa 00001–49999 para aplicativo próprio/API Web Service, 70000–79999 para emissor Web Nacional e 80000–89999 para transcrição manual via Web. Como as fontes descrevem canais diferentes, não fixar uma série universal apenas pelo tipo de credencial. Confirmar com o Asaas o canal efetivamente usado para o município/conta e exigir leitura de volta da API antes da emissão. Ver `fiscal-brasil-agent/references/nfse-mei-asaas.md`.
