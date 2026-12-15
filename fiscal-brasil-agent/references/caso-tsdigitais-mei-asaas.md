@@ -83,7 +83,7 @@ Portanto:
 
 ## Decisão operacional para este caso
 
-<badge>Configuração atual recomendada pelo Asaas: série 80000, DPS 1</badge>
+**Configuração atualmente prescrita pelo Asaas: série 80000, DPS 1.**
 
 1. Manter `rpsSerie=80000` e `rpsNumber=1` enquanto o método Asaas permanecer `USER_AND_PASSWORD`, pois essa é a instrução específica do Asaas para o Portal Nacional.
 2. Não reutilizar a antiga série `70000` / DPS `10` do Emissor Nacional Web diretamente; ela pertence ao histórico de outro canal/série.
