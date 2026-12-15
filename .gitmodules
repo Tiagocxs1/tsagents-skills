@@ -130,3 +130,17 @@
 [submodule "upstream/humanizer-pt-br"]
 	path = upstream/humanizer-pt-br
 	url = https://github.com/mackswendhell/humanizer-pt-br.git
+
+
+[submodule "upstream/financeailab-skills-financas-br"]
+	path = upstream/financeailab-skills-financas-br
+	url = https://github.com/financeailab/skills-financas-br.git
+[submodule "upstream/mcp-fiscal-brasil"]
+	path = upstream/mcp-fiscal-brasil
+	url = https://github.com/DeHor-Labs/mcp-fiscal-brasil.git
+[submodule "upstream/awesome-ia-contabilidade"]
+	path = upstream/awesome-ia-contabilidade
+	url = https://github.com/ciro-maciel/awesome-ia-contabilidade.git
+[submodule "upstream/awesome-mcp-brasil-ciro"]
+	path = upstream/awesome-mcp-brasil-ciro
+	url = https://github.com/ciro-maciel/awesome-mcp-brasil.git

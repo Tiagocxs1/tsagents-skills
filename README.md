@@ -297,3 +297,18 @@ O workflow reutiliza `article-writing`, `article-content-strategy`, `article-res
 | [article-research-synthesis](./article-research-synthesis/SKILL.md) | Pesquisa, fontes primárias, diversidade e síntese com evidências |
 | [article-fact-check](./article-fact-check/SKILL.md) | Verificação de claims e URLs, sem reescrever ou publicar |
 | [article-library-audit](./article-library-audit/SKILL.md) | Cannibalização, páginas órfãs, links internos e content decay |
+
+
+## Fiscal brasileiro, MEI, NFS-e e Reforma Tributária
+
+O roteador fiscal oficial é [fiscal-brasil-agent](./fiscal-brasil-agent/SKILL.md). Antes de interpretar ou emitir NFS-e, ler também [fontes e licenças](./fiscal-brasil-agent/references/arsenal-e-licencas.md) e o [checklist NFS-e MEI/Asaas](./fiscal-brasil-agent/references/nfse-mei-asaas.md).
+
+| Recurso | Uso |
+|---|---|
+| [MCP Fiscal Brasil](./upstream/mcp-fiscal-brasil) | Consultas fiscais, CNPJ/MEI, leitura/validação e consulta de NFS-e; não é emissor |
+| [Finance AI Lab](./upstream/financeailab-skills-financas-br) | Leitor de notas fiscais e consulta datada das tabelas da Reforma |
+| [MCP Brasil](./upstream/mcp-brasil) | Dados públicos brasileiros; conferir fontes e política de uso |
+| [Awesome IA Contabilidade](./upstream/awesome-ia-contabilidade) e [Awesome MCP Brasil](./upstream/awesome-mcp-brasil-ciro) | Diretórios de descoberta, não servidores executáveis |
+| [Fontes e licenças](./fiscal-brasil-agent/references/arsenal-e-licencas.md) | Restrições da ASV, VVerner e plataformas comerciais |
+
+Os originais permitidos são versionados como Git submodules, sem alterar seus arquivos. Para obter todos os códigos-fonte, clonar com `--recurse-submodules`. A listagem não significa que um MCP esteja instalado ou conectado ao runtime.
