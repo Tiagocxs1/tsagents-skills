@@ -111,3 +111,19 @@ O Portal Nacional FAQ 1.5 explica que, se o número NFS-e já tiver sido reserva
 - Profissional responsável pela validação:
 
 Não registrar senha, token, certificado ou chave privada neste documento.
+
+
+## Decisão aplicada ao caso TS Digitais — 15/12/2026
+
+O caso anonimizado está detalhado em [caso-tsdigitais-mei-asaas.md](./caso-tsdigitais-mei-asaas.md); os limites de cada MCP estão em [mcp-capabilities-for-this-case.md](./mcp-capabilities-for-this-case.md).
+
+**Resposta específica do Asaas:** para o Portal Nacional autenticado por CNPJ + senha própria, sua documentação atual manda utilizar série 80000–89999. Para uma série nova, iniciar o DPS em 1. O artigo de suporte e a documentação da API confirmam essa instrução:
+- https://central.ajuda.asaas.com/hc/pt-br/articles/54535816716699-Como-preencher-as-informa%C3%A7%C3%B5es-da-empresa-para-emitir-notas-pelo-Portal-Nacional
+- https://docs.asaas.com/reference/criar-e-atualizar-informacoes-fiscais
+- https://docs.asaas.com/changelog/nfs-e-migra%C3%A7%C3%A3o-obrigat%C3%B3ria-do-simples-nacional-para-o-portal-nacional-em-01112026
+
+Portanto, a configuração Asaas `80000/1` é a configuração documentada para o método de autenticação que o painel recebeu. A série antiga `70000/10` pertence à emissão anterior feita pelo Emissor Nacional Web e não deve ser reutilizada automaticamente após a mudança de série/canal.
+
+**Ressalva que exige confirmação do fornecedor:** o FAQ Nacional v1.5 (tópicos 18.1 e 18.2) reserva 80000–89999 para transcrição manual via Web e 00001–49999 para aplicação própria/API Web Service. O Asaas documenta a sua API REST `POST /v3/invoices`, mas não explica publicamente qual canal nacional interno usa ao autenticar por CNPJ e senha. O uso da API do Asaas, por si só, não prova que a transmissão final seja feita pelo Web Service nacional.
+
+**Ação:** manter 80000/1 como configuração prescrita pelo Asaas, não trocar para 00001 por inferência, e obter confirmação técnica do Asaas sobre o canal nacional antes da primeira emissão real. A pergunta pronta ao suporte está no caso anonimizado. Consultar também o histórico antes de transmitir para assegurar que a série 80000 e DPS 1 não foram consumidos.

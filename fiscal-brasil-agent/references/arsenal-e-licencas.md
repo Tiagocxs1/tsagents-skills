@@ -40,3 +40,13 @@ Inventário de curadoria TS Digitais. Verificação inicial: 15/12/2026. Este do
 - Os MCPs ainda não estão habilitados no runtime TS Digitais por esta curadoria. A configuração de exemplo está em templates/mcp-config.example.json. Ativação, instalação, handshake, permissões e teste são etapas separadas.
 - Não habilitar em bloco centenas de ferramentas num workspace. Conectar o MCP fiscal específico primeiro; ativar MCP Brasil somente quando a consulta pública justificar.
 - Antes de qualquer atualização de submódulo, conferir diff, licença, dependências, releases, testes e data das fontes.
+
+
+## Prova documental adicional — série DPS para Portal Nacional via Asaas (15/12/2026)
+
+A documentação do Asaas consultada para o caso MEI/USER_AND_PASSWORD é específica: o changelog de migração e o artigo de suporte indicam 80000–89999 para CNPJ + senha própria, e série nova pode iniciar em DPS 1. O endpoint API `POST /v3/fiscalInfo` repete essa regra no campo `rpsSerie`.
+- https://docs.asaas.com/changelog/nfs-e-migra%C3%A7%C3%A3o-obrigat%C3%B3ria-do-simples-nacional-para-o-portal-nacional-em-01112026
+- https://central.ajuda.asaas.com/hc/pt-br/articles/54535816716699-Como-preencher-as-informa%C3%A7%C3%B5es-da-empresa-para-emitir-notas-pelo-Portal-Nacional
+- https://docs.asaas.com/reference/criar-e-atualizar-informacoes-fiscais
+
+O FAQ Nacional v1.5, tópico 18.1, reserva 80000–89999 para transcrição manual via Web e 00001–49999 para aplicação própria/API Web Service. O Asaas documenta `POST /v3/invoices`, mas não revela publicamente qual canal nacional é usado no backend quando autentica por CNPJ/senha. A API REST Asaas não deve ser confundida automaticamente com a API Web Service nacional. A série 80000/1 é a configuração específica documentada pelo Asaas, mas a compatibilidade com o canal interno final deve ser confirmada pelo suporte antes de transmissão. Caso detalhado: `fiscal-brasil-agent/references/caso-tsdigitais-mei-asaas.md`.

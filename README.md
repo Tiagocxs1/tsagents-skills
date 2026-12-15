@@ -312,3 +312,7 @@ O roteador fiscal oficial é [fiscal-brasil-agent](./fiscal-brasil-agent/SKILL.m
 | [Fontes e licenças](./fiscal-brasil-agent/references/arsenal-e-licencas.md) | Restrições da ASV, VVerner e plataformas comerciais |
 
 Os originais permitidos são versionados como Git submodules, sem alterar seus arquivos. Para obter todos os códigos-fonte, clonar com `--recurse-submodules`. A listagem não significa que um MCP esteja instalado ou conectado ao runtime.
+
+
+### Caso fiscal em andamento: MEI + NFS-e Nacional + Asaas
+O caso anonimizado, a decisão sobre a série DPS e a pergunta técnica ao suporte Asaas estão em [caso TS Digitais](./fiscal-brasil-agent/references/caso-tsdigitais-mei-asaas.md). Os limites dos conectores estão em [MCPs neste caso](./fiscal-brasil-agent/references/mcp-capabilities-for-this-case.md). A conclusão documental atual é: o Asaas prescreve série 80000 / DPS 1 para Portal Nacional com CNPJ + senha própria; falta confirmar com o fornecedor qual canal nacional seu backend usa, pois o FAQ nacional distingue API/Web Service e transcrição manual.

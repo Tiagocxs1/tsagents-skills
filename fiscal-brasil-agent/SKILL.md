@@ -162,3 +162,21 @@ Responder em português do Brasil, sem jargão desnecessário, nesta estrutura:
 5. **Próxima ação:** consulta, correção, simulação ou transmissão.
 
 Nunca diga “emitido”, “transmitido”, “pago” ou “regularizado” sem a evidência final correspondente.
+
+
+## Caso contextualizado da TS Digitais — MEI + Asaas + Portal Nacional
+
+Antes de responder qual série usar para este caso, ler:
+- `references/caso-tsdigitais-mei-asaas.md` — fatos do caso, fontes conflitantes e decisão provisória;
+- `references/mcp-capabilities-for-this-case.md` — limites reais dos MCPs disponíveis;
+- `references/nfse-mei-asaas.md` — regras gerais de pré-emissão.
+
+**Resposta orientada pelas fontes em 15/12/2026:**
+- O Asaas prescreve 80000–89999 quando a conta do Portal Nacional usa CNPJ + senha própria; para série nova, DPS 1.
+- O FAQ Nacional classifica 80000–89999 como transcrição manual via Web e 00001–49999 como aplicação própria/API Web Service.
+- O painel TS Digitais chama a API REST do Asaas (`POST /v3/invoices`), mas isso não comprova qual canal técnico o Asaas usa internamente perante a Sefin Nacional.
+- Assim, `80000/1` é a configuração específica publicada pelo Asaas para o método USER_AND_PASSWORD e é a configuração que deve permanecer enquanto esse método for usado. Não mudar para 00001 por suposição.
+- Antes da primeira emissão real, obter confirmação escrita do Asaas sobre o canal nacional efetivo usado para USER_AND_PASSWORD e confirmar que a série configurada se enquadra nesse canal.
+- MCP Fiscal Brasil, Finance AI Lab, Asaas MCP e MCP Brasil não expõem o canal de transmissão privado do Asaas. Não afirmar que qualquer um desses MCPs validou a série.
+
+A pergunta técnica pronta ao suporte deve ser usada exatamente como base, sem incluir segredos, em `references/caso-tsdigitais-mei-asaas.md`. A nota permanece não emitida até existir confirmação do canal e autorização final `INVOICE_AUTHORIZED`.
