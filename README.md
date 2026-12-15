@@ -20,7 +20,7 @@ Este repositório é uma biblioteca de conhecimento reutilizável, não um espa�
 - dados comerciais, financeiros, fiscais, cadastrais, contratos, contatos, logs ou configurações de sistemas;
 - requests, resultados de execução, relatórios temporários ou arquivos de projeto.
 
-Briefings, fontes privadas e resultados de execução devem ficar no repositório privado do projeto correspondente ou em outro espaço privado autorizado. Uma skill pública pode explicar **como** executar o trabalho, mas nunca deve conter o trabalho real nem dados usados para produzi-lo.
+Briefings, fontes privadas e resultados de execução devem ficar no repositório privado do projeto correspondente ou em outro espaço privado autorizado. Uma skill pública pode explicar **como** executar o trabalho, mas nunca deve conter o trabalho real nem dados usados para produzi-lo. Não anexar outputs a GitHub Actions artifacts, releases, Pages, caches ou issues/PRs deste repositório.
 
 ## Revisão antes de cada commit
 
