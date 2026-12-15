@@ -42,3 +42,17 @@ build/
 /vector-studio/examples/
 /vector-studio/asset-library/
 /seamless-carousel-engine/examples/
+
+# Generated files and temporary execution outputs (never publish in this skills repo)
+/artifacts/
+/.artifacts/
+/tmp/
+/temp/
+/generated/
+/renders/
+/exports/
+/screenshots/
+/logs/
+/results/
+/.cache/
+/.output/
