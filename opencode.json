@@ -1,0 +1,25 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "cloudflare-agent-readiness": {
+        "type": "remote",
+        "url": "https://isitagentready.com/mcp"
+      },
+      "convertlyft-agent-readiness": {
+        "type": "remote",
+        "url": "https://mcp.convertlyft.com/mcp?read_only=true"
+      },
+      "mlabs": {
+        "type": "remote",
+        "url": "https://mcp.mlabs.io/mcp",
+        "disabled": true
+      },
+      "upload-post": {
+        "type": "remote",
+        "url": "https://mcp.upload-post.com/mcp",
+        "disabled": true
+      }
+    }
+  }
+}

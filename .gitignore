@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Local runtime secrets and environment files
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+
+# Cloudflare / Wrangler local state
+.wrangler/
+.dev/
+
+/docs/
+/runtimes/
+/render.yaml
+
+# Project/client material: never store in this public skills library
+/brands/
+/clients/
+/client-data/
+/projects/
+/project-data/
+/briefings/
+/campaigns/
+/deliverables/
+/outputs/
+/output/
+/reports/
+/vector-studio/requests/
+/vector-studio/examples/
+/vector-studio/asset-library/
+/seamless-carousel-engine/examples/

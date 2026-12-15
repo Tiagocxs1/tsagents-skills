@@ -1,0 +1,62 @@
+# Copy this file to the private project repository, then create one record per audit run.
+# Never add tokens, private credentials, personal data, authenticated URLs or user session data.
+schema_version: "1.0"
+project:
+  slug: "example-site"
+  repository: "owner/site-repository"
+  commit: "full-git-commit-sha"
+  environment: "staging | production"
+  public_url: "https://example.com"
+  authorization_ref: "private-crm-or-approval-reference"
+audit_run:
+  id: "2026-12-05-performance-001"
+  started_at: "2026-12-05T12:00:00Z"
+  completed_at: "2026-12-05T12:15:00Z"
+  stage: "baseline | prelaunch | postfix | postdeploy | monitoring"
+  auditor:
+    name: "PageSpeed Insights"
+    url: "https://pagespeed.web.dev/"
+    version_or_plan: "record-visible-version-or-plan"
+    category: "performance"
+  scope:
+    urls:
+      - "https://example.com/"
+    device: "mobile"
+    viewport: "record-if-known"
+    browser: "record-if-known"
+    location: "record-if-known"
+    network_profile: "record-if-known"
+    repetitions: 1
+    selected_statistic: "single-run | median | p75 | provider-field-data"
+  result:
+    status: "PASS | PARTIAL | FAIL | NOT_VERIFIED | N/A"
+    score: null
+    scale: ""
+    metrics: {}
+    findings_count:
+      critical: 0
+      high: 0
+      medium: 0
+      low: 0
+      informational: 0
+  evidence:
+    provider_report_url: ""
+    artifact_paths:
+      - "reports/audits/example-report.html"
+    screenshots:
+      - "reports/audits/example-result.png"
+    raw_json: "reports/audits/example-result.json"
+  remediation:
+    findings:
+      - id: "finding-001"
+        summary: "Describe the issue without personal or secret data"
+        severity: "critical | high | medium | low | informational"
+        status: "open | fixed | accepted-risk | not-reproducible | needs-validation"
+        fix_commit: ""
+        retest_run_id: ""
+  limitations:
+    - "Explain unavailable checks, untested routes or provider limitations"
+  reviewer:
+    name_or_role: "TS Digitais QA"
+    reviewed_at: "2026-12-05T12:20:00Z"
+    approval: "approved | blocked | partial"

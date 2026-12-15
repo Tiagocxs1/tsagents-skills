@@ -1,0 +1,66 @@
+name: Watch Visual Asset Sources
+
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "asset-source-intelligence/watch_sources.py"
+      - ".github/workflows/visual-source-watch.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: visual-source-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    name: Check approved public asset APIs
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore previous public-source baseline
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/visual-source-watch/state.json
+          key: visual-source-watch-${{ github.run_id }}
+          restore-keys: |
+            visual-source-watch-
+
+      - name: Check upstream releases and API catalogue
+        env:
+          PYTHONUNBUFFERED: "1"
+          SOURCE_WATCH_STATE_PATH: ${{ runner.temp }}/visual-source-watch/state.json
+        run: |
+          python asset-source-intelligence/watch_sources.py
+
+      - name: Save latest public-source baseline outside the repository
+        if: success()
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/visual-source-watch/state.json
+          key: visual-source-watch-${{ github.run_id }}
+
+      - name: Preserve source watch report
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: visual-source-watch-report-${{ github.run_number }}
+          path: ${{ runner.temp }}/visual-source-watch/latest.md
+          if-no-files-found: ignore
+          retention-days: 30

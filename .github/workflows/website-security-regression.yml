@@ -1,0 +1,41 @@
+name: Website security regression — staging only
+
+on:
+  workflow_call:
+    inputs:
+      manifest_path:
+        description: Project-specific JSON manifest in the calling repository.
+        required: true
+        type: string
+      runner_path:
+        description: Path to the copied security-regression.py in the calling repository.
+        required: false
+        type: string
+        default: scripts/security-regression.py
+      approval:
+        description: Must be explicitly supplied as YES by a manually approved caller workflow.
+        required: true
+        type: string
+    secrets:
+      security_test_env_json:
+        description: JSON object of staging URL, environment, synthetic IDs/markers and test credentials.
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  security-regression:
+    if: ${{ inputs.approval == 'YES' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Check out calling project
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Run staging-only API security regression
+        env:
+          SECURITY_TEST_ENV_JSON: ${{ secrets.security_test_env_json }}
+          SECURITY_TEST_APPROVED: ${{ inputs.approval }}
+        run: |
+          set -euo pipefail
+          python3 "${{ inputs.runner_path }}" --manifest "${{ inputs.manifest_path }}"
