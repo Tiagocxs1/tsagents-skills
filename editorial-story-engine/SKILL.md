@@ -172,6 +172,7 @@ This skill is an original, brand-neutral workflow informed by public observation
 ### Public references reviewed on 2026-12-16
 
 - BrandsDecoded official site: https://brandsdecoded.com.br/
+- BrandsDecoded public ecosystem hub (catalog of products, agents, software, library and community; access is not necessarily free): https://hub.brandsdecoded.com.br/
 - BrandsDecoded public YouTube channel: https://www.youtube.com/@BrandsDecodedTV
 - Public video discussing content that attracts customers: https://www.youtube.com/watch?v=vXyiKdBK7Y0
 - Publicly offered guide, "30 empresas, 30 posts" (link to publisher's original file only; redistribution license not confirmed): https://drive.google.com/file/d/1GJEbMdaIbuRDFJRgyednY7Dmu6TMdqXU/view
