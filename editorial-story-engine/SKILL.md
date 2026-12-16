@@ -50,6 +50,18 @@ For every candidate, record:
 
 Use primary sources for claims whenever possible. For time-sensitive items, distinguish the date the event happened from the date the article was published. Do not elevate a trend merely because a dashboard lists it as popular.
 
+### Turn existing attention into a relevant angle
+
+A trend or widely discussed subject is only the starting point, not the post itself:
+
+1. Identify the concrete subject people are already discussing.
+2. Ask what it reveals about a problem, desire, decision or risk in the audience's own world.
+3. Find the less obvious explanation: cause, trade-off, mechanism, consequence or lesson.
+4. Bring evidence and an interpretation that add something beyond a recap.
+5. Connect it to the brand's expertise only when that connection is real.
+
+The post should remain useful even if the trend reference or brand mention is removed. If the only connection is that a topic is popular, reject the angle. Do not force unrelated celebrities, companies, news or memes into a niche.
+
 ## 3. Select a narrative route
 
 Choose one principal route per post; do not combine every mechanism into one carousel.
@@ -148,7 +160,21 @@ Score each dimension from 0 to 2:
 
 A draft with a 0 for evidence or truthfulness must be corrected before delivery, regardless of its total score. If the hook promises more than the post proves, rewrite it. If the post could be published unchanged by any competitor, deepen the research.
 
-## 10. Deliverable
+## 10. Build a conversion narrative when the format is commercial
+
+For a landing page, offer presentation or direct-response sequence, use a logical progression rather than a stack of adjectives:
+
+1. Name the audience and the concrete problem or desired outcome.
+2. Show why common attempts may fail, without caricaturing alternatives.
+3. Explain the mechanism or approach that makes the offer meaningfully different.
+4. Make the process tangible: what happens first, next and at the end.
+5. Present evidence with context, dates, baseline and limitations.
+6. Address real objections and state who the offer is not for when relevant.
+7. Explain price, terms, guarantee and next step plainly.
+
+Urgency, scarcity, guarantees, performance numbers and claims such as "works for every niche" must be real, current and supportable. Never manufacture a countdown, imply an unsupported causal link or present a customer's result as typical without representative evidence. Reach, views and follower growth do not by themselves prove sales impact.
+
+## 11. Deliverable
 
 For each developed idea, provide:
 - intended audience and business/content objective;
@@ -163,7 +189,7 @@ For each developed idea, provide:
 
 Do not draft a final carousel or caption from a subject line alone when the central facts are missing. Return the missing evidence or label the angle as a hypothesis.
 
-## Research ethics and source boundaries
+## 12. Research ethics and source boundaries
 
 Public availability is not the same as an open license. Link to third-party free resources at their original location; do not copy or mirror their PDFs, paid lessons, prompts, templates, images, videos, source code or proprietary workflows into this repository unless an explicit license permits redistribution.
 
@@ -179,6 +205,14 @@ This skill is an original, brand-neutral workflow informed by public observation
 - BrandsDecoded public Instagram: https://www.instagram.com/brandsdecoded__/
 - Leonardo Varricchio public Instagram: https://www.instagram.com/leo.varricchio/
 - Public Trends pages: https://trends.brandsdecoded.com.br/ and https://trends.brandsdecoded.com.br/briefing-ia.html
+- Public Combo product description: https://combo.brandsdecoded.com.br/
+- Alternate public sales page for the carousel system: https://combo.brandsdecoded.com.br/combo-claude-ads2
+- Public Instagram growth-diagnostic entry page (multi-step form; do not submit user data during research): https://diagnostico.brandsdecoded.com.br/
+- Brands Studio sign-in page (team access; product description only): https://studio.brandsdecoded.com.br/
+- Reels com Claude sign-in page (buyer access; product description only): https://reels.brandsdecoded.com.br/
+- Public commercial workshop page: https://oficina.brandsdecoded.com.br/
 - Máquina public terms: https://maquina.brandsdecoded.com.br/#/termos
+
+The Combo, alternate carousel and Oficina pages are commercial sales pages, not free downloadable learning resources. Their feature descriptions are publisher claims; performance figures, guarantees and efficacy claims have not been independently audited. The Studio and Reels applications were not entered because they present gated sign-in flows.
 
 Review current licenses, terms and availability before each new use. Do not attempt to access private accounts, reverse-engineer protected software or extract non-public material.
