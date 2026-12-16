@@ -50,6 +50,8 @@ For every candidate, record:
 
 Use primary sources for claims whenever possible. For time-sensitive items, distinguish the date the event happened from the date the article was published. Do not elevate a trend merely because a dashboard lists it as popular.
 
+**Trend-radar workflow:** A public trend dashboard can surface candidate subjects and clusters, but it is a discovery index, not a source of truth or a finished editorial brief. For each candidate, identify the underlying event or story, open the original publisher/source, verify when the event happened and when the item was published, and assess whether the topic matters to this audience. Discard vague terms, one-letter or truncated queries, stale spikes and unrelated celebrity/news hooks. Do not assume every source named by a dashboard is contributing to every displayed item.
+
 ### Turn existing attention into a relevant angle
 
 A trend or widely discussed subject is only the starting point, not the post itself:
@@ -204,7 +206,11 @@ This skill is an original, brand-neutral workflow informed by public observation
 - Publicly offered guide, "30 empresas, 30 posts" (link to publisher's original file only; redistribution license not confirmed): https://drive.google.com/file/d/1GJEbMdaIbuRDFJRgyednY7Dmu6TMdqXU/view
 - BrandsDecoded public Instagram: https://www.instagram.com/brandsdecoded__/
 - Leonardo Varricchio public Instagram: https://www.instagram.com/leo.varricchio/
-- Public Trends pages: https://trends.brandsdecoded.com.br/ and https://trends.brandsdecoded.com.br/briefing-ia.html
+- Public Trends live radar: https://trends.brandsdecoded.com.br/trends.html
+- Public Trends search interface: https://trends.brandsdecoded.com.br/pesquisa.html
+- Public topic ranking: https://trends.brandsdecoded.com.br/temas.html
+- Public Mapa da Cultura: https://trends.brandsdecoded.com.br/mapa-cultura.php
+- Public Briefing IA: https://trends.brandsdecoded.com.br/briefing-ia.html
 - Public Combo product description: https://combo.brandsdecoded.com.br/
 - Alternate public sales page for the carousel system: https://combo.brandsdecoded.com.br/combo-claude-ads2
 - Public Instagram growth-diagnostic entry page (multi-step form; do not submit user data during research): https://diagnostico.brandsdecoded.com.br/
@@ -214,5 +220,7 @@ This skill is an original, brand-neutral workflow informed by public observation
 - Máquina public terms: https://maquina.brandsdecoded.com.br/#/termos
 
 The Combo, alternate carousel and Oficina pages are commercial sales pages, not free downloadable learning resources. Their feature descriptions are publisher claims; performance figures, guarantees and efficacy claims have not been independently audited. The Studio and Reels applications were not entered because they present gated sign-in flows.
+
+The Trends pages were publicly viewable during the review dated 2026-12-16. The radar and category feeds exposed current items, but the topic-ranking and Briefing IA views intermittently returned empty data or loading failures. Verify live availability before relying on a feature or metric. Public visibility does not grant a licence to copy or redistribute the underlying dataset, interface, prompts or assets.
 
 Review current licenses, terms and availability before each new use. Do not attempt to access private accounts, reverse-engineer protected software or extract non-public material.
