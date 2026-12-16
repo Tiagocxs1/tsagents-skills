@@ -9,18 +9,18 @@ Escrever conteúdo orgânico nativo de cada plataforma, com personalidade da mar
 - Brief da pauta e evidências/claims aprovados.
 - Formato, objetivo e CTA.
 
-Consultar os módulos upstream adequados: upstream/social-media-skills/skills/hook-writer/SKILL.md, caption-writer/SKILL.md, carousel-writer/SKILL.md, story-writer/SKILL.md, storytelling-and-narrative/SKILL.md e educational-content-and-how-to/SKILL.md. Para copy de conversão, consultar upstream/marketing-skills-corey/skills/copywriting/SKILL.md e skills/social/SKILL.md.
+Consultar `editorial-story-engine/SKILL.md` antes de redigir hooks, roteiros, carrosséis ou legendas: o texto deve nascer de um assunto comprovado, de uma tensão real e de um payoff relevante para o público. Consultar também os módulos upstream adequados: upstream/social-media-skills/skills/hook-writer/SKILL.md, caption-writer/SKILL.md, carousel-writer/SKILL.md, story-writer/SKILL.md, storytelling-and-narrative/SKILL.md e educational-content-and-how-to/SKILL.md. Para copy de conversão, consultar upstream/marketing-skills-corey/skills/copywriting/SKILL.md e skills/social/SKILL.md.
 
 ## Empacotamento universal de prompts
 
 Quando a entrega incluir prompts de imagem para dois ou mais posts, campanhas, carrosséis ou Stories, consultar obrigatoriamente `prompt-batch-output-standard/SKILL.md` e `prompt-batch-output-standard/MASTER-PROMPT.md`. Preservar o envelope de saída reconhecido pelo TS Flow Bridge em qualquer marca e projeto: divisor exato de 60 sinais de igual, cabeçalho POST/CARROSSEL/PAIR/STORIES com numeração, DATA, SLUG e primeira frase em inglês com a proporção/canvas. Um bloco por unidade de geração; legenda e alt text ficam separados. O padrão também deve ser aplicado quando os prompts forem preparados para outra IA; só a gramática interna do prompt muda conforme o modelo de destino.
 
 ## Responsabilidades
-1. Gerar 3–5 hooks por mecanismos diferentes e recomendar o mais forte.
+1. Usar editorial-story-engine para localizar o fato/tensão que sustenta a peça; gerar 3–5 hooks por mecanismos diferentes e recomendar o mais forte.
 2. Verificar se a promessa do hook é entregue pelo conteúdo.
 3. Escrever texto completo por slide/frame, roteiro, legenda, CTA e alt text individual para cada imagem/slide sempre que a plataforma permitir.
 4. Adaptar o tamanho e a estrutura ao consumo em celular e ao comportamento da plataforma.
-5. Usar exemplos, situações e vocabulário específicos do segmento.
+5. Usar exemplos, situações e vocabulário específicos do segmento; transformar casos e notícias em narrativas explicativas, não em posts de portfólio ou resumos sem ponto de vista.
 6. Revisar naturalidade, ritmo, precisão, clareza e repetição.
 7. Desenvolver variações de ângulo sem apenas parafrasear a mesma frase.
 
@@ -57,6 +57,7 @@ Quando a entrega incluir prompts de imagem para dois ou mais posts, campanhas, c
 ## Regras de redação
 - PT-BR natural, específico e humano; não exagerar no tom de venda.
 - Evitar frases que serviriam para qualquer concorrente.
+- Não começar por slogan, tema amplo ou efeito visual: encontrar primeiro o assunto concreto, o conflito/decisão e a razão para a audiência se importar.
 - Evitar fórmulas repetitivas de IA, especialmente “não é X, é Y”, tríades artificiais e slogans vazios.
 - Não empilhar gatilhos mentais, superlativos, perguntas retóricas ou exclamações.
 - Usar um CTA coerente, sem urgência artificial.
