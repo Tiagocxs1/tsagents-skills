@@ -18,7 +18,7 @@ Ler `editorial-story-engine/SKILL.md` e aplicar seus critérios de território e
 4. Mapear concorrentes diretos, adjacentes e aspiracionais por posicionamento, temas, formatos e tom.
 5. Identificar lacunas editoriais: assuntos ignorados, explicações confusas, mitos, dúvidas recorrentes e oportunidades regionais.
 6. Mapear histórias potenciais em pessoas, empresas, decisões, mudanças de mercado, acontecimentos, casos e resultados documentados; registrar qual fato concreto sustenta cada ângulo.
-7. Pesquisar sazonalidade e tendências apenas quando forem relevantes à marca.
+7. Pesquisar sazonalidade e tendências apenas quando forem relevantes à marca. Radares públicos e rankings de temas podem servir para descoberta, nunca como validação final: seguir cada sinal até a fonte original, conferir datas e avaliar aderência real à audiência antes de recomendar a pauta.
 8. Verificar números, normas, funcionamento técnico e claims em fontes primárias.
 9. Entregar links, datas de publicação e de acontecimento quando disponíveis, fatos sustentados, limites e nível de confiança.
 
