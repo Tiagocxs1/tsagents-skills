@@ -33,7 +33,8 @@ Os originais estão preservados no submódulo MIT upstream/social-media-skills/,
 | Datas e momentos relevantes | upstream/social-media-skills/skills/seasonal-and-moment-marketing/SKILL.md |
 | Conteúdo educativo | upstream/social-media-skills/skills/educational-content-and-how-to/SKILL.md |
 | Prompt visual social | upstream/social-media-skills/skills/image-prompt/SKILL.md e layered-image-prompting/SKILL.md |
-| Narrativa | upstream/social-media-skills/skills/storytelling-and-narrative/SKILL.md |
+| Narrativa base | upstream/social-media-skills/skills/storytelling-and-narrative/SKILL.md |
+| Pesquisa de histórias, ângulos editoriais e progressão narrativa | editorial-story-engine/SKILL.md |
 | Hooks | upstream/social-media-skills/skills/hook-writer/SKILL.md |
 | Legendas | upstream/social-media-skills/skills/caption-writer/SKILL.md |
 | Carrosséis | upstream/social-media-skills/skills/carousel-writer/SKILL.md |
@@ -46,16 +47,16 @@ Não carregar todos os módulos em todas as tarefas. Abrir os arquivos exatos da
 ## 3. Ordem de trabalho
 
 ### A. Pesquisa
-O agente social-intelligence-researcher.md pesquisa audiência, perguntas, objeções, linguagem, concorrentes e fontes. Saída: evidências, lacunas e oportunidades — com URLs, datas e nível de confiança. Fontes públicas apenas; nunca contornar acesso ou usar dados pessoais/sensíveis para segmentação.
+O agente social-intelligence-researcher.md pesquisa audiência, perguntas, objeções, linguagem, concorrentes e fontes. Deve consultar `editorial-story-engine/SKILL.md` para transformar sinais e fatos em oportunidades narrativas: sujeito, acontecimento/decisão, tensão, consequência, relevância para o público e relação legítima com a expertise da marca. Saída: evidências, lacunas e oportunidades — com URLs, datas e nível de confiança. Fontes públicas apenas; nunca contornar acesso ou usar dados pessoais/sensíveis para segmentação.
 
 ### B. Estratégia
 O agente social-content-strategist.md define objetivo primário de negócio, públicos/decisores, posicionamento editorial, pilares (temas, não formatos), mix de intenção, canais e cadência compatível com capacidade.
 
 ### C. Pautas e calendário
-Selecionar pautas que respondam a uma tensão, pergunta ou tarefa concreta de um público. Alternar públicos, etapas de decisão, pilares, formatos e profundidade. Datas comemorativas só entram se houver aderência real e legitimidade. Cada item recebe um brief completo usando templates/social-post-brief.md.
+Selecionar pautas que respondam a uma tensão, pergunta ou tarefa concreta de um público. Antes de aprovar um tema amplo, encontrar um fato, personagem, decisão, mudança, pergunta recorrente ou situação concreta que sustente uma história. Aplicar `editorial-story-engine/SKILL.md` para escolher a rota narrativa e testar a relevância; rejeitar pautas sem evidência ou payoff claro. Alternar públicos, etapas de decisão, pilares, formatos e profundidade. Datas comemorativas só entram se houver aderência real e legitimidade. Cada item recebe um brief completo usando templates/social-post-brief.md.
 
 ### D. Copy
-O agente social-copywriter.md trabalha hooks por mecanismos diferentes, escolhe o melhor, escreve todos os textos por frame/slide e a legenda, adapta o CTA ao objetivo e remove frases genéricas/automatizadas. A copy deve ser específica, natural e verificável.
+O agente social-copywriter.md consulta `editorial-story-engine/SKILL.md` antes de escrever: gera hooks por mecanismos realmente diferentes, escolhe o melhor conforme público e evidência, constrói progressão narrativa com tensão e payoff, escreve todos os textos por frame/slide e a legenda, adapta o CTA à intenção e remove frases genéricas/automatizadas. A copy deve ser específica, natural, verificável e impossível de confundir com uma legenda genérica de qualquer concorrente.
 
 **Padrão obrigatório de legenda + Social SEO (PT-BR):** toda entrega que acompanha uma peça social deve incluir legenda completa entre 100 e 150 palavras, sem contar hashtags, e até cinco hashtags relevantes (zero também é válido quando nenhuma acrescenta valor). O termo principal de busca deve aparecer cedo e naturalmente; usar variações semânticas, serviço/produto, público e localização apenas quando forem pertinentes. Não repetir palavras-chave mecanicamente nem afirmar que um termo tem alto volume sem pesquisa que demonstre isso. Adaptar a extensão somente quando o canal tiver limite rígido de caracteres ou o briefing pedir outro tamanho; documentar a exceção.
 
