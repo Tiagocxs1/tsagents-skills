@@ -51,7 +51,7 @@ Este diretório reúne **27 perfis**, um por estado e pelo Distrito Federal. Os 
 | UF | Perfil |
 |---|---|
 | Paraná (PR) | [pr.md](./pr.md) |
-| Rio Grande do Sul (RS) | [rs.md](./rs.md) |
+| Rio Grande do Sul (RS) | [rs.md](./rs.md) · [atlas das sub-regiões](./rs/README.md) |
 | Santa Catarina (SC) | [sc.md](./sc.md) |
 
 ## Como carregar
