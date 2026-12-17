@@ -74,7 +74,7 @@ Each reusable place profile should contain:
 - Evidence table: claim, source, date, geography, evidence type, confidence and review date.
 - Known gaps and validation tasks.
 
-Use `references/place-profile-template.md` for new profiles and `references/evidence-and-safety.md` for research standards.
+Use `references/place-profile-template.md` for new profiles and `references/evidence-and-safety.md` for research standards. For Brazil, start with `references/brazil-cultural-atlas.md`, then load the relevant state file from `references/brazil/README.md`. Load `references/linguistic-research-index.md` for language claims, `references/cultural-calendar-index.md` for events, and `references/people-and-community-protocols.md` before representing Indigenous, quilombola, Afro-Brazilian or other traditional communities.
 
 ## Creative application
 
