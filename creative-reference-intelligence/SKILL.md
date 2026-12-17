@@ -55,6 +55,23 @@ Use these to study offer hierarchy, price presentation, product grouping, promot
 
 Use portfolios and communities to widen visual/technical vocabulary. Use asset libraries only after the concept is clear and only under the separate asset licensing workflow. A page labelled free, a free preview or public image does not imply commercial reuse permission.
 
+#### AI portfolios with prompt/process resources
+
+Treat a portfolio as a possible process reference, not merely an image gallery. Prioritize projects that explicitly publish **AI Generative Resources**, **Image Generative Prompt**, prompt sheets, source images, or workflow breakdowns.
+
+For each selected project:
+1. Inspect the complete project sequence, not only the cover/thumbnail. Identify final artwork, prompt/resource panels, source references, mockups and post-production samples.
+2. Record exact prompt text only when it is genuinely legible and attributable to that project. Otherwise record the existence of the resource panel and mark its contents **not extracted**.
+3. Compare prompt, reference asset and final artwork only when all are accessible. Distinguish the creator's explicit process notes from an interpretation based on the visual result.
+4. Identify the prompt's functional structure: concept, hero subject, action, visual mechanism, setting, spatial relationships, materiality, camera/framing, light, palette, copy-space, constraints and external model controls.
+5. Separate campaign constants from per-piece variables. Look for how a series varies scene, story, angle, scale, protagonist and emotional tone without losing a coherent art direction.
+6. Capture model/tool/version and post-production steps only when stated by the creator; do not infer them from output style or tool icons alone.
+7. Save the canonical project URL, creator, publication date and research date. Do not mirror embedded art or prompts into the public skills repository.
+
+A useful current example is Tamzidul Rahman Riyad's Behance portfolio — https://www.behance.net/tamzidulrahmanriyad — with project pages for Summer Fruit Concept Visuals, Ice Cream Ad Visuals, Eid Concept Visuals, Origami, Conceptual Pet Food Advertisement Design, Bangla New Year, Logistics, Fashion Bag Product Advertising, Luxury Handbag and Mango Milk Visual Concept. Several pages explicitly expose generative-resource sections; the Origami project identifies an **Image Generative Prompt** section. Treat each project's process details according to what is actually visible on its page.
+
+For reusable patterns and neutral prompt scaffolds, consult creative-art-direction/references/ai-advertising-prompt-patterns.md. Never paste a creator's prompt unchanged into a client campaign. Extract the method, rewrite the structure and develop a new concept connected to the active brand/product facts.
+
 ## Research method
 
 For an event, date or campaign:
