@@ -67,6 +67,28 @@ Seleções comentadas de anúncios impressos, humor, ilusões e síntese. Útil 
 https://www.behance.net/
 Pesquisar projetos de direção de arte, visual campaign, conceptual photography, surreal advertising, art direction e print campaign. Avaliar autoria, contexto e data do projeto; um projeto de portfólio não é necessariamente uma campanha publicada.
 
+
+## 2.1 Portfólios com prompts e recursos de IA
+
+### Tamzidul Rahman Riyad
+Behance: https://www.behance.net/tamzidulrahmanriyad
+
+Estudar como referência de publicidade social-first assistida por IA: campanhas de produto, storytelling afetivo, surrealismo com objetos, personagens/mascotes, origami, materiais estilizados, símbolos sazonais e adaptações culturais. Vários projetos identificam recursos generativos; alguns também apresentam seção específica de prompt.
+
+Projetos para análise:
+- Summer Fruit Concept Visuals — https://www.behance.net/gallery/250415545/Social-Media-Summer-Fruit-Concept-Visuals
+- Ice Cream Ad Visuals — https://www.behance.net/gallery/246701477/Social-Media-Ice-Cream-Ad-Visuals
+- Eid Concept Visuals — https://www.behance.net/gallery/246147579/Social-Media-Eid-Concept-Visuals
+- Origami — https://www.behance.net/gallery/245847567/Social-Media-Origami
+- Conceptual Pet Food Advertisement Design — https://www.behance.net/gallery/252884977/Social-Media-Conceptual-Pet-Food-Advertisement-Design
+- Bangla New Year — https://www.behance.net/gallery/247103681/Social-Media-Bangla-New-Year
+- Logistics — https://www.behance.net/gallery/245418945/Social-Media-Logistics
+- Fashion Bag Product Advertising — https://www.behance.net/gallery/245008909/Social-Media-Fashion-Bag-Product-Advertising
+- Luxury Handbag — https://www.behance.net/gallery/254657501/Luxury-Handbag-A-Visual-Campaign
+- Mango Milk Visual Concept — https://www.behance.net/gallery/248637277/Social-Media-Campaign-Mango-Milk-Visual-Concept
+
+Consultar também [ai-advertising-prompt-patterns.md](ai-advertising-prompt-patterns.md), que sintetiza padrões de prompt, campanha e direção visual em estruturas neutras. Distinguir o que a página declara, o que é observado na imagem e o que foi inferido; não atribuir ao autor parâmetros ou frases que não estejam legíveis/documentados. As referências servem para estudo, não para reprodução literal ou reutilização de assets.
+
 ## 3. Método de análise de uma referência
 
 Para cada referência selecionada, registrar:
