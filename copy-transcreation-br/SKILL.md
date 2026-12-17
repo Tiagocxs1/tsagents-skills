@@ -6,7 +6,7 @@ description: >
   regionais, estaduais e hiperlocais. Use quando houver pedido de sotaque escrito,
   regionalismo, adaptação por estado/cidade, voz local ou versões regionais de campanha.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   language: pt-BR
   scope: Brazil
 ---
@@ -27,6 +27,7 @@ metadata:
 - Humanização de PT-BR: usar upstream/humanizer-pt-br/SKILL.md. O humanizer genérico existente permanece para inglês/outros idiomas.
 - Os nove padrões de hook estão consolidados em references/hook-patterns.md; não ativar uma segunda skill autônoma de hooks.
 - A revisão crítica deve aproveitar o Copy Squad existente. Não copiar o repositório Copy Logic Peer Review, cuja licença não foi identificada no repositório consultado.
+- Para lifestyle, cenas, sazonalidade, ambientes e contexto cultural, complementar com `global-cultural-intelligence/SKILL.md` e `global-cultural-intelligence/references/brazil-cultural-atlas.md`. Essa camada não substitui evidência linguística nem autoriza inferir sotaque por geografia.
 
 ## Entradas
 
@@ -57,14 +58,9 @@ Não pergunte de novo o que já existe nos arquivos, no briefing ou na conversa.
 - Em e-mail, avaliar assunto + preheader; em vídeo, fala + texto na tela nos primeiros segundos; em landing page, headline acima da dobra.
 
 ### 3. Referência regional
-Carregar **um único arquivo estadual por tarefa**, escolhido em references/README.md:
-- references/sul-santa-catarina.md
-- references/sul-rio-grande-do-sul.md
-- references/sudeste-rio-de-janeiro.md
-- references/sudeste-sao-paulo.md
-- references/nordeste-bahia.md
+Carregar **um único arquivo estadual por tarefa**, escolhido em references/README.md. Para campanhas nacionais, consultar references/voice-levels.md e references/research-sources.md. Diferenciar capital, região metropolitana, interior, litoral, serra e comunidades locais. Um estado não equivale a uma comunidade linguística homogênea.
 
-Para campanhas nacionais, consultar references/voice-levels.md e references/research-sources.md. Não carregar todos os estados. Diferenciar capital, região metropolitana, interior, litoral, serra e comunidades locais. Um estado não equivale a uma comunidade linguística homogênea.
+Quando lifestyle ou cultura também forem relevantes, consultar o Atlas Brasil da skill Global Cultural Intelligence e escolher o território mais específico que as fontes permitirem. Separar fatos documentados, observações atuais e hipóteses criativas.
 
 ### 4. Intensidade
 
