@@ -27,7 +27,7 @@ metadata:
 - Humanização de PT-BR: usar upstream/humanizer-pt-br/SKILL.md. O humanizer genérico existente permanece para inglês/outros idiomas.
 - Os nove padrões de hook estão consolidados em references/hook-patterns.md; não ativar uma segunda skill autônoma de hooks.
 - A revisão crítica deve aproveitar o Copy Squad existente. Não copiar o repositório Copy Logic Peer Review, cuja licença não foi identificada no repositório consultado.
-- Para lifestyle, cenas, sazonalidade, ambientes e contexto cultural, complementar com `global-cultural-intelligence/SKILL.md` e `global-cultural-intelligence/references/brazil-cultural-atlas.md`. Essa camada não substitui evidência linguística nem autoriza inferir sotaque por geografia.
+- Para lifestyle, cenas, sazonalidade, ambientes e contexto cultural, complementar com `../global-cultural-intelligence/SKILL.md` e `../global-cultural-intelligence/references/brazil-cultural-atlas.md`. Essa camada não substitui evidência linguística nem autoriza inferir sotaque por geografia.
 
 ## Entradas
 
