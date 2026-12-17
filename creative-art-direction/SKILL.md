@@ -139,7 +139,7 @@ Para cada conceito aprovado, entregar um prompt autossuficiente que descreva ide
 
 ## Biblioteca de técnicas
 
-Consultar [visual-hook-methods.md](references/visual-hook-methods.md) para mecanismos de atenção e metáfora; [concept-development.md](references/concept-development.md) para ideação e diversidade; [composition-and-copy-space.md](references/composition-and-copy-space.md) para composição e texto; [humor-surrealism-and-human-performance.md](references/humor-surrealism-and-human-performance.md) para humor, surrealismo e expressão humana; e [reference-library.md](references/reference-library.md) para artistas e acervos.
+Consultar [visual-hook-methods.md](references/visual-hook-methods.md) para mecanismos de atenção e metáfora; [concept-development.md](references/concept-development.md) para ideação e diversidade; [composition-and-copy-space.md](references/composition-and-copy-space.md) para composição e texto; [humor-surrealism-and-human-performance.md](references/humor-surrealism-and-human-performance.md) para humor, surrealismo e expressão humana; e [reference-library.md](references/reference-library.md) para artistas e acervos; consultar também [ai-advertising-prompt-patterns.md](references/ai-advertising-prompt-patterns.md) para anatomia de prompts, leitura de recursos generativos publicados e variação de campanhas.
 
 Carregar apenas os módulos pertinentes. Não usar o arquivo de referências como lista de estilos para misturar indiscriminadamente.
 
