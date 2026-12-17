@@ -76,5 +76,5 @@ Este diretório reúne **27 perfis**, um por estado e pelo Distrito Federal. Os 
 
 - [Índice de pesquisa linguística brasileira](../linguistic-research-index.md)
 - [Índice de eventos e sazonalidade](../cultural-calendar-index.md)
-- [Evidência, fontes e segurança cultural](../../evidence-and-safety.md)
+- [Evidência, fontes e segurança cultural](../evidence-and-safety.md)
 - [Template de perfil regional/municipal](../place-profile-template.md)
