@@ -305,3 +305,19 @@ Esta skill não contém paleta, fontes, serviços ou tom de uma marca específic
 - upstream/social-media-skills/skills/carousel-writer/references/image-prompt-pack.md — MIT; prompts coordenados por slide e consistência de série.
 - shinpr/mcp-image/skills/image-generation/SKILL.md — MIT; prompt natural em Subject/Context/Style, relações foreground/midground/background e texto literal. Adaptado para o fluxo TS; o servidor MCP externo não é requisito.
 - Fei2-Labs/skill-genie/skills/image-prompt-engineer/SKILL.md — MIT; consultado como referência comparativa para estrutura, câmera e constraints; não copiado como skill canônica por seu foco em parâmetros específicos de Midjourney.
+
+
+## 13. Aprendizado a partir de prompts e recursos de portfólio
+
+Quando a pesquisa trouxer um projeto de Behance ou outro portfólio com seções de **AI Generative Resources**, **Image Generative Prompt** ou processo de produção:
+
+1. Identificar quais peças são imagens finais, quais são recursos intermediários e quais são prompts, quando os rótulos e conteúdos estiverem legíveis.
+2. Comparar instrução e resultado apenas quando ambos estiverem disponíveis. Não inventar texto de prompt a partir da imagem final.
+3. Extrair o que é reutilizável: ordem das instruções, definição do protagonista, ação, mecanismo visual, relações espaciais, materialidade, luz, copy-space, restrições e controles externos.
+4. Separar elementos fixos da campanha (paleta, acabamento, luz, identidade do produto) dos elementos variáveis de cada peça (conceito, pose, ângulo, cenário, ação e enquadramento).
+5. Produzir um prompt original usando placeholders e instruções verificáveis. Não copiar frases, assinatura visual, personagem, layout distintivo ou campanha de terceiros.
+6. Registrar a fonte e classificar cada conclusão como observada, inferida ou desconhecida.
+
+Consultar creative-art-direction/references/ai-advertising-prompt-patterns.md como apoio para transformar a análise em estrutura de prompt. Quando houver pessoas, acionar Human Forge; quando a cena for fotográfica, TS Photography Director; quando houver contexto regional, Global Cultural Intelligence.
+
+**Regra de honestidade:** uma seção que anuncia recursos generativos comprova que o projeto compartilha material de processo, mas não comprova que cada arte foi produzida integralmente por IA, nem revela por si só o modelo, a versão, o prompt completo ou o fluxo de pós-produção.
