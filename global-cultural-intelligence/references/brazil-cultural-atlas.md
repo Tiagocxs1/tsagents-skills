@@ -103,13 +103,66 @@ Use the sources below to discover precise local records; do not generalize from 
 
 Examples of the required territorial precision in official inventories include the Círio de Nazaré and Ver-o-Peso in Pará; Marabaixo in Amapá; Bumba-meu-boi and Tambor de Crioula in Maranhão; Baianas de Acarajé and specific inventories in Salvador and the Sertão baiano; Congadas in Minas Gerais; and the Procissão do Senhor dos Passos in Florianópolis. These are distinct practices with specific histories and communities—not interchangeable visual props.
 
-## 5. Expansion priorities
+## 5. População indígena por UF — Censo 2022
 
-Build detailed profiles in this order:
-1. Santa Catarina: Grande Florianópolis/Ilha, litoral sul, Vale do Itajaí, norte, serra and oeste.
-2. Other South: Paraná and Rio Grande do Sul, separating capitals, coast, serra, pampa, interior and border.
-3. Northeast: start with Bahia but distinguish Salvador/Recôncavo, Chapada, sertão and south/coast; then Pernambuco, Ceará and Maranhão.
-4. Southeast: separate São Paulo capital/interior/coast, Rio capital/interior/serra, Minas subregions and Espírito Santo.
-5. North and Center-West: profile river/urban/coastal/forest/cerrado/pantanal contexts rather than a single macroregional image.
+Os números abaixo representam pessoas indígenas residentes por unidade da Federação, segundo o Censo Demográfico 2022. São dados censitários de população, não uma contagem de povos nem de comunidades tradicionais.
 
-For each state, use the place-profile template. Do not create a profile simply to claim complete state coverage; mark gaps explicitly.
+| UF | Pessoas indígenas | Perfil cultural |
+|---|---:|---|
+| AC | 31.694 | [Acre](./brazil/ac.md) |
+| AL | 25.725 | [Alagoas](./brazil/al.md) |
+| AP | 11.334 | [Amapá](./brazil/ap.md) |
+| AM | 490.935 | [Amazonas](./brazil/am.md) |
+| BA | 229.443 | [Bahia](./brazil/ba.md) |
+| CE | 56.372 | [Ceará](./brazil/ce.md) |
+| DF | 5.811 | [Distrito Federal](./brazil/df.md) |
+| ES | 14.410 | [Espírito Santo](./brazil/es.md) |
+| GO | 19.517 | [Goiás](./brazil/go.md) |
+| MA | 57.166 | [Maranhão](./brazil/ma.md) |
+| MT | 58.356 | [Mato Grosso](./brazil/mt.md) |
+| MS | 116.469 | [Mato Grosso do Sul](./brazil/ms.md) |
+| MG | 36.699 | [Minas Gerais](./brazil/mg.md) |
+| PA | 80.980 | [Pará](./brazil/pa.md) |
+| PB | 30.140 | [Paraíba](./brazil/pb.md) |
+| PR | 30.466 | [Paraná](./brazil/pr.md) |
+| PE | 106.646 | [Pernambuco](./brazil/pe.md) |
+| PI | 7.202 | [Piauí](./brazil/pi.md) |
+| RJ | 16.994 | [Rio de Janeiro](./brazil/rj.md) |
+| RN | 11.724 | [Rio Grande do Norte](./brazil/rn.md) |
+| RS | 36.102 | [Rio Grande do Sul](./brazil/rs.md) |
+| RO | 21.146 | [Rondônia](./brazil/ro.md) |
+| RR | 97.668 | [Roraima](./brazil/rr.md) |
+| SC | 21.773 | [Santa Catarina](./brazil/sc.md) |
+| SP | 55.331 | [São Paulo](./brazil/sp.md) |
+| SE | 4.710 | [Sergipe](./brazil/se.md) |
+| TO | 20.023 | [Tocantins](./brazil/to.md) |
+
+**Fontes:** IBGE, Censo Demográfico 2022 — https://www.ibge.gov.br/brasil-indigena/ e síntese por UF baseada no Mapa Mural Pessoas Indígenas 2022, reproduzido no Relatório de Gestão do IBGE — https://www.ibge.gov.br/biblioteca/visualizacao/periodicos/223/relatorio_gestao_2023.pdf
+
+### Outros dados nacionais relevantes
+
+- O Censo 2022 identificou **1.694.836 pessoas indígenas**, **391 etnias, povos ou grupos** e **295 línguas indígenas** faladas no domicílio por pessoas indígenas de dois anos ou mais. A etnia é autodeclarada e o instrumento permitia até duas declarações; totais por etnia não devem ser somados como se fossem pessoas distintas.
+- O Censo Quilombola identificou **1.330.186 pessoas quilombolas**, distribuídas por **24 estados e o Distrito Federal**. Use os dados municipais e a autodeclaração comunitária; não presumir presença ou identidade quilombola apenas pela região.
+- A lista de povos por estado em diretórios de organizações indígenas/ISA é complementar aos dados de etnia do IBGE e usa critérios distintos. Consulte metodologia e fontes antes de comparar contagens.
+- Para práticas e patrimônios, diferencie bens registrados, inventários concluídos, processos em andamento e manifestações não inventariadas. A ausência de registro não significa ausência cultural.
+
+## 6. Índices e perfis estaduais
+
+- [Índice dos 27 perfis culturais por UF](./brazil/README.md)
+- [Índice de pesquisa linguística e variação regional](./linguistic-research-index.md)
+- [Índice de eventos, festas e sazonalidade](./cultural-calendar-index.md)
+- [Povos, comunidades e protocolos de representação](./people-and-community-protocols.md)
+- [Padrões de evidência e segurança cultural](./evidence-and-safety.md)
+
+Use o perfil estadual como camada de descoberta; depois refine para município, bairro, comunidade e público real. O inventário de cada UF não substitui consulta local nem deve ser considerado uma etnografia completa.
+
+## 7. Aprofundamento contínuo
+
+All 27 first-level state/DF profiles now exist in `references/brazil/`. Continue deepening rather than duplicating them:
+1. Expand from state to municipality, metropolitan area, neighborhood and specific cultural territory.
+2. Improve language references with atlas/corpus citations and current local VOC.
+3. Validate event editions and seasonal windows every year.
+4. Add documented public sources and community review for sensitive cultural uses.
+5. Record gaps explicitly; never fill them with generic stereotypes.
+
+Use `references/place-profile-template.md` for every new municipality or community profile.
