@@ -31,3 +31,7 @@ Briefings, fontes privadas e resultados de execução devem ficar no repositóri
 5. Em caso de dúvida, mantenha o material fora do repositório público e use o espaço privado do projeto.
 
 A exclusão de um arquivo da versão atual não apaga automaticamente suas versões anteriores do histórico Git.
+
+## Skills adicionadas
+
+- [Website Reconstruction Cloner](./website-reconstruction-cloner/SKILL.md) — reconstrução autorizada de sites com Playwright, medição de CSS/DOM, inventário de assets, responsividade, comparação visual e opções de execução gratuitas. Consulte também [Extraction and QA](./website-reconstruction-cloner/references/extraction-and-qa.md) e [Runner and Cost Options](./website-reconstruction-cloner/references/runner-and-cost-options.md).
