@@ -35,3 +35,4 @@ A exclusão de um arquivo da versão atual não apaga automaticamente suas vers�
 ## Skills adicionadas
 
 - [Website Reconstruction Cloner](./website-reconstruction-cloner/SKILL.md) — reconstrução autorizada de sites com Playwright, medição de CSS/DOM, inventário de assets, responsividade, comparação visual e opções de execução gratuitas. Consulte também [Extraction and QA](./website-reconstruction-cloner/references/extraction-and-qa.md) e [Runner and Cost Options](./website-reconstruction-cloner/references/runner-and-cost-options.md).
+- [TS Photography Director](./ts-photography-director/SKILL.md) — direção fotográfica, composição, iluminação, câmera, fotografia espontânea, análise de referências e engenharia de prompts. Consulte o [guia de referências](./ts-photography-director/references/sources-and-attribution.md) e os módulos especializados em `references/`.
