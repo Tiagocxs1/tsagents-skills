@@ -50,7 +50,7 @@ Selecionar uma linguagem adequada: editorial, tipográfica, geométrica, fotogr�
 
 ### Direção de imagem e acabamento fotográfico
 
-Quando a imagem for protagonista, não aceitar apenas uma descrição do assunto. Consultar `layered-image-prompting/SKILL.md` e definir os controles que realmente importam:
+Quando a imagem for protagonista, não aceitar apenas uma descrição do assunto. Consultar `layered-image-prompting/SKILL.md` e definir os controles que realmente importam. Sempre que houver pessoas, Human Forge é obrigatória: o padrão é realismo humano não plastificado, com identidade individual, ação e expressão plausíveis, textura proporcional ao enquadramento e luz coerente. Não aceitar pele cerosa, rosto excessivamente simétrico, sorriso genérico ou pose de banco de imagens como acabamento padrão. Para Nano Banana 3, carregar também `human-forge/references/nano-banana-3-realism.md`:
 - câmera/ponto de vista, escala do plano, ângulo, perspectiva e foco;
 - luz principal, preenchimento/recorte, fontes do ambiente, contraste e temperatura;
 - comportamento realista de materiais, superfícies, pele e reflexos;
