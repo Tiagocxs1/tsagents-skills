@@ -58,6 +58,15 @@ Se uma informação ausente mudar materialmente o resultado, perguntar. Caso con
 
 Não carregar todos os módulos por padrão. Consultar composição + luz + câmera na maioria das imagens; acrescentar direção candid, gênero, análise ou prompt architecture conforme a tarefa.
 
+## Integração com Creative Art Direction
+
+Quando a tarefa for uma campanha, anúncio ou post que exija grande ideia, metáfora, humor, surrealismo, ilusão de ótica ou visual hook, acionar primeiro [Creative Art Direction](../creative-art-direction/SKILL.md).
+
+- Creative Art Direction define insight, conceito, mecanismo de surpresa, hierarquia da ideia e área negativa.
+- Photography Director converte a direção em cena fotografável/gerável: composição, câmera, perspectiva, iluminação, materiais e acabamento.
+- Não assumir a criação do conceito publicitário apenas por dominar composição fotográfica.
+- Se a peça não exigir conceito original, seguir o fluxo normal desta skill sem ativar a camada conceitual.
+
 ## Integração com Human Forge
 
 Quando pessoas forem relevantes, combinar com [Human Forge](../human-forge/SKILL.md).
