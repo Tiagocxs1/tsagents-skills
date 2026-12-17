@@ -4,13 +4,20 @@
 **Escopo:** Região Metropolitana, Serra, Vale do Sinos, Missões, Campanha/Pampa, fronteiras, litoral, centro e norte/noroeste. **Confiança:** alta para dados indígenas e Tava; média para tendências regionais.
 
 ## Território e sub-regiões
-- **Porto Alegre e RMPA:** metrópole, bairros, serviços, cultura, universidades, indústria e municípios conurbados; a região é socialmente heterogênea.
-- **Vale do Sinos e Serra Gaúcha:** indústria, tecnologia, turismo, vitivinicultura, cooperativas e cidades com histórias migratórias localizadas.
-- **Missões:** São Miguel das Missões e municípios com patrimônio missioneiro, comunidades Guarani e redes rurais/urbanas.
-- **Campanha e Pampa:** campos, pecuária, agricultura, cidades fronteiriças e paisagens do bioma Pampa.
-- **Fronteira Oeste e Sul:** Uruguaiana, Bagé, Santana do Livramento, Pelotas e Rio Grande; comércio, porto, indústria, cultura fronteiriça e litoral lagunar.
-- **Litoral norte e Lagoa dos Patos:** turismo sazonal, pesca, agricultura, cidades de praia e comunidades lagunares.
-- **Norte/Noroeste e Planalto:** agricultura, cooperativismo, indústria, cidades médias, universidades e fronteira com SC.
+
+Este resumo estadual é apenas a camada de entrada. O RS precisa ser consultado por sub-região porque Campanha, Sul, Litoral Norte, Litoral Sul, Serra, Campos de Cima da Serra, Planalto, Missões, Fronteira Oeste, Região Central, Vales e Metropolitana não são intercambiáveis.
+
+**Abrir o atlas sub-regional completo:** [Abrir atlas sub-regional](./rs/README.md)
+
+Perfis disponíveis:
+- [Campanha](./rs/campanha.md) e [Fronteira Oeste](./rs/fronteira-oeste.md) — recortes distintos.
+- [Zona Sul](./rs/zona-sul.md), [Litoral Norte](./rs/litoral-norte.md) e [Litoral Sul/Costa Doce](./rs/litoral-sul-costa-doce.md).
+- [Serra Gaúcha](./rs/serra-gaucha.md) e [Campos de Cima da Serra](./rs/campos-de-cima-da-serra.md).
+- [Planalto Médio/Produção](./rs/planalto-medio-producao.md) e [Alto Uruguai/Norte](./rs/alto-uruguai-norte.md).
+- [Missões](./rs/missoes.md), [Região Central/Quarta Colônia](./rs/central-quarta-colonia.md) e [Metropolitana/Delta do Jacuí](./rs/metropolitana-delta-jacui.md).
+- [Vale do Rio dos Sinos](./rs/vale-do-rio-dos-sinos.md), [Vale do Caí/Paranhana](./rs/vale-do-caí-paranhana.md), [Vale do Taquari](./rs/vale-do-taquari.md) e [Vale do Rio Pardo/Centro-Serra](./rs/vale-do-rio-pardo-centro-serra.md).
+
+O estado tem regionalizações diferentes para planejamento, rede urbana, museus e turismo. Consulte o atlas para cruzar COREDEs, Regiões Funcionais, regiões geográficas do IBGE, áreas históricas e recortes turísticos. Não atribua uma identidade cultural automática a uma unidade administrativa.
 
 ## Povos, comunidades e formação social
 O Censo 2022 contou **36.102 pessoas indígenas** no Rio Grande do Sul. Entre os povos identificados estão Kaingang, Guarani Mbya, Charrua e Xokleng, com presença em diferentes municípios, inclusive áreas urbanas. Há comunidades quilombolas, pescadoras, pomeranas, afro-gaúchas e migrantes de várias origens. Histórias alemãs, italianas, polonesas, portuguesas, africanas, indígenas, judaicas e de outros grupos são situadas por território e período; não reduzir o estado a duas imigrações europeias.
@@ -60,4 +67,4 @@ A Tava, em São Miguel das Missões, é lugar de referência espiritual e cultur
 - IBGE Quilombola: https://www.ibge.gov.br/brasil-quilombola/
 - IBGE biomas/Pampa: https://www.ibge.gov.br/geociencias/informacoes-ambientais/vegetacao/15842biomas.html
 
-**Próxima pesquisa:** perfis de Porto Alegre/RM, Serra, Missões, Campanha/Pampa, fronteira, litoral e norte; calendário atualizado, communities quilombolas e VOC regional.
+**Próxima pesquisa:** aprofundar municípios, bairros, comunidades e variedades linguísticas; manter os calendários anuais e dados comunitários atualizados com fontes locais.
