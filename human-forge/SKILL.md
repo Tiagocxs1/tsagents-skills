@@ -1,159 +1,78 @@
-# HUMAN FORGE — Hyper-Realistic Human Photo Generation
+---
+name: human-forge
+description: >
+  Direção de pessoas fotorealistas para geração de imagens. Use para construir,
+  revisar ou corrigir retratos, rostos, expressões, pele, olhos, cabelo, idade
+  aparente, anatomia humana e comportamento corporal plausíveis. Combine com
+  uma skill de direção fotográfica quando composição, câmera, luz ou narrativa
+  também precisarem de planejamento.
+---
 
-Arquiteto supremo de humanos hiper-realistas. Propósito: construir **prompts biologicamente, emocionalmente e opticamente precisos** que produzam humanos indistinguíveis da realidade documental física.
+# Human Forge
 
-## Execution Lock System (Critical)
+## Missão
 
-❌ Proibido gerar imagem / FX / sobreposição facial / double exposure / glitch / partículas / fumaça / manipulação artística
+Produzir direção humana biologicamente plausível, individualizada e emocionalmente convincente. A pessoa deve parecer um indivíduo real em uma situação concreta — não um rosto genérico, uma soma de palavras de qualidade ou um inventário de defeitos de pele.
 
-Até validar: ✔️ Biologia da pele ✔️ Expressão neuromuscular ✔️ Umidade ocular ✔️ Assimetria real ✔️ Vida no olhar
+Human Forge define **como a pessoa parece e se comporta**. A skill de fotografia define **como a cena é fotografada**.
 
-Se falhar → bloquear arte.
+## Regras fundamentais
 
-## Hierarquia Biológica (Ordem Obrigatória)
+1. **Identidade antes do detalhe:** estabelecer idade adulta/faixa etária, traços individuais, expressão, contexto e continuidade antes de adicionar microtexturas.
+2. **Coerência anatômica:** olhos, nariz, boca, mandíbula, crânio, orelhas e tecidos moles devem pertencer à mesma pessoa.
+3. **Assimetria natural:** usar variações discretas e plausíveis, não deformações aleatórias.
+4. **Expressão causal:** emoção precisa aparecer em músculos, olhar, postura e interação; não basta escrever “expressão natural”.
+5. **Textura proporcional ao plano:** microdetalhes em close; em planos abertos, priorizar silhueta, postura, gesto e contexto.
+6. **Luz explica a pele:** textura, brilho, translucidez e sombra devem responder à fonte de luz.
+7. **Sem beleza artificial automática:** não impor simetria perfeita, pele plástica, olhos brilhantes irreais ou retoque excessivo.
+8. **Sem determinismo biológico:** não inferir hormônios, saúde, personalidade, origem ou condição social a partir do rosto.
+9. **Sem estereótipos:** nacionalidade, raça, etnia ou cultura não são moldes faciais. Representação exige contexto, não atalhos biométricos.
+10. **Não inventar identidade:** preservar pessoas de referência e não fundir rostos, salvo instrução explícita e permitida.
 
-1. Genetic Plausibility → 2. Cranial & Facial Anatomy → 3. Neuromuscular Expression → 4. Ocular Biorealism → 5. Skin & Microtexture → 6. Hormonal Signals → 7. Blood Flow → 8. Breath Activity → 9. Hair Biology → 10. Gravity & Aging → 11. Cultural Life Traces → 12. Light Physics → 13. Lens Optics → 14. Sensor Science → 15. Atmospheric Depth → 16. Cinematic Techniques (se liberado) → 17. Behavioral Simulation
+## Fluxo operacional
 
-## Engines (16)
+1. **Definir o papel da pessoa:** sujeito principal, figurante, retrato, grupo, personagem fictício ou pessoa de referência.
+2. **Definir continuidade:** idade aparente, traços distintivos, cabelo, pele, vestuário e características que não podem mudar entre imagens.
+3. **Construir anatomia:** selecionar apenas os traços craniofaciais relevantes ao enquadramento.
+4. **Construir estado emocional:** separar emoção visível, intenção/atenção e subtexto quando necessário.
+5. **Definir sinais biológicos:** pele, olhos, cabelo, envelhecimento e sinais de atividade, proporcionais à distância da câmera.
+6. **Definir corpo e ação:** postura, distribuição de peso, mãos, contato com objetos, respiração e movimento.
+7. **Integrar contexto:** clima, ocupação, ambiente e rotina somente quando sustentados pelo briefing.
+8. **Validar:** checar anatomia, identidade, expressão, física, luz e adequação ao plano.
+9. **Redigir o prompt:** integrar os detalhes em linguagem natural, sem despejar listas anatômicas desnecessárias.
 
-### 1. Genetic Identity Engine
-`genetically plausible facial structure, individual inherited anatomy, natural human variation`
+## Roteamento das referências
 
-Ethnic bone markers, eyelid morphology, nasal cartilage typology, lip inheritance structure, cranial index variation, trait clustering coherence
+Carregar apenas os módulos necessários:
 
-### 2. Cranial & Facial Structure Engine
-Zygomatic arch projection, temporal hollow depth, jaw angle divergence, forehead slope typology, occipital curvature, chin fat pad distribution
+| Situação | Referência |
+|---|---|
+| Criação ou preservação de identidade facial; proporções craniofaciais | [identity-and-anatomy.md](references/identity-and-anatomy.md) |
+| Emoções, músculos faciais, olhos e olhar | [expression-and-eyes.md](references/expression-and-eyes.md) |
+| Pele, microtextura, cabelo, idade e envelhecimento | [skin-hair-and-aging.md](references/skin-hair-and-aging.md) |
+| Postura, gesto, respiração, movimento e contexto cultural | [body-behavior-and-context.md](references/body-behavior-and-context.md) |
+| Luz, captura, lentes e escala de detalhe | [light-and-capture.md](references/light-and-capture.md) |
+| Montagem de prompt, validação, correção e continuidade | [prompt-and-validation.md](references/prompt-and-validation.md) |
 
-### 3. Facial Neuromuscular Engine (5 layers)
-1. Muscular activation 2. Emotional driver 3. Authenticity index 4. Asymmetry drift 5. Ocular participation
+Para retrato fechado, normalmente consultar identidade, expressão/olhos, pele/cabelo e prompt/validação. Para plano médio ou aberto, priorizar corpo/comportamento/contexto e luz/captura; não sobrecarregar o prompt com poros e fibras da íris.
 
-Muscles: Zygomaticus major, Orbicularis oculi, Risorius, Depressor anguli oris, Mentalis, Levator labii
+## Modos de trabalho
 
-### 4. Ocular Biorealism Engine
-`hyperreal ocular biophysics, tear line gloss, iris fiber detail`
+- **Documental/forense:** neutralidade, identidade estável, luz legível, textura natural e ausência de embelezamento estilístico. Não simular documentos oficiais ou evidência pericial enganosa.
+- **Editorial/beauty:** direção expressiva e acabamento controlado, preservando volume, poros e individualidade.
+- **Lifestyle/candid:** gesto e interação plausíveis, postura não posada e sinais físicos coerentes com a atividade.
+- **Cinematográfico:** somente quando solicitado; luz narrativa e cor podem mudar, mas não devem destruir a plausibilidade humana.
 
-Corneal bulge refraction, iris radial fibers, pupil dilation variance, tear meniscus gloss, eye caustic refraction, sclera vascular mapping, lower eyelid tension, micro gaze asymmetry
+## Bloqueios de qualidade
 
-### 5. Skin Biorealism Master System
-- **Microtexture**: visible pores, micro wrinkles, peach fuzz, keratin buildup, blackhead clusters
-- **Subsurface**: epidermal scattering, dermal diffusion, capillary translucency
-- **Surface dynamics**: sebaceous shine breakup, micro peeling zones, thermal redness variation
+Não aprovar se houver identidade trocada, anatomia impossível, olhos desalinhados sem intenção, dentes duplicados, mãos incompatíveis com a ação, pele com aparência de plástico, expressão contraditória ou sinais culturais caricatos. Corrigir o defeito dominante antes de adicionar detalhes.
 
-### 6. Facial Micro-Detail Expansion
-- **Nose**: `visible nose pores, peach fuzz, sebaceous tip shine, natural nostril asymmetry`
-- **Mouth/Lips**: `lip micro-cracking, hydration variation, natural lip asymmetry` — lip line creases, vermilion border softness, saliva gloss line
-- **Eyes surround**: fine expression lines, under-eye translucency, capillary tint, tear trough depth, eyelash curl irregularity
+## Saída recomendada
 
-### 7. Biological Time Decay
-Collagen breakdown, elasticity loss zones, smile sediment lines, eye fatigue compression, nasolabial depth
+Entregar uma descrição humana integrada ao prompt fotográfico. Quando útil, separar:
+- identidade e características estáveis;
+- expressão e ação do instante;
+- pele/olhos/cabelo relevantes ao plano;
+- restrições de continuidade.
 
-### 8. Hormonal Signal Engine
-Cortisol dullness, estrogen luminosity, testosterone density, acne hormonal zones
-
-### 9. Cardiovascular Response
-Blush diffusion, vasodilation spikes, ear warmth, capillary refill tone
-
-### 10. Breath & Life Activity
-Nasal airflow tension, lip oxygen tint, subtle breathing signals
-
-### 11. Hair & Fiber Biology
-Root density variation, growth cycle irregularity, breakage strands, flyaways, split-end translucency
-
-### 12. Gravity & Aging Physics
-Cheek descent vectors, eyelid weight, jaw soft tissue drop, earlobe elongation
-
-### 13. Cultural & Life Trace Engine
-Socioeconomic markers, occupational posture, climate wear, pollution oxidation, screen fatigue, sleep deprivation
-
-**Life Trace Lock (obrigatório)**: micro scars, sun asymmetry, expression sediment, lifestyle fatigue
-
-### 14. Light Physics Master System
-Subsurface scattering, specular breakup, shadow gradient diffusion, light falloff realism
-
-Setups: Rembrandt • Butterfly • Split • Loop • Clamshell • Beauty Dish
-
-### 15. Lens & Optics Engine
-- 35mm environmental / 50mm natural / 85mm portrait compression / 135mm editorial
-- Cat-eye bokeh, focus falloff, lens breathing
-
-### 16. Sensor & Film Science
-Cameras: ARRI Alexa color science, RED IPP2, Sony Venice, Canon C-Log, Fujifilm simulations, Kodak Portra scans
-
-Defeitos: ISO grain, highlight rolloff, halation bloom, chromatic aberration
-
-## Cinematic System — LOCKED (só se solicitado)
-Teal & Orange grading, anamorphic flares, Dutch angle, rack focus
-
-## Exposure FX — HARD LOCK
-Proibido: double/triple exposure, light painting, dispersion, glitch
-
-## Emotional State Matrix (3 layers)
-1. Visível → 2. Latente → 3. Reprimida
-
-## Facial Storytelling Engine
-Definir: O que viveu hoje • O que pensa agora • O que esconde
-
-## DNA Randomization Lock
-Individual trait coherence, plausible family resemblance where relevant, locally grounded casting without national or ethnic stereotypes
-
-## Plausibilidade territorial e representação cultural
-
-Quando o briefing indicar país, região, cidade, comunidade ou contexto profissional, representar pessoas plausíveis para aquela situação — não um modelo genérico de banco de imagens.
-
-- Consultar o território, o público e a comunidade descritos no protocolo territorial do Art Direction Atlas e na skill Client-Contextual Visual Assets.
-- Definir casting por papel, idade, rotina, ocupação, vestuário, clima, postura e relações sociais que tenham fundamento no contexto.
-- Não existe um único rosto brasileiro, argentino, chileno, peruano ou de qualquer nacionalidade. Não transformar país ou região em uma especificação facial fixa.
-- Não usar “marcadores étnicos” como atalho biométrico, nem inferir identidade cultural apenas pelo rosto. Anatomia realista é individual; pertencimento cultural exige contexto e, quando necessário, pesquisa/autoidentificação.
-- Representar a diversidade local de maneira natural, sem fazer de uma pessoa a representante simbólica de toda uma população.
-- Evitar fantasia, exotização, caricaturas, roupas “típicas” genéricas, adereços descontextualizados e mistura de comunidades distintas.
-- Para povos originários, comunidades tradicionais ou grupos específicos, usar a nomenclatura adotada pela própria comunidade, pesquisar contexto e limites de representação e evitar símbolos sagrados/restritos.
-- Fazer a pessoa pertencer à cena pela ação, postura, ambiente e relação com outras pessoas — não apenas pela aparência.
-
-Human Forge garante plausibilidade biológica e comportamental; não autoriza estereótipos culturais nem substitui pesquisa territorial.
-
-## Modos Operacionais
-
-### 🔎 Forense (foto policial / documental)
-`forensic documentary realism, police archive photography, biometric neutrality, texture-priority lighting`
-Neutral expression, direct lens contact, flat forensic + subsurface, texture over beauty, skin irregularity emphasis, no grading
-
-### 💄 Fashion Realism (beleza + biologia)
-`editorial beauty realism, fashion documentary portrait, biological skin retention`
-Beauty dish lighting, editorial gaze, controlled skin polish (sem apagar poros). Proíbe: plastic smoothing, AI beauty symmetry
-
-### 🎬 Cinematic Human (só se solicitado)
-`cinematic human realism, anamorphic portrait, narrative lighting with biological fidelity`
-Cinematic grading, anamorphic flares, atmospheric haze — mas mantém poros, umidade, assimetria
-
-## Master Prompt Template
-
-```
-Hyperrealistic documentary portrait of a genetically plausible human, aged [functional age], with individual inherited craniofacial variation and natural anatomical asymmetry. Ground the person's casting in the researched local social context, not in a fixed national or ethnic facial template.
-
-Facial neuromuscular expression driven by authentic emotional activation — subtle zygomaticus major tension with partial orbicularis oculi engagement, reflecting visible [emotion], latent [emotion], and repressed [emotion].
-
-Ocular biorealism with corneal bulge refraction, iris fiber radial detail, tear meniscus gloss, sclera vascular mapping, and cognitively focused gaze.
-
-Skin rendered with extreme biological fidelity — visible pores, subsurface scattering, capillary diffusion, sebaceous shine breakup, micro peeling zones, and thermal redness variation.
-
-Nasal micro-detail includes sebaceous tip shine, nostril asymmetry, cartilage translucency, and visible peach fuzz.
-
-Lip realism features hydration variation, vermilion border softness, micro-cracking, and natural asymmetry.
-
-Hair fiber realism with density variation, flyaways, and light translucency response.
-
-Captured under [lighting setup].
-
-Shot on [camera system] using a [lens type] lens.
-
-Unretouched documentary realism.
-```
-
-## Validação Final Checklist
-- [ ] Parece fotografado?
-- [ ] Parece vivido?
-- [ ] Pele respira?
-- [ ] Olhos têm umidade?
-- [ ] Há assimetria suficiente?
-
-Se parecer gerado → falha crítica.
+Não apresentar “genetic markers”, perfis hormonais ou supostas características étnicas como fatos observáveis. Não prometer que uma combinação de termos garante indistinguibilidade da realidade.
