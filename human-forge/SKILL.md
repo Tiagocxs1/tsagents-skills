@@ -16,6 +16,14 @@ Produzir direção humana biologicamente plausível, individualizada e emocional
 
 Human Forge define **como a pessoa parece e se comporta**. A skill de fotografia define **como a cena é fotografada**.
 
+## Regra permanente de realismo humano
+
+Quando uma imagem incluir pessoas, o padrão é **realismo humano não plastificado**, salvo quando o usuário pedir explicitamente ilustração, beleza retocada, 3D ou outra estética. Não aceitar como suficiente “photorealistic”, “natural skin” ou “ultra realistic”.
+
+Construir uma pessoa individual em um momento plausível: ação concreta, gesto, olhar, postura, contexto e relação com a câmera. Preservar assimetria natural e variações reais de pele, cabelo, roupa e expressão. Não transformar imperfeições em checklist obrigatório nem adicionar rugas, acne, manchas ou sujeira artificialmente.
+
+Para Nano Banana 3, carregar obrigatoriamente [nano-banana-3-realism.md](references/nano-banana-3-realism.md). Para qualquer outro gerador, aplicar os princípios universais de Human Forge e consultar o adaptador específico da ferramenta quando existir.
+
 ## Regras fundamentais
 
 1. **Identidade antes do detalhe:** estabelecer idade adulta/faixa etária, traços individuais, expressão, contexto e continuidade antes de adicionar microtexturas.
@@ -38,8 +46,9 @@ Human Forge define **como a pessoa parece e se comporta**. A skill de fotografia
 5. **Definir sinais biológicos:** pele, olhos, cabelo, envelhecimento e sinais de atividade, proporcionais à distância da câmera.
 6. **Definir corpo e ação:** postura, distribuição de peso, mãos, contato com objetos, respiração e movimento.
 7. **Integrar contexto:** clima, ocupação, ambiente e rotina somente quando sustentados pelo briefing.
-8. **Validar:** checar anatomia, identidade, expressão, física, luz e adequação ao plano.
-9. **Redigir o prompt:** integrar os detalhes em linguagem natural, sem despejar listas anatômicas desnecessárias.
+8. **Planejar captura:** definir relação com a câmera, plano, luz, perspectiva e resposta de materiais.
+9. **Validar:** checar anatomia, identidade, expressão, física, luz e adequação ao plano.
+10. **Redigir o prompt:** integrar os detalhes em linguagem natural, sem despejar listas anatômicas desnecessárias.
 
 ## Roteamento das referências
 
@@ -47,6 +56,7 @@ Carregar apenas os módulos necessários:
 
 | Situação | Referência |
 |---|---|
+| Nano Banana 3: realismo não plastificado, pose, pele, luz e edição | [nano-banana-3-realism.md](references/nano-banana-3-realism.md) |
 | Criação ou preservação de identidade facial; proporções craniofaciais | [identity-and-anatomy.md](references/identity-and-anatomy.md) |
 | Emoções, músculos faciais, olhos e olhar | [expression-and-eyes.md](references/expression-and-eyes.md) |
 | Pele, microtextura, cabelo, idade e envelhecimento | [skin-hair-and-aging.md](references/skin-hair-and-aging.md) |
