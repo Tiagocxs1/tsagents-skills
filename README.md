@@ -2,6 +2,16 @@
 
 Biblioteca pública de skills reutilizáveis para agentes de IA. Cada skill deve ter seu próprio diretório e um arquivo `SKILL.md`; referências, templates, scripts e testes só devem acompanhar a skill quando forem genéricos e reutilizáveis.
 
+## Padrão de organização das skills
+
+- Cada arquivo `SKILL.md` deve ter no máximo **500 linhas**.
+- Preferência operacional: 100–250 linhas no arquivo principal, quando a complexidade permitir.
+- O arquivo principal contém ativação, missão, fluxo, critérios e roteamento explícito.
+- Conhecimento especializado deve ficar em `references/` e ser carregado sob demanda.
+- Criar skills separadas quando houver responsabilidades autônomas; não fragmentar apenas para reduzir linhas.
+- Manter exemplos sintéticos em `examples/`, quando realmente ajudarem a execução.
+- Revisar links internos, instruções de carregamento e contagem de linhas antes do commit.
+
 ## Limite deste repositório
 
 Este repositório é uma biblioteca de conhecimento reutilizável, não um espaço de trabalho de clientes ou projetos.
@@ -29,10 +39,12 @@ Briefings, fontes privadas e resultados de execução devem ficar no repositóri
 3. Confirme que JSONs são exemplos sintéticos e que imagens/arquivos não são entregáveis reais.
 4. Não use este repositório como destino padrão para salvar resultados de ferramentas ou agentes.
 5. Em caso de dúvida, mantenha o material fora do repositório público e use o espaço privado do projeto.
+6. Confirme que todo `SKILL.md` alterado respeita o teto de 500 linhas e que referências citadas existem.
 
 A exclusão de um arquivo da versão atual não apaga automaticamente suas versões anteriores do histórico Git.
 
-## Skills adicionadas
+## Skills
 
-- [Website Reconstruction Cloner](./website-reconstruction-cloner/SKILL.md) — reconstrução autorizada de sites com Playwright, medição de CSS/DOM, inventário de assets, responsividade, comparação visual e opções de execução gratuitas. Consulte também [Extraction and QA](./website-reconstruction-cloner/references/extraction-and-qa.md) e [Runner and Cost Options](./website-reconstruction-cloner/references/runner-and-cost-options.md).
-- [TS Photography Director](./ts-photography-director/SKILL.md) — direção fotográfica, composição, iluminação, câmera, fotografia espontânea, análise de referências e engenharia de prompts. Consulte o [guia de referências](./ts-photography-director/references/sources-and-attribution.md) e os módulos especializados em `references/`.
+- [Website Reconstruction Cloner](./website-reconstruction-cloner/SKILL.md) — reconstrução autorizada de sites com Playwright, medição de CSS/DOM, inventário de assets, responsividade, comparação visual e opções gratuitas.
+- [TS Photography Director](./ts-photography-director/SKILL.md) — direção fotográfica, composição, iluminação, câmera, fotografia espontânea, análise de referências e engenharia de prompts.
+- [Human Forge](./human-forge/SKILL.md) — plausibilidade humana, anatomia, expressão, pele, olhos, cabelo, comportamento e continuidade visual.
