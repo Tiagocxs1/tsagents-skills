@@ -5,7 +5,7 @@ description: >
   cultures and lifestyles across countries, regions, states, provinces and cities.
   Use when local context must shape language, visual direction, examples or behavior.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   scope: global
 ---
 
@@ -47,6 +47,17 @@ If only a country is known, do not fabricate city-level specificity. If a city i
 7. **Translate context into creative choices.** Suggest scenes, locations, props, clothing, casting range, color/material cues, copy context and seasonal timing. Explain why each choice fits.
 8. **Validate.** Check date, locality, source quality, community context and potential appropriation or stereotype. Seek local review for high-intensity or sensitive cultural work.
 
+## Brazilian regional atlas workflow
+
+For Brazil, always use the two-layer structure:
+1. Open `references/brazil-cultural-atlas.md` for national macroregions and context.
+2. Open `references/brazil/README.md`, select the UF and read both its state profile and its subregional atlas (`references/brazil/{uf}/README.md`).
+3. Treat the atlas's territorial basis as a starting point. Distinguish administrative/ planning, IBGE, tourism, cultural/community and editorial subdivisions. Never relabel an editorial cluster as an official region.
+4. If the brief identifies a municipality, neighborhood, Indigenous territory, quilombo, fishing community or other specific community, research that place separately. Do not stop at state/subregional generalizations.
+5. For language claims, use `references/linguistic-research-index.md` and local studies. The regional atlases do not constitute completed accent maps.
+6. For annual events, use `references/cultural-calendar-index.md` and confirm the current edition, dates, organizers and rights.
+7. Before representing Indigenous, quilombola, Afro-Brazilian, religious, migrant or other traditional communities, read `references/people-and-community-protocols.md` and `references/evidence-and-safety.md`.
+
 ## Cultural intensity
 
 | Level | Use | Evidence threshold |
@@ -74,7 +85,7 @@ Each reusable place profile should contain:
 - Evidence table: claim, source, date, geography, evidence type, confidence and review date.
 - Known gaps and validation tasks.
 
-Use `references/place-profile-template.md` for new profiles and `references/evidence-and-safety.md` for research standards. For Brazil, start with `references/brazil-cultural-atlas.md`, then load the relevant state file from `references/brazil/README.md`. Load `references/linguistic-research-index.md` for language claims, `references/cultural-calendar-index.md` for events, and `references/people-and-community-protocols.md` before representing Indigenous, quilombola, Afro-Brazilian or other traditional communities.
+Use `references/place-profile-template.md` for new profiles and `references/evidence-and-safety.md` for research standards. For Brazil, the regional index links all 27 state profiles and subregional atlases. For language, events and communities, load the dedicated references before making local claims.
 
 ## Creative application
 
