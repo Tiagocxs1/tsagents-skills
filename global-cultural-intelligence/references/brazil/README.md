@@ -58,8 +58,8 @@ Este diretório reúne **27 perfis**, um por estado e pelo Distrito Federal. Os 
 
 1. Consulte o [Atlas Cultural e de Lifestyle do Brasil](../brazil-cultural-atlas.md) para entender as macroregiões e selecionar a UF.
 2. Abra **um perfil estadual** e escolha a sub-região que corresponda ao briefing.
-3. Para língua, pronome, sotaque e vocabulário, use o [índice de pesquisa linguística](../linguistic-research-index.md) e a skill [Copy & Transcreation BR](../../../../copy-transcreation-br/SKILL.md).
-4. Para criar uma ficha municipal ou comunitária, copie o [template de perfil de localidade](../../place-profile-template.md), pesquise e cite fontes adequadas.
+3. Para língua, pronome, sotaque e vocabulário, use o [índice de pesquisa linguística](../linguistic-research-index.md) e a skill [Copy & Transcreation BR](../../../copy-transcreation-br/SKILL.md).
+4. Para criar uma ficha municipal ou comunitária, copie o [template de perfil de localidade](../place-profile-template.md), pesquise e cite fontes adequadas.
 5. Para eventos e campanhas sazonais, consulte o [índice de calendário cultural](../cultural-calendar-index.md) e confirme a edição vigente.
 
 ## Limites e confiança
@@ -77,4 +77,4 @@ Este diretório reúne **27 perfis**, um por estado e pelo Distrito Federal. Os 
 - [Índice de pesquisa linguística brasileira](../linguistic-research-index.md)
 - [Índice de eventos e sazonalidade](../cultural-calendar-index.md)
 - [Evidência, fontes e segurança cultural](../../evidence-and-safety.md)
-- [Template de perfil regional/municipal](../../place-profile-template.md)
+- [Template de perfil regional/municipal](../place-profile-template.md)
