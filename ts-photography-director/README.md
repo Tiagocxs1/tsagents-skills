@@ -1,22 +1,23 @@
 # TS Photography Director
 
-Skill de direção fotográfica, fotografia publicitária/editorial e engenharia de prompts para IA.
+Skill de direção fotográfica e engenharia de prompts.
 
-## Arquivos
+## Estrutura
 
-- `SKILL.md` — missão, workflow, critérios e integração com Human Forge.
-- `references/composition.md` — composição, hierarquia e ritmo visual.
-- `references/lighting.md` — iluminação natural e de estúdio.
-- `references/camera-optics.md` — câmera, perspectiva, lentes e foco.
-- `references/genres-and-style.md` — gêneros e acabamento.
-- `references/candid-direction.md` — espontaneidade e direção de cena.
-- `references/shot-planning-and-analysis.md` — análise, diagnóstico e planejamento.
-- `references/prompt-architecture.md` — arquitetura e adaptação de prompts.
-- `references/quality-control.md` — avaliação e controle de qualidade.
-- `references/sources-and-attribution.md` — fontes estudadas e atribuição.
+- `SKILL.md` — missão, princípios, fluxo, roteamento e critérios de aprovação.
+- `references/` — módulos técnicos carregados sob demanda:
+  - `composition.md`
+  - `lighting.md`
+  - `camera-optics.md`
+  - `genres-and-style.md`
+  - `candid-direction.md`
+  - `shot-planning-and-analysis.md`
+  - `prompt-architecture.md`
+  - `quality-control.md`
+  - `sources-and-attribution.md`
 
-## Uso
+## Integração
 
-Acione a skill quando for necessário planejar ou escrever prompts fotográficos profissionais. Para imagens com pessoas, combine com Human Forge quando o realismo humano exigir esse nível de detalhe.
+Para pessoas, combinar com [Human Forge](../human-forge/SKILL.md) e carregar apenas os módulos humanos necessários.
 
-O material é genérico e reutilizável; não contém briefings, dados ou entregáveis de clientes.
+Todo o conteúdo é genérico e reutilizável. Não adicionar briefings, dados ou entregáveis de clientes.
