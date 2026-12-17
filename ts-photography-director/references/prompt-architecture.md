@@ -16,33 +16,31 @@ A ordem pode variar para responder a uma ferramenta, mas não omitir dimensões 
 
 ## 2. Estrutura de prompt mestre
 
-```text
-Create one [photographic genre] image for [purpose].
+    Create a [photographic genre] image for [purpose].
 
-SUBJECT / EVENT:
-[who or what is present, what is happening, gesture and emotional intent]
+    SUBJECT / EVENT:
+    [who or what is present, what is happening, gesture and emotional intent]
 
-SCENE:
-[location, time, atmosphere, relevant environmental details]
+    SCENE:
+    [location, time, atmosphere, relevant environmental details]
 
-COMPOSITION:
-[camera-to-subject relationship, subject placement, foreground/midground/background, negative space, crop]
+    COMPOSITION:
+    [camera-to-subject relationship, subject placement, foreground/midground/background, negative space, crop]
 
-LIGHT:
-[source, direction, size/quality, contrast, fill, color temperature, shadow behavior]
+    LIGHT:
+    [source, direction, size/quality, contrast, fill, color temperature, shadow behavior]
 
-CAMERA:
-[height, angle, distance, focal length/look, depth of field, focus plane]
+    CAMERA:
+    [height, angle, distance, focal length/look, depth of field, focus plane]
 
-MATERIAL / REALISM:
-[skin, hair, fabric, product, surface, reflections, motion and physical behavior]
+    MATERIAL / REALISM:
+    [skin, hair, fabric, product, surface, reflections, motion and physical behavior]
 
-AESTHETIC:
-[one dominant genre/style, palette, tonal treatment, medium]
+    AESTHETIC:
+    [one dominant genre/style, palette, tonal treatment, medium]
 
-CONSTRAINTS:
-[identity/reference roles, brand/product fidelity, exclusions that matter]
-```
+    CONSTRAINTS:
+    [identity/reference roles, brand/product fidelity, exclusions that matter]
 
 ## 3. Regras de concisão
 
@@ -58,10 +56,18 @@ CONSTRAINTS:
 
 A sintaxe depende do gerador e muda ao longo do tempo. Consultar documentação atual quando o usuário pedir parâmetros específicos. Na ausência de confirmação, usar linguagem natural e não inventar flags.
 
-- Google Flow / Nano Banana: instruções descritivas, relações espaciais explícitas, papel de cada imagem de referência e continuidade.
-- OpenAI ImageGen: descrição integrada, hierarquia e composição claras.
-- Midjourney: parâmetros e flags apenas quando solicitados e suportados.
-- Flux/Stable Diffusion: negativos, pesos, modelos e LoRAs apenas se o fluxo informado os suportar.
+- **Google Flow / Nano Banana 3:** escrever uma cena narrativa, não apenas keywords. Especificar sujeito, ação, contexto, composição e estilo. Definir o papel de cada imagem de referência; descrever detalhes concretos de material/pele, câmera e luz. Para edições, indicar precisamente o alvo e terminar com uma cláusula que preserve todos os elementos que não devem mudar. Quando a pessoa parecer plástica ou colada, consultar Human Forge, referência nano-banana-3-realism.md; ajustar pose/ângulo da cabeça, textura específica da pele, resposta da luz na pele/cabelo/olhos e sinais de retoque. Usar instruções positivas e uma lista curta de exclusões relevantes.
+- **Google Flow / outros modelos:** identificar o modelo efetivamente selecionado na interface; não presumir que “Flow” nomeie o modelo.
+- **OpenAI ImageGen:** descrição integrada, hierarquia e composição claras.
+- **Midjourney:** parâmetros e flags apenas quando solicitados e suportados.
+- **Flux/Stable Diffusion:** negativos, pesos, modelos e LoRAs apenas se o fluxo informado os suportar.
+
+### Fontes oficiais — Nano Banana 3
+
+- Google Cloud, The ultimate Nano Banana 3 prompting guide (8 dez. 2026): https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- Google DeepMind, How to create effective image prompts with Nano Banana: https://deepmind.google/models/nano-banana/prompt-guide/
+
+As orientações específicas do modelo devem ser revistas quando a documentação mudar. Não tratar nomes de câmeras, lentes ou termos de pele como garantia automática de resultado.
 
 ## 5. Prompt para conjunto de imagens
 
