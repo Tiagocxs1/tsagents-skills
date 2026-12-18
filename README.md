@@ -52,5 +52,6 @@ A exclusão de um arquivo da versão atual não apaga automaticamente suas vers�
 - [Editorial Collage & Cinematic Scroll Motion](./editorial-collage-cinematic-motion/SKILL.md) — direção de arte e engenharia de cenas fotográficas com colagem, câmera vinculada ao scroll, zoom, espaço negativo, parallax em múltiplos planos e QA visual.
 - [Website Reconstruction Cloner](./website-reconstruction-cloner/SKILL.md) — reconstrução autorizada de sites com Playwright, medição de CSS/DOM, inventário de assets, responsividade, comparação visual e opções gratuitas.
 - [Creative Art Direction](./creative-art-direction/SKILL.md) — desenvolvimento de conceitos publicitários, visual hooks, metáforas, surrealismo, humor, ilusão de ótica e espaço negativo.
+- [Visual Composition Library](./visual-composition-library/SKILL.md) — catálogo e método para selecionar, combinar e aplicar técnicas de composição em design, publicidade, fotografia, colagem, tipografia, profundidade e motion.
 - [TS Photography Director](./ts-photography-director/SKILL.md) — direção fotográfica, composição, iluminação, câmera, fotografia espontânea, análise de referências e engenharia de prompts.
 - [Human Forge](./human-forge/SKILL.md) — plausibilidade humana, anatomia, expressão, pele, olhos, cabelo, comportamento e continuidade visual.
