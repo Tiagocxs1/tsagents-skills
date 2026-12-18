@@ -144,3 +144,8 @@ Antes de selecionar imagens, consultar `client-contextual-visual-assets/SKILL.md
 ## Regra anti-template para projetos web
 
 Quando esta skill for aplicada a websites, ela não autoriza transportar automaticamente a linguagem visual de uma marca para outra. Antes de definir cores, tipografia, composição, imagens ou componentes, executar website-build-workflow/references/visual-distinctiveness-gate.md. A identidade deve nascer do briefing e da pesquisa visual do projeto. Reutilizar código e padrões de acessibilidade é permitido; repetir hero, ritmo de seções, paleta, tipografia, grid e tratamento de imagens sem justificativa reprova a direção. Validar a diferença em pelo menos cinco dimensões em comparação aos três sites anteriores da carteira. Não escolher uma estética padrão por preferência do agente.
+
+
+## Parallax em websites: o cenário também se move
+
+Quando a direção de um site incluir parallax ou narrativa cinematográfica, não limitar o efeito a títulos, cards e elementos de foreground. Projetar o background como uma cena viva, com camadas atmosféricas, texturas, luz, geometria, gradientes ou imagens em velocidades independentes. As transições entre seções devem transformar o próprio ambiente — continuidade de formas, luz, máscaras, escala, profundidade ou mudança gradual de composição — e não apenas trocar uma cor sólida por outra. Foreground-only sobre fundo estático reprova. Definir fallback mobile e prefers-reduced-motion, preservar leitura e testar o background em scroll real. Consultar website-build-workflow/references/visual-experience-motion.md para o storyboard e os gates completos.
