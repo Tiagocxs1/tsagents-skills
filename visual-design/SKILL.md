@@ -149,3 +149,8 @@ Quando esta skill for aplicada a websites, ela não autoriza transportar automat
 ## Parallax em websites: o cenário também se move
 
 Quando a direção de um site incluir parallax ou narrativa cinematográfica, não limitar o efeito a títulos, cards e elementos de foreground. Projetar o background como uma cena viva, com camadas atmosféricas, texturas, luz, geometria, gradientes ou imagens em velocidades independentes. As transições entre seções devem transformar o próprio ambiente — continuidade de formas, luz, máscaras, escala, profundidade ou mudança gradual de composição — e não apenas trocar uma cor sólida por outra. Foreground-only sobre fundo estático reprova. Definir fallback mobile e prefers-reduced-motion, preservar leitura e testar o background em scroll real. Consultar website-build-workflow/references/visual-experience-motion.md para o storyboard e os gates completos.
+
+
+## Assets 3D profissionais
+
+Não substituir uma direção 3D por SVG, silhuetas vetoriais, blobs CSS ou ícones. Quando o briefing pedir 3D, especificar modelagem/renderização real, materiais PBR, geometria, iluminação, anatomia/proporção, sombras de contato e câmera coerente. Integrar os objetos ao cenário em movimento e às transições de scroll. Preferir GLB/glTF otimizado com fallback de render estático, LOD, carregamento tardio e acessibilidade. Separar identidades visuais de cada universo e nunca chamar um render 2D de modelo 3D. Ver o gate completo em website-build-workflow/references/visual-experience-motion.md.
