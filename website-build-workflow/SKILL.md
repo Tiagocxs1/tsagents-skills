@@ -479,7 +479,6 @@ Os workflows Lighthouse e SiteOne existentes são chamados separadamente para au
 - [Technical SEO Audit](../technical-seo-audit/SKILL.md)
 - [Creative Strategy, Brand, UX and Content System](references/creative-strategy-and-content.md)
 - [Visual Experience & Motion Engineering](references/visual-experience-motion.md)
-- [Editorial Collage & Cinematic Scroll Motion](../editorial-collage-cinematic-motion/SKILL.md)
 - [Chrome Modern Web Tooling — Modern Web Guidance and DevTools](references/chrome-modern-web-tooling.md)
 - [Visual Design](../visual-design/SKILL.md)
 - [Design Taste Frontend](../design-taste-frontend/SKILL.md)
