@@ -49,6 +49,7 @@ A exclusão de um arquivo da versão atual não apaga automaticamente suas vers�
 - [Copy & Transcreation BR](./copy-transcreation-br/SKILL.md) — transcriação em português brasileiro, variação regional, sotaques escritos responsáveis e adaptação por praça.
 - [Atlas Cultural e de Lifestyle do Brasil](./global-cultural-intelligence/references/brazil-cultural-atlas.md) — índice nacional, dados do Censo 2022 e acesso aos 27 perfis por UF.
 - [Índice dos 27 perfis brasileiros](./global-cultural-intelligence/references/brazil/README.md) — Norte, Nordeste, Centro-Oeste, Sudeste e Sul.
+- [Editorial Collage & Cinematic Scroll Motion](./editorial-collage-cinematic-motion/SKILL.md) — direção de arte e engenharia de cenas fotográficas com colagem, câmera vinculada ao scroll, zoom, espaço negativo, parallax em múltiplos planos e QA visual.
 - [Website Reconstruction Cloner](./website-reconstruction-cloner/SKILL.md) — reconstrução autorizada de sites com Playwright, medição de CSS/DOM, inventário de assets, responsividade, comparação visual e opções gratuitas.
 - [Creative Art Direction](./creative-art-direction/SKILL.md) — desenvolvimento de conceitos publicitários, visual hooks, metáforas, surrealismo, humor, ilusão de ótica e espaço negativo.
 - [TS Photography Director](./ts-photography-director/SKILL.md) — direção fotográfica, composição, iluminação, câmera, fotografia espontânea, análise de referências e engenharia de prompts.
