@@ -167,6 +167,24 @@ Treat a page as a composed scene with depth, not a flat stack of cards. Dependin
 
 A good scroll sequence can hold one scene while the background, midground and foreground evolve at different speeds, then transition to the next scene. It can also reveal a process, product layers, before/after, a timeline, a map, a transformation or a sequence of benefits. The user's scroll remains the primary control; the motion should explain the content rather than compete with it.
 
+
+### Mandatory background-plane movement and scene transitions
+
+When a project calls for parallax, cinematic scrolling or spatial storytelling, **foreground-only movement is not a valid implementation**. Moving headlines, cards or cutout objects over a static background does not satisfy the requirement.
+
+- Design the background as an active scene plane: its gradients, textures, large-scale geometry, lighting, atmospheric layers, photography or environment must move or transform in response to scroll.
+- Use at least two independently moving background layers where the composition benefits from depth, with distinct restrained scroll factors; foreground and midground may have their own rates.
+- Make section-to-section transitions part of the art direction: carry a shape, light source, texture, color field or spatial motif across the boundary, then morph, scale, mask or dissolve it into the next scene. Do not rely only on abrupt background-color swaps.
+- The background must visibly change position, scale, crop, light, depth or composition during the scroll. A CSS background that remains fixed while only text animates fails this gate.
+- Storyboard the background plane explicitly: source/asset or procedural treatment, initial and final states, scroll range, speed factor, layering, clipping/overflow behavior, mobile fallback and reduced-motion state.
+- Use native CSS scroll-driven animation or transforms when sufficient; use a requestAnimationFrame scroll observer only when needed and keep work to transform/opacity. Avoid layout reads/writes per frame and unnecessary will-change.
+- If no suitable photograph exists, build an intentional procedural environment with layered gradients, masks, grain/grid, oversized geometry, light fields or SVG shapes. Do not substitute arbitrary stock imagery.
+- On mobile, retain background depth with reduced amplitude and simpler layers rather than disabling all background movement by default. Under reduced-motion preference, replace movement with a rich static composition and preserve every content state.
+- QA must include watching the actual background itself while scrolling forward and backward, including section boundaries, on desktop and mobile. Capture at least one before/middle/after state for each cinematic scene.
+
+**Acceptance gate:** point to the background layers and demonstrate that each has its own scroll response and that the visual environment changes between sections. If only text or foreground elements move, reject and revise.
+
+
 ### Motion patterns to research and select from
 
 - Multi-plane parallax: background, midground and foreground have distinct but restrained scroll factors.
@@ -276,3 +294,19 @@ A visual experience passes only when:
 - MDN scroll-driven animations: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll-driven_animations
 - W3C WCAG 2.2: https://www.w3.org/TR/WCAG22/
 - Web Vitals: https://web.dev/articles/vitals
+
+
+## High-end 3D assets and interactive scenes
+
+For premium interactive websites, do not default to SVG illustrations, flat vector silhouettes, icon-like figures, CSS blobs or generic stock graphics when the brief calls for dimensional visual assets.
+
+- Art-direct bespoke 3D assets that are genuinely rendered/modelled: people or sport-specific characters, gloves, pads, gym equipment, ropes, floor surfaces, training props, particles, environmental architecture and lighting.
+- Give assets physically credible materials, topology/silhouette, anatomy/proportions, contact shadows, reflections, rim lighting and coherent camera perspective. Avoid toy-like primitives, plastic skin, generic AI mascots and low-detail game props.
+- Build separate visual identities for separate service worlds. For this sports site: personal training should communicate movement science, strength, body mechanics and performance; Muay Thai should communicate technique, combat discipline, heritage and impact. Do not reuse the same hero render with a palette swap.
+- Prefer optimized GLB/glTF assets with PBR textures, sensible polygon budgets, compressed textures (KTX2 where supported), lazy loading and responsive LOD. Use transparent pre-rendered WebP/AVIF sequences or layered compositing when realtime 3D would be too heavy or inaccessible.
+- Integrate the asset into the moving background scene, not as a sticker over static content: camera drift, subtle model rotation, lighting changes, depth parallax, scroll-linked scene transitions and environmental motion should feel authored together.
+- Use WebGL/Three.js or another suitable runtime only when it adds meaningful interaction; provide a still-image fallback, keyboard/accessibility-safe content, touch-friendly behavior and a reduced-motion path.
+- Never claim a model is a production-ready 3D asset if the output is only a 2D render. Distinguish rendered artwork, 3D mesh, rigged/animated character and interactive runtime asset.
+- Before using a paid 3D generation pipeline, disclose the known credit quote and unknown GPU/storage costs and obtain explicit approval. Do not launch a spend-gated generation without it.
+
+**Acceptance gate:** the final site must contain at least one genuinely dimensional custom asset or a clearly justified premium render per major visual world when the brief calls for 3D. Inspect the actual model/render at desktop and mobile sizes; reject generic SVG stand-ins.
