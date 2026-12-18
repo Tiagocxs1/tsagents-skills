@@ -184,3 +184,14 @@ For every social carousel with two or more slides, regardless of brand:
 - If native generation distorts the logo, the original asset is composited in post-production before approval.
 - The swipe button does not compete with the cover headline or resemble a fake app control.
 Missing swipe cue or missing logo on either required slide is a blocker unless explicitly waived by the user or documented brand rules.
+
+
+## Verificação anti-template entre projetos
+
+Em todo website novo ou redesign, além da revisão de acabamento, comparar a página com os três projetos mais recentes da carteira TS Digitais e com a direção documentada em design/visual-direction.md (ou equivalente privado).
+
+- Comparar hero, composição, ritmo de seções, paleta, tipografia, imagens/grafismos, navegação e motion.
+- Confirmar diferenças em pelo menos cinco dimensões relevantes, sem exigir mudanças artificiais em padrões de usabilidade.
+- Reprovar quando a página puder ser confundida com outro projeto após ocultar logotipo, copy e imagens.
+- Reutilização de componentes técnicos não é falha; repetição da mesma direção de arte ou estrutura sem justificativa é.
+- Registrar evidências e correções; não aprovar somente com base em build, código ou screenshot isolado da homepage.
