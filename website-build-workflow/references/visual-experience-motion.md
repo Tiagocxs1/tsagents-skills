@@ -167,6 +167,24 @@ Treat a page as a composed scene with depth, not a flat stack of cards. Dependin
 
 A good scroll sequence can hold one scene while the background, midground and foreground evolve at different speeds, then transition to the next scene. It can also reveal a process, product layers, before/after, a timeline, a map, a transformation or a sequence of benefits. The user's scroll remains the primary control; the motion should explain the content rather than compete with it.
 
+
+### Mandatory background-plane movement and scene transitions
+
+When a project calls for parallax, cinematic scrolling or spatial storytelling, **foreground-only movement is not a valid implementation**. Moving headlines, cards or cutout objects over a static background does not satisfy the requirement.
+
+- Design the background as an active scene plane: its gradients, textures, large-scale geometry, lighting, atmospheric layers, photography or environment must move or transform in response to scroll.
+- Use at least two independently moving background layers where the composition benefits from depth, with distinct restrained scroll factors; foreground and midground may have their own rates.
+- Make section-to-section transitions part of the art direction: carry a shape, light source, texture, color field or spatial motif across the boundary, then morph, scale, mask or dissolve it into the next scene. Do not rely only on abrupt background-color swaps.
+- The background must visibly change position, scale, crop, light, depth or composition during the scroll. A CSS background that remains fixed while only text animates fails this gate.
+- Storyboard the background plane explicitly: source/asset or procedural treatment, initial and final states, scroll range, speed factor, layering, clipping/overflow behavior, mobile fallback and reduced-motion state.
+- Use native CSS scroll-driven animation or transforms when sufficient; use a requestAnimationFrame scroll observer only when needed and keep work to transform/opacity. Avoid layout reads/writes per frame and unnecessary will-change.
+- If no suitable photograph exists, build an intentional procedural environment with layered gradients, masks, grain/grid, oversized geometry, light fields or SVG shapes. Do not substitute arbitrary stock imagery.
+- On mobile, retain background depth with reduced amplitude and simpler layers rather than disabling all background movement by default. Under reduced-motion preference, replace movement with a rich static composition and preserve every content state.
+- QA must include watching the actual background itself while scrolling forward and backward, including section boundaries, on desktop and mobile. Capture at least one before/middle/after state for each cinematic scene.
+
+**Acceptance gate:** point to the background layers and demonstrate that each has its own scroll response and that the visual environment changes between sections. If only text or foreground elements move, reject and revise.
+
+
 ### Motion patterns to research and select from
 
 - Multi-plane parallax: background, midground and foreground have distinct but restrained scroll factors.
