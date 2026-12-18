@@ -139,3 +139,8 @@ A presença de uma tag `<image>` não prova que o retrato está aparecendo. Cód
 
 ## Gate obrigatório — contexto do cliente, território e protagonista em primeiro plano
 Antes de selecionar imagens, consultar `client-contextual-visual-assets/SKILL.md`: estudar nicho, público, produtos/serviços, catálogo oficial e regiões atendidas; construir mapa de contexto visual; pesquisar assets locais com licença adequada; não usar fotografia estrangeira/genérica para representar campanha regional. Planejar protagonista real em foreground (produto autêntico, pessoa, objeto ou cena isolada em PNG/foto/3D) quando o conceito comportar. Definir background/midground/foreground e integrar perspectiva, escala, luz, foco, oclusão e sombras. Registrar proveniência e direitos. Reprovar wallpaper fotográfico + texto quando a narrativa exigir presença visual, produto falso, localidade errada ou asset sem permissão.
+
+
+## Regra anti-template para projetos web
+
+Quando esta skill for aplicada a websites, ela não autoriza transportar automaticamente a linguagem visual de uma marca para outra. Antes de definir cores, tipografia, composição, imagens ou componentes, executar website-build-workflow/references/visual-distinctiveness-gate.md. A identidade deve nascer do briefing e da pesquisa visual do projeto. Reutilizar código e padrões de acessibilidade é permitido; repetir hero, ritmo de seções, paleta, tipografia, grid e tratamento de imagens sem justificativa reprova a direção. Validar a diferença em pelo menos cinco dimensões em comparação aos três sites anteriores da carteira. Não escolher uma estética padrão por preferência do agente.
