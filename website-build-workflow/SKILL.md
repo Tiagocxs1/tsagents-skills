@@ -512,3 +512,6 @@ Antes de avançar, responder com evidências:
 5. A composição funciona com o conteúdo e as imagens reais disponíveis, inclusive em mobile?
 
 Se as respostas forem vagas, a pesquisa ou direção visual está incompleta. Reprovar e voltar à Etapa 4/5. A aprovação de build, Lighthouse ou SEO não substitui este gate.
+
+
+For high-end interactive visual projects, assess bespoke 3D assets (not SVG stand-ins) and integrate them into the background scene, camera, lighting and scroll transitions. Follow the 3D asset and interactive scene acceptance gate in references/visual-experience-motion.md. Distinguish 2D renders from real meshes, rigged characters and interactive 3D.
