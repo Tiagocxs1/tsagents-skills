@@ -294,3 +294,19 @@ A visual experience passes only when:
 - MDN scroll-driven animations: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll-driven_animations
 - W3C WCAG 2.2: https://www.w3.org/TR/WCAG22/
 - Web Vitals: https://web.dev/articles/vitals
+
+
+## High-end 3D assets and interactive scenes
+
+For premium interactive websites, do not default to SVG illustrations, flat vector silhouettes, icon-like figures, CSS blobs or generic stock graphics when the brief calls for dimensional visual assets.
+
+- Art-direct bespoke 3D assets that are genuinely rendered/modelled: people or sport-specific characters, gloves, pads, gym equipment, ropes, floor surfaces, training props, particles, environmental architecture and lighting.
+- Give assets physically credible materials, topology/silhouette, anatomy/proportions, contact shadows, reflections, rim lighting and coherent camera perspective. Avoid toy-like primitives, plastic skin, generic AI mascots and low-detail game props.
+- Build separate visual identities for separate service worlds. For this sports site: personal training should communicate movement science, strength, body mechanics and performance; Muay Thai should communicate technique, combat discipline, heritage and impact. Do not reuse the same hero render with a palette swap.
+- Prefer optimized GLB/glTF assets with PBR textures, sensible polygon budgets, compressed textures (KTX2 where supported), lazy loading and responsive LOD. Use transparent pre-rendered WebP/AVIF sequences or layered compositing when realtime 3D would be too heavy or inaccessible.
+- Integrate the asset into the moving background scene, not as a sticker over static content: camera drift, subtle model rotation, lighting changes, depth parallax, scroll-linked scene transitions and environmental motion should feel authored together.
+- Use WebGL/Three.js or another suitable runtime only when it adds meaningful interaction; provide a still-image fallback, keyboard/accessibility-safe content, touch-friendly behavior and a reduced-motion path.
+- Never claim a model is a production-ready 3D asset if the output is only a 2D render. Distinguish rendered artwork, 3D mesh, rigged/animated character and interactive runtime asset.
+- Before using a paid 3D generation pipeline, disclose the known credit quote and unknown GPU/storage costs and obtain explicit approval. Do not launch a spend-gated generation without it.
+
+**Acceptance gate:** the final site must contain at least one genuinely dimensional custom asset or a clearly justified premium render per major visual world when the brief calls for 3D. Inspect the actual model/render at desktop and mobile sizes; reject generic SVG stand-ins.
