@@ -513,6 +513,7 @@ Official references:
 - GSAP timeline: https://gsap.com/docs/v3/GSAP/Timeline/
 - ScrollTrigger: https://gsap.com/docs/v3/Plugins/ScrollTrigger/
 - GSAP React: https://gsap.com/resources/React/
+- Official GSAP agent skills: https://github.com/greensock/gsap-skills
 
 ## Design-engineering craft references
 
