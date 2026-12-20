@@ -357,7 +357,9 @@ Use GSAP when the experience needs orchestrated timelines, complex sequencing, p
 - Test fast scroll, reverse scroll, resize, route transitions, touch and prefers-reduced-motion.
 - Disable markers in production and ensure content remains readable if JavaScript or motion fails.
 
-Official docs: https://gsap.com/docs/v3/GSAP/Timeline/ and https://gsap.com/docs/v3/Plugins/ScrollTrigger/
+Official docs: https://gsap.com/docs/v3/GSAP/Timeline/ and https://gsap.com/docs/v3/Plugins/ScrollTrigger/.
+
+Official agent-skill modules: https://github.com/greensock/gsap-skills. Load the relevant upstream skill for the exact task; do not claim it is vendored or installed locally.
 
 ### Emil Kowalski — design engineering craft
 
