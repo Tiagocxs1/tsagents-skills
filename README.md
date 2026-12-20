@@ -45,6 +45,9 @@ A exclusão de um arquivo da versão atual não apaga automaticamente suas vers�
 
 ## Skills
 
+- [Frontend Design Intelligence](./design-taste-frontend/SKILL.md) — direção de arte e engenharia de frontend com módulos especializados sob demanda.
+- [Browser Visual QA](./browser-visual-qa/SKILL.md) — testes reais de navegador, screenshots, regressão visual e fluxos de interação com Playwright.
+
 - [Global Cultural Intelligence](./global-cultural-intelligence/SKILL.md) — pesquisa e adaptação de contexto cultural, lifestyle, território, sazonalidade e referências locais para campanhas e experiências globais.
 - [Copy & Transcreation BR](./copy-transcreation-br/SKILL.md) — transcriação em português brasileiro, variação regional, sotaques escritos responsáveis e adaptação por praça.
 - [Atlas Cultural e de Lifestyle do Brasil](./global-cultural-intelligence/references/brazil-cultural-atlas.md) — índice nacional, dados do Censo 2022 e acesso aos 27 perfis por UF.

@@ -310,3 +310,68 @@ For premium interactive websites, do not default to SVG illustrations, flat vect
 - Before using a paid 3D generation pipeline, disclose the known credit quote and unknown GPU/storage costs and obtain explicit approval. Do not launch a spend-gated generation without it.
 
 **Acceptance gate:** the final site must contain at least one genuinely dimensional custom asset or a clearly justified premium render per major visual world when the brief calls for 3D. Inspect the actual model/render at desktop and mobile sizes; reject generic SVG stand-ins.
+
+
+## Component intelligence — selection and integration router
+
+The three collections below are already listed in this reference. This section makes their selection process explicit; it does not require installing any of them.
+
+| Registry | Best fit | Integration posture | Source |
+|---|---|---|---|
+| React Bits | Animated React components, text effects, backgrounds and micro-interactions | Copy the exact component source; select JS/TS and CSS/Tailwind variant; inspect component-level dependencies and MIT + Commons Clause terms before commercial reuse | https://reactbits.dev/ · https://github.com/DavidHDev/react-bits |
+| Magic UI | Marketing sections and animated React components, commonly aligned with Tailwind and shadcn-style projects | Use current shadcn registry instructions; check component dependencies, accessibility and MIT terms; avoid legacy install commands | https://magicui.design/ · https://github.com/magicuidesign/magicui |
+| Motion Primitives | Motion-led React components and interaction patterns using Motion and Tailwind | Project must support the required Tailwind/Motion stack; inspect exact component and dependencies; upstream describes the project as beta and MIT-licensed | https://motion-primitives.com/docs · https://github.com/ibelick/motion-primitives |
+
+### Mandatory component selection sequence
+
+1. Define the user task, visual role and desired interaction before browsing.
+2. Confirm framework, version, styling system, server/client boundaries and current primitives.
+3. Search the existing project first. Prefer an existing accessible component when it meets the need.
+4. Compare up to three candidates by fit, bundle/dependency cost, keyboard/touch behavior, responsive behavior, reduced motion, maintenance and license.
+5. Inspect the exact source file and transitive code it imports. A registry-level license does not automatically settle third-party assets or dependencies.
+6. Adapt tokens, semantics, content and responsive behavior to the project's design system. Do not paste unchanged styling if it conflicts with the selected direction.
+7. Record source URL, component name, version/commit, license, dependencies and modifications in the private project's visual reference log.
+8. Run project tests and browser visual QA. Remove unused code and dependencies.
+
+### Cost and licensing policy
+
+- Prefer free/open-source components. Never make a paid tier a hidden prerequisite.
+- React Bits describes its free components as MIT + Commons Clause: commercial use is allowed, but selling, sublicensing or redistributing the components themselves is restricted. Confirm the current license and third-party notices before use.
+- Magic UI's public repository identifies MIT licensing; verify the exact component and bundled assets before copying.
+- Motion Primitives' upstream repository identifies MIT licensing and labels the project beta; expect API changes and record the version used.
+- If a license or asset provenance is unclear, use the page as visual inspiration and implement an original clean-room equivalent.
+
+## Motion engineering profiles
+
+Choose motion technology by interaction model, not trend.
+
+### GSAP and ScrollTrigger
+
+Use GSAP when the experience needs orchestrated timelines, complex sequencing, pinned scenes, scrubbed scroll progress or synchronized choreography. For simple hover, reveal or state transitions, prefer CSS or the project's existing Motion library.
+
+- Build a timeline for coordinated sequences rather than accumulating independent delays.
+- Use ScrollTrigger for explicit trigger/start/end/scrub/pin behavior; define responsive alternatives and refresh behavior.
+- Scope selectors to the component/scene, clean up timelines and ScrollTriggers on unmount, and avoid global selectors that leak across routes.
+- Keep scroll native; do not hijack wheel/touch input merely to force animation.
+- Avoid pinning long content on small screens without a usable fallback.
+- Test fast scroll, reverse scroll, resize, route transitions, touch and prefers-reduced-motion.
+- Disable markers in production and ensure content remains readable if JavaScript or motion fails.
+
+Official docs: https://gsap.com/docs/v3/GSAP/Timeline/ and https://gsap.com/docs/v3/Plugins/ScrollTrigger/
+
+### Emil Kowalski — design engineering craft
+
+The upstream Emil design-engineering skill is an external source for interaction polish, not a locally installed skill: https://github.com/emilkowalski/skills
+
+Apply principles, not a blanket animation style:
+- Every animation needs a user-facing purpose: feedback, spatial continuity, state explanation or prevention of a jarring change.
+- Consider frequency: repeated actions should be immediate; rare transitions may carry more motion.
+- Use easing that matches movement and intent; entrances generally resolve quickly, while on-screen movement should feel physically coherent.
+- Make hover, focus, pressed, loading, success and error states intentional.
+- Respect touch devices, keyboard interaction and reduced motion.
+
+### Meng To — visual motion and interface reference
+
+Treat Meng To / Design+Code as a visual study source for polished UI systems, component composition, 3D scenes and motion—not as an assumed free or installed runtime dependency. Prefer open-source, individually licensed source when available. Starting points: https://designcode.io/ and https://github.com/MengTo/threeui
+
+When borrowing a high-level idea, document the observed behavior and recreate it in the project's stack. Verify the current license, free/paid boundary, dependencies and source provenance of each specific component before copying or installing it.

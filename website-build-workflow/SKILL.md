@@ -486,32 +486,6 @@ Os workflows Lighthouse e SiteOne existentes são chamados separadamente para au
 - [Privacy by Design](../privacy-by-design/SKILL.md)
 - [Upstream Arsenal](../docs/UPSTREAM-ARSENAL.md)
 
+## QA visual no navegador
 
-## Regra transversal obrigatória — identidade visual distinta entre projetos
-
-Esta regra prevalece sobre exemplos, defaults, componentes iniciais e padrões de qualquer outra skill de frontend.
-
-- Antes de desenhar, comparar os três projetos de website mais recentes da TS Digitais (quando acessíveis). Criar uma matriz de diferenciação que identifique o que não pode ser repetido sem justificativa: composição do hero, grid, ritmo das seções, tratamento de fotografia, paleta, tipografia, linguagem de formas, navegação, interação e motion.
-- Componentes técnicos compartilhados são permitidos; não compartilhar automaticamente a direção de arte, o layout, a composição das páginas ou o sistema de identidade.
-- Cada projeto precisa de uma assinatura visual derivada do setor, do público, da personalidade da marca, do material real disponível e do objetivo comercial. Trocar apenas cores, fontes, textos ou imagens de um template não constitui redesign.
-- A pesquisa visual é bloqueante antes da implementação visual. Não iniciar a construção completa do frontend enquanto não existirem: Creative Brief; Reference Log; moodboard; anti-referências; matriz de diferenciação; duas direções criativas comparadas (nível Padrão/Avançado); direção escolhida; mapa de composição por página; tokens visuais; e storyboard de interações/motion quando aplicável.
-- Para nível Padrão/Avançado, inspecionar ao vivo no mínimo oito referências substanciais e três categorias de fontes. Abrir páginas reais e analisar desktop/mobile, navegação, hero, pelo menos uma página interna, CTAs e interações pertinentes. Oito thumbnails ou URLs não abertas não contam. Selecionar referências de pelo menos quatro papéis: concorrente/setor, setor adjacente, craft visual e padrão funcional/UX.
-- Não reutilizar o mesmo conjunto de referências em projetos consecutivos. Reutilizar uma referência apenas quando houver razão explícita; registrar qual princípio foi aproveitado e como foi transformado para a nova marca.
-- A matriz comparativa deve demonstrar diferença em pelo menos cinco dimensões visuais relevantes entre projetos consecutivos. Se dois projetos parecem o mesmo site com conteúdo e cores trocados, o Gate visual reprova.
-- Não impor estética escura, minimalista, brutalista, editorial, gradientes, cards, bento grids, tipografia condensada ou animação como defaults universais. Escolher a linguagem a partir da pesquisa. Evitar repetir a mesma sequência de seções e o mesmo hero por conveniência.
-- A implementação começa pela composição específica da página e não pela montagem de um catálogo de componentes genéricos. Componentes compartilhados só entram depois da direção visual e devem aceitar variação estrutural real.
-- Guardar evidências de pesquisa, decisões e capturas em local privado do projeto. Não colocar briefings de clientes, imagens privadas, dados pessoais ou relatórios de cliente no repositório público de skills.
-
-### Gate anti-template — aprovação visual antes do build completo
-
-Antes de avançar, responder com evidências:
-1. Quais referências foram abertas e que decisão concreta cada uma influenciou?
-2. O que torna esta marca visualmente reconhecível sem depender do logotipo?
-3. Quais cinco ou mais dimensões diferenciam este site dos últimos projetos?
-4. Quais padrões genéricos foram deliberadamente evitados?
-5. A composição funciona com o conteúdo e as imagens reais disponíveis, inclusive em mobile?
-
-Se as respostas forem vagas, a pesquisa ou direção visual está incompleta. Reprovar e voltar à Etapa 4/5. A aprovação de build, Lighthouse ou SEO não substitui este gate.
-
-
-For high-end interactive visual projects, assess bespoke 3D assets (not SVG stand-ins) and integrate them into the background scene, camera, lighting and scroll transitions. Follow the 3D asset and interactive scene acceptance gate in references/visual-experience-motion.md. Distinguish 2D renders from real meshes, rigged characters and interactive 3D.
+Para fluxos automatizados, screenshots, regressão visual e testes de interação, ativar [Browser Visual QA](../browser-visual-qa/SKILL.md). Playwright depende da disponibilidade e compatibilidade do projeto; não presumir que esteja instalado ou conectado.
