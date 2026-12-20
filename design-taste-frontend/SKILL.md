@@ -173,8 +173,17 @@ This skill coordinates frontend design; it is not a substitute for specialized r
 
 ## Specialist routing
 
-- Product UI, dashboards and data-heavy interfaces: consult [UI/UX Pro Max](../ui-ux-pro-max/SKILL.md) and its searchable data. Load only the relevant domain.
+- Direction and composition: this Taste skill leads the visual read, audience fit and design dials.
+- Product UI, dashboards and data-heavy interfaces: consult [UI/UX Pro Max](../ui-ux-pro-max/SKILL.md) for its searchable UX/style/stack data. Load only the relevant domain.
+- Targeted critique and polish: use [Impeccable](../external/design-library/impeccable/SKILL.md) for focused critique, audit, polish, layout or typography passes; it is a selected local reference, not a second design system.
 - New marketing sites and redesigns: coordinate with [Website Build Workflow](../website-build-workflow/SKILL.md) and its visual-distinctiveness gate.
+
+### Orchestration order
+
+1. Taste interprets the brief, selects the visual direction and sets variance, motion and density.
+2. UI/UX Pro Max supplies targeted data-backed UX, accessibility and stack guidance when the page type benefits from it.
+3. Impeccable performs a narrow craft pass after the composition exists; do not let its defaults replace the brand direction.
+4. Visual Quality Review evaluates the rendered result. Avoid loading all three full skill texts when a focused reference is sufficient.
 - Component selection: use the component intelligence router in [Visual Experience & Motion Engineering](../website-build-workflow/references/visual-experience-motion.md).
 - Polished micro-interactions: consult the Emil Kowalski design-engineering source linked from the motion guide. It is external, not locally installed.
 - Complex scroll choreography: use the GSAP/ScrollTrigger reference. Do not add animation libraries by default.
