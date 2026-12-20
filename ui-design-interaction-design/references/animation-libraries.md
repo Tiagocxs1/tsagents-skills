@@ -496,3 +496,29 @@ function AnimatedComponent() {
   );
 }
 ```
+
+
+## GSAP engineering decision guide
+
+Use GSAP for timelines and scroll-linked choreography that are materially harder to express with the project's existing animation system. Do not add it for ordinary hover/focus transitions or simple reveals.
+
+- Timeline: coordinate related tweens with labels and relative positions; avoid delay-only choreography.
+- ScrollTrigger: select explicit trigger/start/end behavior; use scrub only when animation should track scroll progress; use pin sparingly.
+- React lifecycle: use official GSAP React integration/context patterns where applicable; scope selectors and revert/kill animations during cleanup.
+- Responsive behavior: use matchMedia/context conditions for breakpoint-specific scenes; re-evaluate after content/viewport changes.
+- Accessibility: provide a static content path and reduced-motion behavior; never make comprehension depend on animation.
+- Performance: animate transform/opacity where possible; profile long timelines and avoid excessive pinned layers.
+
+Official references:
+- GSAP timeline: https://gsap.com/docs/v3/GSAP/Timeline/
+- ScrollTrigger: https://gsap.com/docs/v3/Plugins/ScrollTrigger/
+- GSAP React: https://gsap.com/resources/React/
+
+## Design-engineering craft references
+
+- Emil Kowalski's public skill repository: https://github.com/emilkowalski/skills — load the relevant upstream skill when available; do not claim it is installed locally.
+- Emil's interaction and animation writing: https://emilkowal.ski/ui
+- Meng To / Design+Code: https://designcode.io/ — visual learning and interface reference; evaluate paid boundaries and terms before relying on courses or assets.
+- Meng To's ThreeUI: https://github.com/MengTo/threeui — inspect repository license and current project status before using code or assets.
+
+Treat external authors as sources, not interchangeable animation frameworks. Translate principles into the existing stack and verify behavior in the browser.
