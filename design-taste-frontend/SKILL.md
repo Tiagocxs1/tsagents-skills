@@ -175,7 +175,7 @@ This skill coordinates frontend design; it is not a substitute for specialized r
 
 - Product UI, dashboards and data-heavy interfaces: consult [UI/UX Pro Max](../ui-ux-pro-max/SKILL.md) and its searchable data. Load only the relevant domain.
 - New marketing sites and redesigns: coordinate with [Website Build Workflow](../website-build-workflow/SKILL.md) and its visual-distinctiveness gate.
-- Component selection: use the component intelligence router in [Visual Experience & Motion Engineering](../../website-build-workflow/references/visual-experience-motion.md).
+- Component selection: use the component intelligence router in [Visual Experience & Motion Engineering](../website-build-workflow/references/visual-experience-motion.md).
 - Polished micro-interactions: consult the Emil Kowalski design-engineering source linked from the motion guide. It is external, not locally installed.
 - Complex scroll choreography: use the GSAP/ScrollTrigger reference. Do not add animation libraries by default.
 - Finish with [Visual Quality Review](../visual-quality-review/SKILL.md) and, when browser automation is available, [Browser Visual QA](../browser-visual-qa/SKILL.md).
