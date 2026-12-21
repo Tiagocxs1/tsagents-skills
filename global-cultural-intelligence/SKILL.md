@@ -5,7 +5,7 @@ description: >
   cultures and lifestyles across countries, regions, states, provinces and cities.
   Use when local context must shape language, visual direction, examples or behavior.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
   scope: global
 ---
 
@@ -57,6 +57,17 @@ For Brazil, always use the two-layer structure:
 5. For language claims, use `references/linguistic-research-index.md` and local studies. The regional atlases do not constitute completed accent maps.
 6. For annual events, use `references/cultural-calendar-index.md` and confirm the current edition, dates, organizers and rights.
 7. Before representing Indigenous, quilombola, Afro-Brazilian, religious, migrant or other traditional communities, read `references/people-and-community-protocols.md` and `references/evidence-and-safety.md`.
+
+## El Paso & Borderplex atlas workflow
+
+For briefs targeting El Paso, Paso del Norte or the Borderplex, use the dedicated regional atlas:
+1. Open `references/el-paso-borderplex/README.md` for the territorial hierarchy and research protocol.
+2. For El Paso city briefs, read `references/el-paso-borderplex/el-paso-city.md`.
+3. For any neighboring, New Mexico or Mexican locality, read `references/el-paso-borderplex/borderplex-territories.md` and research the exact municipality separately. El Paso, Las Cruces and Ciudad Juárez are distinct jurisdictions.
+4. For language and channel decisions, read `references/el-paso-borderplex/language-and-market.md`. Use en-US for U.S. English and audience-validated Spanish; do not route this market through Brazil-specific Portuguese transcreation rules.
+5. Check `references/el-paso-borderplex/sources.md` and preserve each source's year, geographic unit and denominator. Never mix city, county and metro statistics.
+6. Treat Borderplex/Paso del Norte as an editorial operating region unless a source defines a precise official boundary. Verify service area, legal jurisdiction and cross-border capability before making claims.
+7. The atlas is foundational. For neighborhood, category, community, event or visual claims, conduct additional current research and local validation.
 
 ## Cultural intensity
 
