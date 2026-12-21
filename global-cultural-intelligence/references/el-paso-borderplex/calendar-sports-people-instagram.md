@@ -169,57 +169,53 @@ Do not fill a “famous locals” list with people who merely passed through or 
 
 **Representation rule:** birthplace is a biographical fact, not permission to use someone's face, name as endorsement, quotes, music, likeness or trademark in advertising.
 
-## 5. Instagram listening list
+## 5. Instagram listening list — corrected and evidence-graded
 
-Direct links are supplied for convenience. Handles can change; verify profile identity and recent posting history in Instagram before following or adding to an editorial watchlist.
+**Correction log (2026-12-20):** the previous version contained handles that were not adequately verified. Those entries have been removed. This section now lists only profiles whose Instagram destination is linked by an official organization or whose exact handle is named by the organization in a current/first-party source. A profile being reachable does not, by itself, prove official status.
 
-### Official city, tourism and destination sources
+### Confirmed official profiles
 
-| Account | Area | Follow for |
-|---|---|---|
-| [@visitelpaso](https://www.instagram.com/visitelpaso/) | El Paso | Tourism, annual events, attractions, food and destination storytelling. |
-| [@elpasotxgov](https://www.instagram.com/elpasotxgov/) | El Paso | City announcements, public programs, civic events and municipal updates. |
-| [@elpasodmd](https://www.instagram.com/elpasodmd/) | Downtown El Paso | Downtown openings, events, public realm, business activity and campaigns. |
-| [@visitlascruces](https://www.instagram.com/visitlascruces/) | Las Cruces | Tourism, local food, festivals, outdoor life and Southern New Mexico context; verify official profile. |
-| [@lascrucesgov](https://www.instagram.com/lascrucesgov/) | Las Cruces | Municipal events, public services and city updates; verify current handle. |
+| Instagram profile | Organization / area | What to monitor | Verification evidence |
+|---|---|---|---|
+| [@visitelpaso](https://www.instagram.com/visitelpaso/) | Visit El Paso — destination marketing organization | Events, tourism, attractions, local food, visitor campaigns and visual trends. | The organization's own Linktree links its Instagram destination directly. [Official social hub](https://linktr.ee/visitelpasotx). |
+| [@iam_el_paso](https://www.instagram.com/iam_el_paso/) | City of El Paso — municipal government | City announcements, civic campaigns, public programs and municipal events. | City of El Paso official Linktree links Instagram; a 2026 city press release gives the same Instagram URL. [Official social hub](https://linktr.ee/ElPasoTxGov). |
+| [@elpasodmd](https://www.instagram.com/elpasodmd/) | Downtown El Paso Management District | Downtown business activity, events, public-space projects and local campaigns. | Organization's Linktree identifies Downtown El Paso and links its Instagram channel. [Official social hub](https://linktr.ee/elpasodmd). |
+| [@eplocomotivefc](https://www.instagram.com/eplocomotivefc/) | El Paso Locomotive FC — professional soccer | Match-day culture, club announcements, community initiatives and supporter content. | Club's 2026 match preview explicitly directs fans to follow this Instagram handle. |
+| [@epchihuahuas](https://www.instagram.com/epchihuahuas/) | El Paso Chihuahuas — Triple-A baseball | Baseball season, ballpark promotions, local partnerships and fan culture. | Club-branded Linktree identifies the team and lists Instagram under the epchihuahuas identity. [Official social hub](https://linktr.ee/elpasochihuahuas). |
+| [@NMStateAggies](https://www.instagram.com/NMStateAggies/) | NM State Athletics — Las Cruces | University sports, game schedules, student-athlete stories and Aggie community. | NM State Athletics' own 2026 news releases explicitly name Instagram @NMStateAggies. |
 
-### Sports and university accounts
+### Useful official hubs — use these instead of guessed handles
 
-| Account | Area | Follow for |
-|---|---|---|
-| [@eplocomotivefc](https://www.instagram.com/eplocomotivefc/) | El Paso | Match announcements, fan culture, academy and community programs. |
-| [@epchihuahuas](https://www.instagram.com/epchihuahuas/) | El Paso | Baseball season, promotions, ballpark entertainment and partnerships. |
-| [@utepminers](https://www.instagram.com/utepminers/) | El Paso | University athletics, campus spirit and sports calendar. |
-| [@elpasorhinos](https://www.instagram.com/elpasorhinos/) | El Paso | Junior hockey and local sports community. |
-| [@nmstateaggies](https://www.instagram.com/nmstateaggies/) | Las Cruces | NMSU athletics and university sports identity. |
-| [@fcjuarezoficial](https://www.instagram.com/fcjuarezoficial/) | Ciudad Juárez | Bravos, match-day content and club announcements; confirm exact official profile. |
+These pages are maintained by the organizations and route to their current social channels. They are safer starting points when a direct Instagram handle is not independently established here.
 
-### Culture, art, museums and heritage
+- [Visit El Paso — official social hub](https://linktr.ee/visitelpasotx)
+- [City of El Paso — official social hub](https://linktr.ee/ElPasoTxGov)
+- [Downtown El Paso DMD — official social hub](https://linktr.ee/elpasodmd)
+- [El Paso Chihuahuas — official social hub](https://linktr.ee/elpasochihuahuas)
+- [Visit Las Cruces — official website](https://www.visitlascruces.com/) — use the site's current social icons; no direct Instagram handle is listed here until the destination is confirmed.
+- [City of Las Cruces — official website](https://www.lascruces.gov/) — use the current site/social links; do not assume a handle from the city name.
+- [FC Juárez — official website](https://fcjuarez.com/) — use its current social icons; no direct Instagram handle is listed here until the destination is confirmed.
+- [Museo de Arte de Ciudad Juárez — official cultural registry entry](https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=468) — use institutional links for current social channels; no unverified direct handle is reproduced.
 
-| Account | Area | Follow for |
-|---|---|---|
-| [@museoartecdj](https://www.instagram.com/museoartecdj/) | Ciudad Juárez | Contemporary art, exhibitions and cultural programming; official Mexican cultural registry identifies this account. |
-| [@epmuseumofart](https://www.instagram.com/epmuseumofart/) | El Paso | Art exhibitions, collection interpretation and local cultural context; verify current profile. |
-| [@elpasomuseumofhistory](https://www.instagram.com/elpasomuseumofhistory/) | El Paso | Local history, archives, community stories and exhibitions; verify current profile. |
-| [@chamizalnps](https://www.instagram.com/chamizalnps/) | El Paso | Border history, cultural programming and National Park Service interpretation; verify current profile. |
-| [@nmsu](https://www.instagram.com/nmsu/) | Las Cruces | University research, agriculture, chile science, campus and community stories. |
+### Removed from the previous version
 
-### Local media and community discovery
+The following direct handles were removed because the research did not establish a sufficiently reliable first-party link or exact account identity at the time of correction: `@elpasotxgov`, `@visitlascruces`, `@lascrucesgov`, `@utepminers`, `@elpasorhinos`, `@fcjuarezoficial`, `@museoartecdj`, `@epmuseumofart`, `@elpasomuseumofhistory`, `@chamizalnps` and `@nmsu`. This does not claim that these organizations lack Instagram accounts; it means the previous direct links were not sufficiently verified for this guide.
 
-Use official websites as the source of truth and follow their verified social links; handles/editorial ownership can change:
-- [El Paso Times](https://www.elpasotimes.com/) — city reporting, business, education, sports and community issues.
-- [KTSM 9 News](https://www.ktsm.com/) — local news, weather, events and public information.
-- [KVIA ABC-7](https://kvia.com/) — local reporting and community updates.
-- [El Paso Matters](https://elpasomatters.org/) — nonprofit local journalism and civic reporting.
-- [Las Cruces Sun-News](https://www.lcsun-news.com/) — Southern New Mexico reporting.
-- [El Diario de Juárez](https://diario.mx/) — Ciudad Juárez local reporting in Spanish.
-- [Netnoticias](https://netnoticias.mx/) — Juárez/Chihuahua news; assess each story and source.
-- [Visit El Paso official social hub](https://linktr.ee/visitelpasotx) — cross-checks destination channels and event calendar.
-- [Downtown El Paso DMD social hub](https://linktr.ee/elpasodmd) — cross-checks downtown channels.
+### Local media — discover via official websites, not guessed handles
+
+- [El Paso Times](https://www.elpasotimes.com/)
+- [KTSM 9 News](https://www.ktsm.com/)
+- [KVIA ABC-7](https://kvia.com/)
+- [El Paso Matters](https://elpasomatters.org/)
+- [Las Cruces Sun-News](https://www.lcsun-news.com/)
+- [El Diario de Juárez](https://diario.mx/)
+- [Netnoticias](https://netnoticias.mx/)
+
+Open each outlet's official website and follow its current Instagram link. Do not turn a brand name into an assumed Instagram username.
 
 ### Creator and small-business discovery
 
-Do not invent a static list of “top local influencers.” Discover and qualify creators through:
+Do not publish a static list of “top local influencers” without a current profile audit. Discover candidates through:
 1. Location tags for El Paso, Segundo Barrio, Downtown El Paso, Mission Valley, San Elizario, Las Cruces, Mesilla and Ciudad Juárez.
 2. Hashtags as discovery tools, not proof of local identity: #915, #ElPaso, #ElPasoTX, #Chuco, #SunCity, #LasCruces, #SouthernNewMexico, #CiudadJuarez, #Juarez.
 3. Event lineups and tagged collaborators from Chalk the Block, El Paso Film Festival, ¡mira! Las Cruces, Chile Drop, museums and sports clubs.
@@ -228,6 +224,8 @@ Do not invent a static list of “top local influencers.” Discover and qualify
 
 **Creator vetting checklist:** genuine local connection; recent activity (last 30–60 days); audience geography; language mix; genuine comments; content quality; brand safety; disclosure practices; rights/usage rates; audience overlap; no suspicious engagement spikes. Record date checked. Follower count is not equivalent to local influence.
 
+**Verification standard going forward:** no direct Instagram URL enters this atlas unless (a) the organization links to that exact Instagram destination from its own official website/social hub, or (b) a first-party organizational publication explicitly names the exact handle. Record the evidence URL and review date. If neither condition is met, list the organization's website only.
+ 
 ## 6. Recommended listening routine
 
 | Frequency | Action |
