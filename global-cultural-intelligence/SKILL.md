@@ -65,10 +65,10 @@ For briefs targeting El Paso, Paso del Norte or the Borderplex, use the dedicate
 2. For El Paso city briefs, read `references/el-paso-borderplex/el-paso-city.md`.
 3. For any neighboring, New Mexico or Mexican locality, read `references/el-paso-borderplex/borderplex-territories.md` and research the exact municipality separately. El Paso, Las Cruces and Ciudad Juárez are distinct jurisdictions.
 4. For visual direction, local landmarks, public art, architecture, food, festivals and image-generation briefs, read `references/el-paso-borderplex/visual-cultural-atlas.md`. Treat named artworks as copyrighted unless rights are explicitly cleared; do not reproduce murals or artist signatures.
-6. For language and channel decisions, read `references/el-paso-borderplex/language-and-market.md`. Use en-US for U.S. English and audience-validated Spanish; do not route this market through Brazil-specific Portuguese transcreation rules.
-7. Check `references/el-paso-borderplex/sources.md` and preserve each source's year, geographic unit and denominator. Never mix city, county and metro statistics.
-8. Treat Borderplex/Paso del Norte as an editorial operating region unless a source defines a precise official boundary. Verify service area, legal jurisdiction and cross-border capability before making claims.
-9. The atlas is foundational. For neighborhood, category, community, event or visual claims, conduct additional current research and local validation.
+5. For language and channel decisions, read `references/el-paso-borderplex/language-and-market.md`. Use en-US for U.S. English and audience-validated Spanish; do not route this market through Brazil-specific Portuguese transcreation rules.
+6. Check `references/el-paso-borderplex/sources.md` and preserve each source's year, geographic unit and denominator. Never mix city, county and metro statistics.
+7. Treat Borderplex/Paso del Norte as an editorial operating region unless a source defines a precise official boundary. Verify service area, legal jurisdiction and cross-border capability before making claims.
+8. The atlas is foundational. For neighborhood, category, community, event or visual claims, conduct additional current research and local validation.
 
 ## Cultural intensity
 
