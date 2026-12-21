@@ -36,7 +36,8 @@ Provide a reusable, evidence-led regional context layer for creative, web, SEO, 
 | [Borderplex territorial map](./borderplex-territories.md) | Regional hierarchy, adjacent localities and cross-border boundaries |
 | [Language and market strategy](./language-and-market.md) | English/Spanish use, transcreation, bilingual customer journeys and channel choices |
 | [Source register](./sources.md) | Primary references, dates, evidence status and research gaps |
-| [Visual and cultural reference atlas](./visual-cultural-atlas.md) | Landscapes, architecture, murals, sculpture, landmarks, cuisine, events, art direction and rights safeguards |
+| [Visual and cultural reference atlas](./visual-cultural-atlas.md) | Landscapes, architecture, murals, sculpture, landmarks, cuisine, art direction and rights safeguards |
+| [Calendar, sports, public figures and Instagram guide](./calendar-sports-people-instagram.md) | Annual observances, local events, sports organizations, documented people connections and social-listening sources |
 
 ## Research dimensions
 
@@ -64,7 +65,8 @@ Keep the evidence layer separate from creative hypotheses. Each claim should ide
 3. If a brief names a neighboring locality or a cross-border audience, read [borderplex-territories.md](./borderplex-territories.md) and research that exact place separately.
 4. For copy or social campaigns, read [language-and-market.md](./language-and-market.md), then route final wording through a dedicated US-English or Spanish transcreation workflow. Do not reuse Brazil-specific Portuguese transcreation rules.
 5. For visual work, preserve the client's brand system. Add local context only when supported by a specific source and a clear campaign reason.
-6. Confirm time-sensitive details (events, opening hours, regulations, market statistics, platform policies) at the time of use.
+6. For campaign timing, sports tie-ins, public-figure references or social listening, read [calendar-sports-people-instagram.md](./calendar-sports-people-instagram.md). Recheck current event editions, fixtures, profile authenticity and usage rights before publication.
+7. Confirm time-sensitive details (events, opening hours, regulations, market statistics, platform policies) at the time of use.
 
 ## Creative guardrails
 
@@ -75,6 +77,7 @@ Keep the evidence layer separate from creative hypotheses. Each claim should ide
 - Do not use Indigenous, religious, migrant or community heritage as decorative material. Attribute it, verify permissions and seek appropriate review for high-intensity cultural use.
 - Do not infer an individual's race, ethnicity, class, religion, immigration status or language from location.
 - Avoid claims such as “the El Paso customer” or “everyone here prefers Spanish.” Segment by audience, service area, channel and actual customer evidence.
+- Never imply a public figure endorses a client or brand without authorization; never use team/event intellectual property without permission.
 
 ## Confidence and gaps
 
