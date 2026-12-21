@@ -36,6 +36,7 @@ Provide a reusable, evidence-led regional context layer for creative, web, SEO, 
 | [Borderplex territorial map](./borderplex-territories.md) | Regional hierarchy, adjacent localities and cross-border boundaries |
 | [Language and market strategy](./language-and-market.md) | English/Spanish use, transcreation, bilingual customer journeys and channel choices |
 | [Source register](./sources.md) | Primary references, dates, evidence status and research gaps |
+| [Visual and cultural reference atlas](./visual-cultural-atlas.md) | Landscapes, architecture, murals, sculpture, landmarks, cuisine, events, art direction and rights safeguards |
 
 ## Research dimensions
 
