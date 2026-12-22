@@ -97,6 +97,7 @@ Não chamar todos esses grupos de “técnicas de composição” sem explicar a
 ## Roteamento para outras skills
 
 - [Creative Art Direction](../creative-art-direction/SKILL.md): insight, conceito publicitário, metáfora, visual hook, surpresa e ideia central.
+- [Graphic Illusionism](../graphic-illusionism/SKILL.md): quando a composição depender de ilusão óptica, anamorfismo, ambiguidade figura-fundo, trompe-l'œil, paradoxos espaciais, moiré ou manipulação perceptiva. Esta skill estuda o mecanismo e desenvolve a ilusão; a biblioteca organiza sua composição.
 - [TS Photography Director](../ts-photography-director/SKILL.md): enquadramento fotográfico, câmera, perspectiva, luz, lente, materiais e direção de cena.
 - [Editorial Collage & Cinematic Scroll Motion](../editorial-collage-cinematic-motion/SKILL.md): colagem fotográfica, cenas em camadas, câmera vinculada ao scroll, zoom, parallax e continuidade cinematográfica.
 - [Human Forge](../human-forge/SKILL.md): plausibilidade humana quando pessoas aparecem.
