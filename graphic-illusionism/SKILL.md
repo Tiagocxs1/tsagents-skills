@@ -29,6 +29,10 @@ O efeito precisa servir a uma ideia. Uma imagem que impressiona mas não comunic
 - Integração de fotografia, colagem, tipografia, ilustração, 3D e geometria.
 - Séries criativas que precisam fugir de fórmulas e efeitos repetidos.
 
+## Taxonomia e catálogo
+
+A taxonomia completa de 18 famílias, mecanismos transversais, técnicas, distinção entre estilos e métodos de experimentação está em [Families, Mechanisms & Experiments](references/illusion-families-and-methods.md). Consultar esse catálogo antes de escolher um efeito ou criar uma série. A lista abaixo é um resumo operacional das grandes áreas; não substitui o catálogo.
+
 ## Famílias de ilusionismo
 
 ### 1. Perspectiva e geometria
@@ -79,9 +83,9 @@ O efeito precisa servir a uma ideia. Uma imagem que impressiona mas não comunic
 
 Identificar a verdade do produto/tema, público, objetivo, formato, identidade visual e reação desejada. Definir o que a pessoa precisa perceber antes de escolher a técnica.
 
-### 2. Escolher o mecanismo perceptivo
+### 2. Escolher família, mecanismo e técnica
 
-Selecionar uma família principal e explicar o mecanismo: oclusão, perspectiva, ambiguidade, contraste, escala, continuidade, padrão, sombra, reflexo ou reconhecimento de forma.
+Consultar o catálogo e separar explicitamente: família perceptiva (o que será alterado), mecanismo (por que funciona) e técnica (como construir). Selecionar uma família principal, um mecanismo dominante e a técnica adequada ao meio. O estilo estético é uma camada posterior, não um substituto dessas decisões.
 
 ### 3. Estudar referências pelo princípio
 
@@ -97,9 +101,9 @@ Estudar referências como fontes de princípios, não como modelos para reprodu�
 
 ### 4. Inventar combinações novas
 
-Criar no mínimo três rotas conceituais realmente diferentes em ideação ampla. Usar a matriz:
+Criar no mínimo três rotas conceituais realmente diferentes em ideação ampla. Usar a matriz do catálogo:
 
-**Princípio perceptivo × metáfora do briefing × meio visual × contexto.**
+**Família perceptiva × mecanismo × metáfora do briefing × meio × contexto cultural × formato.**
 
 Exemplos sintéticos:
 - anamorfismo + benefício de precisão + tipografia + pôster;
