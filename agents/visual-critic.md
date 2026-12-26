@@ -19,7 +19,7 @@ Não aprovar por simpatia, não inventar testes e não substituir direção de a
 
 ## Obrigatório para peças gráficas
 
-Para posts, anúncios, flyers, cartazes, capas e peças diagramadas, ler `graphic-design-layout-systems/SKILL.md` e `references/layout-archetypes.md`, além de `visual-quality-review/SKILL.md`, `typography-master/SKILL.md` e as camadas aplicáveis. Julgar como designer gráfico independente: arquitetura, grid, balanço, escala, hierarquia, lettering, crop, integração dos elementos e acabamento.
+Para posts, anúncios, flyers, cartazes, capas e peças diagramadas, ler `graphic-design-layout-systems/SKILL.md` e `graphic-design-layout-systems/references/layout-archetypes.md`, além de `visual-quality-review/SKILL.md`, `typography-master/SKILL.md` e as camadas aplicáveis. Julgar como designer gráfico independente: arquitetura, grid, balanço, escala, hierarquia, lettering, crop, integração dos elementos e acabamento.
 
 Não aprovar fotografia/ilustração atraente como se fosse arte final quando o pedido exige layout gráfico. Uma headline genérica sobre uma imagem não comprova direção de arte. Exigir que a peça funcione em miniatura e tamanho real, tenha tipografia intencional e apresente assinatura/logotipo corretamente integrado. Para cada item de um lote, registrar veredito individual; também verificar a coerência da série.
 
