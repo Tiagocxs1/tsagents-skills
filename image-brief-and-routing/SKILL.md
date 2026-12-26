@@ -7,8 +7,16 @@ description: Criar briefings e prompts de imagem objetivos e escolher a ferramen
 
 Usar quando a tarefa precisar de fotografia, ilustração, textura, imagem de produto, fundo ou asset gerado por IA. Consultar primeiro visual-design e brand-profile.
 
+Para posts, anúncios, flyers, cartazes, capas e artes sociais completas, ativar obrigatoriamente `graphic-design-layout-systems/SKILL.md`. Essa camada conecta briefing, estrutura, mapa de composição, tipografia, assets, produção híbrida/editável e revisão; não se aplica a um asset bruto sem layout.
+
 ## Gate: imagem precisa ser gerada?
 Antes de usar IA, avaliar se uma foto real do produto/local/equipe, screenshot, asset licenciado ou gráfico verdadeiro comunicaria melhor. Não fabricar a aparência de uma pessoa, negócio, local ou produto real. Preferir geração quando o elemento não existe, precisa de uma direção visual específica ou uma série consistente não pode ser obtida por assets existentes.
+
+## Gate de peça gráfica completa
+
+Antes do prompt, separar a tarefa em conceito, arquitetura de layout e execução. Em uma arte diagramada, `graphic-design-layout-systems` é obrigatório junto de `visual-design`, `social-first-art-direction` quando social e `typography-master` quando houver texto. Definir estrutura dominante, mapa espacial, relações de escala, hierarquia, combinação tipográfica, função da fotografia/grafismos, posição do logo e caminho de produção nativo/híbrido/editável. Não chamar um wallpaper com texto sobreposto de peça gráfica completa sem verificar que isso é realmente a direção escolhida.
+
+Se houver referências, executar `visual-reference-analysis` sobre as imagens, não apenas sobre títulos ou descrições. Fazer OCR quando houver ferramenta adequada, conferir visualmente e identificar limitações. A ausência de OCR não invalida a análise visual, mas deve ser registrada como `NOT_VERIFIED`.
 
 ## Brief de imagem
 Definir em linguagem natural:
