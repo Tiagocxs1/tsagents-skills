@@ -17,7 +17,7 @@ Transformar briefing, assunto e intenção visual em prompts de imagem completos
 - `layered-image-prompting/SKILL.md` — padrão universal e obrigatório para qualquer prompt de imagem.
 - `prompt-batch-output-standard/SKILL.md` + `prompt-batch-output-standard/MASTER-PROMPT.md` — envelope universal obrigatório para qualquer entrega em lote, multi-post, campanha, carrossel e Stories; manter divisor, cabeçalho reservado, DATA, SLUG e declaração de proporção exatamente como especificado.
 - `image-brief-and-routing/SKILL.md` e `visual-design/SKILL.md` — briefing, escolha do fluxo e direção visual.
-- `graphic-design-layout-systems/SKILL.md` — obrigatório para qualquer peça gráfica completa; consultar também `references/layout-archetypes.md` antes de definir a composição.
+- `graphic-design-layout-systems/SKILL.md` — obrigatório para qualquer peça gráfica completa; consultar também `graphic-design-layout-systems/references/layout-archetypes.md` antes de definir a composição.
 - `visual-quality-review/SKILL.md` — revisão da imagem gerada antes de aprovar/entregar.
 - `typography-master/SKILL.md` quando houver copy, lettering ou texto integrado.
 - `social-first-art-direction/SKILL.md` e `upstream/social-media-skills/skills/image-prompt/SKILL.md` quando a peça for para redes sociais.
