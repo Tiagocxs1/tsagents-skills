@@ -14,6 +14,14 @@ Aplicar depois da primeira versão e antes da entrega. Atuar como diretor de art
 - Em peças responsivas, testar o tamanho-alvo e uma viewport menor.
 - Em carrosséis, revisar todos os slides, não apenas a capa.
 
+### Evidência examinada, não apenas gerada
+- Abrir cada screenshot/renderização em tamanho suficiente e examiná-la diretamente com visão multimodal. Descrever defeitos concretos encontrados; não inferir qualidade a partir do JSX/CSS, do DOM, dos metadados ou do sucesso do build.
+- Para websites/interfaces, inspecionar desktop e mobile e tablet quando aplicável; revisar a página inteira quando a mudança afetar mais que a primeira dobra. Para motion, revisar quadros/estados de início, meio e fim, rolagem para frente e para trás e reduced motion.
+- Para qualquer saída com texto visível, conferir o texto realmente renderizado contra a versão aprovada, caractere por caractere nos elementos críticos (headline, CTA, preço, número, URL, nome e data). Em páginas web, cruzar screenshot com DOM e árvore de acessibilidade.
+- Usar OCR como conferência auxiliar independente quando o texto estiver rasterizado/embutido na imagem ou quando a extração visual do conteúdo precisar de confirmação, sempre que houver ferramenta adequada. OCR não substitui a inspeção visual; erros de OCR devem ser conferidos contra a imagem original. Se não houver ferramenta OCR adequada, registrar `NOT_VERIFIED` e usar outra fonte independente sem fingir que OCR foi executado.
+- Se a captura não puder ser aberta ou examinada, registrar `NOT_VERIFIED`; screenshot existente, HTML correto, HTTP 200 ou build bem-sucedido não autorizam aprovação.
+- Depois de corrigir, reabrir e inspecionar novas capturas da mesma versão/commit que será entregue. Não reutilizar a avaliação de uma prévia anterior.
+
 ## 2. Rubrica de 0 a 5
 1. Conceito: relevância, originalidade e adequação ao objetivo.
 2. Hierarquia: leitura natural entre mensagem principal, apoio e CTA.
