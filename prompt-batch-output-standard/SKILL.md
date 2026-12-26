@@ -17,6 +17,19 @@ O padrão tem duas camadas que não devem ser confundidas:
 Antes de entregar qualquer lote de dois ou mais prompts de imagem, ler este arquivo e aplicar também o prompt copiável em [MASTER-PROMPT.md](./MASTER-PROMPT.md). Para um único prompt, usar a mesma estrutura, salvo quando o usuário pedir outro formato.
 
 
+## Gate obrigatório de produção gráfica para qualquer lote
+
+Antes de entregar prompts ou peças de um lote, aplicar `graphic-design-layout-systems/SKILL.md` em cada item que for uma arte diagramada. O contrato do lote organiza a saída; ele não substitui a criação e a revisão da arte.
+
+1. **Leitura:** carregar o conteúdo completo das skills aplicáveis — direção criativa, layout gráfico, social-first, tipografia, composição, prompt em camadas, imagem/roteamento e revisão. Em referências, também executar a análise visual e o OCR quando disponível.
+2. **Matriz de design:** classificar cada item por família visual e estrutura de layout; registrar ponto focal, mapa espacial, hierarquia, tipografia, foto/colagem/3D, assinatura e variação entre peças.
+3. **Prompt executável:** cada prompt independente descreve a composição completa, posições relativas, escala, recortes, alinhamentos, copy literal, logo e acabamento. Não reutilizar instruções genéricas externas que desapareçam quando o item for copiado isoladamente.
+4. **Produção adequada:** decidir nativo, híbrido ou editável. Não insistir na geração única se texto, logo, lettering ou geometria exigirem composição externa.
+5. **Revisão individual:** verificar cada prompt; se a arte final foi gerada, abrir cada export e revisar em tamanho real e miniatura. Em lotes, comparar também a coleção lado a lado.
+6. **Bloqueio de entrega:** nenhum item pode ser tratado como aprovado com falha crítica de hierarquia, tipografia, composição, marca, copy, proporção ou legibilidade. Corrigir e revalidar. Se o usuário pediu somente prompts, declarar isso e não simular QA do render final.
+
+Não pular essas etapas por causa do tamanho do lote, da urgência, de uma boa descrição textual ou de um MASTER_PROMPT. Se o acesso às skills ou às ferramentas de inspeção não existir, declarar a limitação; nunca afirmar que o procedimento foi realizado.
+
 ## Direção de arte com múltiplos MASTER_PROMPTs
 
 A direção visual de um lote não deve ser forçada a caber em um único master genérico. Antes de escrever os prompts, classifique as peças por **famílias visuais reais**: conceito, linguagem fotográfica/render, iluminação, paleta, atmosfera, materialidade, tratamento, tipografia e elementos fixos. Formatos iguais não significam necessariamente a mesma família visual; temas diferentes também podem compartilhar um master quando a linguagem de arte é realmente a mesma.

@@ -56,5 +56,6 @@ A exclusão de um arquivo da versão atual não apaga automaticamente suas vers�
 - [Creative Art Direction](./creative-art-direction/SKILL.md) — desenvolvimento de conceitos publicitários, visual hooks, metáforas, surrealismo, humor, ilusão de ótica e espaço negativo.
 - [Graphic Illusionism](./graphic-illusionism/SKILL.md) — pesquisa e criação de ilusões gráficas autorais; inclui taxonomia de 18 famílias perceptivas, mecanismos, técnicas, referências e laboratório de experimentação.
 - [Visual Composition Library](./visual-composition-library/SKILL.md) — catálogo e método para selecionar, combinar e aplicar técnicas de composição em design, publicidade, fotografia, colagem, tipografia, profundidade e motion.
+- [Graphic Design Layout Systems](./graphic-design-layout-systems/SKILL.md) — arquitetura de layouts profissionais, tipografia integrada, colagem, hierarquia, produção híbrida/editável e gates de aprovação gráfica.
 - [TS Photography Director](./ts-photography-director/SKILL.md) — direção fotográfica, composição, iluminação, câmera, fotografia espontânea, análise de referências e engenharia de prompts.
 - [Human Forge](./human-forge/SKILL.md) — plausibilidade humana, anatomia, expressão, pele, olhos, cabelo, comportamento e continuidade visual.

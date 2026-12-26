@@ -13,9 +13,10 @@ Antes de escrever o prompt:
 
 1. Ler o Brand Profile e os guias visuais da marca em brands/<slug>/.
 2. Ler visual-design/SKILL.md, social-first-art-direction/SKILL.md e typography-master/SKILL.md quando a peça tiver texto.
-3. Ler image-brief-and-routing/SKILL.md.
-4. Para redes sociais, ler o módulo upstream upstream/social-media-skills/skills/image-prompt/SKILL.md e a referência references/prompt-anatomy.md. Para carrossel, complementar com carousel-writer/references/image-prompt-pack.md.
-5. Chamar o perfil agents/image-prompt-art-director.md quando houver composição complexa, texto dentro da imagem ou conjunto de peças.
+3. Para peças gráficas completas, ler obrigatoriamente `graphic-design-layout-systems/SKILL.md` e `graphic-design-layout-systems/references/layout-archetypes.md`.
+4. Ler image-brief-and-routing/SKILL.md.
+5. Para redes sociais, ler o módulo upstream upstream/social-media-skills/skills/image-prompt/SKILL.md e a referência references/prompt-anatomy.md. Para carrossel, complementar com carousel-writer/references/image-prompt-pack.md.
+6. Chamar o perfil agents/image-prompt-art-director.md quando houver composição complexa, texto dentro da imagem ou conjunto de peças.
 
 O Brand Profile é a fonte de verdade para cores, serviços, provas, logo e restrições. Não inventar fonte oficial, produto, equipamento, instalação, pessoa ou claim.
 
@@ -124,6 +125,23 @@ Em séries, campanhas e carrosséis, montar antes uma pequena matriz visual por 
 ### 4.3 Composição gráfica integrada
 
 Quando a imagem for uma peça publicitária completa, definir a relação entre fotografia e grafismos: linhas, molduras, contornos, faixas, placas, selos, divisores, máscaras, tipografia ou áreas de logo. Especificar posição, espessura, escala, contraste e função. Usar poucos elementos com propósito; não aplicar estética HUD, neon, glassmorphism, badges ou rodapés tecnológicos por padrão.
+
+## 4.4 Peça gráfica completa — layout antes da imagem
+
+Quando a saída for post, anúncio, flyer, cartaz, convite, capa ou outro layout diagramado, não converter automaticamente o briefing em uma cena ilustrada. Aplicar `graphic-design-layout-systems/SKILL.md` antes de finalizar o prompt.
+
+O prompt deve traduzir uma arquitetura gráfica real:
+- nomear a estrutura principal e descrever sua geometria;
+- indicar a posição e a escala aproximada da headline, imagem/objeto, apoio, elementos decorativos e assinatura;
+- definir grid, margens, alinhamentos, zonas seguras e relação entre os blocos;
+- desenhar quebras de linha e relações tipográficas, não apenas pedir "fonte elegante";
+- especificar como a fotografia, o 3D, o lettering e os grafismos se sobrepõem ou se integram;
+- indicar crops intencionais, sangrias, clear space do logo e o que precisa permanecer inteiro;
+- definir o caminho de produção quando o gerador não conseguir preservar texto, fonte ou geometria.
+
+Para referências, aplicar deconstruction: observar a imagem, registrar composição e texto visível (OCR quando disponível), separar padrões reutilizáveis de escolhas isoladas e traduzir princípios em uma peça original. Nunca copiar o template inteiro.
+
+**Gate:** uma descrição de objeto/cena + headline genérica + logo no rodapé não atende ao pedido de design gráfico profissional, salvo quando esse layout minimalista tiver sido escolhido deliberadamente e estiver bem executado.
 
 ## 5. Direção tipográfica
 

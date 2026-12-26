@@ -17,12 +17,31 @@ Transformar briefing, assunto e intenção visual em prompts de imagem completos
 - `layered-image-prompting/SKILL.md` — padrão universal e obrigatório para qualquer prompt de imagem.
 - `prompt-batch-output-standard/SKILL.md` + `prompt-batch-output-standard/MASTER-PROMPT.md` — envelope universal obrigatório para qualquer entrega em lote, multi-post, campanha, carrossel e Stories; manter divisor, cabeçalho reservado, DATA, SLUG e declaração de proporção exatamente como especificado.
 - `image-brief-and-routing/SKILL.md` e `visual-design/SKILL.md` — briefing, escolha do fluxo e direção visual.
+- `graphic-design-layout-systems/SKILL.md` — obrigatório para qualquer peça gráfica completa; consultar também `graphic-design-layout-systems/references/layout-archetypes.md` antes de definir a composição.
 - `visual-quality-review/SKILL.md` — revisão da imagem gerada antes de aprovar/entregar.
 - `typography-master/SKILL.md` quando houver copy, lettering ou texto integrado.
 - `social-first-art-direction/SKILL.md` e `upstream/social-media-skills/skills/image-prompt/SKILL.md` quando a peça for para redes sociais.
 - `upstream/social-media-skills/skills/carousel-writer/references/image-prompt-pack.md` quando o trabalho for um carrossel.
 - `advertising-creative/SKILL.md` quando o trabalho for anúncio ou campanha de performance.
 - Consultar referências atuais do modelo escolhido sem pressupor que um modelo é melhor em todos os casos.
+
+## Gate obrigatório de design gráfico — aplicar antes de qualquer entrega
+
+Quando a saída for uma peça gráfica completa, usar `graphic-design-layout-systems/SKILL.md` e sua referência de arquétipos. A leitura deve ser efetiva: abrir o conteúdo completo e consultar a documentação indicada; não marcar como aplicada uma skill apenas por conhecer seu nome.
+
+**Sequência sem atalhos:**
+1. Classificar a entrega e recuperar briefing, Brand Profile, copy e assets disponíveis.
+2. Ler as skills obrigatórias e as camadas condicionais pertinentes.
+3. Se houver referências, analisar as próprias imagens; fazer OCR quando possível e marcar explicitamente o que não foi verificável.
+4. Selecionar estrutura principal e mapear grid, posições, escalas, recortes, hierarquia, tipografia, logo e rodapé antes de redigir o prompt.
+5. Escolher produção nativa, híbrida ou editável conforme o controle tipográfico/gráfico necessário.
+6. Produzir prompts/arte e executar a revisão independente do Visual Critic.
+7. Só entregar depois dos gates aplicáveis. Se a imagem final não foi gerada, dizer que se trata de prompt/especificação, não de arte aprovada.
+
+**Proibição:** não entregar uma descrição de cena seguida apenas de "adicione a headline e o logo". O prompt/layout deve descrever a arquitetura da peça e a integração entre tipografia, imagem e grafismos. Não entregar resultado visual como aprovado sem abrir a renderização/export correspondente. Se a inspeção, o OCR ou a validação não estiverem disponíveis, registrar `NOT_VERIFIED`; não fingir que foram realizados.
+
+O checklist interno pode ser resumido na resposta, mas não pode ser ignorado nem substituído por uma declaração genérica de que a arte está profissional.
+
 
 ## Gates adicionais obrigatórios para campanhas sociais
 

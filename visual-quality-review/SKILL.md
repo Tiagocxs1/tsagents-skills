@@ -36,6 +36,23 @@ Aplicar depois da primeira versão e antes da entrega. Atuar como diretor de art
 
 Corrigir qualquer nota abaixo de 4 nos itens essenciais antes de entregar.
 
+## Gate específico — design gráfico profissional
+
+Quando a entrega for uma peça diagramada, aplicar `graphic-design-layout-systems/SKILL.md` e avaliar a arte como composição gráfica, além da qualidade do asset gerado.
+
+Verificar:
+- Estrutura de layout identificável e coerente com a mensagem.
+- Grid, margens, alinhamentos ópticos, balanço de massas, ritmo e espaço negativo.
+- Headline com personalidade, quebras intencionais, proporção e kerning revisados.
+- Relação entre display, serifada, sans-serif, lettering e texto de apoio.
+- Integração real de tipografia com fotografia, colagem, número, 3D, molduras e grafismos.
+- Crop e sangria intencionais; elementos importantes não cortados por acidente.
+- Rodapé, logo, clear space e elementos de assinatura consistentes.
+- Ornamentação, brilho, textura, sombras e reflexos com função e coerência.
+- Aparência de arte-final específica do briefing, sem layout genérico ou efeito acumulado.
+
+A nota de composição e tipografia deve considerar desenho e acabamento, não apenas ordem e legibilidade. Para layouts gráficos, notas abaixo de 4/5 em tipografia, composição, marca ou texto impedem aprovação. Se a imagem parece apenas uma cena bonita com um texto aplicado sem integração, registrar como falha de direção gráfica e solicitar recomposição — não tentar resolver apenas aumentando fonte ou trocando cores.
+
 ## 3. Bloqueadores
 Não entregar sem corrigir:
 - Texto cortado, ilegível, incorreto ou sobreposto.
