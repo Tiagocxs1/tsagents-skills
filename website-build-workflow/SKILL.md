@@ -371,6 +371,16 @@ Executar as ferramentas compatíveis com a stack:
 
 `visual-quality-review/SKILL.md` é obrigatório para revisão visual. Não aprovar apenas pela leitura do código nem pelo sucesso do build.
 
+**Subgate obrigatório — evidência visual realmente examinada (não apenas capturada):**
+- Abrir e inspecionar diretamente cada screenshot/renderização final com capacidade visual, como diretor de arte e revisor independente. Salvar uma captura não equivale a examiná-la.
+- Cobrir desktop e mobile; incluir tablet quando a composição mudar ou o público exigir. Para páginas longas, revisar a página inteira e as transições entre seções; para motion, inspecionar início/meio/fim, rolagem normal/rápida/inversa e `prefers-reduced-motion`.
+- Conferir imagem focal, crops, sobreposições, alinhamento, espaçamento, hierarquia, tipografia, contraste, estados, navegação, CTA, overflow, clipping e aparência real dos assets carregados.
+- Para saídas com texto visível, conferir o texto renderizado contra o copy deck/aprovação. Usar OCR como verificação auxiliar independente quando aplicável e disponível, e comparar com DOM/árvore de acessibilidade; OCR não substitui a inspeção visual nem prova legibilidade.
+- Se OCR ou outro método necessário não estiver disponível, registrar `NOT_VERIFIED` e usar uma fonte independente apropriada (por exemplo, DOM/árvore de acessibilidade e leitura visual). Nunca declarar OCR aprovado sem executá-lo.
+- Corrigir cada defeito confirmado, gerar novas capturas e repetir a inspeção. O gate só passa depois de revisar a versão exata do commit que será entregue/publicado.
+- Build, HTML, HTTP 200, imagens referenciadas, screenshot não aberto ou screenshot apenas armazenado não são evidência de aprovação visual.
+- Se a renderização não puder ser aberta/inspecionada por SSO, permissão ou limitação de ferramenta, manter visual QA como `NOT_VERIFIED`; não declarar entrega visual aprovada.
+
 **Gate 12:** todos os testes obrigatórios passam; falhas não resolvidas ficam documentadas como blockers ou riscos aceitos, nunca ocultadas.
 
 ### Etapa 13 — Revisão humana, aceite e checklist de lançamento
