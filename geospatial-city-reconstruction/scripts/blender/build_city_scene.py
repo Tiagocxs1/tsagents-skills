@@ -20,7 +20,14 @@ def coll(scene,name):
 def material(name,color):
  m=bpy.data.materials.get(name)
  if m is None:
-  m=bpy.data.materials.new(name);m.diffuse_color=(*color,1.0);m.roughness=0.85
+  m=bpy.data.materials.new(name)
+ m.diffuse_color=(*color,1.0)
+ m.roughness=0.85
+ m.use_nodes=True
+ bsdf=m.node_tree.nodes.get("Principled BSDF")
+ if bsdf:
+  bsdf.inputs["Base Color"].default_value=(*color,1.0)
+  bsdf.inputs["Roughness"].default_value=0.85
  return m
 
 def polys(g):
@@ -49,7 +56,7 @@ def buildings(features,c,limit):
     j=(i+1)%n;faces.append((base+i,base+j,base+n+j,base+n+i))
    count+=1
  if verts:
-  mesh=bpy.data.meshes.new("OSM Building Massing");mesh.from_pydata(verts,[],faces);mesh.materials.append(material("City Building",(0.55,0.60,0.66)));mesh.update()
+  mesh=bpy.data.meshes.new("OSM Building Massing");mesh.from_pydata(verts,[],faces);mesh.materials.append(material("City Building",(0.48,0.57,0.67)));mesh.update()
   obj=bpy.data.objects.new("OSM Buildings | estimated heights marked in manifest",mesh);c.objects.link(obj)
  return count,estimated
 
@@ -64,7 +71,7 @@ def roads(features,c,width):
    for point,xy in zip(s.points,line):point.co=(float(xy[0]),float(xy[1]),0.15,1)
    count+=1
  if count:
-  o=bpy.data.objects.new("OSM Road Network",curve);curve.materials.append(material("Road Asphalt",(0.09,0.10,0.12)));c.objects.link(o)
+  o=bpy.data.objects.new("OSM Road Network",curve);curve.materials.append(material("Road Asphalt",(0.055,0.075,0.10)));c.objects.link(o)
  return count
 
 def land(features,c,name,z,color):
@@ -73,7 +80,7 @@ def land(features,c,name,z,color):
   for poly in polys(f.get("geometry",{})):
    r=ring_of(poly)
    if len(r)<3:continue
-   base=len(verts);verts.extend([(float(p[0]),float(p[1]),z) for p in r]);faces.append(tuple(base+i for i in range(len(r))));count+=1
+   base=len(verts);verts.extend([(float(p[0]),float(p[1]),z) for p in r]);faces.append(tuple(base+i for i in range(len(r)));count+=1
  if verts:
   mesh=bpy.data.meshes.new(name+" Mesh");mesh.from_pydata(verts,[],faces);mesh.materials.append(material(name,color));mesh.update()
   o=bpy.data.objects.new(name,mesh);c.objects.link(o)
@@ -85,8 +92,8 @@ def main():
  b=coll(scene,"01 Buildings");r=coll(scene,"02 Roads");g=coll(scene,"03 Green");w=coll(scene,"04 Water")
  bc,be=buildings(layers.get("buildings",[]),b,a.building_limit)
  rc=roads(layers.get("roads",[]),r,a.road_width_m)
- gc=land(layers.get("green",[]),g,"Parks",-0.2,(0.10,0.25,0.16))
- wc=land(layers.get("water",[]),w,"Water",-0.35,(0.03,0.18,0.31))
+ gc=land(layers.get("green",[]),g,"Parks",-0.2,(0.075,0.22,0.16))
+ wc=land(layers.get("water",[]),w,"Water",-0.35,(0.025,0.15,0.27))
  # Fit the overview camera to the real imported map bounds instead of a hard-coded distance.
  def xy_points(value):
   if isinstance(value,(list,tuple)):
@@ -122,7 +129,7 @@ def main():
  # Eevee Next became the default engine family in Blender 4.2; retain Blender 4.0/4.1 compatibility.
  scene.render.engine="BLENDER_EEVEE_NEXT" if bpy.app.version >= (4,2,0) else "BLENDER_EEVEE"
  scene.render.resolution_x=1920;scene.render.resolution_y=1080;scene.render.resolution_percentage=50;scene.render.fps=24
- meta={"source_manifest":data.get("manifest",{}),"building_features":bc,"estimated_height_features":be,"road_lines":rc,"green_polygons":gc,"water_polygons":wc,"city_bounds_local_m":[min_x,min_y,max_x,max_y] if bounds else None,"overview_camera_distance_m":distance,"note":"Massing blockout, not photoreal; inspect and replace estimates."}
+ meta={"source_manifest":data.get("manifest",{}),"building_features":bc,"estimated_height_features":be,"road_lines":rc,"green_polygons":gc,"water_polygons":wc,"city_bounds_local_m":[min_x,min_y,max_x,max_y] if bounds else None,"overview_camera_distance_m":distance,"note":"OSM massing blockout, not a photoreal scan; estimated heights are marked in manifest."}
  scene["city_manifest_json"]=json.dumps(meta,ensure_ascii=False)
  out=Path(a.output).expanduser().resolve();out.parent.mkdir(parents=True,exist_ok=True);scene.render.filepath=str(out.with_suffix(".png"))
  bpy.ops.wm.save_as_mainfile(filepath=str(out));print(json.dumps(meta,ensure_ascii=False,indent=2))
