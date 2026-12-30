@@ -34,7 +34,7 @@ jobs:
       - name: Install Blender, FFmpeg and offscreen graphics
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends blender ffmpeg xvfb libgl1-mesa-dri libegl1-mesa0
+          sudo apt-get install -y --no-install-recommends blender ffmpeg xvfb libgl1-mesa-dri
           blender --version | head -5
           ffmpeg -version | head -2
 
