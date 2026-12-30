@@ -1,7 +1,7 @@
 {
   "title": "Florianópolis — illustrative downtown aerial route",
   "fps": 24,
-  "note": "Approximate creative placeholders; not a surveyed route, real drone clearance or flight authorization.",
+  "note": "Geographic waypoints are approximate creative placeholders, not a surveyed flight path or aviation authorization.",
   "waypoints": [
     {
       "frame": 1,

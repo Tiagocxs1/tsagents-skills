@@ -1,29 +1,47 @@
 ---
 name: audio-sound-design
-description: >
-  Sound design and audio production toolkit — SFX generation, TTS, STT, and audio processing.
-  Use when generating sound effects, synthesizing voice, transcribing audio, or searching sounds.
+description: Sound design and audio production for video, animation and interactive experiences. Covers SFX, TTS, STT, procedural audio and deterministic finishing.
 ---
 
 # Audio & Sound Design
 
-## Sound Effects (SFX)
-- **bfxr2** (`sfx-bfxr` MCP): 5 tools, SFX retro (laser, explosion, powerup, hit, jump, blip). Gratuito, MIT.
-- **Freesound** (`freesound` MCP): `search_sounds(query)`. API key: `fkNUFctbZQ6PtOg95UXY`. Instalado em `mcps/freesound-mcp-server/`. Gratuito.
+## Sound effects
 
-## Text-to-Speech (TTS)
-- **Kokoro-TTS** (`kokoro-tts` MCP, Node.js): 67 vozes, PT-BR (`pf_dora`/`pm_alex`/`pm_santa`). `text_to_speech(text,voice?,speed?)`. `npm i -g @ross_tchnologies/kokoro-tts-mcp-server`. Gratuito.
-- **Web Speech API** (browser): Francisca Neural, Antonio Neural (PT-BR nativo). `useSpeech()` hook. Gratuito.
-- **edge-tts** (Python): ~400 vozes, `pt-BR-Francisca`. Gratuito.
+- bfxr2 / sfx-bfxr MCP: retro UI/game effects when the visual style fits.
+- Freesound: use a configured MCP or API with FREESOUND_API_KEY supplied through local environment. Never put API keys in a skill, source file, public repo or log. Verify the specific asset license and attribution.
+- Blender/procedural audio: generate motion-linked sound from animation data for drone, vehicle, machinery and kinetic scenes.
+- Audacity and FFmpeg: free local tools for cleanup, edit, loudness and delivery.
 
-## Speech-to-Text
-- **faster-whisper**: CTranslate2, multilíngue, local. Gratuito.
+## Text to speech
 
-## Audio Processing
-- librosa (BPM/pitch), pydub (corte/mix), soundfile (I/O), torchaudio, soxr
-- FFmpeg: `C:\ffmpeg\bin\ffmpeg.exe`
+Prefer local/free options:
+- Kokoro TTS: verify installation and available PT-BR voices.
+- edge-tts: check current voice availability and terms.
+- Web Speech API: browser narration when voice quality/browser support are acceptable.
+- Connected providers only after model, cost and consent checks.
+
+## Speech to text
+
+- faster-whisper: local multilingual transcription; retain word timestamps where supported.
+- Connected transcription only when local compute is insufficient; record provider and settings.
+
+## Audio processing
+
+FFmpeg for trim/resample/channel layout/normalize/mix/mux/metadata. librosa for BPM/onset/pitch/rhythm. pydub, soundfile and soxr for waveform processing. Reaper, Ardour or Audacity for full editing/mixing.
+
+Resolve FFmpeg portably: command -v ffmpeg on Linux/macOS; where ffmpeg on Windows. Never hardcode machine-specific path.
 
 ## Workflows
-- **SFX**: Freesound search → bfxr2 gen → FFmpeg mix
-- **Narração**: Kokoro `pf_dora` → MP3 → FFmpeg sync video
-- **Transcrição**: faster-whisper → legendas SRT
+
+- SFX: inspect visual timing -> find licensed sound -> trim/shape -> sync to frame -> mix -> audition.
+- Narration: lock script -> record or local TTS -> word timing -> edit -> music/SFX -> loudness.
+- Motion-linked sound: export position/velocity/acceleration/throttle events from 3D -> derive pitch/pan/gain/Doppler -> add ambience.
+- Transcription: local faster-whisper -> validate names/numbers -> SRT/VTT -> captions.
+
+## Delivery QA
+
+Check integrated loudness, true peak, clipping, channel layout, sample rate, sync drift, dialogue intelligibility and fades. Listen to the complete final encode. A successful render job does not prove audio is correct.
+
+## Security notice
+
+A previous public revision of this skill contained a credential-like Freesound value. It is no longer present in the current file, but its value may remain in Git history and public clones. Rotate any active exposed key at its provider. Removing it from the current version does not revoke or erase it.

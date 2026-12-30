@@ -299,3 +299,16 @@ brand-motion: {
 3. **Mapa de animações:** o que se move, quando, como e por quê
 4. **Especificação técnica:** implementação, performance, fallbacks
 5. **Motion design tokens:** JSON/CSS custom properties exportáveis
+
+
+## Scope boundary
+
+Motion Systems owns reusable motion rules, interface transitions, cinematic UX and kinetic brand behavior. It does not own photoreal camera tracking, city reconstruction or multi-shot film continuity.
+
+- Camera paths/physical aerial movement: cinematic-3d-drone-film.
+- Map/globe/terrain experience: immersive-spatial-web.
+- Real footage + CG: hybrid-vfx-matchmove.
+- Character/prop continuity: character-continuity-multishot.
+- Procedural loops and sound: procedural-animation-sound.
+
+For web, protect native scroll, navigation, keyboard focus and reduced-motion. A cinematic sequence must never hide the page's essential content or CTA.

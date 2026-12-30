@@ -49,3 +49,12 @@ Produza 3D real, não uma imagem 2D simulando volume. O caminho padrão é geome
 - Blender MCP: `upstream/mcp-for-blender/` (MIT; fonte apenas, ainda exige instalação do Blender e addon).
 - Skill headless alternativo: `external/design-library/blender-headless/` (MIT; não instalar automaticamente).
 - Arquitetura procedural: `external/design-library/threejs-architecture-effects/` (MIT).
+
+
+## City-scale scenes and fast 3D engines
+
+For city flythroughs, start with geospatial-city-reconstruction: use OSM for footprints/roads, DEM for terrain, and COLMAP/photogrammetry/3DGS where measured geometry or captured appearance is required. Keep a local metric CRS and preserve the geographic transform.
+
+Rust3D is experimental, not a blanket Blender replacement. Read rust3d-agent-studio, run preflight and benchmark the exact shot. Blender remains default when its addon ecosystem, splat support or scene pipeline is required.
+
+For browser experiences route to immersive-spatial-web. A Cesium or Three.js scene is not an offline cinematic render, and web tiles need provider terms, LOD and attribution.
