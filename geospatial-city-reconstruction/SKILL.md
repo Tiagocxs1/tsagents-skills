@@ -47,7 +47,7 @@ Sources: https://www.openstreetmap.org/copyright ; https://osmnx.readthedocs.io/
 
 ## Collect licensed street-level references
 
-Do not automate screenshots, tile capture, bulk downloads or scraping of Google Street View/Google Maps/Earth imagery. Google Maps Platform prohibits pre-fetching, indexing, storing, redistributing or scraping its content outside the services; its derived-content rules also prohibit building 3D/terrain models from that imagery. Google Earth/Earth Studio is not licensed for commercial/promotional use, and Earth Studio exports require visible attribution. Use it only within the exact permitted use and attribution rules, never as an image-harvesting backend.
+Do not automate screenshots, tile capture, bulk downloads or scraping of Google Street View/Google Maps imagery. Google Maps Platform prohibits exporting, extracting or scraping content for use outside its services, including bulk downloads of Street View images; it also prohibits deriving 3D/terrain models from Maps content. Google Earth/Earth Studio has a different narrow film-use policy: properly attributed footage may be used in certain films, documentaries and non-promotional online videos, but not in promotional/commercial films or ads, and its output must not be captured with third-party tools to reconstruct 3D models. Therefore, do not treat Google products as a downloadable photogrammetry dataset. Use Earth Studio only as a finished, attributed shot when the project's purpose is permitted.
 
 For open, downloadable ground-level references, start with **KartaView**:
 - The public API supports geospatial photo searches and exposes image IDs, coordinates, headings, timestamps, sequences and processed-image URLs.
@@ -64,7 +64,18 @@ The collector samples ground targets from the GPS route, queries the nearby-phot
 
 **Mapillary** is another option: its help center states that contributed imagery is CC BY-SA and the service exposes a public API, but API access requires following current Meta/Mapillary API requirements. Do not commit access tokens or download bulk imagery without validating the current API terms and rate limits.
 
-For aerial context, the **Florianópolis municipal GeoPortal** documents municipal orthophoto layers, including 2015 and 2016 products at 1:1,000 scale, and access to municipal geospatial downloads. Start at https://geoportal.pmf.sc.gov.br/ and https://redeplanejamento.pmf.sc.gov.br/pt-BR/gestao-territorial/geoportal . The existence of a public layer does not itself grant reuse rights: check its metadata/license and obtain authorization for commercial or AI-derived use before downloading or publishing it. Ortho imagery is useful for roofs, blocks, coastline and alignment; ground imagery is needed for façades.
+For aerial context, use the **Florianópolis municipal GeoPortal** as the first source to audit. The municipal 2024 guide lists full and partial municipal orthophotos, satellite imagery, and sample aerial layers including 1938, 1977, 2012 (SDS) and 2016 (PMF); the 2012/2016 examples are identified at 1:1,000 scale. The 2025 municipal data instructions also point to a folder of aerial imagery and explain how to export vector layers from the map as DXF, Shapefile, GeoJSON, CSV or KML.
+
+- GeoPortal: https://geoportal.pmf.sc.gov.br/
+- Interactive map: https://geoportal.pmf.sc.gov.br/map
+- Municipal layer downloads: https://geoportal.pmf.sc.gov.br/downloads/camadas-em-sig-do-mapa
+- Aerial imagery folder referenced by the City's 2025 data instructions: https://drive.google.com/drive/folders/1xIld-4hSnRE-r42G75xj7Qy2ic7r2T78?usp=sharing
+- GeoPortal guide: https://strapi.redeplanejamento.pmf.sc.gov.br/uploads/Cartilha_Basica_Geo_Portal_maio2024_24bf73104e.pdf
+- Municipal geodata instructions (2025): https://strapi.redeplanejamento.pmf.sc.gov.br/uploads/Formulario_dados_SMPHDU_2025_b7cbfeced4.pdf
+
+**License gate:** a layer being visible or downloadable is not blanket permission to reuse it. Read the metadata and license of each orthophoto and file before downloading, editing, training, or publishing it. The 2025 instructions describe CC BY 4.0 for data shared through the formal data-request process; do not assume that this automatically applies to every file in the aerial-imagery folder. For commercial or AI-derived use, request written confirmation from the municipal geoinformation team when the file's license is unclear. The instructions list dgt.smpiu@pmf.sc.gov.br and indicadores.smpiu@pmf.sc.gov.br as contacts.
+
+Ortho imagery is useful for roofs, blocks, coastline, land-use context and alignment; ground-level references are needed for façades. Keep orthophoto imagery as a separately licensed texture/reference layer and maintain source date, resolution, bounds and attribution in the asset manifest.
 
 ## Prepare image references without falsifying detail
 
@@ -78,7 +89,8 @@ For AI video, build a compact, ordered reference set from verified imagery: aeri
 
 Sources:
 - Google Maps Platform content restrictions: https://developers.google.com/maps/documentation/streetview/policies
-- Google Earth Studio FAQ and attribution: https://www.google.com/earth/studio/faq/ and https://earth.google.com/studio/docs/attribution/
+- Google Earth Studio use restrictions: https://www.google.com/earth/studio/faq/ and https://about.google/brand-resource-center/products-and-services/geo-guidelines/
+- Google Earth Studio attribution: https://earth.google.com/studio/docs/attribution/
 - KartaView imagery API: https://kartaview.org/doc/photos
 - KartaView license: https://kartaview.org/terms
 - Mapillary CC BY-SA: https://help.mapillary.com/hc/en-us/articles/115001770409-CC-BY-SA-license-for-open-data
