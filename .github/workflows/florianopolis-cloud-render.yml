@@ -17,7 +17,7 @@ permissions:
 # A separate group lets the improved parallel render run while an older serial
 # render (started before this change) finishes or times out.
 concurrency:
-  group: floripa-map-to-drone-cloud-parallel
+  group: floripa-map-to-drone-cloud-${{ github.run_id }}
   cancel-in-progress: false
 
 jobs:
