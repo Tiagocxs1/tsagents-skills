@@ -82,8 +82,11 @@ def main():
     bsdf = nodes.get("Principled BSDF")
     if bsdf:
         bsdf.inputs["Base Color"].default_value = (0.86, 0.91, 0.95, 1.0)
-        bsdf.inputs["Emission Color"].default_value = (0.72, 0.84, 0.95, 1.0)
-        bsdf.inputs["Emission Strength"].default_value = 1.0
+        emission_input = "Emission Color" if "Emission Color" in bsdf.inputs else "Emission"
+        if emission_input in bsdf.inputs:
+            bsdf.inputs[emission_input].default_value = (0.72, 0.84, 0.95, 1.0)
+        if "Emission Strength" in bsdf.inputs:
+            bsdf.inputs["Emission Strength"].default_value = 1.0
         bsdf.inputs["Roughness"].default_value = 1.0
 
     make_camera_label(camera, "FLORIANÓPOLIS", "Title | Florianópolis",
