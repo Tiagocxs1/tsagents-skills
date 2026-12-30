@@ -11,6 +11,12 @@ stages:
     tool: OSMnx and GeoPandas
     output: city_data.json
     checks: [attribution, projected_utm_22s, local_origin, estimated_heights_marked]
+  - id: route_projection
+    tool: PyProj
+    script: geospatial-city-reconstruction/scripts/project_flight_path.py
+    input: geospatial-city-reconstruction/examples/floripa-route-gps.sample.json
+    output: flight_path_local.json
+    checks: [same_crs_as_city, same_local_origin, ordered_frames]
   - id: blockout
     tool: Blender background
     script: geospatial-city-reconstruction/scripts/blender/build_city_scene.py
