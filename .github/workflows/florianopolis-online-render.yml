@@ -1,10 +1,8 @@
-name: Florianópolis online 3D render (OpenStreetMap sample)
+name: Florianópolis online 3D render (legacy manual diagnostics)
 
+# The production route is now the parallel cloud workflow in florianopolis-cloud-render.yml.
+# Keep this older sample available for manual diagnostics only.
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/florianopolis-online-render.yml"
   workflow_dispatch:
 
 permissions:
