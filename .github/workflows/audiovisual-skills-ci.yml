@@ -65,3 +65,7 @@ jobs:
         run: python tools/validate_audiovisual_repo.py
       - name: Run sample tests
         run: python -m unittest discover -s geospatial-city-reconstruction/tests -v
+      - name: Run geospatial script tests
+        env:
+          PYTHONPATH: geospatial-city-reconstruction/scripts
+        run: python -m unittest discover -s geospatial-city-reconstruction/scripts/tests -v
