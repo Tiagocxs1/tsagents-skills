@@ -121,8 +121,9 @@ def normalize_photo(raw: dict) -> dict | None:
     except (TypeError, ValueError):
         height = None
 
-    sequence = _first(item, "sequenceId", "sequence_id")
-    contributor = _first(item, "username", "userName", "contributor", "user")
+    sequence_meta = item.get("sequence") if isinstance(item.get("sequence"), dict) else {}
+    sequence = _first(item, "sequenceId", "sequence_id") or _first(sequence_meta, "id")
+    contributor = _first(item, "username", "userName", "contributor", "userId") or _first(sequence_meta, "userId") or _first(item, "user")
     if isinstance(contributor, dict):
         contributor = _first(contributor, "username", "name", "id")
     contributor_label = str(contributor) if contributor is not None else "unknown contributor"
@@ -138,7 +139,8 @@ def normalize_photo(raw: dict) -> dict | None:
         "width": width,
         "height": height,
         "quality_level": _first(item, "qualityLevel", "quality_level"),
-        "quality_status": _first(item, "qualityStatus", "quality_status", "autoImgProcessingResult"),
+        "quality_status": _first(item, "autoImgProcessingResult", "quality_status", "qualityStatus"),
+        "platform_quality_status": _first(item, "qualityStatus"),
         "contributor": str(contributor) if contributor is not None else None,
         "image_url": image_url,
         "api_record_url": f"{API_BASE}/photo/{photo_id}",
