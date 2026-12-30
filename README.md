@@ -59,3 +59,29 @@ A exclusão de um arquivo da versão atual não apaga automaticamente suas vers�
 - [Graphic Design Layout Systems](./graphic-design-layout-systems/SKILL.md) — arquitetura de layouts profissionais, tipografia integrada, colagem, hierarquia, produção híbrida/editável e gates de aprovação gráfica.
 - [TS Photography Director](./ts-photography-director/SKILL.md) — direção fotográfica, composição, iluminação, câmera, fotografia espontânea, análise de referências e engenharia de prompts.
 - [Human Forge](./human-forge/SKILL.md) — plausibilidade humana, anatomia, expressão, pele, olhos, cabelo, comportamento e continuidade visual.
+
+
+## Audiovisual, 3D and spatial production
+
+### Direction and film production
+- [Cinematic 3D Drone Film](./cinematic-3d-drone-film/SKILL.md) — mapa → cidade 3D → voo FPV/drone, previs, câmera, som e render.
+- [Hybrid VFX Matchmove](./hybrid-vfx-matchmove/SKILL.md) — câmera rastreada, chroma, clean plate, composição e speed ramps.
+- [Character Continuity Multi-shot](./character-continuity-multishot/SKILL.md) — character bible, shot bible, referências e consistência de planos.
+- [Generative Animation Pipeline](./generative-animation-pipeline/SKILL.md) — storyboard, animatic, 2D→3D e interpolação generativa.
+- [Optical Illusion VFX](./optical-illusion-vfx/SKILL.md) — perspectiva forçada, miniaturas, truques práticos e loops.
+- [Narration-driven Motion Essay](./narration-driven-motion-essay/SKILL.md) — narração, imagens pesquisadas, pontilhismo, câmera 3D e legendas.
+- [Procedural Animation & Sound](./procedural-animation-sound/SKILL.md) — Geometry Nodes, loops rítmicos e áudio derivado do movimento.
+- [AI Film Production Governance](./ai-film-production-governance/SKILL.md) — ledger de assets, prompts/modelos, aprovações, custos e direitos.
+
+### Cidades, captura e web imersiva
+- [Geospatial City Reconstruction](./geospatial-city-reconstruction/SKILL.md) — OSM, DEM, COLMAP, LiDAR, fotogrametria e 3DGS.
+- [Spatial Video / 4DGS](./spatial-video-4dgs/SKILL.md) — captura volumétrica multicâmera, calibração, Blender rig e QA.
+- [Immersive Spatial Web](./immersive-spatial-web/SKILL.md) — CesiumJS, MapLibre, Three.js, LOD, performance e acessibilidade.
+- [Rust3D Agent Studio](./rust3d-agent-studio/SKILL.md) — MCP/CLI experimental e preflight Linux.
+
+### Agentes e execução
+- [TS Video Producer](./agents/ts-video-producer/AGENT.md) — diretor audiovisual e produtor técnico.
+- [TS Spatial Experience Director](./agents/ts-spatial-experience-director/AGENT.md) — direção de experiências 3D para sites.
+- [MCP registry](./mcps/README.md) — integrações MCP, condições de uso e segurança.
+- [Workflow recipes](./workflows/README.md) — sequências executáveis de vídeo, cidades e VFX.
+- [Vendored licensed source](./upstream/README.md) — skills, scripts, referências e MCPs realmente incluídos com suas licenças.
