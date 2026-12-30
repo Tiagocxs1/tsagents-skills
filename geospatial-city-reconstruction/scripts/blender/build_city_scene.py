@@ -12,7 +12,7 @@ from pathlib import Path
 import bpy
 from mathutils import Vector
 
-SCRIPT_DIR = str(Path(__file__).resolve().parent)
+SCRIPT_DIR = str(Path(__file__).resolve().parent.parent)
 if SCRIPT_DIR not in sys.path:
     sys.path.insert(0, SCRIPT_DIR)
 from terrain_grid import sample_height
