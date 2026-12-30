@@ -32,7 +32,7 @@ jobs:
       - name: Install Blender
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends blender
+          sudo apt-get install -y --no-install-recommends blender ffmpeg
           blender --background --python-expr "import bpy; print('BLENDER_VERSION=' + bpy.app.version_string)"
 
       - name: Install geospatial dependencies
@@ -41,10 +41,11 @@ jobs:
           set -euo pipefail
           python3 -m venv "$RUNNER_TEMP/floripa-venv"
           "$RUNNER_TEMP/floripa-venv/bin/python" -m pip install --upgrade pip wheel
-          "$RUNNER_TEMP/floripa-venv/bin/python" -m pip install "osmnx>=2.0,<3"
+          "$RUNNER_TEMP/floripa-venv/bin/python" -m pip install "osmnx>=2.0,<3" "rasterio>=1.4,<2"
+          PYTHONPATH=geospatial-city-reconstruction/scripts "$RUNNER_TEMP/floripa-venv/bin/python" -m unittest discover -s geospatial-city-reconstruction/scripts/tests -v
           "$RUNNER_TEMP/floripa-venv/bin/python" - <<'PY'
-          import geopandas, osmnx, pyproj, shapely
-          print("GIS_DEPENDENCIES_OK", osmnx.__version__, geopandas.__version__, shapely.__version__, pyproj.__version__)
+          import geopandas, osmnx, pyproj, rasterio, shapely
+          print("GIS_DEPENDENCIES_OK", osmnx.__version__, geopandas.__version__, shapely.__version__, pyproj.__version__, rasterio.__version__)
           PY
 
       - name: Download real Florianópolis OpenStreetMap data
@@ -58,6 +59,7 @@ jobs:
             --center-lat -27.595 \
             --center-lon -48.548 \
             --radius-m 2200 \
+            --include-copernicus-dem \
             --out "$SOURCE"
           "$VENV/bin/python" - "$SOURCE/city_data.json" <<'PY'
           import json, sys
@@ -68,6 +70,10 @@ jobs:
           print("OSM_FEATURE_COUNTS", json.dumps(counts, ensure_ascii=False))
           if counts.get("buildings", 0) < 100:
               raise SystemExit("OpenStreetMap returned too few buildings for a meaningful city render.")
+          terrain = data.get("terrain") or {}
+          if terrain.get("rows", 0) < 2 or terrain.get("cols", 0) < 2:
+              raise SystemExit("Copernicus terrain grid is missing or invalid.")
+          print("COPERNICUS_TERRAIN", terrain.get("source"), terrain.get("rows"), terrain.get("cols"), terrain.get("resolution_m"))
           PY
 
       - name: Project the GPS camera path into local metres
@@ -96,6 +102,7 @@ jobs:
             --width 1280 --height 720 --samples 16 --threads 4 --start-frame 1 --end-frame 480
           cp "$RUNNER_TEMP/floripa-source/manifest.json" "$OUT/osm-manifest.json"
           cp "$RUNNER_TEMP/floripa-source/floripa-route-local.json" "$OUT/floripa-route-local.json"
+          rm -f "$BLEND.blend1"
           test -s "$BLEND"
 
       - name: Upload prepared Blender scene and manifests
@@ -121,10 +128,10 @@ jobs:
       - name: Check out render tools
         uses: actions/checkout@v4
 
-      - name: Install Blender
+      - name: Install Blender and FFmpeg
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends blender
+          sudo apt-get install -y --no-install-recommends blender ffmpeg
 
       - name: Download prepared Blender scene
         uses: actions/download-artifact@v4
@@ -155,11 +162,24 @@ jobs:
           test "$COUNT" -eq 120
           echo "CHUNK_RENDERED frames=$FRAME_START-$FRAME_END count=$COUNT"
 
-      - name: Upload rendered frame chunk
+      - name: Encode this five-second chunk
+        shell: bash
+        run: |
+          set -euo pipefail
+          OUT="$GITHUB_WORKSPACE/output/florianopolis-cloud"
+          mkdir -p "$OUT/chunks"
+          ffmpeg -hide_banner -y -framerate 24 -start_number "$FRAME_START" \
+            -i "$OUT/frames/floripa_%04d.png" -frames:v 120 \
+            -c:v libx264 -preset veryfast -crf 18 -profile:v high \
+            -pix_fmt yuv420p -an "$OUT/chunks/floripa-chunk-${{ matrix.chunk }}.mp4"
+          test -s "$OUT/chunks/floripa-chunk-${{ matrix.chunk }}.mp4"
+          echo "CHUNK_VIDEO_READY chunk=${{ matrix.chunk }} frames=$FRAME_START-$FRAME_END"
+
+      - name: Upload compressed video chunk only
         uses: actions/upload-artifact@v4
         with:
-          name: floripa-frames-${{ matrix.chunk }}
-          path: output/florianopolis-cloud/frames/floripa_*.png
+          name: floripa-video-chunk-${{ matrix.chunk }}
+          path: output/florianopolis-cloud/chunks/floripa-chunk-${{ matrix.chunk }}.mp4
           if-no-files-found: error
           retention-days: 3
           compression-level: 0
@@ -183,29 +203,27 @@ jobs:
           name: floripa-scene
           path: output/florianopolis-cloud
 
-      - name: Merge all four rendered frame chunks
+      - name: Download four compressed video chunks
         uses: actions/download-artifact@v4
         with:
-          pattern: floripa-frames-*
-          path: output/florianopolis-cloud/frames
+          pattern: floripa-video-chunk-*
+          path: output/florianopolis-cloud/chunks
           merge-multiple: true
 
-      - name: Validate frame sequence and encode MP4
+      - name: Concatenate, validate and prepare final MP4
         shell: bash
         run: |
           set -euo pipefail
           OUT="$GITHUB_WORKSPACE/output/florianopolis-cloud"
-          COUNT=$(find "$OUT/frames" -maxdepth 1 -type f -name 'floripa_*.png' | wc -l)
-          test "$COUNT" -eq 480
-          for FRAME in $(seq 1 480); do
-            FILE=$(printf "$OUT/frames/floripa_%04d.png" "$FRAME")
+          LIST="$OUT/chunks/concat-list.txt"
+          : > "$LIST"
+          for CHUNK in 0 1 2 3; do
+            FILE="$OUT/chunks/floripa-chunk-$CHUNK.mp4"
             test -s "$FILE"
+            printf "file '%s'\n" "$FILE" >> "$LIST"
           done
-          ffmpeg -hide_banner -y -framerate 24 -start_number 1 \
-            -i "$OUT/frames/floripa_%04d.png" \
-            -frames:v 480 -c:v libx264 -preset veryfast -crf 18 \
-            -profile:v high -pix_fmt yuv420p -movflags +faststart \
-            "$OUT/florianopolis-map-to-drone.mp4"
+          ffmpeg -hide_banner -y -f concat -safe 0 -i "$LIST" \
+            -c copy -movflags +faststart "$OUT/florianopolis-map-to-drone.mp4"
           ffmpeg -hide_banner -y -ss 10 -i "$OUT/florianopolis-map-to-drone.mp4" \
             -frames:v 1 -q:v 2 "$OUT/preview.jpg"
           ffprobe -v error -count_frames -select_streams v:0 \
@@ -214,12 +232,19 @@ jobs:
             "$OUT/florianopolis-map-to-drone.mp4" > "$OUT/video-metadata.json"
           test -s "$OUT/florianopolis-map-to-drone.mp4"
           cat "$OUT/video-metadata.json"
+          rm -rf "$OUT/chunks" "$OUT/frames"
 
-      - name: Upload MP4, preview, Blender project and manifests
+      - name: Upload compact MP4, preview, Blender project and manifests
         uses: actions/upload-artifact@v4
         with:
           name: florianopolis-map-to-drone
-          path: output/florianopolis-cloud/
+          path: |
+            output/florianopolis-cloud/florianopolis-map-to-drone.mp4
+            output/florianopolis-cloud/preview.jpg
+            output/florianopolis-cloud/video-metadata.json
+            output/florianopolis-cloud/florianopolis-city.blend
+            output/florianopolis-cloud/osm-manifest.json
+            output/florianopolis-cloud/floripa-route-local.json
           if-no-files-found: error
           retention-days: 14
           compression-level: 1
