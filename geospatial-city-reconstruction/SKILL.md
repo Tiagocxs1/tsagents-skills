@@ -98,3 +98,10 @@ Sources:
 - COLMAP capture guidance: https://colmap.github.io/tutorial
 - Real-ESRGAN: https://github.com/xinntao/Real-ESRGAN
 - Real-ESRGAN NCNN/Vulkan: https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan
+
+## Run the zero-cost 3D Gaussian Splatting workflow
+
+For a reproducible GPU-backed appearance reconstruction, follow [KAGGLE-3DGS.md](KAGGLE-3DGS.md) and run [the Florianópolis Kaggle notebook](notebooks/florianopolis-kaggle-splatfacto.ipynb). It uses COLMAP + Nerfstudio Splatfacto on Kaggle's free GPU quota, preserves KartaView CC BY-SA attribution, and stops if a single coherent sequence with at least 12 downloaded images is unavailable.
+
+The notebook produces a Gaussian Splat `.ply`, Nerfstudio configuration/checkpoints, COLMAP transforms, source images and provenance. This is an intermediate reconstruction asset, not the final georeferenced Blender scene or cinematic MP4. Align it to the OSM/DEM local coordinate frame and validate the camera path before claiming a photorealistic city flythrough.
+
