@@ -1,0 +1,179 @@
+name: Florianópolis online 3D render (OpenStreetMap sample)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/florianopolis-online-render.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: florianopolis-online-city-render
+  cancel-in-progress: false
+
+jobs:
+  render-city:
+    name: Build and render Florianópolis on cloud CPU
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      PYTHONUNBUFFERED: "1"
+      BLENDER_USER_CONFIG: /tmp/blender-user-config
+      BLENDER_USER_SCRIPTS: /tmp/blender-user-scripts
+    steps:
+      - name: Checkout public skills and renderer
+        uses: actions/checkout@v4
+        with:
+          repository: Tiagocxs1/tsagents-skills
+          path: tsagents-skills
+
+      - name: Install Blender and video tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends blender ffmpeg
+          blender --version | head -3
+          ffmpeg -version | head -1
+          lscpu | grep -E '^CPU\(s\):|Model name' | head -2
+          free -h
+
+      - name: Install geospatial Python stack
+        run: |
+          python3 -m venv .venv
+          . .venv/bin/activate
+          python -m pip install --upgrade pip
+          python -m pip install "osmnx>=2,<3" "geopandas>=1" "shapely>=2" "pyproj>=3.6"
+
+      - name: Download real Florianópolis urban geometry
+        run: |
+          . .venv/bin/activate
+          python tsagents-skills/geospatial-city-reconstruction/scripts/fetch_city_data.py \
+            --center-lat -27.595 --center-lon -48.548 \
+            --radius-m 2200 --out "$RUNNER_TEMP/floripa-city"
+
+      - name: Validate OpenStreetMap coverage
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          p = Path(os.environ["RUNNER_TEMP"]) / "floripa-city" / "city_data.json"
+          data = json.loads(p.read_text(encoding="utf-8"))
+          counts = {k: len(v) for k, v in data["layers"].items()}
+          print("OSM feature counts:", counts)
+          if counts.get("buildings", 0) < 100:
+              raise SystemExit("Not enough building footprints to create a meaningful city scene.")
+          if counts.get("roads", 0) < 100:
+              raise SystemExit("Not enough road geometry to create a meaningful city scene.")
+          print("OSM attribution:", data["manifest"]["attribution"])
+          PY
+
+      - name: Prepare a 10-second cinematic camera route
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          src = Path("tsagents-skills/geospatial-city-reconstruction/examples/floripa-route-gps.sample.json")
+          dst = Path(os.environ["RUNNER_TEMP"]) / "floripa-city" / "route-10s.json"
+          route = json.loads(src.read_text(encoding="utf-8"))
+          original_end = int(route["waypoints"][-1]["frame"])
+          target_end = 240
+          last = 0
+          for item in route["waypoints"]:
+              frame = round(1 + (int(item["frame"]) - 1) * (target_end - 1) / (original_end - 1))
+              frame = max(last + 1, frame)
+              item["frame"] = frame
+              last = frame
+          route["fps"] = 24
+          route["note"] = (route.get("note", "") + " Rendered as a 10-second illustrative camera previs. "
+                           "Not a surveyed, collision-checked or authorized flight path.")
+          dst.write_text(json.dumps(route, ensure_ascii=False, indent=2), encoding="utf-8")
+          print(f"Route frames: {[p['frame'] for p in route['waypoints']]}")
+          PY
+
+      - name: Project GPS camera path into local metric coordinates
+        run: |
+          . .venv/bin/activate
+          python tsagents-skills/geospatial-city-reconstruction/scripts/project_flight_path.py \
+            --manifest "$RUNNER_TEMP/floripa-city/manifest.json" \
+            --route "$RUNNER_TEMP/floripa-city/route-10s.json" \
+            --out "$RUNNER_TEMP/floripa-city/flight-path-local.json"
+
+      - name: Build the 3D city blockout
+        run: |
+          blender -b --threads 4 \
+            --python tsagents-skills/geospatial-city-reconstruction/scripts/blender/build_city_scene.py -- \
+            --input "$RUNNER_TEMP/floripa-city/city_data.json" \
+            --output "$RUNNER_TEMP/floripa-city/florianopolis-blockout.blend" \
+            --building-limit 12000
+
+      - name: Animate the camera along the geographic route
+        run: |
+          blender -b "$RUNNER_TEMP/floripa-city/florianopolis-blockout.blend" --threads 4 \
+            --python tsagents-skills/cinematic-3d-drone-film/scripts/keyframe_drone_camera.py -- \
+            --path "$RUNNER_TEMP/floripa-city/flight-path-local.json" --fps 24
+
+      - name: Render 10-second 720p MP4 on cloud CPU
+        run: |
+          mkdir -p output
+          blender -b "$RUNNER_TEMP/floripa-city/florianopolis-blockout.blend" --threads 4 \
+            --python tsagents-skills/geospatial-city-reconstruction/scripts/blender/configure_cinematic_render.py -- \
+            --output "$GITHUB_WORKSPACE/output/florianopolis-3d-aerial-reveal.mp4" \
+            --width 1280 --height 720 --samples 3
+          test -s output/florianopolis-3d-aerial-reveal.mp4
+          ffmpeg -y -ss 5 -i output/florianopolis-3d-aerial-reveal.mp4 \
+            -frames:v 1 -q:v 2 output/florianopolis-3d-aerial-reveal-poster.jpg
+          ffprobe -v error -show_entries format=duration,size \
+            -show_entries stream=codec_name,width,height,r_frame_rate \
+            -of json output/florianopolis-3d-aerial-reveal.mp4 | tee output/video-inspection.json
+
+      - name: Write source and production manifest
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          temp = Path(os.environ["RUNNER_TEMP"]) / "floripa-city"
+          city = json.loads((temp / "manifest.json").read_text(encoding="utf-8"))
+          inspection = json.loads(Path("output/video-inspection.json").read_text(encoding="utf-8"))
+          city_data = json.loads((temp / "city_data.json").read_text(encoding="utf-8"))
+          report = {
+            "title": "Florianópolis | cinematic urban 3D reveal",
+            "render": "Blender Cycles CPU on GitHub-hosted Ubuntu 24.04",
+            "resolution": "1280x720",
+            "duration_target_seconds": 10,
+            "fps": 24,
+            "source": "OpenStreetMap",
+            "attribution": city["attribution"],
+            "license": city["license"],
+            "retrieved_at_utc": city["retrieved_at_utc"],
+            "radius_m": city["radius_m"],
+            "feature_counts": {
+              "buildings": len(city_data["layers"]["buildings"]),
+              "roads": len(city_data["layers"]["roads"]),
+              "green": len(city_data["layers"]["green"]),
+              "water": len(city_data["layers"]["water"])
+            },
+            "actual_media_probe": inspection,
+            "limitations": [
+              "Urban geometry is an OpenStreetMap footprint extrusion, not photogrammetry or a photorealistic scan.",
+              "Building heights are estimated where OSM height or building:levels data is missing.",
+              "The sample camera path is illustrative, not a surveyed or flight-authorized route."
+            ]
+          }
+          Path("output/production-manifest.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
+          PY
+          ls -lh output
+
+      - name: Upload private render deliverables
+        uses: actions/upload-artifact@v4
+        with:
+          name: florianopolis-3d-aerial-reveal
+          path: |
+            output/florianopolis-3d-aerial-reveal.mp4
+            output/florianopolis-3d-aerial-reveal-poster.jpg
+            output/production-manifest.json
+            output/video-inspection.json
+            output/florianopolis-3d-aerial-reveal.blend
+          if-no-files-found: error
+          retention-days: 1
