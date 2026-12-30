@@ -23,3 +23,7 @@ Brabo Space paid course files and proprietary skills were not copied; public des
 - 3DGS/capture data can be large; keep project outputs and source media in private workspaces.
 
 Refresh by checking the license, pinning upstream commit, reviewing diffs/security, running source-specific tests and retaining every notice.
+
+
+## Additional license review
+The current ahujasid/mcp-for-blender 2.7.x distribution was inspected but not copied: releases from v2.4.0 onward are GPL-3.0-or-later; the separate MIT notice only covers versions through v2.3.4. Its current package also includes opt-in telemetry/premium integrations and an installer that edits local configuration, so it is not bundled or auto-installed here.
