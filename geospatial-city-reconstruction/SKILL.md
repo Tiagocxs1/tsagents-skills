@@ -20,6 +20,14 @@ Then:
 
 The dataset must record OSM attribution, retrieval date, CRS, local origin and whether building height is estimated.
 
+### Project a GPS camera route into the city coordinates
+
+Create a route whose camera position and target each contain latitude, longitude and altitude in metres. Convert it into the same projected CRS and local origin as the city data:
+
+    python geospatial-city-reconstruction/scripts/project_flight_path.py --manifest ./city-data/florianopolis-centro/manifest.json --route ./geospatial-city-reconstruction/examples/floripa-route-gps.sample.json --out ./city-data/florianopolis-centro/flight-path-local.json
+
+Use the output with cinematic-3d-drone-film/scripts/keyframe_drone_camera.py. The sample GPS values are approximate creative placeholders, not a surveyed flight or permission to operate a drone. Check terrain/building clearance, altitude and airspace separately before rendering or any real flight.
+
 ## Improve fidelity
 Replace fallback heights with verified municipal data/measurements. Add DEM terrain. Add photogrammetry/LiDAR/COLMAP near approach zones. Use 3DGS for captured appearance and proxy geometry for occlusion/shadows. Compare photo, splat and mesh from identical camera poses. Correct scale, registration and vertical drift before shading.
 
