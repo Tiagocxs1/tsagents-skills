@@ -220,7 +220,7 @@ jobs:
           for CHUNK in 0 1 2 3; do
             FILE="$OUT/chunks/floripa-chunk-$CHUNK.mp4"
             test -s "$FILE"
-            printf "file '%s'\\n" "$FILE" >> "$LIST"
+            printf "file '%s'\n" "$FILE" >> "$LIST"
           done
           ffmpeg -hide_banner -y -f concat -safe 0 -i "$LIST" \
             -c copy -movflags +faststart "$OUT/florianopolis-map-to-drone.mp4"
