@@ -135,8 +135,11 @@ def main():
 
     scene.render.engine = "CYCLES"
     scene.cycles.device = "CPU"
-    scene.cycles.samples = args.samples
-    scene.cycles.use_denoising = True
+    # Ubuntu-packaged Blender may be built without OpenImageDenoiser (OIDN).
+    # Keep the render portable across cloud CPU runners and compensate with more samples.
+    scene.cycles.samples = max(args.samples, 16)
+    scene.cycles.use_denoising = False
+    scene.cycles.use_preview_denoising = False
     scene.render.threads_mode = "FIXED"
     scene.render.threads = args.threads
     scene.render.resolution_x = args.width
@@ -173,7 +176,8 @@ def main():
         f"device={scene.cycles.device}",
         f"frames={scene.frame_start}-{scene.frame_end}",
         f"resolution={args.width}x{args.height}",
-        f"samples={args.samples}",
+        f"samples={scene.cycles.samples}",
+        "denoising=off (portable CPU build)",
         f"output={output_prefix}",
     )
 
