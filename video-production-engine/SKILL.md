@@ -100,3 +100,24 @@ O inventário não é uma conexão ao vivo. Só considerar um executor disponív
 
 
 ComfyUI remoto no painel TS: o Agent pode consultar video_comfyui_status para verificar endpoint HTTPS autenticado e VRAM reportada. Esse health check é somente leitura; não submete workflows. A submissão exige templates allowlisted, verificação de input/output, autenticação e confirmação humana.
+
+
+## Advanced audiovisual routing
+
+- 3D city/FPV/aerial camera: cinematic-3d-drone-film.
+- OSM, DEM, COLMAP, LiDAR, photogrammetry or 3DGS: geospatial-city-reconstruction.
+- Globe/map/immersive website: immersive-spatial-web.
+- Real plate + CG, matchmove or chroma: hybrid-vfx-matchmove.
+- Recurring cast and multi-shot identity: character-continuity-multishot.
+- Narration-led illustration: narration-driven-motion-essay.
+- 4D volumetric capture: spatial-video-4dgs.
+- Procedural loops and sound derived from motion: procedural-animation-sound.
+- Practical illusion and seamless loop: optical-illusion-vfx.
+- Production ledger/cost/rights: ai-film-production-governance.
+- Experimental Rust3D engine: rust3d-agent-studio.
+
+### Previs gate
+When camera route, staging, blocking, occlusion or timing must be exact, build free 3D previs before paid video generation. Review actual camera output, not just a viewport. Treat geometry/camera as motion reference, image references as appearance/identity, and script/shot list as action. Never claim a video model preserves the camera path without inspecting the output.
+
+### Geographic reuse
+A city dataset can feed a rendered film and a web experience, but the delivery differs. Video requires camera path, render QA, sound and edit. Web requires streamed tiles/GLB, LOD, mobile quality tier, semantic HTML, reduced-motion and fallback. Never place a full city mesh in the first-paint critical path.

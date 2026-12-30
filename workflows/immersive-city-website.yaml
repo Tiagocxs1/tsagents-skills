@@ -1,0 +1,19 @@
+id: immersive-city-website
+version: 1
+purpose: Deliver a performant accessible map-to-3D city intro for a website.
+stages:
+  - id: data
+    skill: geospatial-city-reconstruction
+    outputs: [city_geojson, elevation_source, source_license_ledger]
+  - id: experience_design
+    skill: immersive-spatial-web
+    outputs: [map_state, city_reveal, camera_path, interaction_story]
+  - id: implementation
+    engine: CesiumJS-or-MapLibre-or-ThreeJS
+    tasks: [tiles_or_glb, lod, texture_compression, camera_spline, semantic_hotspots, route_chapters]
+  - id: accessibility
+    tasks: [semantic_html, keyboard, touch, reduced_motion, pause_skip, static_fallback]
+  - id: performance
+    tasks: [lazy_load, pixel_ratio_cap, offscreen_pause, gpu_dispose, mobile_quality_tier]
+  - id: production_qa
+    tasks: [slow_network, webgl_disabled, tile_attribution, console, mobile_gpu, production_domain]

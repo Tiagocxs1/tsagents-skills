@@ -1,0 +1,44 @@
+id: florianopolis-map-to-drone
+version: 1
+priority: video
+purpose: Convert a bounded Florianopolis map into metric city blockout and authored cinematic flight.
+inputs:
+  center: {latitude: -27.595, longitude: -48.548, radius_m: 4500}
+  delivery: {aspect_ratio: "16:9", fps: 24, resolution: "1920x1080"}
+stages:
+  - id: map
+    skill: geospatial-city-reconstruction
+    tool: OSMnx and GeoPandas
+    output: city_data.json
+    checks: [attribution, projected_utm_22s, local_origin, estimated_heights_marked]
+  - id: route_projection
+    tool: PyProj
+    script: geospatial-city-reconstruction/scripts/project_flight_path.py
+    input: geospatial-city-reconstruction/examples/floripa-route-gps.sample.json
+    output: flight_path_local.json
+    checks: [same_crs_as_city, same_local_origin, ordered_frames]
+  - id: blockout
+    tool: Blender background
+    script: geospatial-city-reconstruction/scripts/blender/build_city_scene.py
+    output: city_blockout.blend
+    checks: [feature_counts, estimated_height_count, camera_created, scene_saved]
+  - id: camera_previs
+    skill: cinematic-3d-drone-film
+    tool: Blender or Three.js animatic
+    output: previs_contact_sheet
+    checks: [lens, terrain_clearance, building_clearance, speed, acceleration, jerk, framing]
+  - id: lookdev
+    tool: Blender
+    tasks: [terrain, sky, sun, haze, facade_variation, windows, vegetation, roads, lod]
+    checks: [six_test_stills, lighting_continuity]
+  - id: flight_sound
+    skill: cinematic-3d-drone-film
+    tasks: [flight_attitude, gimbal, camera_motion, motion_linked_sfx, ambience, mix]
+    checks: [camera_review, audio_rights, full_mix_audition]
+  - id: render
+    tool: verified_local_renderer
+    tasks: [image_sequence, resume_failed_frames, encode_mp4]
+    checks: [all_frames, dimensions, black_frames, single_frame_pops, flicker, final_playback]
+  - id: delivery
+    outputs: [editable_scene, camera_path, asset_ledger, render_settings, mp4_master]
+    checks: [source_preserved, no_client_data_in_public_skills_repo]

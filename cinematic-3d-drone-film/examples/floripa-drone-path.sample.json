@@ -1,0 +1,110 @@
+{
+  "title": "Florianópolis — map to downtown aerial reveal",
+  "units": "local metres; adjust to GIS export origin",
+  "fps": 24,
+  "waypoints": [
+    {
+      "frame": 1,
+      "position_m": [
+        0,
+        -100,
+        6500
+      ],
+      "target_m": [
+        0,
+        0,
+        0
+      ],
+      "intent": "regional map reveal"
+    },
+    {
+      "frame": 72,
+      "position_m": [
+        -500,
+        -250,
+        2600
+      ],
+      "target_m": [
+        0,
+        0,
+        0
+      ],
+      "intent": "tilt and descend"
+    },
+    {
+      "frame": 144,
+      "position_m": [
+        -900,
+        -700,
+        850
+      ],
+      "target_m": [
+        -150,
+        0,
+        20
+      ],
+      "intent": "approach district"
+    },
+    {
+      "frame": 216,
+      "position_m": [
+        -650,
+        -350,
+        260
+      ],
+      "target_m": [
+        100,
+        100,
+        15
+      ],
+      "intent": "transition to drone perspective"
+    },
+    {
+      "frame": 312,
+      "position_m": [
+        100,
+        150,
+        95
+      ],
+      "target_m": [
+        500,
+        450,
+        24
+      ],
+      "intent": "low pass; validate clearance"
+    },
+    {
+      "frame": 408,
+      "position_m": [
+        650,
+        520,
+        180
+      ],
+      "target_m": [
+        950,
+        750,
+        30
+      ],
+      "intent": "climb and reveal bay"
+    },
+    {
+      "frame": 480,
+      "position_m": [
+        1000,
+        900,
+        750
+      ],
+      "target_m": [
+        1200,
+        1100,
+        0
+      ],
+      "intent": "closing aerial pull-back"
+    }
+  ],
+  "review_notes": [
+    "Synthetic local-coordinate example, not surveyed route.",
+    "Re-centre to GIS origin.",
+    "Validate terrain/building clearance before render."
+  ]
+}
