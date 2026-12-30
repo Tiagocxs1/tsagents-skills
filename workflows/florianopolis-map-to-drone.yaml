@@ -1,16 +1,53 @@
 id: florianopolis-map-to-drone
-version: 1
+version: 2
 priority: video
-purpose: Convert a bounded Florianopolis map into metric city blockout and authored cinematic flight.
+purpose: Build a geographically grounded Florianopolis city scene and cinematic aerial flight with free-first remote processing.
 inputs:
   center: {latitude: -27.595, longitude: -48.548, radius_m: 4500}
   delivery: {aspect_ratio: "16:9", fps: 24, resolution: "1920x1080"}
+  budget: {currency: "USD", maximum: 0}
+  compute:
+    primary: "Kaggle Notebooks GPU T4x2 when free quota is available"
+    secondary: "CPU preprocessing; Hugging Face ZeroGPU only for tiny previews"
+    prohibited: ["paid GPU jobs", "paid APIs", "credit-consuming workflows", "automatic overage"]
 stages:
+  - id: source_rights_audit
+    skill: geospatial-city-reconstruction
+    output: source_manifest.json
+    sources:
+      - "OpenStreetMap / ODbL"
+      - "Florianopolis municipal GeoPortal / per-layer license verification"
+      - "KartaView or Mapillary / attribution and CC BY-SA obligations"
+    checks:
+      - source_url_and_retrieval_date
+      - geographic_bounds_and_capture_date
+      - individual_license_and_attribution
+      - written_permission_if_terms_are_unclear
+      - no_google_maps_or_street_view_scraping
+      - no_google_earth_output_used_for_3d_reconstruction
   - id: map
     skill: geospatial-city-reconstruction
-    tool: OSMnx and GeoPandas
+    tool: OSMnx, GeoPandas, Shapely, PyProj, optional Copernicus GLO-30 DSM
     output: city_data.json
-    checks: [attribution, projected_utm_22s, local_origin, estimated_heights_marked]
+    checks: [attribution, projected_utm_22s, local_origin, estimated_heights_marked, dsm_limitations_marked]
+  - id: imagery_reference_catalog
+    skill: geospatial-city-reconstruction
+    tool: "KartaView public API / Mapillary API / individually licensed municipal orthophotos"
+    output: imagery-manifest.json
+    checks:
+      - metadata_first
+      - contributor_and_source_preserved
+      - image_license_checked_per_asset
+      - capture_date_heading_and_coordinates_recorded
+      - unrelated_sequences_kept_as_visual_references_only
+      - sufficient_overlap_required_for_photogrammetry
+  - id: capture_reconstruction
+    optional: true
+    tool: "COLMAP + Nerfstudio Splatfacto"
+    input: "one coherent, overlapping capture sequence only"
+    output: gaussian_splat.ply
+    skip_when: "Only disconnected public street photos or orthophotos are available"
+    checks: [camera_poses,_overlap,scale,registration,gaussian_artifacts]
   - id: route_projection
     tool: PyProj
     script: geospatial-city-reconstruction/scripts/project_flight_path.py
@@ -22,6 +59,16 @@ stages:
     script: geospatial-city-reconstruction/scripts/blender/build_city_scene.py
     output: city_blockout.blend
     checks: [feature_counts, estimated_height_count, camera_created, scene_saved]
+  - id: remote_gpu_preflight
+    tool: Kaggle Notebooks GPU T4x2
+    tasks: [confirm_gpu_count, verify_torch_cuda, verify_disk_and_quota, install_pinned_dependencies, short_smoke_test]
+    checks:
+      - zero_cost_confirmed
+      - session_limit_12_hours
+      - each_gpu_memory_checked_separately
+      - checkpoints_saved_to_kaggle_working
+      - results_exported_before_session_expiry
+    fallback: "CPU preparation and reduced preview; do not switch to a paid GPU job"
   - id: camera_previs
     skill: cinematic-3d-drone-film
     tool: Blender or Three.js animatic
@@ -36,9 +83,9 @@ stages:
     tasks: [flight_attitude, gimbal, camera_motion, motion_linked_sfx, ambience, mix]
     checks: [camera_review, audio_rights, full_mix_audition]
   - id: render
-    tool: verified_local_renderer
+    tool: verified_remote_or_local_renderer
     tasks: [image_sequence, resume_failed_frames, encode_mp4]
     checks: [all_frames, dimensions, black_frames, single_frame_pops, flicker, final_playback]
   - id: delivery
     outputs: [editable_scene, camera_path, asset_ledger, render_settings, mp4_master]
-    checks: [source_preserved, no_client_data_in_public_skills_repo]
+    checks: [source_preserved, source_licenses_recorded, no_client_data_in_public_skills_repo]
