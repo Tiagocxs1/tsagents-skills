@@ -113,7 +113,7 @@ class CollectionTests(unittest.TestCase):
                  patch("collect_kartaview_imagery.download_image", return_value=1234):
                 manifest = collect(
                     route_path, root / "out", spacing_m=1000, max_photos=10,
-                    max_per_sequence=4, min_width=640, delay_seconds=0,
+                    max_per_sequence=4, min_width=640, delay_seconds=36.1,
                 )
             saved = json.loads((root / "out" / "imagery-manifest.json").read_text())
             self.assertEqual(manifest["summary"]["selected"], 1)
