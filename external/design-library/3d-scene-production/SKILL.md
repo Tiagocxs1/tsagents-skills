@@ -46,7 +46,7 @@ Produza 3D real, não uma imagem 2D simulando volume. O caminho padrão é geome
 ## Fontes técnicas locais
 - Core Three.js r186: `upstream/threejs-skills/skills/` (MIT).
 - Técnicas WebGPU/TSL avançadas baseadas em Three.js r185: `external/design-library/threejs-advanced/` (ISC; confira compatibilidade antes de copiar API).
-- Blender MCP: `upstream/mcp-for-blender/` (MIT; fonte apenas, ainda exige instalação do Blender e addon).
+- Blender MCP adapter: `external/design-library/blender-mcp/SKILL.md` (instructions only; no current MCP source bundled). The upstream mcp-for-blender 2.7.x is GPL-3.0-or-later; its MIT notice only covers versions through 2.3.4. Review license, telemetry and premium-service terms before any commercial installation.
 - Skill headless alternativo: `external/design-library/blender-headless/` (MIT; não instalar automaticamente).
 - Arquitetura procedural: `external/design-library/threejs-architecture-effects/` (MIT).
 
