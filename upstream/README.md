@@ -1,35 +1,25 @@
-# Upstream sources
+# Vendored audiovisual skills, MCPs and workflows
 
-This directory contains Git submodules pointing to the original upstream projects. Do not edit files inside these submodules as part of TS Digitais adaptations.
+The upstream directories contain actual public source files redistributed under their stated licenses. Source packages retain upstream notices.
 
-To retrieve the full upstream source trees:
+| Upstream | License | Included contents |
+|---|---|---|
+| mromidev/claude-blender-skills | MIT | Blender FPV drone skill, path/attitude, camera, night lighting, SFX-from-motion, resumable render and bridge scripts |
+| vargHQ/skills | MIT | Map/data motion, satellite/globe flyovers, route animation demo, Three.js animatic, camera solver and previs scripts |
+| worldlabsai/skills | Apache-2.0 | Atlas splats, flythrough and Blender/CLI skills with references |
+| Kotohibi/ai-wide-area-modeling | MIT | City reconstruction, COLMAP/3DGS/Blender workflows, coordinate tools, point-cloud comparison and QA |
+| EL4CTEO/blender-skills | MIT | Blender core, camera, animation, compositing, environment kits, Gaussian splats, lighting, rendering, VSE and weather modules |
+| snmzzcenk/4dgspl-tools | MIT | 4DGS skill, MCP server, multi-camera Blender rig, delivery checker and uploader |
+| eedali/Rust3D | MIT / Apache-2.0 | Agent skill, upstream README and license texts |
 
-```bash
-git submodule update --init --recursive
-```
+## Not copied
+Brabo Space paid course files and proprietary skills were not copied; public descriptions informed independently authored TS Digitais methods. Human Academy downloadable skill files had no redistribution license identified, so camera-previs techniques were reimplemented. Remotion official skills were not copied because no standalone redistribution license was identified in the inspected repository.
 
-The exact source URLs, license notes, usage guidance and pinned revisions are documented in [docs/UPSTREAM-ARSENAL.md](../docs/UPSTREAM-ARSENAL.md).
+## Operational caveats
+- Vendoring code does not install dependencies, Blender addons, providers or MCP servers.
+- World Labs/Atlas and 4dgspl.at are external services; check current terms, retention and costs before submitting assets.
+- Blender scripts execute Python inside Blender. Review code, use isolated copies and keep bridges on localhost.
+- Rust3D Linux is a source build; do not assume hardware compatibility.
+- 3DGS/capture data can be large; keep project outputs and source media in private workspaces.
 
-## Referências de apresentações e propostas
-
-| Submodule | Origem | Licença | Commit fixado |
-|---|---|---|---|
-| frontend-slides | https://github.com/zarazhangrui/frontend-slides | MIT | 9906a34d640d2111f724544cbc50f7f130569ae1 |
-| guizang-ppt-skill | https://github.com/op7418/guizang-ppt-skill | AGPL-3.0 | 93d21bf4a73a851907a6eb00acbf30618236667a |
-| pptx-tools | https://github.com/jongalloway/pptx-tools | MIT | ccd99730d6274365284dbcc288b207bece4fc549 |
-
-ppt-master não é submodule porque seu upstream é grande; instalar somente a Skill com a CLI documentada em docs/PRESENTATION-TOOLING.md. A referência de proposta contract-and-proposal-writer já está no submodule alireza-claude-skills.
-
-
-## Fiscal e contabilidade brasileira
-
-| Submodule | Origem | Licença | Commit fixado |
-|---|---|---|---|
-| financeailab-skills-financas-br | https://github.com/financeailab/skills-financas-br | Apache-2.0 (LICENSE e NOTICE no upstream) | c6473ca79c003036e6c9fb3a3a05f81275db15c3 |
-| mcp-fiscal-brasil | https://github.com/DeHor-Labs/mcp-fiscal-brasil | MIT | 6e7ff3807dfa69044829243bb8f5ed8ae2d3f7c7 |
-| awesome-ia-contabilidade | https://github.com/ciro-maciel/awesome-ia-contabilidade | CC0-1.0 | 19147dd39583c73f4d9c416757ff1a02111e65fd |
-| awesome-mcp-brasil-ciro | https://github.com/ciro-maciel/awesome-mcp-brasil | CC0-1.0 | 935b345d4a6295191d6ed0fa866b8d0a22af6ec3 |
-| mcp-brasil (já existente) | https://github.com/Mcp-Brasil/mcp-brasil | MIT | 2efb258370b125bbf190884283ae10f209b9d335 |
-| asaas-mcp (já existente) | https://github.com/theYahia/asaas-mcp | MIT | cbf2b19d12d2df4765749a48d7ee11ffe1df5c28 |
-
-ASV Digital/Bravy e VVerner permanecem apenas como referências externas por seus termos e ausência de licença aberta de redistribuição. Ver [arsenal fiscal e licenças](../fiscal-brasil-agent/references/arsenal-e-licencas.md).
+Refresh by checking the license, pinning upstream commit, reviewing diffs/security, running source-specific tests and retaining every notice.
