@@ -24,6 +24,8 @@ def parse_args():
     parser.add_argument("--height", type=int, default=720)
     parser.add_argument("--samples", type=int, default=8)
     parser.add_argument("--threads", type=int, default=4)
+    parser.add_argument("--start-frame", type=int, default=1)
+    parser.add_argument("--end-frame", type=int, default=480)
     return parser.parse_args(argv)
 
 
@@ -80,6 +82,8 @@ def main():
         raise SystemExit("Samples must be between 1 and 128.")
     if not 1 <= args.threads <= 32:
         raise SystemExit("Threads must be between 1 and 32.")
+    if args.start_frame < 1 or args.end_frame < args.start_frame:
+        raise SystemExit("Frame range must satisfy 1 <= start-frame <= end-frame.")
 
     scene = bpy.context.scene
     camera = scene.camera
@@ -152,9 +156,8 @@ def main():
     scene.render.film_transparent = False
     scene.render.use_persistent_data = True
     scene.render.filepath = str(Path(args.output_prefix).expanduser().resolve())
-    scene.frame_start = 1
-    if scene.frame_end < 2:
-        scene.frame_end = 480
+    scene.frame_start = args.start_frame
+    scene.frame_end = args.end_frame
 
     try:
         scene.view_settings.view_transform = "AgX"
