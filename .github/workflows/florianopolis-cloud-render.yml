@@ -1,0 +1,133 @@
+name: Florianópolis map-to-drone — cloud render
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/florianopolis-cloud-render.yml"
+      - "geospatial-city-reconstruction/scripts/blender/**"
+      - "geospatial-city-reconstruction/scripts/fetch_city_data.py"
+      - "geospatial-city-reconstruction/scripts/project_flight_path.py"
+      - "geospatial-city-reconstruction/examples/floripa-route-gps.sample.json"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: floripa-map-to-drone-cloud
+  cancel-in-progress: false
+
+jobs:
+  render:
+    name: Build and render Florianópolis in the cloud
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - name: Check out production skills
+        uses: actions/checkout@v4
+
+      - name: Install Blender and FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends blender ffmpeg
+          blender --background --python-expr "import bpy; print('BLENDER_VERSION=' + bpy.app.version_string)"
+          ffmpeg -version | head -n 2
+
+      - name: Install geospatial dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/floripa-venv"
+          "$RUNNER_TEMP/floripa-venv/bin/python" -m pip install --upgrade pip wheel
+          "$RUNNER_TEMP/floripa-venv/bin/python" -m pip install "osmnx>=2.0,<3"
+          "$RUNNER_TEMP/floripa-venv/bin/python" - <<'PY'
+          import geopandas, osmnx, pyproj, shapely
+          print("GIS_DEPENDENCIES_OK", osmnx.__version__, geopandas.__version__, shapely.__version__, pyproj.__version__)
+          PY
+
+      - name: Download real Florianópolis OpenStreetMap data
+        shell: bash
+        run: |
+          set -euo pipefail
+          VENV="$RUNNER_TEMP/floripa-venv"
+          SOURCE="$RUNNER_TEMP/floripa-source"
+          mkdir -p "$SOURCE"
+          "$VENV/bin/python" geospatial-city-reconstruction/scripts/fetch_city_data.py \
+            --center-lat -27.595 \
+            --center-lon -48.548 \
+            --radius-m 2200 \
+            --out "$SOURCE"
+          "$VENV/bin/python" - "$SOURCE/city_data.json" <<'PY'
+          import json, sys
+          from pathlib import Path
+          data = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+          layers = data.get("layers", {})
+          counts = {key: len(value) for key, value in layers.items()}
+          print("OSM_FEATURE_COUNTS", json.dumps(counts, ensure_ascii=False))
+          if counts.get("buildings", 0) < 100:
+              raise SystemExit("OpenStreetMap returned too few buildings for a meaningful city render.")
+          PY
+
+      - name: Project the GPS camera path into local metres
+        run: |
+          "$RUNNER_TEMP/floripa-venv/bin/python" geospatial-city-reconstruction/scripts/project_flight_path.py \
+            --manifest "$RUNNER_TEMP/floripa-source/manifest.json" \
+            --route geospatial-city-reconstruction/examples/floripa-route-gps.sample.json \
+            --out "$RUNNER_TEMP/floripa-source/floripa-route-local.json"
+
+      - name: Build the 3D city scene
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p output/florianopolis-cloud/frames
+          blender --background --threads 4 \
+            --python geospatial-city-reconstruction/scripts/blender/build_city_scene.py -- \
+            --input "$RUNNER_TEMP/floripa-source/city_data.json" \
+            --output "$GITHUB_WORKSPACE/output/florianopolis-cloud/florianopolis-city.blend" \
+            --building-limit 8000
+
+      - name: Animate the camera and prepare CPU rendering
+        shell: bash
+        run: |
+          set -euo pipefail
+          BLEND="$GITHUB_WORKSPACE/output/florianopolis-cloud/florianopolis-city.blend"
+          blender --background "$BLEND" --python cinematic-3d-drone-film/scripts/keyframe_drone_camera.py -- \
+            --path "$RUNNER_TEMP/floripa-source/floripa-route-local.json" --fps 24
+          blender --background "$BLEND" --python geospatial-city-reconstruction/scripts/blender/prepare_floripa_render.py -- \
+            --output-prefix "$GITHUB_WORKSPACE/output/florianopolis-cloud/frames/floripa_" \
+            --width 1280 --height 720 --samples 8 --threads 4
+
+      - name: Render all animation frames on cloud CPUs
+        shell: bash
+        run: |
+          set -euo pipefail
+          blender --background output/florianopolis-cloud/florianopolis-city.blend --threads 4 --render-anim
+
+      - name: Encode MP4 and create preview
+        shell: bash
+        run: |
+          set -euo pipefail
+          OUT="$GITHUB_WORKSPACE/output/florianopolis-cloud"
+          ffmpeg -hide_banner -y -framerate 24 -start_number 1 \
+            -i "$OUT/frames/floripa_%04d.png" \
+            -c:v libx264 -preset veryfast -crf 18 -profile:v high -pix_fmt yuv420p \
+            -movflags +faststart "$OUT/florianopolis-map-to-drone.mp4"
+          ffmpeg -hide_banner -y -ss 10 -i "$OUT/florianopolis-map-to-drone.mp4" \
+            -frames:v 1 -q:v 2 "$OUT/preview.jpg"
+          cp "$RUNNER_TEMP/floripa-source/manifest.json" "$OUT/osm-manifest.json"
+          cp "$RUNNER_TEMP/floripa-source/floripa-route-local.json" "$OUT/floripa-route-local.json"
+          ffprobe -v error -show_entries format=duration,size \
+            -show_entries stream=codec_name,width,height,r_frame_rate \
+            -of json "$OUT/florianopolis-map-to-drone.mp4" > "$OUT/video-metadata.json"
+          test -s "$OUT/florianopolis-map-to-drone.mp4"
+          cat "$OUT/video-metadata.json"
+
+      - name: Upload MP4, preview, Blender project and manifests
+        uses: actions/upload-artifact@v4
+        with:
+          name: florianopolis-map-to-drone
+          path: output/florianopolis-cloud/
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 1
