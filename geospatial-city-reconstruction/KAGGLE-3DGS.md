@@ -9,7 +9,7 @@ Este fluxo acrescenta reconstrução visual por Structure-from-Motion + 3D Gauss
 1. Abra o notebook [florianopolis-kaggle-splatfacto.ipynb](notebooks/florianopolis-kaggle-splatfacto.ipynb) no GitHub.
 2. No Kaggle, crie um Notebook e importe/carregue esse arquivo.
 3. Em Settings, habilite Internet e selecione Accelerator → GPU T4x2 (ou outra GPU gratuita disponível). Não habilite serviços GCP/Cloud e não conecte faturamento.
-4. Execute as células na ordem. O notebook valida CUDA, espaço em disco, coleta KartaView com intervalo mínimo de 36,5 s e só treina se encontrar uma sequência com pelo menos 12 imagens.
+4. Execute as células na ordem. O notebook valida CUDA e espaço em disco, descobre sequências próximas à rota, expande os IDs pela API de fotos da sequência (até 150 frames por página) respeitando o intervalo mínimo de 36,5 s entre consultas, e só treina se encontrar uma única sequência com pelo menos 12 imagens utilizáveis.
 5. Baixe `florianopolis-3dgs-delivery.zip` pela aba Output antes de encerrar a sessão.
 
 ## Restrições de custo e segurança
