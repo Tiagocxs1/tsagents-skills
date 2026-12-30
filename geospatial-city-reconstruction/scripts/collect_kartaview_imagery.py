@@ -8,7 +8,7 @@ This collector deliberately does not access Google Maps/Earth imagery.
 Example:
   python collect_kartaview_imagery.py \
     --route ./floripa-route-gps.sample.json \
-    --out ./references/florianopolis --spacing-m 120 --max-photos 120
+    --out ./references/florianopolis --spacing-m 350 --max-photos 120
 
 The route's ground targets are sampled in geographic space. Only the public
 KartaView API is queried; image files are fetched from URLs returned by it.
@@ -125,6 +125,7 @@ def normalize_photo(raw: dict) -> dict | None:
     contributor = _first(item, "username", "userName", "contributor", "user")
     if isinstance(contributor, dict):
         contributor = _first(contributor, "username", "name", "id")
+    contributor_label = str(contributor) if contributor is not None else "unknown contributor"
 
     return {
         "id": str(photo_id),
@@ -144,6 +145,7 @@ def normalize_photo(raw: dict) -> dict | None:
         "license": LICENSE,
         "license_url": LICENSE_URL,
         "attribution_required": True,
+        "attribution_text": f"KartaView photo {photo_id} by {contributor_label} — CC BY-SA 4.0",
     }
 
 
@@ -210,7 +212,11 @@ def select_photos(candidates: list[dict], max_photos: int, max_per_sequence: int
 
     def quality(photo: dict):
         pixels = (photo.get("width") or 0) * (photo.get("height") or 0)
-        return (pixels, photo.get("quality_level") or 0, photo.get("captured_at") or "")
+        try:
+            quality_level = float(photo.get("quality_level") or 0)
+        except (TypeError, ValueError):
+            quality_level = 0.0
+        return (pixels, quality_level, photo.get("captured_at") or "")
 
     ordered = sorted(by_id.values(), key=quality, reverse=True)
     sequence_counts: dict[str, int] = {}
@@ -276,7 +282,9 @@ def collect(route_path: Path, output_dir: Path, spacing_m: float = 350, max_phot
     for photo in selected:
         if metadata_only:
             continue
-        extension = ".png" if ".png" in str(photo["image_url"]).lower() else ".jpg"
+        extension = Path(urlparse(photo["image_url"]).path).suffix.lower()
+        if extension not in (".jpg", ".jpeg", ".png", ".webp"):
+            extension = ".jpg"
         destination = image_dir / f"kartaview-{photo['id']}{extension}"
         try:
             photo["local_path"] = str(Path("images") / destination.name)
