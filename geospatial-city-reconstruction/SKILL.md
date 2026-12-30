@@ -12,13 +12,16 @@ Never call OSM extrusion photoreal. Label estimated heights and missing detail.
 ## Florianópolis example
 The starter area is bounded downtown, not the entire municipality. For an island-wide film, use regional map/terrain and detailed local tiles around the flight route.
 
-Create an isolated Python environment and install OSMnx, GeoPandas, Shapely and PyProj. Run:
-    python geospatial-city-reconstruction/scripts/fetch_city_data.py --center-lat -27.595 --center-lon -48.548 --radius-m 4500 --out ./city-data/florianopolis-centro
+Create an isolated Python environment and install OSMnx, GeoPandas, Shapely and PyProj. For a broad-relief terrain crop, also install Rasterio. Run:
+    python geospatial-city-reconstruction/scripts/fetch_city_data.py --center-lat -27.595 --center-lon -48.548 --radius-m 2200 --include-copernicus-dem --out ./city-data/florianopolis-centro
+
+The optional Copernicus GLO-30 input is a public, free-to-download 30 m digital surface model (DSM), not bare-earth survey terrain. It can contain buildings and vegetation; the script applies a 3×3 median filter and labels this limitation. Use it for broad relief only, not survey, engineering or cadastral accuracy. The download reads a cropped window from the public Copernicus S3 COG bucket without AWS credentials or paid cloud resources. The crop helper currently requires the requested radius plus its margin to remain inside one one-degree tile.
 
 Then:
     blender -b --python geospatial-city-reconstruction/scripts/blender/build_city_scene.py -- --input ./city-data/florianopolis-centro/city_data.json --output ./city-data/florianopolis-centro/city_blockout.blend
 
-The dataset must record OSM attribution, retrieval date, CRS, local origin and whether building height is estimated.
+The dataset must record OSM attribution, retrieval date, CRS, local origin and whether building height is estimated. When terrain is enabled, keep Copernicus source URL, license, attribution, CRS, resolution and DSM limitations in the manifest. Test the grid sampler with:
+    PYTHONPATH=geospatial-city-reconstruction/scripts python -m unittest discover -s geospatial-city-reconstruction/scripts/tests -v
 
 ### Project a GPS camera route into the city coordinates
 
@@ -29,7 +32,7 @@ Create a route whose camera position and target each contain latitude, longitude
 Use the output with cinematic-3d-drone-film/scripts/keyframe_drone_camera.py. The sample GPS values are approximate creative placeholders, not a surveyed flight or permission to operate a drone. Check terrain/building clearance, altitude and airspace separately before rendering or any real flight.
 
 ## Improve fidelity
-Replace fallback heights with verified municipal data/measurements. Add DEM terrain. Add photogrammetry/LiDAR/COLMAP near approach zones. Use 3DGS for captured appearance and proxy geometry for occlusion/shadows. Compare photo, splat and mesh from identical camera poses. Correct scale, registration and vertical drift before shading.
+Replace fallback heights with verified municipal data/measurements. Prefer the state UDESC/GeoLab 1 m digital terrain model when the team can retrieve its data under the applicable terms; Copernicus GLO-30 is the fallback broad-relief surface, not a bare-earth DTM. Add photogrammetry/LiDAR/COLMAP near approach zones. Use 3DGS for captured appearance and proxy geometry for occlusion/shadows. Compare photo, splat and mesh from identical camera poses. Correct scale, registration and vertical drift before shading.
 
 ## Coordinates
 Keep source/model CRS, units, north/east/up and origin explicit. Use local projected CRS such as UTM 22S for Florianópolis, not raw longitude/latitude. Preserve geographic-to-local transform. Use floating origin/spatial partitioning for large scenes. Never mix COLMAP/OpenCV and Blender camera conventions without tested conversion.
