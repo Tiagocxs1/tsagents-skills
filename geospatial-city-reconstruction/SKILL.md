@@ -44,3 +44,45 @@ Video uses fixed camera path, render quality, frame QA, sound and edit. Website 
 OSM is © OpenStreetMap contributors under ODbL. Attribute and review redistribution/derivative database obligations. Public OSM tiles are not unlimited production CDN. Check each DEM, orthophoto, LiDAR, image, point cloud, tile and 3D asset separately. The official Florianópolis GeoPortal offers municipal thematic layers and downloads: https://geoportal.pmf.sc.gov.br/downloads/camadas-em-sig-do-mapa . Its data must still be checked for the individual layer's reuse terms; portal availability alone is not a blanket commercial license. Do not scrape Google Earth/Maps imagery. Record URL, date, license, attribution, bounds and processing.
 
 Sources: https://www.openstreetmap.org/copyright ; https://osmnx.readthedocs.io/ ; https://geopandas.org/ ; https://colmap.github.io/ ; https://docs.gsplat.studio/main/ ; https://github.com/Kotohibi/ai-wide-area-modeling
+
+## Collect licensed street-level references
+
+Do not automate screenshots, tile capture, bulk downloads or scraping of Google Street View/Google Maps/Earth imagery. Google Maps Platform prohibits pre-fetching, indexing, storing, redistributing or scraping its content outside the services; its derived-content rules also prohibit building 3D/terrain models from that imagery. Google Earth/Earth Studio is not licensed for commercial/promotional use, and Earth Studio exports require visible attribution. Use it only within the exact permitted use and attribution rules, never as an image-harvesting backend.
+
+For open, downloadable ground-level references, start with **KartaView**:
+- The public API supports geospatial photo searches and exposes image IDs, coordinates, headings, timestamps, sequences and processed-image URLs.
+- Public endpoints are available without a token; the documented unauthenticated limit is 100 requests/hour. The collector uses a conservative 36.5-second delay.
+- KartaView imagery is licensed **CC BY-SA 4.0**. Preserve each photo's ID, contributor, source URL, sequence, capture date and license. Credit KartaView and the contributor. Adaptations must comply with ShareAlike; confirm that this is compatible with the intended distribution before publication.
+- Run the route-aware collector:
+
+      python geospatial-city-reconstruction/scripts/collect_kartaview_imagery.py \
+        --route geospatial-city-reconstruction/examples/floripa-route-gps.sample.json \
+        --out ./city-data/florianopolis-references \
+        --spacing-m 350 --max-photos 120
+
+The collector samples ground targets from the GPS route, queries the nearby-photo API, deduplicates by image ID, avoids excessive frames from one sequence, filters clearly low-resolution/blurred candidates, downloads processed images, and writes imagery-manifest.json. Use --metadata-only first to inspect coverage without downloading. Public API data is crowdsourced and coverage may be sparse; never assume the route has sufficient imagery until the manifest is inspected.
+
+**Mapillary** is another option: its help center states that contributed imagery is CC BY-SA and the service exposes a public API, but API access requires following current Meta/Mapillary API requirements. Do not commit access tokens or download bulk imagery without validating the current API terms and rate limits.
+
+For aerial context, the **Florianópolis municipal GeoPortal** documents municipal orthophoto layers, including 2015 and 2016 products at 1:1,000 scale, and access to municipal geospatial downloads. Start at https://geoportal.pmf.sc.gov.br/ and https://redeplanejamento.pmf.sc.gov.br/pt-BR/gestao-territorial/geoportal . The existence of a public layer does not itself grant reuse rights: check its metadata/license and obtain authorization for commercial or AI-derived use before downloading or publishing it. Ortho imagery is useful for roofs, blocks, coastline and alignment; ground imagery is needed for façades.
+
+## Prepare image references without falsifying detail
+
+Keep untouched source files in originals/ and create enhanced derivatives separately. Record source ID, license, contributor, retrieval timestamp, dimensions, checksum, and all enhancement steps. Use Real-ESRGAN (BSD-3-Clause project) or its NCNN/Vulkan implementation (MIT) for 2×/4× restoration where compatible hardware is available; do not assume a GPU exists. Run tiled inference for large images. Do not use face restoration for city references.
+
+AI super-resolution can synthesize plausible edges, windows, signs and textures that were not in the source. Treat enhanced images as visual references, not photogrammetric measurements. Always preserve and compare the original. Do not use generative fill to invent missing architecture when geographic fidelity is important.
+
+For photogrammetry or 3D Gaussian Splatting, prioritize a single coherent capture sequence with substantial overlap and multiple viewpoints. COLMAP recommends that each object appear in at least three images and that captures use different viewpoints with broadly consistent lighting. Do not merge unrelated street photos from different years, lenses, seasons or camera positions into one reconstruction; use those as independent visual references instead.
+
+For AI video, build a compact, ordered reference set from verified imagery: aerial context, skyline, façades, rooflines, landmarks and vegetation. Attach coordinates, heading and capture date to each reference. Keep the OSM/DEM/Blender camera path as the motion and spatial-control reference; use photographs for appearance. Validate that generated shots preserve landmark identity, coastline, bridge placement, building silhouette and camera direction. AI video can alter geography even when a reference image is supplied.
+
+Sources:
+- Google Maps Platform content restrictions: https://developers.google.com/maps/documentation/streetview/policies
+- Google Earth Studio FAQ and attribution: https://www.google.com/earth/studio/faq/ and https://earth.google.com/studio/docs/attribution/
+- KartaView imagery API: https://kartaview.org/doc/photos
+- KartaView license: https://kartaview.org/terms
+- Mapillary CC BY-SA: https://help.mapillary.com/hc/en-us/articles/115001770409-CC-BY-SA-license-for-open-data
+- Florianópolis GeoPortal: https://redeplanejamento.pmf.sc.gov.br/pt-BR/gestao-territorial/geoportal
+- COLMAP capture guidance: https://colmap.github.io/tutorial
+- Real-ESRGAN: https://github.com/xinntao/Real-ESRGAN
+- Real-ESRGAN NCNN/Vulkan: https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan
