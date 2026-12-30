@@ -168,8 +168,7 @@ def fetch_copernicus_terrain(center_lat, center_lon, radius_m, origin_x, origin_
         axis=0,
     )
     valid = stack != -9999.0
-    with np.errstate(all="ignore"):
-        filtered = np.nanmedian(np.where(valid, stack, np.nan), axis=0)
+    filtered = np.ma.median(np.ma.masked_equal(stack, -9999.0), axis=0).filled(-9999.0)
     filtered = np.where(np.isfinite(filtered), filtered, destination)
     if np.all(filtered == -9999.0):
         raise ValueError("Copernicus DEM crop contains no valid elevation samples.")
