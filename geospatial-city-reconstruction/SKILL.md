@@ -60,7 +60,7 @@ For open, downloadable ground-level references, start with **KartaView**:
         --out ./city-data/florianopolis-references \
         --spacing-m 350 --max-photos 120
 
-The collector samples ground targets from the GPS route, queries the nearby-photo API, deduplicates by image ID, avoids excessive frames from one sequence, filters clearly low-resolution/blurred candidates, downloads processed images, and writes imagery-manifest.json. Use --metadata-only first to inspect coverage without downloading. Public API data is crowdsourced and coverage may be sparse; never assume the route has sufficient imagery until the manifest is inspected.
+The collector samples ground targets from the GPS route, queries nearby-photo metadata, deduplicates by image ID, ranks candidate sequence IDs, and expands the strongest candidates through KartaView's sequence-photo endpoint (up to 150 frames per page). It selects one coherent sequence rather than mixing unrelated drives, filters clearly low-resolution/blurred candidates, downloads processed images, and writes imagery-manifest.json with sequence coverage and provenance. Use --metadata-only first to inspect coverage without downloading. Public API data is crowdsourced and coverage may be sparse; never assume the route has sufficient imagery until the manifest is inspected.
 
 **Mapillary** is another option: its help center states that contributed imagery is CC BY-SA and the service exposes a public API, but API access requires following current Meta/Mapillary API requirements. Do not commit access tokens or download bulk imagery without validating the current API terms and rate limits.
 
