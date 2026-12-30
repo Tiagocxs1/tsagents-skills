@@ -47,7 +47,7 @@ stages:
     input: "one coherent, overlapping capture sequence only"
     output: gaussian_splat.ply
     skip_when: "Only disconnected public street photos or orthophotos are available"
-    checks: [camera_poses,_overlap,scale,registration,gaussian_artifacts]
+    checks: [camera_poses, overlap, scale, registration, gaussian_artifacts]
   - id: route_projection
     tool: PyProj
     script: geospatial-city-reconstruction/scripts/project_flight_path.py
