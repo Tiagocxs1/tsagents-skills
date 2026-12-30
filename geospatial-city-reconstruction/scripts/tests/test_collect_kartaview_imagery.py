@@ -109,8 +109,11 @@ class CollectionTests(unittest.TestCase):
             root = Path(tmp)
             route_path = root / "route.json"
             route_path.write_text(json.dumps(route), encoding="utf-8")
-            with patch("collect_kartaview_imagery.nearby_photos", return_value=candidates), \
-                 patch("collect_kartaview_imagery.download_image", return_value=1234):
+            with (
+                patch("collect_kartaview_imagery.nearby_photos", return_value=candidates),
+                patch("collect_kartaview_imagery.download_image", return_value=1234),
+                patch("collect_kartaview_imagery.time.sleep", return_value=None),
+            ):
                 manifest = collect(
                     route_path, root / "out", spacing_m=1000, max_photos=10,
                     max_per_sequence=4, min_width=640, delay_seconds=36.1,
