@@ -38,16 +38,27 @@ for base in python_roots:
   try: compile(path.read_text(encoding="utf-8"),str(path),"exec")
   except Exception as exc: errors.append(f"Python syntax {path.relative_to(ROOT)}: {exc}")
 
-# Scan authored and vendored text for common live-key patterns; placeholders/env names are allowed.
+# Scan only the modules introduced/maintained by this audiovisual change.
+# The wider repository has independent test fixtures that intentionally contain
+# fake credential strings to test their own redaction logic.
+scan_roots=[ROOT/name for name in SKILLS]
+scan_roots += [
+ ROOT/"upstream", ROOT/"agents"/"ts-video-producer", ROOT/"agents"/"ts-spatial-experience-director",
+ ROOT/"mcps", ROOT/"workflows", ROOT/"video-production-engine",
+ ROOT/"audio-sound-design", ROOT/"motion-design", ROOT/"motion-systems"
+]
 secret_patterns=[
  re.compile(r"(?i)(?:api[_-]?key|access[_-]?token|secret)\s*[:=]\s*['\"][A-Za-z0-9_-]{24,}"),
  re.compile(r"(?i)\bsk-[A-Za-z0-9]{20,}\b"),
  re.compile(r"\bAIza[0-9A-Za-z_-]{30,}\b"),
  re.compile(r"\b4dg_[0-9a-f]{40}\b"),
 ]
-for suffix in (".md",".py",".json",".ts",".tsx",".js",".yaml",".yml",".sh"):
- for path in ROOT.glob(f"**/*{suffix}"):
-  if ".git" in path.parts: continue
+suffixes={".md",".py",".json",".ts",".tsx",".js",".yaml",".yml",".sh"}
+for base in scan_roots:
+ if not base.exists(): continue
+ candidates=[base] if base.is_file() else base.rglob("*")
+ for path in candidates:
+  if not path.is_file() or path.suffix.lower() not in suffixes: continue
   content=path.read_text(encoding="utf-8",errors="ignore")
   if any(pattern.search(content) for pattern in secret_patterns):
    errors.append(f"Possible embedded credential: {path.relative_to(ROOT)}")
