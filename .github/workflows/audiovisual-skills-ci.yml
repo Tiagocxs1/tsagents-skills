@@ -1,0 +1,64 @@
+name: Audiovisual skills CI
+
+on:
+  pull_request:
+    paths:
+      - "cinematic-3d-drone-film/**"
+      - "geospatial-city-reconstruction/**"
+      - "immersive-spatial-web/**"
+      - "hybrid-vfx-matchmove/**"
+      - "character-continuity-multishot/**"
+      - "narration-driven-motion-essay/**"
+      - "procedural-animation-sound/**"
+      - "generative-animation-pipeline/**"
+      - "optical-illusion-vfx/**"
+      - "spatial-video-4dgs/**"
+      - "ai-film-production-governance/**"
+      - "rust3d-agent-studio/**"
+      - "upstream/**"
+      - "video-production-engine/**"
+      - "motion-design/**"
+      - "motion-systems/**"
+      - "audio-sound-design/**"
+      - "tools/validate_audiovisual_repo.py"
+      - "README.md"
+      - ".github/workflows/audiovisual-skills-ci.yml"
+  push:
+    branches: [main]
+    paths:
+      - "cinematic-3d-drone-film/**"
+      - "geospatial-city-reconstruction/**"
+      - "immersive-spatial-web/**"
+      - "hybrid-vfx-matchmove/**"
+      - "character-continuity-multishot/**"
+      - "narration-driven-motion-essay/**"
+      - "procedural-animation-sound/**"
+      - "generative-animation-pipeline/**"
+      - "optical-illusion-vfx/**"
+      - "spatial-video-4dgs/**"
+      - "ai-film-production-governance/**"
+      - "rust3d-agent-studio/**"
+      - "upstream/**"
+      - "video-production-engine/**"
+      - "motion-design/**"
+      - "motion-systems/**"
+      - "audio-sound-design/**"
+      - "tools/validate_audiovisual_repo.py"
+      - "README.md"
+      - ".github/workflows/audiovisual-skills-ci.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate audiovisual assets
+        run: python tools/validate_audiovisual_repo.py
+      - name: Run sample tests
+        run: python -m unittest discover -s geospatial-city-reconstruction/tests -v
