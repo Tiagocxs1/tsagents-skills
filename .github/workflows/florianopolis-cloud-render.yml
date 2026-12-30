@@ -1,4 +1,4 @@
-name: Florianópolis map-to-drone — cloud render
+name: Florianópolis map-to-drone — parallel cloud render
 
 on:
   workflow_dispatch:
@@ -14,25 +14,26 @@ on:
 permissions:
   contents: read
 
+# A separate group lets the improved parallel render run while an older serial
+# render (started before this change) finishes or times out.
 concurrency:
-  group: floripa-map-to-drone-cloud
+  group: floripa-map-to-drone-cloud-parallel
   cancel-in-progress: false
 
 jobs:
-  render:
-    name: Build and render Florianópolis in the cloud
+  prepare-scene:
+    name: Build the Florianópolis city scene once
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 60
     steps:
       - name: Check out production skills
         uses: actions/checkout@v4
 
-      - name: Install Blender and FFmpeg
+      - name: Install Blender
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends blender ffmpeg
+          sudo apt-get install -y --no-install-recommends blender
           blender --background --python-expr "import bpy; print('BLENDER_VERSION=' + bpy.app.version_string)"
-          ffmpeg -version | head -n 2
 
       - name: Install geospatial dependencies
         shell: bash
@@ -76,52 +77,144 @@ jobs:
             --route geospatial-city-reconstruction/examples/floripa-route-gps.sample.json \
             --out "$RUNNER_TEMP/floripa-source/floripa-route-local.json"
 
-      - name: Build the 3D city scene
-        shell: bash
-        run: |
-          set -euo pipefail
-          mkdir -p output/florianopolis-cloud/frames
-          blender --background --threads 4 \
-            --python geospatial-city-reconstruction/scripts/blender/build_city_scene.py -- \
-            --input "$RUNNER_TEMP/floripa-source/city_data.json" \
-            --output "$GITHUB_WORKSPACE/output/florianopolis-cloud/florianopolis-city.blend" \
-            --building-limit 8000
-
-      - name: Animate the camera and prepare CPU rendering
-        shell: bash
-        run: |
-          set -euo pipefail
-          BLEND="$GITHUB_WORKSPACE/output/florianopolis-cloud/florianopolis-city.blend"
-          blender --background "$BLEND" --python cinematic-3d-drone-film/scripts/keyframe_drone_camera.py -- \
-            --path "$RUNNER_TEMP/floripa-source/floripa-route-local.json" --fps 24
-          blender --background "$BLEND" --python geospatial-city-reconstruction/scripts/blender/prepare_floripa_render.py -- \
-            --output-prefix "$GITHUB_WORKSPACE/output/florianopolis-cloud/frames/floripa_" \
-            --width 1280 --height 720 --samples 8 --threads 4
-
-      - name: Render all animation frames on cloud CPUs
-        shell: bash
-        run: |
-          set -euo pipefail
-          blender --background output/florianopolis-cloud/florianopolis-city.blend --threads 4 --render-anim
-
-      - name: Encode MP4 and create preview
+      - name: Build and animate the 3D city scene
         shell: bash
         run: |
           set -euo pipefail
           OUT="$GITHUB_WORKSPACE/output/florianopolis-cloud"
-          ffmpeg -hide_banner -y -framerate 24 -start_number 1 \
-            -i "$OUT/frames/floripa_%04d.png" \
-            -c:v libx264 -preset veryfast -crf 18 -profile:v high -pix_fmt yuv420p \
-            -movflags +faststart "$OUT/florianopolis-map-to-drone.mp4"
-          ffmpeg -hide_banner -y -ss 10 -i "$OUT/florianopolis-map-to-drone.mp4" \
-            -frames:v 1 -q:v 2 "$OUT/preview.jpg"
+          mkdir -p "$OUT/frames"
+          BLEND="$OUT/florianopolis-city.blend"
+          blender --background --threads 4 \
+            --python geospatial-city-reconstruction/scripts/blender/build_city_scene.py -- \
+            --input "$RUNNER_TEMP/floripa-source/city_data.json" \
+            --output "$BLEND" \
+            --building-limit 8000
+          blender --background "$BLEND" --python cinematic-3d-drone-film/scripts/keyframe_drone_camera.py -- \
+            --path "$RUNNER_TEMP/floripa-source/floripa-route-local.json" --fps 24
+          blender --background "$BLEND" --python geospatial-city-reconstruction/scripts/blender/prepare_floripa_render.py -- \
+            --output-prefix "$OUT/frames/floripa_" \
+            --width 1280 --height 720 --samples 16 --threads 4 --start-frame 1 --end-frame 480
           cp "$RUNNER_TEMP/floripa-source/manifest.json" "$OUT/osm-manifest.json"
           cp "$RUNNER_TEMP/floripa-source/floripa-route-local.json" "$OUT/floripa-route-local.json"
-          ffprobe -v error -show_entries format=duration,size \
-            -show_entries stream=codec_name,width,height,r_frame_rate \
-            -of json "$OUT/florianopolis-map-to-drone.mp4" > "$OUT/video-metadata.json"
+          test -s "$BLEND"
+
+      - name: Upload prepared Blender scene and manifests
+        uses: actions/upload-artifact@v4
+        with:
+          name: floripa-scene
+          path: output/florianopolis-cloud/
+          if-no-files-found: error
+          retention-days: 3
+          compression-level: 1
+
+  render-frames:
+    name: Render frame chunk ${{ matrix.chunk }}
+    needs: prepare-scene
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        chunk: [0, 1, 2, 3]
+    steps:
+      - name: Check out render tools
+        uses: actions/checkout@v4
+
+      - name: Install Blender
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends blender
+
+      - name: Download prepared Blender scene
+        uses: actions/download-artifact@v4
+        with:
+          name: floripa-scene
+          path: output/florianopolis-cloud
+
+      - name: Configure this frame chunk
+        shell: bash
+        run: |
+          set -euo pipefail
+          CHUNK="${{ matrix.chunk }}"
+          START=$((CHUNK * 120 + 1))
+          END=$((START + 119))
+          OUT="$GITHUB_WORKSPACE/output/florianopolis-cloud"
+          echo "FRAME_START=$START" >> "$GITHUB_ENV"
+          echo "FRAME_END=$END" >> "$GITHUB_ENV"
+          blender --background "$OUT/florianopolis-city.blend" --threads 4 \
+            --python geospatial-city-reconstruction/scripts/blender/set_render_chunk.py -- \
+            --output-prefix "$OUT/frames/floripa_" \
+            --start-frame "$START" --end-frame "$END" --threads 4
+
+      - name: Render this chunk on cloud CPUs
+        run: |
+          set -euo pipefail
+          blender --background output/florianopolis-cloud/florianopolis-city.blend --threads 4 --render-anim
+          COUNT=$(find output/florianopolis-cloud/frames -maxdepth 1 -type f -name 'floripa_*.png' | wc -l)
+          test "$COUNT" -eq 120
+          echo "CHUNK_RENDERED frames=$FRAME_START-$FRAME_END count=$COUNT"
+
+      - name: Upload rendered frame chunk
+        uses: actions/upload-artifact@v4
+        with:
+          name: floripa-frames-${{ matrix.chunk }}
+          path: output/florianopolis-cloud/frames/floripa_*.png
+          if-no-files-found: error
+          retention-days: 3
+          compression-level: 0
+
+  encode-video:
+    name: Assemble, validate and publish MP4 artifact
+    needs: render-frames
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          ffmpeg -version | head -n 2
+          ffprobe -version | head -n 1
+
+      - name: Download Blender scene and source manifests
+        uses: actions/download-artifact@v4
+        with:
+          name: floripa-scene
+          path: output/florianopolis-cloud
+
+      - name: Merge all four rendered frame chunks
+        uses: actions/download-artifact@v4
+        with:
+          pattern: floripa-frames-*
+          path: output/florianopolis-cloud/frames
+          merge-multiple: true
+
+      - name: Validate frame sequence and encode MP4
+        shell: bash
+        run: |
+          set -euo pipefail
+          OUT="$GITHUB_WORKSPACE/output/florianopolis-cloud"
+          COUNT=$(find "$OUT/frames" -maxdepth 1 -type f -name 'floripa_*.png' | wc -l)
+          test "$COUNT" -eq 480
+          for FRAME in $(seq 1 480); do
+            FILE=$(printf "$OUT/frames/floripa_%04d.png" "$FRAME")
+            test -s "$FILE"
+          done
+          ffmpeg -hide_banner -y -framerate 24 -start_number 1 \
+            -i "$OUT/frames/floripa_%04d.png" \
+            -frames:v 480 -c:v libx264 -preset veryfast -crf 18 \
+            -profile:v high -pix_fmt yuv420p -movflags +faststart \
+            "$OUT/florianopolis-map-to-drone.mp4"
+          ffmpeg -hide_banner -y -ss 10 -i "$OUT/florianopolis-map-to-drone.mp4" \
+            -frames:v 1 -q:v 2 "$OUT/preview.jpg"
+          ffprobe -v error -count_frames -select_streams v:0 \
+            -show_entries stream=codec_name,width,height,r_frame_rate,nb_read_frames \
+            -show_entries format=duration,size -of json \
+            "$OUT/florianopolis-map-to-drone.mp4" > "$OUT/video-metadata.json"
           test -s "$OUT/florianopolis-map-to-drone.mp4"
           cat "$OUT/video-metadata.json"
+          "$RUNNER_TEMP"/nonexistent 2>/dev/null || true
 
       - name: Upload MP4, preview, Blender project and manifests
         uses: actions/upload-artifact@v4
