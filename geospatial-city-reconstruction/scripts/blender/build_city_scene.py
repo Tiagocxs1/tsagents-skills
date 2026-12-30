@@ -119,7 +119,9 @@ def main():
  cam.rotation_euler=(target-cam.location).to_track_quat("-Z","Y").to_euler()
  scene.camera=cam
  ld=bpy.data.lights.new("City Sun","SUN");sun=bpy.data.objects.new("City Sun",ld);scene.collection.objects.link(sun);sun.rotation_euler=(math.radians(25),math.radians(-20),math.radians(-30));ld.energy=2
- scene.render.engine="BLENDER_EEVEE_NEXT";scene.render.resolution_x=1920;scene.render.resolution_y=1080;scene.render.resolution_percentage=50;scene.render.fps=24
+ # Eevee Next became the default engine family in Blender 4.2; retain Blender 4.0/4.1 compatibility.
+ scene.render.engine="BLENDER_EEVEE_NEXT" if bpy.app.version >= (4,2,0) else "BLENDER_EEVEE"
+ scene.render.resolution_x=1920;scene.render.resolution_y=1080;scene.render.resolution_percentage=50;scene.render.fps=24
  meta={"source_manifest":data.get("manifest",{}),"building_features":bc,"estimated_height_features":be,"road_lines":rc,"green_polygons":gc,"water_polygons":wc,"city_bounds_local_m":[min_x,min_y,max_x,max_y] if bounds else None,"overview_camera_distance_m":distance,"note":"Massing blockout, not photoreal; inspect and replace estimates."}
  scene["city_manifest_json"]=json.dumps(meta,ensure_ascii=False)
  out=Path(a.output).expanduser().resolve();out.parent.mkdir(parents=True,exist_ok=True);scene.render.filepath=str(out.with_suffix(".png"))
