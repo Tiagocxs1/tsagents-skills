@@ -6,8 +6,6 @@ on:
     paths:
       - "cinematic-3d-drone-film/**"
       - "geospatial-city-reconstruction/**"
-      - "geospatial-city-reconstruction/examples/**"
-      - "geospatial-city-reconstruction/scripts/project_flight_path.py"
       - "immersive-spatial-web/**"
       - "hybrid-vfx-matchmove/**"
       - "character-continuity-multishot/**"
@@ -69,3 +67,21 @@ jobs:
         env:
           PYTHONPATH: geospatial-city-reconstruction/scripts
         run: python -m unittest discover -s geospatial-city-reconstruction/scripts/tests -v
+      - name: Validate Kaggle notebook structure
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          path = Path("geospatial-city-reconstruction/notebooks/florianopolis-kaggle-splatfacto.ipynb")
+          notebook = json.loads(path.read_text(encoding="utf-8"))
+          assert notebook.get("nbformat") == 4
+          assert len(notebook.get("cells", [])) >= 8
+          assert all(cell.get("cell_type") in {"markdown", "code"} for cell in notebook["cells"])
+          assert all(not cell.get("outputs") and cell.get("execution_count") is None
+                     for cell in notebook["cells"] if cell.get("cell_type") == "code")
+          source = "\n".join("".join(cell.get("source", [])) for cell in notebook["cells"])
+          for required in ("torch.cuda.is_available", "collect_kartaview_imagery.py",
+                           "ns-process-data", "ns-train", "splatfacto", "ns-export", "CC BY-SA 4.0"):
+              assert required in source, f"Notebook missing required stage: {required}"
+          print(f"Notebook valid: {len(notebook['cells'])} cells")
+          PY
