@@ -55,6 +55,8 @@ class KartaViewMetadataTests(unittest.TestCase):
             "width": 2048,
             "height": 1536,
             "username": "contributor",
+            "autoImgProcessingResult": "OK",
+            "qualityStatus": "NEW",
             "fileurlProc": "https://images.example.org/photo.jpg",
         })
         self.assertEqual(item["id"], "123")
@@ -62,7 +64,19 @@ class KartaViewMetadataTests(unittest.TestCase):
         self.assertEqual(item["width"], 2048)
         self.assertEqual(item["contributor"], "contributor")
         self.assertEqual(item["license"], "CC BY-SA 4.0")
+        self.assertEqual(item["quality_status"], "OK")
+        self.assertEqual(item["platform_quality_status"], "NEW")
         self.assertTrue(item["attribution_required"])
+
+    def test_prefers_auto_processing_blur_flag_over_generic_new_status(self):
+        candidates = [{
+            "id": 9, "width": 2048, "height": 1536,
+            "autoImgProcessingResult": "BLURRED", "qualityStatus": "NEW",
+            "fileurlProc": "https://images.example/9.jpg",
+        }]
+        selected, rejected = select_photos(candidates, max_photos=5, max_per_sequence=5, min_width=640)
+        self.assertEqual(selected, [])
+        self.assertEqual(rejected, [{"id": "9", "reason": "quality status: BLURRED"}])
 
     def test_rejects_non_https_image_urls(self):
         item = normalize_photo({"id": 1, "fileurlProc": "http://unsafe.example/photo.jpg"})
