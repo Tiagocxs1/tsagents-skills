@@ -1,0 +1,172 @@
+name: Florianópolis 3D city flythrough
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/florianopolis-city-build.yml"
+      - "cinematic-3d-drone-film/**"
+      - "geospatial-city-reconstruction/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-city-flythrough:
+    name: Build OSM city and 3D flythrough preview
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      CITY_LAT: "-27.5950"
+      CITY_LON: "-48.5480"
+      CITY_RADIUS_M: "1600"
+      OUTPUT_DIR: "${{ runner.temp }}/floripa-output"
+      DATA_DIR: "${{ runner.temp }}/floripa-data"
+      FRAMES_DIR: "${{ runner.temp }}/floripa-output/frames"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Blender, FFmpeg and offscreen graphics
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends blender ffmpeg xvfb libgl1-mesa-dri libegl1-mesa0
+          blender --version | head -5
+          ffmpeg -version | head -2
+
+      - name: Prepare Python GIS environment
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install OpenStreetMap tools
+        run: |
+          python -m venv "${{ runner.temp }}/geo-venv"
+          "${{ runner.temp }}/geo-venv/bin/python" -m pip install --upgrade pip
+          "${{ runner.temp }}/geo-venv/bin/python" -m pip install "osmnx>=2,<3" pillow
+          "${{ runner.temp }}/geo-venv/bin/python" - <<'PY'
+          import osmnx, geopandas, shapely, pyproj
+          print("OSMnx", osmnx.__version__)
+          print("GeoPandas", geopandas.__version__)
+          print("Shapely", shapely.__version__)
+          print("PyProj", pyproj.__version__)
+          PY
+
+      - name: Download bounded Florianópolis OSM data
+        run: |
+          set -euo pipefail
+          mkdir -p "$DATA_DIR" "$OUTPUT_DIR" "$FRAMES_DIR"
+          "${{ runner.temp }}/geo-venv/bin/python" geospatial-city-reconstruction/scripts/fetch_city_data.py             --center-lat "$CITY_LAT"             --center-lon "$CITY_LON"             --radius-m "$CITY_RADIUS_M"             --network-type drive             --out "$DATA_DIR/city"
+          "${{ runner.temp }}/geo-venv/bin/python" - "$DATA_DIR/city/city_data.json" <<'PY'
+          import json,sys
+          data=json.load(open(sys.argv[1],encoding="utf-8"))
+          counts={name:len(items) for name,items in data["layers"].items()}
+          print("OSM feature counts:",counts)
+          if counts.get("buildings",0)<20:
+              raise SystemExit("Not enough building footprints for a useful city model.")
+          if counts.get("roads",0)<10:
+              raise SystemExit("Not enough roads for a useful city model.")
+          PY
+          cp "$DATA_DIR/city/manifest.json" "$OUTPUT_DIR/osm-manifest.json"
+
+      - name: Prepare short GPS camera route
+        run: |
+          python - "$GITHUB_WORKSPACE/geospatial-city-reconstruction/examples/floripa-route-gps.sample.json" "$DATA_DIR/route-short.json" <<'PY'
+          import json,sys
+          route=json.load(open(sys.argv[1],encoding="utf-8"))
+          frames=[1,12,24,36,48,60,72]
+          for item,frame in zip(route["waypoints"],frames):
+              item["frame"]=frame
+          route["waypoints"]=route["waypoints"][:len(frames)]
+          route["fps"]=12
+          route["note"]="Six-second low-cost blockout preview; approximate design route, not surveyed or flight-authorized."
+          json.dump(route,open(sys.argv[2],"w",encoding="utf-8"),ensure_ascii=False,indent=2)
+          PY
+
+      - name: Project GPS route into local city coordinates
+        run: |
+          "${{ runner.temp }}/geo-venv/bin/python" geospatial-city-reconstruction/scripts/project_flight_path.py             --manifest "$DATA_DIR/city/manifest.json"             --route "$DATA_DIR/route-short.json"             --out "$DATA_DIR/flight-path-local.json"
+          cp "$DATA_DIR/flight-path-local.json" "$OUTPUT_DIR/flight-path-local.json"
+
+      - name: Build Blender city blockout
+        run: |
+          xvfb-run -a env LIBGL_ALWAYS_SOFTWARE=1 blender -b             --python geospatial-city-reconstruction/scripts/blender/build_city_scene.py --             --input "$DATA_DIR/city/city_data.json"             --output "$OUTPUT_DIR/florianopolis_city.blend"             --building-limit 12000
+
+      - name: Keyframe map-to-drone camera and save project
+        run: |
+          xvfb-run -a env LIBGL_ALWAYS_SOFTWARE=1 blender -b "$OUTPUT_DIR/florianopolis_city.blend"             --python cinematic-3d-drone-film/scripts/keyframe_drone_camera.py --             --path "$DATA_DIR/flight-path-local.json"             --fps 12
+
+      - name: Render preview sequence
+        run: |
+          xvfb-run -a env LIBGL_ALWAYS_SOFTWARE=1 blender -b "$OUTPUT_DIR/florianopolis_city.blend"             --python geospatial-city-reconstruction/scripts/blender/render_city_flight.py --             --outdir "$FRAMES_DIR"             --width 960 --height 540 --fps 12 --end-frame 72             --save-blend "$OUTPUT_DIR/florianopolis_drone_preview.blend"
+          count=$(find "$FRAMES_DIR" -maxdepth 1 -type f -name 'frame_*.png' | wc -l)
+          test "$count" -eq 72
+          echo "Rendered frames: $count"
+
+      - name: Encode MP4 and build contact sheet
+        run: |
+          set -euo pipefail
+          ffmpeg -hide_banner -loglevel error -y             -framerate 12 -start_number 1 -i "$FRAMES_DIR/frame_%04d.png"             -frames:v 72 -c:v libx264 -preset veryfast -crf 22 -pix_fmt yuv420p             -movflags +faststart "$OUTPUT_DIR/florianopolis_drone_preview.mp4"
+          "${{ runner.temp }}/geo-venv/bin/python" - "$FRAMES_DIR" "$OUTPUT_DIR/contact-sheet.jpg" <<'PY'
+          from PIL import Image, ImageDraw
+          from pathlib import Path
+          import sys
+          folder=Path(sys.argv[1]); output=Path(sys.argv[2])
+          frames=[1,12,24,36,48,60,72]
+          thumb_w,thumb_h=480,270
+          canvas=Image.new("RGB",(thumb_w*2,(thumb_h+28)*4),(20,24,28))
+          draw=ImageDraw.Draw(canvas)
+          for index,frame in enumerate(frames):
+              image=Image.open(folder/f"frame_{frame:04d}.png").convert("RGB")
+              image.thumbnail((thumb_w,thumb_h))
+              x=(index%2)*thumb_w
+              y=(index//2)*(thumb_h+28)
+              canvas.paste(image,(x,y))
+              draw.text((x+8,y+thumb_h+5),f"Frame {frame}",fill=(235,235,235))
+          canvas.save(output,quality=88)
+          PY
+          ffprobe -v error -count_frames -select_streams v:0             -show_entries stream=codec_name,width,height,r_frame_rate,nb_read_frames             -show_entries format=duration,size -of json             "$OUTPUT_DIR/florianopolis_drone_preview.mp4" | tee "$OUTPUT_DIR/video-qa.json"
+
+      - name: Validate rendered frames and video
+        run: |
+          "${{ runner.temp }}/geo-venv/bin/python" - "$FRAMES_DIR" "$OUTPUT_DIR/florianopolis_drone_preview.mp4" <<'PY'
+          from pathlib import Path
+          from PIL import Image, ImageStat
+          import json, subprocess, sys
+          frames=Path(sys.argv[1]); video=Path(sys.argv[2])
+          paths=sorted(frames.glob("frame_*.png"))
+          assert len(paths)==72, f"Expected 72 PNGs, found {len(paths)}"
+          for p in (paths[0],paths[len(paths)//2],paths[-1]):
+              image=Image.open(p).convert("RGB")
+              assert image.size==(960,540), (p,image.size)
+              stat=ImageStat.Stat(image)
+              mean=sum(stat.mean)/3
+              assert mean>8, f"Frame seems black: {p} mean={mean}"
+              print(p.name,"mean_luma_rgb",round(mean,2),"stddev",round(sum(stat.stddev)/3,2))
+          data=json.loads(subprocess.check_output([
+              "ffprobe","-v","error","-count_frames","-select_streams","v:0",
+              "-show_entries","stream=width,height,nb_read_frames",
+              "-show_entries","format=duration,size","-of","json",str(video)
+          ],text=True))
+          stream=data["streams"][0]
+          assert (stream["width"],stream["height"])==(960,540),stream
+          assert int(stream["nb_read_frames"])==72,stream
+          assert float(data["format"]["duration"])>=5.9
+          assert video.stat().st_size>10000
+          print("Video QA passed:",data)
+          PY
+
+      - name: Upload Florianópolis 3D preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: florianopolis-3d-drone-preview
+          path: |
+            ${{ runner.temp }}/floripa-output/florianopolis_city.blend
+            ${{ runner.temp }}/floripa-output/florianopolis_drone_preview.blend
+            ${{ runner.temp }}/floripa-output/florianopolis_drone_preview.mp4
+            ${{ runner.temp }}/floripa-output/contact-sheet.jpg
+            ${{ runner.temp }}/floripa-output/osm-manifest.json
+            ${{ runner.temp }}/floripa-output/flight-path-local.json
+            ${{ runner.temp }}/floripa-output/video-qa.json
+          if-no-files-found: error
+          retention-days: 14
