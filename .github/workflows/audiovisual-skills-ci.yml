@@ -1,10 +1,13 @@
 name: Audiovisual skills CI
 
 on:
+  workflow_dispatch:
   pull_request:
     paths:
       - "cinematic-3d-drone-film/**"
       - "geospatial-city-reconstruction/**"
+      - "geospatial-city-reconstruction/examples/**"
+      - "geospatial-city-reconstruction/scripts/project_flight_path.py"
       - "immersive-spatial-web/**"
       - "hybrid-vfx-matchmove/**"
       - "character-continuity-multishot/**"
