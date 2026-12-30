@@ -28,6 +28,9 @@ def main():
     key.interpolation="BEZIER";key.handle_left_type="AUTO_CLAMPED";key.handle_right_type="AUTO_CLAMPED"
  scene.frame_start=min(int(x["frame"]) for x in points);scene.frame_end=max(int(x["frame"]) for x in points)
  scene.render.filepath=str(Path(a.path).with_suffix(""))+"_"
- print("Camera previs keyed. Inspect camera view, speed and terrain/building clearance.")
+ scene["ts_flight_path_source"]=str(Path(a.path).expanduser().resolve())
+ scene["ts_flight_waypoints"]=len(points)
+ bpy.ops.wm.save_as_mainfile(filepath=bpy.data.filepath)
+ print("Camera previs keyed and saved. Inspect camera view, speed and terrain/building clearance.")
 
 if __name__=="__main__":main()
