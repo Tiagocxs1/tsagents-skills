@@ -80,7 +80,7 @@ def land(features,c,name,z,color):
   for poly in polys(f.get("geometry",{})):
    r=ring_of(poly)
    if len(r)<3:continue
-   base=len(verts);verts.extend([(float(p[0]),float(p[1]),z) for p in r]);faces.append(tuple(base+i for i in range(len(r)));count+=1
+   base=len(verts);verts.extend([(float(p[0]),float(p[1]),z) for p in r]);faces.append(tuple(base+i for i in range(len(r))));count+=1
  if verts:
   mesh=bpy.data.meshes.new(name+" Mesh");mesh.from_pydata(verts,[],faces);mesh.materials.append(material(name,color));mesh.update()
   o=bpy.data.objects.new(name,mesh);c.objects.link(o)
