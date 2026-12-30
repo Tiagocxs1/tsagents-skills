@@ -1,0 +1,71 @@
+name: Florianópolis mini-PC smoke test
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/florianopolis-mini-pc-smoke.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inspect-local-runner:
+    name: Inspect local mini-PC runner
+    runs-on: [self-hosted, Linux, X64]
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect local tools and hardware
+        shell: bash
+        run: |
+          set -euo pipefail
+          REPORT="$RUNNER_TEMP/floripa-mini-pc-report.txt"
+          {
+            echo "== Host =="
+            date -Is
+            uname -a
+            echo "user=$(id -un)"
+            echo "home=$HOME"
+            echo
+            echo "== CPU and memory =="
+            lscpu | grep -E 'Model name|CPU\(s\)|Thread|Core|MHz' | head -12 || true
+            free -h
+            df -h "$HOME" "$RUNNER_TEMP"
+            echo
+            echo "== Graphics =="
+            lspci -nnk 2>/dev/null | grep -A3 -Ei 'VGA|3D|Display' || true
+            if command -v glxinfo >/dev/null 2>&1; then
+              glxinfo -B 2>/dev/null | grep -E 'Vendor:|Device:|Accelerated:|OpenGL core profile version' || true
+            fi
+            echo
+            echo "== Executables =="
+            for tool in python3 blender ffmpeg ffprobe git cargo curl; do
+              printf '%-12s' "$tool"
+              command -v "$tool" || true
+            done
+            python3 --version 2>&1 || true
+            echo
+            echo "== Existing Blender installations =="
+            find "$HOME" /opt -maxdepth 5 -type f -name blender -executable -print 2>/dev/null | head -20 || true
+            echo
+            echo "== Python modules =="
+            python3 - <<'PY'
+          import importlib.util
+          for name in ("osmnx", "geopandas", "shapely", "pyproj", "numpy", "imageio_ffmpeg"):
+              print(f"{name}: {'available' if importlib.util.find_spec(name) else 'missing'}")
+          PY
+            echo
+            echo "== Runner workspaces =="
+            printf 'RUNNER_WORKSPACE=%s\n' "${GITHUB_WORKSPACE:-}"
+            printf 'RUNNER_TEMP=%s\n' "$RUNNER_TEMP"
+          } | tee "$REPORT"
+          echo "report_path=$REPORT" >> "$GITHUB_OUTPUT"
+      - name: Upload local host report
+        uses: actions/upload-artifact@v4
+        with:
+          name: floripa-mini-pc-host-report
+          path: ${{ runner.temp }}/floripa-mini-pc-report.txt
+          if-no-files-found: error
+          retention-days: 7
