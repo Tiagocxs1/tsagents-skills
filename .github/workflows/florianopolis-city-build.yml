@@ -17,15 +17,19 @@ jobs:
     name: Build OSM city and 3D flythrough preview
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    env:
-      CITY_LAT: "-27.5950"
-      CITY_LON: "-48.5480"
-      CITY_RADIUS_M: "1600"
-      OUTPUT_DIR: "${{ runner.temp }}/floripa-output"
-      DATA_DIR: "${{ runner.temp }}/floripa-data"
-      FRAMES_DIR: "${{ runner.temp }}/floripa-output/frames"
     steps:
       - uses: actions/checkout@v4
+
+      - name: Prepare output directories
+        shell: bash
+        run: |
+          echo "CITY_LAT=-27.5950" >> "$GITHUB_ENV"
+          echo "CITY_LON=-48.5480" >> "$GITHUB_ENV"
+          echo "CITY_RADIUS_M=1600" >> "$GITHUB_ENV"
+          echo "OUTPUT_DIR=$RUNNER_TEMP/floripa-output" >> "$GITHUB_ENV"
+          echo "DATA_DIR=$RUNNER_TEMP/floripa-data" >> "$GITHUB_ENV"
+          echo "FRAMES_DIR=$RUNNER_TEMP/floripa-output/frames" >> "$GITHUB_ENV"
+          mkdir -p "$RUNNER_TEMP/floripa-output" "$RUNNER_TEMP/floripa-data"
 
       - name: Install Blender, FFmpeg and offscreen graphics
         run: |
@@ -38,7 +42,6 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: pip
       - name: Install OpenStreetMap tools
         run: |
           python -m venv "${{ runner.temp }}/geo-venv"
