@@ -16,7 +16,7 @@ def main():
  scene=bpy.context.scene;cam=bpy.data.objects.get("TS Drone Camera")
  if cam is None:
   d=bpy.data.cameras.new("TS Drone Camera");cam=bpy.data.objects.new("TS Drone Camera",d);scene.collection.objects.link(cam)
- cam.data.lens=24;scene.camera=cam;scene.render.fps=a.fps
+ cam.data.lens=24;cam.data.clip_start=0.1;cam.data.clip_end=50000.0;scene.camera=cam;scene.render.fps=a.fps
  for item in points:
   pos=Vector(item["position_m"]);target=Vector(item["target_m"])
   if (target-pos).length<0.001:raise ValueError("Camera target must differ from position")
