@@ -61,7 +61,7 @@ def route_ground_points(route: dict, use_camera_positions: bool = False) -> list
     return points
 
 
-def sample_route(points: list[tuple[float, float]], spacing_m: float, max_samples: int = 500) -> list[tuple[float, float]]:
+def sample_route(points: list[tuple[float, float]], spacing_m: float, max_samples: int = 90) -> list[tuple[float, float]]:
     """Interpolate route points at approximately even ground-distance intervals."""
     if spacing_m <= 0:
         raise ValueError("spacing_m must be positive.")
@@ -243,12 +243,14 @@ def download_image(url: str, destination: Path, timeout: int = 45) -> int:
     return len(data)
 
 
-def collect(route_path: Path, output_dir: Path, spacing_m: float = 120, max_photos: int = 120,
+def collect(route_path: Path, output_dir: Path, spacing_m: float = 350, max_photos: int = 120,
             max_per_sequence: int = 8, min_width: int = 640, zoom_level: int = 18,
-            delay_seconds: float = 0.35, metadata_only: bool = False,
+            delay_seconds: float = 36.5, metadata_only: bool = False,
             use_camera_positions: bool = False) -> dict:
     route = json.loads(route_path.read_text(encoding="utf-8"))
     source_points = route_ground_points(route, use_camera_positions)
+    if delay_seconds < 36.1:
+        raise ValueError("Unauthenticated KartaView access is limited to about 100 requests/hour; --delay must be at least 36.1 seconds.")
     samples = sample_route(source_points, spacing_m)
     logging.info("Sampling %d route locations from %d waypoints.", len(samples), len(source_points))
 
@@ -334,12 +336,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--route", required=True, type=Path, help="GPS route JSON with waypoint targets.")
     parser.add_argument("--out", required=True, type=Path, help="Output folder for images and license manifest.")
-    parser.add_argument("--spacing-m", type=float, default=120.0, help="Distance between route search points.")
+    parser.add_argument("--spacing-m", type=float, default=350.0, help="Distance between route search points.")
     parser.add_argument("--max-photos", type=int, default=120, help="Maximum photos downloaded.")
     parser.add_argument("--max-per-sequence", type=int, default=8, help="Avoid near-duplicate frames from one sequence.")
     parser.add_argument("--min-width", type=int, default=640, help="Skip reported images narrower than this.")
     parser.add_argument("--zoom-level", type=int, choices=range(10, 22), default=18)
-    parser.add_argument("--delay", type=float, default=0.35, help="Delay between API queries.")
+    parser.add_argument("--delay", type=float, default=36.5, help="Delay between public API queries (minimum 36.1s for the documented 100/hour limit).")
     parser.add_argument("--metadata-only", action="store_true", help="Catalog results without downloading image files.")
     parser.add_argument("--use-camera-positions", action="store_true", help="Sample camera positions instead of ground targets.")
     args = parser.parse_args()
@@ -351,8 +353,8 @@ def main():
         parser.error("--max-per-sequence must be between 1 and 100.")
     if args.min_width < 0 or args.min_width > 10000:
         parser.error("--min-width must be between 0 and 10000.")
-    if args.delay < 0 or args.delay > 10:
-        parser.error("--delay must be between 0 and 10 seconds.")
+    if args.delay < 36.1 or args.delay > 3600:
+        parser.error("--delay must be between 36.1 and 3600 seconds to respect the public API rate limit.")
 
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     collect(
