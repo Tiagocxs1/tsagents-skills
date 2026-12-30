@@ -81,14 +81,24 @@ O inventário não é uma conexão ao vivo. Só considerar um executor disponív
 
 | Executor | Papel | Limite obrigatório |
 |---|---|---|
-| Kaggle Notebooks — https://www.kaggle.com/docs/notebooks | Sessões temporárias com GPU; documentação lista P100 e T4 x2, 29 GB RAM e até 12 horas | Atribuição e cota variam; não é servidor permanente |
+| Kaggle Notebooks — https://www.kaggle.com/docs/notebooks | Sessões temporárias com GPU T4x2 (duas placas T4 independentes, 16 GB cada); até 12 h por sessão e 20 GB de disco autosalvo em `/kaggle/working` | P100 foi aposentada em 15/09/2026. A cota costuma partir de 30 h de GPU por semana, mas pode variar com demanda; confirme o saldo e a disponibilidade no editor antes de iniciar. As duas VRAMs não formam automaticamente um único bloco de 32 GB. |
 | Google Colab — https://colab.research.google.com/ | Sessões temporárias com GPU | GPU e compute units variam; A100 80 GB não é garantida |
-| Hugging Face ZeroGPU — https://huggingface.co/docs/hub/spaces-zerogpu | Inferência compartilhada em Spaces | Cota limitada; não é renderizador geral de vídeo longo |
+| Hugging Face ZeroGPU — https://huggingface.co/docs/hub/spaces-zerogpu | Inferência curta e demonstrações em Spaces com GPU compartilhada | Conta Free: 5 min de GPU por período de 24 h, reiniciado 24 h após o primeiro uso; até 2 Spaces pessoais em conta elegível. Use só para testes/previews pequenos, nunca como motor principal de reconstrução/render longo. |
 | Hugging Face Jobs — https://huggingface.co/docs/huggingface_hub/guides/jobs | Jobs de computação sob demanda | GPU pode ser cobrada; exigir autorização explícita |
 | ComfyUI — https://github.com/Comfy-Org/ComfyUI | Execução de workflows via HTTP/WebSocket | Exige host GPU real e endpoint autenticado |
 | Tailscale — https://tailscale.com/ | Rede privada entre dispositivos | Não fornece GPU/VRAM; Worker Cloudflare não alcança diretamente uma tailnet privada |
 | FFmpeg — https://ffmpeg.org/ | Edição e processamento determinístico | Precisa de runner real com acesso aos arquivos |
 | GitHub Actions / Remotion | Render programático | Usar somente workflows allowlisted e específicos de projeto já verificados |
+
+### Estratégia recomendada para reconstrução 3D geográfica sem custo
+
+1. Faça a preparação geográfica em CPU: OpenStreetMap/OSMnx, limites e camadas municipais autorizadas, projeção UTM e organização das referências.
+2. Separe **referência visual** de **fotogrametria**. Fotos de ruas de sequências, datas ou câmeras diferentes ajudam a identificar fachadas, mas não devem ser misturadas como se fossem uma única captura calibrada. COLMAP/3DGS exige cobertura sobreposta e poses coerentes.
+3. Para uma cena compacta com captura coerente, o Kaggle T4x2 é o executor GPU gratuito prioritário, sujeito à cota. O Nerfstudio documenta consumo aproximado de 6 GB para `splatfacto` e 12 GB para `splatfacto-big`; isso sugere que o modelo padrão pode caber em uma T4 de 16 GB, mas a execução real precisa de teste de memória e compatibilidade. Não conte com as duas GPUs como VRAM unificada.
+4. Faça primeiro um smoke test de CUDA, armazenamento, dependências e 100–300 iterações. Só então aumente resolução/iterações. Salve checkpoints e exports em `/kaggle/working` e baixe/arquive os resultados antes do fim da sessão; não dependa do scratchpad temporário.
+5. ZeroGPU é uma alternativa para uma demonstração ou inferência breve, não para COLMAP + 3DGS de uma cidade. Hugging Face Jobs/Sandboxes, Comfy Cloud e qualquer execução com cobrança ficam excluídos da política de orçamento zero.
+
+Fontes operacionais: Kaggle GPU sunset e T4x2 — https://www.kaggle.com/product-announcements/735239 ; cotas — https://www.kaggle.com/docs/efficient-gpu-usage ; sessões e disco — https://www.kaggle.com/docs/notebooks ; ZeroGPU — https://huggingface.co/docs/hub/spaces-zerogpu ; memória Splatfacto — https://docs.nerf.studio/nerfology/methods/splat.html .
 
 ### Segurança e custo
 
