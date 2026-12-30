@@ -1,0 +1,19 @@
+id: hybrid-vfx-shot
+version: 1
+purpose: Combine authorized live-action plates with real 3D inserts or designed VFX.
+stages:
+  - id: plate_ingest
+    skill: hybrid-vfx-matchmove
+    checks: [original_preserved, metadata, clean_plate, lens_recorded]
+  - id: camera_solve
+    checks: [track_quality, reprojection_error, scale_anchor, ground_plane]
+  - id: greybox
+    checks: [perspective, framing, occlusion, contact]
+  - id: lookdev
+    checks: [light_direction, shadow_softness, color_temperature, reflection, grain]
+  - id: composite
+    checks: [holdouts, matte_edges, spill, motion_blur, depth_of_field]
+  - id: sound
+    checks: [sync, source_license, dialogue, loudness]
+  - id: final_review
+    checks: [frame_by_frame, real_time_playback, export_dimensions, source_project]
