@@ -10,6 +10,8 @@ from collect_kartaview_imagery import (
     route_ground_points,
     sample_route,
     select_photos,
+    sequence_photos,
+    expand_best_sequence,
 )
 
 
@@ -102,6 +104,83 @@ class KartaViewMetadataTests(unittest.TestCase):
         self.assertEqual(len(rejected), 3)
 
 
+class SequenceExpansionTests(unittest.TestCase):
+    def test_sequence_photos_uses_paginated_public_endpoint(self):
+        payload = {
+            "status": {"httpCode": 200},
+            "result": {
+                "data": [{"id": 123, "sequenceId": 77}],
+                "hasMoreData": True,
+            },
+        }
+        with patch("collect_kartaview_imagery._api_get", return_value=payload) as api:
+            photos, has_more = sequence_photos("77", page=2, items_per_page=150)
+        self.assertEqual(photos, [{"id": 123, "sequenceId": 77}])
+        self.assertTrue(has_more)
+        requested_url = api.call_args.args[0]
+        self.assertIn("sequenceId=77", requested_url)
+        self.assertIn("page=2", requested_url)
+        self.assertIn("itemsPerPage=150", requested_url)
+
+    def test_expands_one_coherent_sequence_and_stops_at_qualified_capture(self):
+        seeds = [
+            {"id": 1, "sequenceId": 77},
+            {"id": 2, "sequenceId": 77},
+            {"id": 3, "sequenceId": 77},
+            {"id": 4, "sequenceId": 88},
+        ]
+        frames = [
+            {
+                "id": i, "sequenceId": 77, "sequenceIndex": i,
+                "width": 1600, "height": 1200,
+                "fileurlProc": f"https://images.example/{i}.jpg",
+            }
+            for i in range(1, 16)
+        ]
+        with patch(
+            "collect_kartaview_imagery.sequence_photos",
+            return_value=(frames, False),
+        ) as fetch:
+            selected, rejected, coverage = expand_best_sequence(
+                seeds, max_photos=120, min_width=640,
+                max_sequence_queries=3, delay_seconds=0,
+                minimum_sequence_photos=12,
+            )
+        self.assertEqual(fetch.call_count, 1)
+        self.assertEqual(fetch.call_args.args[0], "77")
+        self.assertEqual(len(selected), 15)
+        self.assertTrue(all(p["sequence_id"] == "77" for p in selected))
+        self.assertEqual(rejected, [])
+        self.assertEqual(coverage[0]["usable_frames"], 15)
+
+    def test_skips_unusable_sequence_and_keeps_single_best_sequence(self):
+        seeds = [
+            {"id": 1, "sequenceId": 11},
+            {"id": 2, "sequenceId": 22},
+        ]
+        short = [{
+            "id": 2, "sequenceId": 11, "width": 400, "height": 300,
+            "fileurlProc": "https://images.example/2.jpg",
+        }]
+        better = [{
+            "id": 3, "sequenceId": 22, "width": 1600, "height": 1200,
+            "fileurlProc": "https://images.example/3.jpg",
+        } for _ in range(13)]
+        with patch(
+            "collect_kartaview_imagery.sequence_photos",
+            side_effect=[(short, False), (better, False)],
+        ) as fetch:
+            selected, _, coverage = expand_best_sequence(
+                seeds, max_photos=50, min_width=640,
+                max_sequence_queries=3, delay_seconds=0,
+                minimum_sequence_photos=12,
+            )
+        self.assertEqual(fetch.call_count, 2)
+        self.assertEqual(len(selected), 13)
+        self.assertTrue(all(p["sequence_id"] == "22" for p in selected))
+        self.assertEqual(len(coverage), 2)
+
+
 class CollectionTests(unittest.TestCase):
     def test_collect_writes_license_manifest_and_download_paths(self):
         route = {
@@ -125,6 +204,7 @@ class CollectionTests(unittest.TestCase):
             route_path.write_text(json.dumps(route), encoding="utf-8")
             with (
                 patch("collect_kartaview_imagery.nearby_photos", return_value=candidates),
+                patch("collect_kartaview_imagery.sequence_photos", return_value=(candidates, False)),
                 patch("collect_kartaview_imagery.download_image", return_value=1234),
                 patch("collect_kartaview_imagery.time.sleep", return_value=None),
             ):
