@@ -1,0 +1,105 @@
+{
+  "title": "Florianópolis — illustrative downtown aerial route",
+  "fps": 24,
+  "note": "Geographic waypoints are approximate creative placeholders, not a surveyed flight path or aviation authorization.",
+  "waypoints": [
+    {
+      "frame": 1,
+      "position": {
+        "latitude": -27.595,
+        "longitude": -48.548,
+        "height_m": 6500
+      },
+      "target": {
+        "latitude": -27.595,
+        "longitude": -48.548,
+        "height_m": 0
+      },
+      "intent": "regional map opening"
+    },
+    {
+      "frame": 72,
+      "position": {
+        "latitude": -27.594,
+        "longitude": -48.55,
+        "height_m": 2600
+      },
+      "target": {
+        "latitude": -27.592,
+        "longitude": -48.548,
+        "height_m": 20
+      },
+      "intent": "descending city reveal"
+    },
+    {
+      "frame": 144,
+      "position": {
+        "latitude": -27.59,
+        "longitude": -48.551,
+        "height_m": 850
+      },
+      "target": {
+        "latitude": -27.5885,
+        "longitude": -48.548,
+        "height_m": 30
+      },
+      "intent": "district approach"
+    },
+    {
+      "frame": 216,
+      "position": {
+        "latitude": -27.5875,
+        "longitude": -48.5485,
+        "height_m": 260
+      },
+      "target": {
+        "latitude": -27.5865,
+        "longitude": -48.545,
+        "height_m": 25
+      },
+      "intent": "drone perspective transition"
+    },
+    {
+      "frame": 312,
+      "position": {
+        "latitude": -27.586,
+        "longitude": -48.544,
+        "height_m": 110
+      },
+      "target": {
+        "latitude": -27.5845,
+        "longitude": -48.541,
+        "height_m": 25
+      },
+      "intent": "low cinematic pass; validate clearance"
+    },
+    {
+      "frame": 408,
+      "position": {
+        "latitude": -27.585,
+        "longitude": -48.542,
+        "height_m": 250
+      },
+      "target": {
+        "latitude": -27.589,
+        "longitude": -48.547,
+        "height_m": 0
+      },
+      "intent": "climb and reveal"
+    },
+    {
+      "frame": 480,
+      "position": {
+        "latitude": -27.59,
+        "longitude": -48.55,
+        "height_m": 900
+      },
+      "target": {
+        "latitude": -27.595,
+        "longitude": -48.548,
+        "height_m": 0
+      },
+      "intent": "closing pull-back"
+    }
+  ]
+}
