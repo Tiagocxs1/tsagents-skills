@@ -18,3 +18,8 @@ Vendored Atlas skills document splat/flythrough methods. Cloud processing is a s
 ComfyUI, Comfy Cloud, fal, HeyGen, Adobe and ElevenLabs use connected runtime schemas. Resolve current model IDs/endpoints/credits during execution. Do not store credentials here or assume connection authorizes paid actions.
 
 Never mark an MCP connected until handshake and test call succeed. Distinguish prepared, submitted, completed, downloaded and QA-passed.
+
+
+## MCP for Blender: license and telemetry gate
+
+The current upstream package mcp-for-blender 2.7.x is GPL-3.0-or-later; its MIT notice applies only through v2.3.4. The current source was not vendored into this public skills repository because of its copyleft terms and because the current distribution includes optional premium generation and telemetry behavior. Do not treat an old MIT license file as licensing current releases. Before adopting the current package for a commercial deployment, review GPL obligations, telemetry/consent behavior, safe-mode configuration and any premium-service terms. Do not run its one-line installer or modify Blender/MCP client configuration without a separate user-directed setup step.
