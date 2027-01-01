@@ -50,7 +50,9 @@ They enter through triage:
 
 1. Record the candidate in `references/inbox.md` with the exact claim, author,
    date, and original link. Social posts are triggers for investigation, never
-   the cited source of a card.
+   the cited source of a card. Monitored individuals and their verified
+   channels live in `references/experts.md`; only their public professional
+   output and publicly free resources are tracked.
 2. Trace the origin: who published it first, whether it is a copy, and whether
    a commercial interest (tool or course sale) sits behind the claim.
 3. Reproduce the procedure exactly as an agent would run it (UI path, regex,

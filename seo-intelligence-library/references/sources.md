@@ -57,9 +57,14 @@ during a sweep — never copied from a previous registry entry.
 ## Layer 5 — Community (inbox triggers only)
 
 Viral "hack" posts on X, LinkedIn, Instagram, and Facebook; Reddit
-(r/SEO, r/TechSEO); Hacker News; agency forums. A social post is never the
-cited source of a card. It only starts the investigation recorded in
+(r/SEO, r/TechSEO); Hacker News; agency forums; BlackHatWorld public
+sections (Black Hat SEO, My Journey); X #TechSEO / #pSEO build-in-public
+posts; public Telegram channels only (private groups are out of scope).
+Individual experts are registered in `experts.md`. A social post is never
+the cited source of a card. It only starts the investigation recorded in
 `inbox.md`; the card cites the primary source and our reproduction.
+Grey/black-hat tactics found here are monitored to learn and to reject —
+never applied to client sites.
 
 ## Layer 6 — Local search and TS Digitais markets
 
