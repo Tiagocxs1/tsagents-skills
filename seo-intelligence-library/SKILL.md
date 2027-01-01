@@ -42,3 +42,28 @@ For each candidate opportunity:
 - **Risk and cost:** platform-policy, privacy, technical, and paid-tool considerations.
 
 Load `references/quick-wins.md` for tactics and `references/hack-card-template.md` before adding new entries.
+
+## Library curation
+
+New tactics are never copied straight from a post, newsletter, or repository.
+They enter through triage:
+
+1. Record the candidate in `references/inbox.md` with the exact claim, author,
+   date, and original link. Social posts are triggers for investigation, never
+   the cited source of a card.
+2. Trace the origin: who published it first, whether it is a copy, and whether
+   a commercial interest (tool or course sale) sits behind the claim.
+3. Reproduce the procedure exactly as an agent would run it (UI path, regex,
+   script, or API) and note where it breaks.
+4. Check official platform documentation (`references/sources.md`, layer 1)
+   for whether the behavior is documented, tolerated, or prohibited.
+5. Classify it: Documented / Tested by third parties / Practitioner method /
+   Hypothesis / Rejected. Score evidence, applicability to TS Digitais
+   clients, measurability, cost, and policy risk.
+6. Write the card with `references/hack-card-template.md`, including sources,
+   provenance, and last-verified date. Rejected or retired ideas go to
+   `references/rejected.md` with the reason, so they are not re-imported.
+7. Changes land through a branch and a draft pull request approved by Tiago;
+   never commit new tactics directly to `main`.
+8. Re-verify cards older than 90 days or affected by a Google update, and
+   update their last-verified date or retire them.

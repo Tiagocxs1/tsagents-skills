@@ -9,6 +9,22 @@ A curated library of repeatable investigations. "Hack" means a useful workflow s
 - **Hypothesis** — plausible idea requiring validation on the client's own data.
 - **Retired** — outdated, disproven, or policy-incompatible.
 
+## Index
+
+| ID | Tactic | Status | Confidence | Cost |
+|---|---|---|---|---|
+| GSC-001 | Long conversational queries already generating impressions | Practitioner method | Medium | Free |
+| GSC-002 | Question-shaped queries | First-party data mining | Medium | Free |
+| GSC-003 | Branded vs non-branded demand | First-party data analysis | High | Free |
+| GSC-004 | Striking-distance queries and pages | Practitioner method | Medium | Free |
+| GSC-005 | High impressions, weak CTR | First-party data analysis | Medium | Free |
+| GEO-001 | Answer-engine citation baseline | Hypothesis-driven measurement | Medium (method) / Low (effect) | Free manual |
+| TECH-001 | Crawl/indexability before more content | Technical diagnostic | High | Free |
+| CONTENT-001 | Evidence-led page refresh | Content maintenance | Medium | Free |
+
+Cards awaiting triage live in `inbox.md`; rejected or retired ideas live in
+`rejected.md`; monitored sources live in `sources.md`.
+
 ---
 
 ## GSC-001 — Discover long conversational queries already generating impressions
@@ -53,6 +69,8 @@ Create a review queue with: query, clicks, impressions, CTR, average position, l
 - Practitioner walkthrough: https://www.surch.com.sg/blog/google-search-console-long-tail-queries/  
 - Related practitioner analysis and caveats: https://nclaursen.dk/blog/search-console-queries-aeo-strategy-backlog/
 
+**Provenance:** Added 2027-01-01 · Last verified 2027-01-01 · Confidence: medium
+
 ---
 
 ## GSC-002 — Find question-shaped queries (not just long queries)
@@ -81,6 +99,8 @@ Review matches manually. The Portuguese expression is only a starting point: mul
 - Google Search Console regex filters: https://support.google.com/webmasters/answer/7576553  
 - Practitioner pattern reference: https://github.com/AntifragileTech/antifragile-seo/blob/main/09-tools-and-automation/gsc-regex-filters.md
 
+**Provenance:** Added 2027-01-01 · Last verified 2027-01-01 · Confidence: medium
+
 ---
 
 ## GSC-003 — Separate branded and non-branded demand
@@ -104,6 +124,8 @@ Example placeholder:
 
 **Source:** https://support.google.com/webmasters/answer/7576553
 
+**Provenance:** Added 2027-01-01 · Last verified 2027-01-01 · Confidence: high
+
 ---
 
 ## GSC-004 — Find striking-distance queries and pages
@@ -124,6 +146,8 @@ Example placeholder:
 - Search Console performance report: https://support.google.com/webmasters/answer/7576553  
 - Corey Haines marketing skills / SEO operating loops: https://github.com/coreyhaines31/marketingskills
 
+**Provenance:** Added 2027-01-01 · Last verified 2027-01-01 · Confidence: medium
+
 ---
 
 ## GSC-005 — Find pages with high impressions and weak CTR
@@ -139,6 +163,8 @@ Example placeholder:
 5. Monitor clicks and conversions, not CTR alone.
 
 **Caveat:** There is no universal ideal CTR by position that applies to every query and SERP.
+
+**Provenance:** Added 2027-01-01 · Last verified 2027-01-01 · Confidence: medium
 
 ---
 
@@ -160,6 +186,8 @@ Example placeholder:
 - GEO research paper: https://arxiv.org/abs/2311.09735  
 - Practical agency measurement guidance: https://www.superlines.io/articles/geo-for-agencies
 
+**Provenance:** Added 2027-01-01 · Last verified 2027-01-01 · Confidence: medium for the measurement method, low for any ranking effect
+
 ---
 
 ## TECH-001 — Validate crawl/indexability before writing more content
@@ -180,6 +208,8 @@ Example placeholder:
 - Google crawl budget guidance: https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget  
 - Google Indexing API eligibility: https://developers.google.com/search/apis/indexing-api/v3/using-api
 
+**Provenance:** Added 2027-01-01 · Last verified 2027-01-01 · Confidence: high
+
 ---
 
 ## CONTENT-001 — Refresh a page only when evidence identifies a real gap
@@ -195,6 +225,8 @@ Example placeholder:
 5. Measure the changed page against a comparable baseline or control group when feasible.
 
 **Caveat:** A traffic decline alone does not prove content decay. Check algorithm changes, demand, seasonality, tracking, technical incidents, and SERP changes.
+
+**Provenance:** Added 2027-01-01 · Last verified 2027-01-01 · Confidence: medium
 
 ---
 
