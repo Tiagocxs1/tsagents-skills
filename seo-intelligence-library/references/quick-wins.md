@@ -26,7 +26,7 @@ A curated library of repeatable investigations. "Hack" means a useful workflow s
 5. Paste:
 
 ```regex
-^(\\S+\\s+){7,}\\S+$
+^(\S+\s+){7,}\S+$
 ```
 
 6. This matches queries containing **at least 8 whitespace-separated tokens**: seven token/whitespace groups followed by a final token.
@@ -64,13 +64,13 @@ Create a review queue with: query, clicks, impressions, CTR, average position, l
 Try a language-specific starter pattern. English example:
 
 ```regex
-^(how|what|why|when|where|who|which|can|could|does|do|is|are|should|will|would)(\\s|$)
+^(how|what|why|when|where|who|which|can|could|does|do|is|are|should|will|would)(\s|$)
 ```
 
 For Portuguese, adapt the starters, for example:
 
 ```regex
-^(como|qual|quais|quanto|quantos|quando|onde|por que|porque|o que|quem|pode|vale a pena)(\\s|$)
+^(como|qual|quais|quanto|quantos|quando|onde|por que|porque|o que|quem|pode|vale a pena)(\s|$)
 ```
 
 Review matches manually. The Portuguese expression is only a starting point: multiword starters and natural variations mean it will not capture every question. Combine with GSC-001 and inspect actual queries rather than assuming regex output is complete.
@@ -97,7 +97,7 @@ Review matches manually. The Portuguese expression is only a starting point: mul
 Example placeholder:
 
 ```regex
-(examplebrand|example brand|example\\.com|example product)
+(examplebrand|example brand|example\.com|example product)
 ```
 
 **Caveat:** Brand classification is business-specific. Do not assume every query containing a common word is branded.
