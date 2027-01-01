@@ -7,8 +7,7 @@ those communities follow:
 - OneLittleWeb, "Top 50 SEO Experts in 2026" — note the methodology before
   trusting the order: 60% of the score is followers/reach, 20% authority,
   20% online presence. It is a visibility ranking, not an evidence ranking.
-  The page text exposed ranks 1–10; ranks 11–50 are pending extraction from
-  the rendered table and must not be guessed.
+  The full 50-row table was extracted from the rendered page on 2027-01-01.
 - Plerdy, "25 Best SEO Experts in India" — agency/PPC-heavy list with
   promotional copy; treat every claim about a person as unverified until
   their own public output confirms it.
@@ -52,21 +51,67 @@ those communities follow:
 Tiers below are initial priorities, revised after identity verification and
 one month of observed output.
 
-## OneLittleWeb top 50 (ranks 1–10 confirmed 2027-01-01)
+## OneLittleWeb top 50 (full table extracted 2027-01-01)
 
-| Rank | Expert | Initial tier | Identity verified |
-|---|---|---|---|
-| 1 | Neil Patel | B | Pending |
-| 2 | Jason Hennessey | B (local SEO) | Pending |
-| 3 | Craig Campbell | A (grey/black-hat monitor) | Pending |
-| 4 | Brian Dean | B | Pending |
-| 5 | Rand Fishkin | A | Pending |
-| 6 | Barry Schwartz | A (already layer 4) | Pending |
-| 7 | Eric Siu | C | Pending |
-| 8 | Aleyda Solis | A (already layer 4/6) | Pending |
-| 9 | Matt Diggity | B (affiliate) | Pending |
-| 10 | Nathan Gotch | A (AEO/GEO) | Pending |
-| 11–50 | Pending extraction from the rendered table | — | — |
+Rank is the table's final-score order; it differs from the follower-count
+top 10 highlighted in the article text. Website and X handle are as listed
+on the page and still require identity verification against the expert's
+official site before use.
+
+| Rank | Expert | Website | Specialty | Tier | X |
+|---|---|---|---|---|---|
+| 1 | Neil Patel | neilpatel.com | Content marketing & SEO at scale | B | x.com/neilpatel |
+| 2 | Rand Fishkin | sparktoro.com | Audience research, SEO strategy | A | x.com/randfish |
+| 3 | Barry Schwartz | rustybrick.com | Search news & Google updates | A | x.com/rustybrick |
+| 4 | Brian Dean | — | Link building & SEO training | B | x.com/BrianEDean |
+| 5 | Craig Campbell | craigcampbellseo.com | Grey/black-hat practice (monitor/reject) | A | x.com/craigcampbell03 |
+| 6 | Lily Ray | lilyray.nyc | E-E-A-T, algorithm updates | A | x.com/lilyraynyc |
+| 7 | Aleyda Solis | aleydasolis.com | International SEO | A | x.com/aleyda |
+| 8 | Mike King | ipullrank.com | Technical SEO & content strategy | A | x.com/iPullRank |
+| 9 | Ann Smarty | Smarty.Marketing | Content & link building | B | x.com/seosmarty |
+| 10 | Glenn Gabe | gsqi.com | Algorithm updates & recoveries | A | x.com/glenngabe |
+| 11 | Jason Hennessey | hennessey.com | Local SEO, law firm marketing | B | x.com/jasonhennessey |
+| 12 | Wil Reynolds | — | Big data, SEO & paid search | B | x.com/wilreynolds |
+| 13 | Stephan Spencer | stephanspencer.com | Enterprise SEO | B | x.com/sspencer |
+| 14 | Cyrus Shepard | zyppy.com | On-page & internal linking, tests | A | x.com/CyrusShepard |
+| 15 | Marie Haynes | mariehaynes.com | Site quality, penalties | A | x.com/Marie_Haynes |
+| 16 | AJ Ghergich | — | Technical SEO | B | x.com/SEO |
+| 17 | Eric Enge | pilotholding.com | Enterprise/technical SEO | B | x.com/ericenge |
+| 18 | Loren Baker | foundationdigital.com | Search publishing | B | x.com/lorenbaker |
+| 19 | Eric Siu | singlegrain.com | Growth marketing | C | x.com/ericosiu |
+| 20 | Matt Diggity | diggitymarketing.com | Affiliate SEO | B | x.com/MattDiggitySEO |
+| 21 | Ryan Stewart | rsc.llc | Growth marketing | C | x.com/ryanwashere |
+| 22 | Tim Soulo | — (Ahrefs) | Content-led growth | B | x.com/timsoulo |
+| 23 | Joy Hawkins | sterlingsky.ca | Local SEO | A | x.com/JoyanneHawkins |
+| 24 | Pedro Dias | pedrodias.net | Technical SEO, ex-Google | B | x.com/pedrodias |
+| 25 | Dixon Jones | — (Inlinks) | Entity SEO & link analysis | B | x.com/DixonJones |
+| 26 | Nathan Gotch | rankability.com | AEO/GEO, agency systems | A | x.com/nathangotch |
+| 27 | Ross Hudgens | siegemedia.com | Content-led SEO, digital PR | B | x.com/RossHudgens |
+| 28 | Vanessa Fox | vanessafox.com | Search analytics, ex-Google | B | x.com/vanessafox |
+| 29 | Gary Illyes | — (Google) | Crawling/indexing, Google comms | A | x.com/methode |
+| 30 | Joost de Valk | — (Yoast) | WordPress SEO | B | x.com/yoast |
+| 31 | Evan Bailyn | firstpagesage.com | Thought leadership, GEO | C | x.com/evanbailyn |
+| 32 | Gael Breton | authorityhacker.com | AI, affiliate SEO | B | x.com/gaelbreton |
+| 33 | Jason Barnard | kalicube.com | Entity SEO, Brand SERPs | B | x.com/jasonmbarnard |
+| 34 | Bastian Grimm | bastiangrimm.com | International & technical SEO | B | x.com/BastianGrimm |
+| 35 | Kristina Azarenko | marketingsyrup.com | Technical SEO, migrations | B | x.com/KristinaAzarenko |
+| 36 | Jeremy Moser | userp.io | Link building, digital PR | C | x.com/jeremymoser |
+| 37 | Bill Hartzer | hartzer.com | Technical SEO & domains | B | x.com/billhartzer |
+| 38 | Kevin Indig | kevin-indig.com | Growth, product-led SEO | A | x.com/Kevin_Indig |
+| 39 | Julie Joyce | linkfishmedia.com | Link building | C | x.com/juliejoyce |
+| 40 | Barry Adams | newsseo.io | News SEO | B | x.com/polemicdigital |
+| 41 | Andrew Shotland | localseoguide.com | Local SEO | B | x.com/localseoguide |
+| 42 | Cindy Krum | mobilemoxie.com | Mobile & entity SEO | B | x.com/MobileMoxie |
+| 43 | Eli Schwartz | productledseo.com | Product-led SEO | B | x.com/EliSchwartz |
+| 44 | Jamie Indigo | — | Technical SEO, log analysis | B | x.com/jamieindigo |
+| 45 | Matthew Woodward | linksthatrank.com | Link building | C | x.com/MattWoodwardUK |
+| 46 | Dr. Pete Meyers | — (Moz) | Algorithm tracking, data science | A | x.com/drpete |
+| 47 | Patrick Stox | patrickstox.com | Technical SEO (Ahrefs) | A | x.com/patrickstox |
+| 48 | Mark Webster | authorityhacker.com | AI, affiliate SEO | B | x.com/markwebster |
+| 49 | Areej AbuAli | womenintechseo.com | Technical SEO, community | B | x.com/areej_abuali |
+| 50 | Britney Muller | britneymuller.com | ML/AI for SEO | B | x.com/BritneyMuller |
+
+Identity verification: pending for all 50.
 
 ## Plerdy — 25 SEO experts in India (extracted 2027-01-01)
 
