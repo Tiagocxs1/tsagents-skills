@@ -154,3 +154,50 @@ Identity verification: pending for all.
   scope; no joining under false pretenses, no scraping private content.
 - **X #TechSEO / #pSEO** — indie developers building in public: SERP
   scraping code, nested schema, Search Console automation.
+
+## Underground / black-hat operators (added 2027-01-01)
+
+Monitored to understand what competitors in aggressive niches (iGaming,
+loans, pharma, adult) are doing, to defend client assets, and to keep
+`rejected.md` current. Never a source of tactics to apply. Only their
+public output is tracked; closed circuits (paid forum areas such as
+BlackHatWorld Jr. VIP, private Telegram groups) stay out of scope unless
+Tiago himself holds legitimate access and chooses to share summaries.
+
+| Operator | Known for | Tier | Identity verified |
+|---|---|---|---|
+| Charles Floate | Parasite SEO, aged/expired domains, iGaming, "money hat" | A | Pending |
+| Terry Kyle | Large-scale PBNs for iGaming (historical), public tests, Black Hat Day | A | Pending |
+| James Dooley | Rank-and-rent, lead generation, parasite SEO, iGaming affiliate | A | Pending |
+| Kasra Dash | Aggressive SEO, parasite/GEO, recovery case studies | B | Pending |
+| Joshua George (ClickSlice) | Parasite SEO guides, AEO/GEO, Reddit visibility | B | Pending |
+| Daryl Rosser (Lion Zeal) | PBNs, pay-per-lead affiliate, agency scaling (verify current activity) | B | Pending |
+| Edward Sturm | AI SEO, parasite/aged-domain cashflow content | B | Pending |
+| Julian Goldie | AI content at scale, parasite distribution | B | Pending |
+| BlackHatWorld journey posters (public threads) | Churn-and-burn diaries: PBNs, GSA blasts, multi-parasite SERP domination, subdomain takeover sightings | A (threads) | Handles registered only after a thread is verified in a sweep |
+
+### Tool ecosystems (public changelogs and vendor posts only)
+
+Link automation and markets: GSA Search Engine Ranker, XRumer, ScrapeBox,
+RankerX, Money Robot, Sape / SerpZilla. Browser automation: ZennoPoster,
+Browser Automation Studio. Scraping/keywords: A-Parser, Key Collector.
+Cloaking/traffic filtering: Adspect, JustCloakit, TrafficShield. Click
+manipulation: SerpClix, CTR Booster. A vendor changelog is a signal of
+what operators are doing, not an endorsement or a how-to.
+
+### Events where this circuit speaks publicly
+
+Black Hat Day (Chiang Mai), Chiang Mai SEO Conference, SEO.Domains
+Mastery Summit. Public slides, recaps, and interviews only; off-record
+sessions are not reconstructed from leaks.
+
+### Tactic taxonomy tracked for rejection and defense
+
+Multi-parasite SERP domination; CTR/Navboost manipulation with residential
+proxies and headless browsers; cloaking and cloaked redirects on aged or
+expired domains; LLM seeding (structured mentions across Reddit, YouTube,
+directories to force AI citations); subdomain takeover via dangling DNS;
+negative SEO including DMCA takedown abuse. Defensive uses that ARE
+allowed for clients: dangling-DNS/CNAME audits of their own domains,
+brand SERP and parasite monitoring, and documenting competitor tactics
+with evidence.
